@@ -15,7 +15,7 @@ This is a collection of all the demo agents that were distributed with Soar 7.  
 
 ### Download Links
 
-- [Soar7_Agent_Collection.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Soar7_Agent_Collection.zip)
+- [Soar7_Agent_Collection.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Soar7-Agent-Collection.zip)
   
 ### External Environment
 

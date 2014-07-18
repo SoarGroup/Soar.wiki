@@ -5,7 +5,7 @@ To demonstrate its capabilities, it comes packaged with both !TclEaters and the 
 
 ### Download Links
 
-- [Soar_Filter_Tcl_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Soar_Filter_Tcl_Example.zip)
+- [Soar_Filter_Tcl_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Soar-Filter-Tcl-Example.zip)
 
 ### Documentation
 

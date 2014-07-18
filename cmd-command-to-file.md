@@ -17,7 +17,7 @@ Dump the printed output and results of a command to a file.
 ## Description
 
 This command logs a single command. It is almost equivalent to opening a log
-using [clog](cmd_clog), running the command, then closing the
+using [clog](cmd-clog), running the command, then closing the
 log, the only difference is that input isn't recorded.
 
 Running this command while a log is open is an error. There is currently not
@@ -28,4 +28,4 @@ This command echos output both to the screen and to a file, just like clog.
 
 ## See also
 
-[clog](cmd_clog)
+[clog](cmd-clog)

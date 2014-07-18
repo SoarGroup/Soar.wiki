@@ -28,4 +28,4 @@ This example will add these comments to the screen and any open log file.
 
 ## See Also
 
-[clog](cmd_clog)
+[clog](cmd-clog)

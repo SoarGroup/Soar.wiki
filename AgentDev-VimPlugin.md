@@ -9,7 +9,7 @@ This package allows you to edit your Soar files in vim more easily by providing 
 
 ## Download Links
 
-- [Vim_Soar_Formatting_Plugin.zip](http://web.eecs.umich.edu/~soar/downloads/AgentDevelopmentTools/Vim_Soar_Formatting_Plugin.zip)
+- [Vim_Soar_Formatting_Plugin.zip](http://web.eecs.umich.edu/~soar/downloads/AgentDevelopmentTools/Vim-Soar-Formatting-Plugin.zip)
 
 ## Instructions
 

@@ -10,7 +10,7 @@ A very simple move to food agent that contains a few syntax errors for people ne
   
 ### External Environment
 
-- [Eaters](Domains_Eaters)
+- [Eaters](Domains-Eaters)
 
 ### Default Rules
 

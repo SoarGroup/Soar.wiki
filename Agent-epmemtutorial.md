@@ -6,7 +6,7 @@ A very simple agent that shows how structures are stored in episodic memory and 
 
 ### Download Links
 
-- [Episodic_Memory_Tutorial_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Episodic_Memory_Tutorial_Agent.zip)
+- [Episodic_Memory_Tutorial_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Episodic-Memory-Tutorial-Agent.zip)
   
 ### External Environment
 

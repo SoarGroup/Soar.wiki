@@ -9,8 +9,8 @@ Generate productions according to a specified pattern.
 
 The gp command defines a pattern used to generate and source a set of Soar
 productions. `production_body` is a single argument that looks almost identical
-to a standard Soar rule that would be used with the [sp](cmd_sp) 
-command. Indeed, any syntax that is allowed in [sp](cmd_sp)
+to a standard Soar rule that would be used with the [sp](cmd-sp) 
+command. Indeed, any syntax that is allowed in [sp](cmd-sp)
 is also allowed in gp.
 
 Patterns in gp are specified with sets of whitespace-seprated values in square
@@ -76,4 +76,4 @@ Esoteric example (generates 24 rules):
 
 ## See Also
 
-[sp](cmd_sp)
+[sp](cmd-sp)

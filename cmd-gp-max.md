@@ -27,4 +27,4 @@ when 1000 are made and return an error.
 
 ## See Also
 
-[sp](cmd_sp) [gp](cmd_gp)
+[sp](cmd-sp) [gp](cmd-gp)

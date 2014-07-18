@@ -2,7 +2,7 @@ This project contains an example C# project that interfaces with Soar.
 
 ### Download Links
 
-- [CSharp_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/CSharp_Interface_Example.zip)
+- [CSharp_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/CSharp-Interface-Example.zip)
   
 ### Documentation
 

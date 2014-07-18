@@ -17,7 +17,7 @@ List the contents of the working directory.
 
 ## See Also
 
-[cd](cmd_cd) [dirs](cmd_dirs)
-[pushd](cmd_pushd)
-[popd](cmd_popd) [source](cmd_source)
-[pwd](cmd_pwd)
+[cd](cmd-cd) [dirs](cmd-dirs)
+[pushd](cmd-pushd)
+[popd](cmd-popd) [source](cmd-source)
+[pwd](cmd-pwd)

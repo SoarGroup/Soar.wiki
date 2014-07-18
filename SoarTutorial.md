@@ -6,11 +6,11 @@
 - Otherwise, you can download the [latest version of the Sun JRE or JDK here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 - **Important**: the 64-bit version of Soar require the 64-bit version Java!  Make sure to download the correct one.
 1. Download the Soar Tutorial. It contains Soar, the Java Debugger, !VisualSoar, Eaters, !TankSoar, sample agents, and Soar documentation.
-- [Soar Tutorial for 32-bit Windows](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial_9.3.4-Windows_32bit.zip)
-- [Soar Tutorial for 64-bit Windows](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial_9.3.4-Windows_64bit.zip)
-- [Soar Tutorial for 32-bit Linux](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial_9.3.4-Linux_32bit.zip)
-- [Soar Tutorial for 64-bit Linux](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial_9.3.4-Linux_64bit.zip)
-- [Soar Tutorial for MacOS X](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial_9.3.4-OSX.zip)
+- [Soar Tutorial for 32-bit Windows](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial-9.3.4-Windows-32bit.zip)
+- [Soar Tutorial for 64-bit Windows](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial-9.3.4-Windows-64bit.zip)
+- [Soar Tutorial for 32-bit Linux](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial-9.3.4-Linux-32bit.zip)
+- [Soar Tutorial for 64-bit Linux](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial-9.3.4-Linux-64bit.zip)
+- [Soar Tutorial for MacOS X](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarTutorial-9.3.4-OSX.zip)
 
 ### Online Version
 

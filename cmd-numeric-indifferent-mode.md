@@ -25,4 +25,4 @@ defaulting to 0 if none exist.
 
 ## See Also
 
-[rl](cmd_rl) [indifferent-selection](cmd_indifferent_selection)
+[rl](cmd-rl) [indifferent-selection](cmd-indifferent-selection)

@@ -11,7 +11,7 @@ An eaters agent that implements a generalized move operator that proposes moves 
   
 ### External Environment
 
-- [Eaters](Domains_Eaters)
+- [Eaters](Domains-Eaters)
 
 ### Default Rules
 

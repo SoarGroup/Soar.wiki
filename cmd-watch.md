@@ -68,7 +68,7 @@ the following flags:
   <tr><td>`-T, --template`</td><td>`remote` (optional)</td><td>Soar-RL template firing trace</td></tr>
 </table>
 
-**Note:** The [pwatch](cmd_pwatch) command is used to watch
+**Note:** The [pwatch](cmd-pwatch) command is used to watch
 individual productions specified by name rather than watch a type of
 productions, such as `--user`.
 
@@ -211,5 +211,5 @@ possibilities listed):
 
 ## See Also
 
-[epmem](cmd_epmem) [pwatch](cmd_pwatch) [print](cmd_print)
-[run](cmd_run) [watch-wmes](cmd_watch_wmes)
+[epmem](cmd-epmem) [pwatch](cmd-pwatch) [print](cmd-print)
+[run](cmd-run) [watch-wmes](cmd-watch-wmes)

@@ -43,7 +43,7 @@ Print items in working memory or production memory.
 ### Printing items in working memory
 
 <table>
-  <tr><td>`-d, --depth n`</td><td>This option overrides the default printing depth (see the [default-wme-depth](cmd_default_wme_depth) command for more detail).</td></tr>
+  <tr><td>`-d, --depth n`</td><td>This option overrides the default printing depth (see the [default-wme-depth](cmd-default-wme-depth) command for more detail).</td></tr>
   <tr><td>`-e, --exact`</td><td>Print only the wmes that match the pattern</td></tr>
   <tr><td>`-i, --internal`</td><td>items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags and activation, rather than the objects.</td></tr>
   <tr><td>`-t, --tree`</td><td>wmes should be printed in in a tree form (one wme per line).</td></tr>
@@ -70,7 +70,7 @@ used, in which case the wmes themselves are printed.
 
         (identifier ^attribute value [activation] [+])
 
-The activation value is only printed if activation is turned on. See [wma](cmd_wma).
+The activation value is only printed if activation is turned on. See [wma](cmd-wma).
 
 The pattern is surrounded by parentheses. The `identifier`, `attribute`, and
 `value` must be valid Soar symbols or the wildcard symbol `*` which matches all
@@ -115,4 +115,4 @@ Default print vs tree print:
 
 ## See Also
 
-[default-wme-depth](cmd_default_wme_depth) [wma](cmd_wma)
+[default-wme-depth](cmd-default-wme-depth) [wma](cmd-wma)

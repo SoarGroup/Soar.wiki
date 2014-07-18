@@ -6,7 +6,7 @@ An agent that tests four rl-rule sequence cases to behaviorally test the Soar re
 
 ### Download Links
 
-- [Reinforcement_Learning_Unit_Test_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Reinforcement_Learning_Unit_Test_Agent.zip)
+- [Reinforcement_Learning_Unit_Test_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Reinforcement-Learning-Unit-Test-Agent.zip)
   
 ### External Environment
 

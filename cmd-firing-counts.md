@@ -27,7 +27,7 @@ given, only the top `n` productions are listed.  If `n` is zero (0), only the
 productions that haven't fired at all are listed. If a production name is given
 as an argument, the firing count for that production is printed.
 
-Note that firing counts are reset by a call to [init-soar](cmd_init_soar).
+Note that firing counts are reset by a call to [init-soar](cmd-init-soar).
 
 ## Examples
 
@@ -42,10 +42,10 @@ This example prints the firing counts of production `my*first*production`:
 
 ## Warnings
 
-Firing-counts are reset to zero after an [init-soar](cmd_init_soar).
+Firing-counts are reset to zero after an [init-soar](cmd-init-soar).
 
 NB: This command is slow, because the sorting takes time `O(n*log n)`
 
 ## See Also
 
-[init-soar](cmd_init_soar)
+[init-soar](cmd-init-soar)

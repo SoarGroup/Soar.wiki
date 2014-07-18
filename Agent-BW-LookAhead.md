@@ -6,7 +6,7 @@ This agent contains a version of blocks-world that involves one level of problem
 
 ### Download Links
 
-- [BlocksWorld_Lookahead_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld_Lookahead_Agent.zip)
+- [BlocksWorld_Lookahead_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Lookahead-Agent.zip)
   
 ### External Environment
 

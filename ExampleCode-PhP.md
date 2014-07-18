@@ -2,7 +2,7 @@ This project contains an example PHP project that interfaces with Soar. It inclu
 
 ### Download Links
 
-- [PHP_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/PHP_Interface_Example.zip)
+- [PHP_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/PHP-Interface-Example.zip)
     
 ### Documentation
 

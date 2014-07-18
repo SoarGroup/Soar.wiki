@@ -40,4 +40,4 @@ You've been warned.
 
 ## See Also
 
-[add-wme](cmd_add_wme)
+[add-wme](cmd-add-wme)

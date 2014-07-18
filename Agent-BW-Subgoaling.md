@@ -10,7 +10,7 @@ Involves removing the original operator evaluation rules, changing the operator 
 
 ### Download Links
 
-- [BlocksWorld_Subgoaling_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld_Subgoaling_Agent.zip)
+- [BlocksWorld_Subgoaling_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Subgoaling-Agent.zip)
   
 ### External Environment
 

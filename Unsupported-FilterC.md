@@ -3,7 +3,7 @@ FilterC demonstrates how to write a client in C++ that intercepts commands to im
 
 ### Download Links
 
-- [Soar_Filter_C_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Soar_Filter_C_Example.zip)
+- [Soar_Filter_C_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Soar-Filter-C-Example.zip)
 
 ### Documentation
 

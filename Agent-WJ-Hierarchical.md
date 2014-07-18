@@ -10,7 +10,7 @@ The top level has three operators: fill, empty or pour.  The next level consists
 
 ### Download Links
 
-- [Water_Jug_Hierarchical_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water_Jug_Hierarchical_Agent.zip)
+- [Water_Jug_Hierarchical_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water-Jug-Hierarchical-Agent.zip)
   
 ### External Environment
 

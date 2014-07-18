@@ -27,4 +27,4 @@ up and edit-production will start to work.
 
 ## See Also
 
-[sp](cmd_sp)
+[sp](cmd-sp)

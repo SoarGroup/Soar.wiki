@@ -1,4 +1,4 @@
-This agent demonstrates how to solve the water jug problem using reinforcement learning.  It is a modification of the [Simple Water Jug Agent](Agent_WJ_Simple).  Two main changes are made:  templates are used to generate the full space of possible moves that the agent can perform and rewards are set based on the problem solution.
+This agent demonstrates how to solve the water jug problem using reinforcement learning.  It is a modification of the [Simple Water Jug Agent](Agent-WJ-Simple).  Two main changes are made:  templates are used to generate the full space of possible moves that the agent can perform and rewards are set based on the problem solution.
 
 ### Soar capabilities
 
@@ -6,7 +6,7 @@ This agent demonstrates how to solve the water jug problem using reinforcement l
 
 ### Download Links
 
-- [Water_Jug_Reinforcement_Learning_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water_Jug_Reinforcement_Learning_Agent.zip)
+- [Water_Jug_Reinforcement_Learning_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water-Jug-Reinforcement-Learning-Agent.zip)
   
 ### External Environment
 

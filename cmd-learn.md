@@ -35,7 +35,7 @@ The learn command controls the parameters for chunking.
 With no arguments, this command prints out the current learning
 environment status. If arguments are provided, they will alter the learning
 environment as described in the options and arguments table. The
-[watch](cmd_watch) command can be used to provide various
+[watch](cmd-watch) command can be used to provide various
 levels of detail when productions are learned. Learning is *disabled* by
 default.
 
@@ -75,7 +75,7 @@ is to enable chunking through local negations.
 
 If chunking through local negations is disabled, to see when chunks are
 discarded (and why), set `watch --learning print` (see
-[watch](cmd_watch) command).
+[watch](cmd-watch) command).
 
 The options `--desirability-prefs` and
 `--no-desirability-prefs` control whether or not desirability preferences are
@@ -102,4 +102,4 @@ To see all the `force-learn` and `dont-learn` states registered by RHS actions
 
 ## See Also
 
-[watch](cmd_watch) [explain-backtraces](cmd_explain_backtraces) [save-backtraces](cmd_save_backtraces)
+[watch](cmd-watch) [explain-backtraces](cmd-explain-backtraces) [save-backtraces](cmd-save-backtraces)

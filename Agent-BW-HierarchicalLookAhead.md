@@ -1,4 +1,4 @@
-This project augments the [Blocks-World Hierarchical Agent](Agent_BW_Hierarchical) with look-ahead state evaluation.  The description of the original agent applies to this one.  The main difference is that look-ahead is performed in the middle of the three problem spaces that it uses. 
+This project augments the [Blocks-World Hierarchical Agent](Agent-BW-Hierarchical) with look-ahead state evaluation.  The description of the original agent applies to this one.  The main difference is that look-ahead is performed in the middle of the three problem spaces that it uses. 
 
 ### Soar capabilities
 
@@ -8,7 +8,7 @@ This project augments the [Blocks-World Hierarchical Agent](Agent_BW_Hierarchica
 
 ### Download Links
 
-- [BlocksWorld_Hierarchical_Lookahead_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld_Hierarchical_Lookahead_Agent.zip)
+- [BlocksWorld_Hierarchical_Lookahead_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Hierarchical-Lookahead-Agent.zip)
   
 ### External Environment
 

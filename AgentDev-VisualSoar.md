@@ -3,7 +3,7 @@
 ### Download Links
 
 - !VisualSoar is included with the !SoarSuite release.  There is a batch or script file at the top level of the !SoarSuite folder that will launch it.
-- [VisualSoar Source Code](http://web.eecs.umich.edu/~soar/downloads/AgentDevelopmentTools/VisualSoar_Source.zip)
+- [VisualSoar Source Code](http://web.eecs.umich.edu/~soar/downloads/AgentDevelopmentTools/VisualSoar-Source.zip)
 
 ### Documentation
 

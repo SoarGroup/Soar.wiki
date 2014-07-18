@@ -9,7 +9,7 @@ The puzzle consists of eight sliding tiles, numbered by digits from 1 to 8 arran
 
 ### Download Links
 
-- [Eight_Puzzle_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Eight_Puzzle_Agent.zip)
+- [Eight_Puzzle_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Eight-Puzzle-Agent.zip)
   
 ### External Environment
 

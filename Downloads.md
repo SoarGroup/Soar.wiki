@@ -19,19 +19,19 @@ Downloading and installing Java is required since most users will want to use th
 
 1. Determine if you're running 32- or 64-bit Windows.[Click here if you need help figuring out which type of Windows you are running.](http://windows.microsoft.com/en-US/windows-vista/32-bit-and-64-bit-Windows-frequently-asked-questions)
 1. Download the appropriate version of Soar
-- [9.3.4 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Windows_32bit.zip)
-- [9.3.4 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Windows_64bit.zip)
+- [9.3.4 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-32bit.zip)
+- [9.3.4 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-64bit.zip)
 
 ### = OS X =
 
-- [9.3.4 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-OSX.zip)
+- [9.3.4 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-OSX.zip)
 
 ### = Linux =
 
 1. Determine if you're running 32- or 64-bit Linux. If the command `uname -m` yields `x86_64`, you have a 64-bit Linux OS.
 1. Download the appropriate version of Soar
-- [9.3.4 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Linux_32bit.zip)
-- [9.3.4 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Linux_64bit.zip)
+- [9.3.4 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-32bit.zip)
+- [9.3.4 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-64bit.zip)
 
 ### = Others =
 

@@ -10,7 +10,7 @@ Simple state representation where the state has two objects: one for each bank o
 
 ### Download Links
 
-- [Missionaries_And_Cannibals_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Missionaries_And_Cannibals_Simple_Agent.zip)
+- [Missionaries_And_Cannibals_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Missionaries-And-Cannibals-Simple-Agent.zip)
   
 ### External Environment
 

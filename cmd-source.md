@@ -82,7 +82,7 @@ for each file.
 
 ## See Also
 
-[cd](cmd_cd) [dirs](cmd_dirs)
-[ls](cmd_ls)
-[pushd](cmd_pushd) [popd](cmd_popd)
-[pwd](cmd_pwd)
+[cd](cmd-cd) [dirs](cmd-dirs)
+[ls](cmd-ls)
+[pushd](cmd-pushd) [popd](cmd-popd)
+[pwd](cmd-pwd)

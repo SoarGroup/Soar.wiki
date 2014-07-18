@@ -1,4 +1,4 @@
-This agent extends the capabilities of the !TankSoar simple agent (described [here](Agent_TankSoar_Simple)) with the ability to remember hearing where another tank is.  The agent can then continue to try to chase the other tank even if it can no longer sense it.
+This agent extends the capabilities of the !TankSoar simple agent (described [here](Agent-TankSoar-Simple)) with the ability to remember hearing where another tank is.  The agent can then continue to try to chase the other tank even if it can no longer sense it.
 
 ### Soar capabilities
 
@@ -11,7 +11,7 @@ This agent extends the capabilities of the !TankSoar simple agent (described [he
   
 ### External Environment
 
-- [TankSoar](Domains_TankSoar)
+- [TankSoar](Domains-TankSoar)
 
 ### Default Rules
 

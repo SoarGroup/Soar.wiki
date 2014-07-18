@@ -10,7 +10,7 @@ An eaters agent that both moves and jumps to squares based on the number of poin
   
 ### External Environment
 
-- [Eaters](Domains_Eaters)
+- [Eaters](Domains-Eaters)
 
 ### Default Rules
 

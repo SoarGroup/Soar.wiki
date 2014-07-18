@@ -1,4 +1,4 @@
-This agent demonstrates the use of semantic memory by extending the capabilities of the [Graph Search Agent](Agent_GraphSearch).  The description of that agent also applies here.
+This agent demonstrates the use of semantic memory by extending the capabilities of the [Graph Search Agent](Agent-GraphSearch).  The description of that agent also applies here.
 
 Has two different uses of semantic memory:
 - Can hold its mission in wm or smem, which is a list of waypoints to visit. This works fine.
@@ -13,7 +13,7 @@ Has two different uses of semantic memory:
 
 ### Download Links
 
-- [Graph_Search_SMem_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Graph_Search_SMem_Agent.zip)
+- [Graph_Search_SMem_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Graph-Search-SMem-Agent.zip)
   
 ### External Environment
 

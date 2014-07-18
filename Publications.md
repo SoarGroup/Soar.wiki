@@ -9,51 +9,51 @@ Laird, J. E. *Reflections on Abstractions for General Artificial Intelligence*, 
 
 Laird, J. E. and Mohan, S. *A Case Study of Knowledge Integration Across Multiple Memories in Soar*, AAAI Fall Symposium on Abstractions for Intelligence, Washington, D.C.
 
-Gunetti, P., Dodd, T., Thompson, H.:  [Simulation of a Soar-Based Autonomous Mission Management System for Unmanned Aircraft](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Sim_Soar_Autonomous_Mission_Management_Unmanned_Aircraft.pdf), Journal of Aerospace Computing, Information, and Communication, Vol. 10, No. 2 (2013), pp. 53-70. [AIAA link](http://arc.aiaa.org/doi/abs/10.2514/1.53282?journalCode=jacic)
+Gunetti, P., Dodd, T., Thompson, H.:  [Simulation of a Soar-Based Autonomous Mission Management System for Unmanned Aircraft](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Sim-Soar-Autonomous-Mission-Management-Unmanned-Aircraft.pdf), Journal of Aerospace Computing, Information, and Communication, Vol. 10, No. 2 (2013), pp. 53-70. [AIAA link](http://arc.aiaa.org/doi/abs/10.2514/1.53282?journalCode=jacic)
 
 Li, J., Laird, J.: [The Computational Problem of Prospective Memory](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Li2013TheComputationalProblem.pdf)_. Proceedings of the 17th International Conference on Cognitive Modeling. Ottawa, Canada
 
 Li, J., Laird, J.: [Preemptive Strategies for Overcoming the Forgetting of Goals](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Li2013PreemptiveStrategiesFor.pdf)_. Proceedings of the 27th AAAI Conference on Artificial Intelligence. Bellevue, WA.
 
-Mohan, S., Kirk, J., Laird, J.: [A Computational Model of Situated Task Learning with Interactive Instruction](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan_ICCM_2013.pdf)_. Proceedings of the 12th International Conference on Cognitive Modeling. Ottawa, Canada.
+Mohan, S., Kirk, J., Laird, J.: [A Computational Model of Situated Task Learning with Interactive Instruction](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan-ICCM-2013.pdf)_. Proceedings of the 12th International Conference on Cognitive Modeling. Ottawa, Canada.
 
-Xu, J. Z., Laird, J. E. (2013). *[Learning Integrated Symbolic and Continuous Action Models for Continuous Domains](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/xu_aaai2013.pdf)*. Proceedings of the 27th AAAI Conference on Artificial Intelligence. Bellevue, WA.
+Xu, J. Z., Laird, J. E. (2013). *[Learning Integrated Symbolic and Continuous Action Models for Continuous Domains](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/xu-aaai2013.pdf)*. Proceedings of the 27th AAAI Conference on Artificial Intelligence. Bellevue, WA.
 
 # 2012
 
 Derbinsky, N., Essl, G.: [Exploring Reinforcement Learning for Mobile Percussive Collaboration](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/nime2012.pdf). Proc. of the 12th International Conference on New Interfaces for Musical Expression (NIME). Ann Arbor, MI, USA.
 
-Derbinsky, N., Laird, J. E.: [Competence-Preserving Retention of Learned Knowledge in Soar's Working and Procedural Memories](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/iccm_2012_competence.pdf). Proc. of the 11th International Conference on Cognitive Modeling (ICCM). Berlin, Germany.
+Derbinsky, N., Laird, J. E.: [Competence-Preserving Retention of Learned Knowledge in Soar's Working and Procedural Memories](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/iccm-2012-competence.pdf). Proc. of the 11th International Conference on Cognitive Modeling (ICCM). Berlin, Germany.
 
-Derbinsky, N., Laird, J. E.: [Computationally Efficient Forgetting via Base-Level Activation](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/iccm_2012_efficiency.pdf). Proc. of the 11th International Conference on Cognitive Modeling (ICCM). Berlin, Germany.
+Derbinsky, N., Laird, J. E.: [Computationally Efficient Forgetting via Base-Level Activation](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/iccm-2012-efficiency.pdf). Proc. of the 11th International Conference on Cognitive Modeling (ICCM). Berlin, Germany.
 
-Derbinsky, N., Li, J., Laird, J. E.: [A Multi-Domain Evaluation of Scaling in a General Episodic Memory](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2012_epmem.pdf). Proc. of the 26th AAAI Conference on Artificial Intelligence (AAAI). Toronto, Canada.
+Derbinsky, N., Li, J., Laird, J. E.: [A Multi-Domain Evaluation of Scaling in a General Episodic Memory](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2012-epmem.pdf). Proc. of the 26th AAAI Conference on Artificial Intelligence (AAAI). Toronto, Canada.
 
 Derbinsky, N., Li, J., Laird, J. E.: [Algorithms for Scaling in a General Episodic Memory (Extended Abstract)](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aamas2012.pdf). Proc. of the 11th International Conference on Autonomous Agents and Multiagent Systems (AAMAS). Valencia, Spain.
 
-Laird, J. E., Kinkade, K. R., Mohan, S., and Xu, J. Z.: (2012) [Cognitive Robotics using the Soar Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/CognitiveRobotics_AAAI-12.pdf), 8th International Conference on Cognitive Robotics, (Cognitive Robotics Workshop, Twenty-Sixth Conference on Artificial Intelligence (AAAI-12)), Toronto, CA.
+Laird, J. E., Kinkade, K. R., Mohan, S., and Xu, J. Z.: (2012) [Cognitive Robotics using the Soar Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/CognitiveRobotics-AAAI-12.pdf), 8th International Conference on Cognitive Robotics, (Cognitive Robotics Workshop, Twenty-Sixth Conference on Artificial Intelligence (AAAI-12)), Toronto, CA.
 
 Laird, J. E., Derbinsky, N. and Tinkerhess, M.: (2012). [Online Determination of Value-Function Structure and Action-value Estimates for Reinforcement Learning in a Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/paper-3-2-38.pdf), Advances in Cognitive Systems, Volume 2, December 2012, Palo Alto, California.
 
 Laird, J.E.: [The Soar Cognitive Architecture](http://mitpress.mit.edu/catalog/item/default.asp?ttype=2&tid=12784), 2012, MIT Press.
 
-Laird, J.E.: [The Soar Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/AISB_quarterly_134.pdf), AISB Quarterly, #134, 2012
+Laird, J.E.: [The Soar Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/AISB-quarterly-134.pdf), AISB Quarterly, #134, 2012
 
-Li, J., Derbinsky, N., Laird, J. E.: [Functional Interactions between Memory and Recognition Judgments](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2012_recognition.pdf). Proc. of the 26th AAAI Conference on Artificial Intelligence (AAAI). Toronto, Canada.
+Li, J., Derbinsky, N., Laird, J. E.: [Functional Interactions between Memory and Recognition Judgments](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2012-recognition.pdf). Proc. of the 26th AAAI Conference on Artificial Intelligence (AAAI). Toronto, Canada.
 
-Mohan, S. and Laird, J. E.: [Exploring Mixed-Initiative Interaction for Learning with Situated Instruction in Cognitive Agents](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan_AAAISA_2012.pdf), In Proceedings of the 26th AAAI Conference on Artificial Intelligence, 2012. (Extended Abstract).
+Mohan, S. and Laird, J. E.: [Exploring Mixed-Initiative Interaction for Learning with Situated Instruction in Cognitive Agents](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan-AAAISA-2012.pdf), In Proceedings of the 26th AAAI Conference on Artificial Intelligence, 2012. (Extended Abstract).
 
-Mohan, S., and Laird, J. E.: (2012). [Situated Comprehension of Imperative Sentences in Embodied, Cognitive Agents](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan_AAAIGPS_2012.pdf), In The AAAI 2012 Workshop on Grounding Language for Physical Systems, Toronto CA.
+Mohan, S., and Laird, J. E.: (2012). [Situated Comprehension of Imperative Sentences in Embodied, Cognitive Agents](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan-AAAIGPS-2012.pdf), In The AAAI 2012 Workshop on Grounding Language for Physical Systems, Toronto CA.
 
 Mohan, S., Mininger, A., Kirk, J. and Laird, J. E.: (2012). [Acquiring Grounded Representations of Words with Situated Interactive Instruction](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/paper-3-2-136.pdf), Advances in Cognitive Systems, Volume 2, December 2012, Palo Alto, California.
 
-Mohan, S., Mininger, A., Kirk, J. and Laird, J. E.: (2012). [Learning Grounded Language through Situated Interactive Instruction](http://www.shiwali.me/content/mohan_AAAIFS_2012.pdf), In Papers from Robots Learning Interactively from Human Teachers (AAAI Fall Symposium Series), November 2012, Washington D.C.
+Mohan, S., Mininger, A., Kirk, J. and Laird, J. E.: (2012). [Learning Grounded Language through Situated Interactive Instruction](http://www.shiwali.me/content/mohan-AAAIFS-2012.pdf), In Papers from Robots Learning Interactively from Human Teachers (AAAI Fall Symposium Series), November 2012, Washington D.C.
 
 Nuxoll, A. M. Laird, J. E.: [Enhancing Intelligent Agents with Episodic Memory](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/1-s2.0-S1389041711000428-main.pdf), Cognitive systems Research, 17-18,34-48.
 
 Shiquan Zhong, Hongwei Ma, Lizhen Zhou, Xuelian Wang, Shoufeng Ma, and Ning Jia: [Guidance Compliance Behavior on VMS Based on SOAR Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/530561.pdf). Mathematical Problems in Engineering, vol. 2012, Article ID 530561, 21 pages, 2012.
 
-Stenger A., Fernando B., Heni M.  (2012), [Autonomous Mission Planning for UAVs: A Cognitive Approach](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/AMP_FOR_UAVS_A_COGNITIVE_APPROACH.pdf), Proceedings des Deutschen Luft- und Raumfahrtkongress, Berlin, 10.09.-12.09.2012, DLRK 2012.
+Stenger A., Fernando B., Heni M.  (2012), [Autonomous Mission Planning for UAVs: A Cognitive Approach](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/AMP-FOR-UAVS-A-COGNITIVE-APPROACH.pdf), Proceedings des Deutschen Luft- und Raumfahrtkongress, Berlin, 10.09.-12.09.2012, DLRK 2012.
 
 Stensrud, B., Purcel, E., Fragomeni, G., Woods, A., Wintermute, S., and Garrity, P. (2012), [No More Zombies! High-Fidelity Character Autonomy for Virtual Small-Unit Training](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/12045.pdf), Proceedings of the Interservice/Industry Training, Simulation and Education Conference (I/ITSEC) 2012, Orlando, FL, December 3-6, 2012.
 
@@ -63,39 +63,39 @@ Wintermute, S.: [Imagery in Cognitive Architecture: Representation and Control a
 
 Derbinsky, N., Essl, G.: *[Cognitive Architecture in Mobile Music Interactions.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/nime2011.pdf)* Proceedings of the International Conference on New Interfaces for Musical Expression, 104-107. Oslo, Norway.
 
-Derbinsky, N., Laird, J. E.: *[A Functional Analysis of Historical Memory Retrieval Bias in the Word Sense Disambiguation Task.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011_derbinsky_laird.pdf)* Proceedings of the 25th AAAI Conference on Artificial Intelligence, 663-668. San Francisco, CA.
+Derbinsky, N., Laird, J. E.: *[A Functional Analysis of Historical Memory Retrieval Bias in the Word Sense Disambiguation Task.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011-derbinsky-laird.pdf)* Proceedings of the 25th AAAI Conference on Artificial Intelligence, 663-668. San Francisco, CA.
 
-Derbinsky, N., Laird, J. E.: *[Effective and Efficient Management of Soar's Working Memory via Base-Level Activation.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011fss_wma.pdf)* Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
+Derbinsky, N., Laird, J. E.: *[Effective and Efficient Management of Soar's Working Memory via Base-Level Activation.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011fss-wma.pdf)* Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
 
-Derbinsky, N., Laird, J. E.: *[A Preliminary Functional Analysis of Memory in the Word Sense Disambiguation Task.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aisb2011_smem.pdf)* Proceedings of the 2nd Symposium on Human Memory for Artificial Agents, AISB, 25-29. York, England.
+Derbinsky, N., Laird, J. E.: *[A Preliminary Functional Analysis of Memory in the Word Sense Disambiguation Task.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aisb2011-smem.pdf)* Proceedings of the 2nd Symposium on Human Memory for Artificial Agents, AISB, 25-29. York, England.
 
-Gorski, N. A., Laird, J. E. (2011) [Learning to use episodic memory](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/GorskiLaird_CogSysRes10.pdf) *Cognitive Systems Research*, 12, 144-153. doi:10.1016/j.cogsys.2010.08.001
+Gorski, N. A., Laird, J. E. (2011) [Learning to use episodic memory](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/GorskiLaird-CogSysRes10.pdf) *Cognitive Systems Research*, 12, 144-153. doi:10.1016/j.cogsys.2010.08.001
 
-Laird, J. E., Derbinsky, N. Tinkerhess, M.: *[A Case Study in Integrating Probabilistic Decision Making and Learning in a Symbolic Cognitive Architecture: Soar Plays Dice.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011fss_dice.pdf)* Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
+Laird, J. E., Derbinsky, N. Tinkerhess, M.: *[A Case Study in Integrating Probabilistic Decision Making and Learning in a Symbolic Cognitive Architecture: Soar Plays Dice.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011fss-dice.pdf)* Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
 
-Laird, J. E., Derbinsky, N., Voigt, J. (2011). *[Performance Evaluation of Declarative Memory Systems in Soar](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/laird_brims2011.pdf)*, Proceedings of the 20th Behavior Representation in Modeling & Simulation Conference, 33-40. Sundance, UT.
+Laird, J. E., Derbinsky, N., Voigt, J. (2011). *[Performance Evaluation of Declarative Memory Systems in Soar](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/laird-brims2011.pdf)*, Proceedings of the 20th Behavior Representation in Modeling & Simulation Conference, 33-40. Sundance, UT.
 
-Li, J., Laird, J. E.: *[Preliminary Evaluation of Long-term Memories for Fulfilling Delayed Intentions.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011fss_intentions.pdf)* Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
+Li, J., Laird, J. E.: *[Preliminary Evaluation of Long-term Memories for Fulfilling Delayed Intentions.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aaai2011fss-intentions.pdf)* Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
 
-Mohan, S., Laird, J. E. (2011).*[An Object-Oriented Approach to Reinforcement Learning in an Action Game](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan_aiide_2011.pdf)*, Proceedings of 7th the Artificial Intelligence for Interactive Digital Entertainment Conference, AIIDE 2011
+Mohan, S., Laird, J. E. (2011).*[An Object-Oriented Approach to Reinforcement Learning in an Action Game](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan-aiide-2011.pdf)*, Proceedings of 7th the Artificial Intelligence for Interactive Digital Entertainment Conference, AIIDE 2011
 
-Mohan, S., Laird, J. E. (2011).*[Towards Situated, Interactive, Instructable Agents in a Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan_fss_2011.pdf)*, Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
+Mohan, S., Laird, J. E. (2011).*[Towards Situated, Interactive, Instructable Agents in a Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan-fss-2011.pdf)*, Papers from the 2011 AAAI Fall Symposium Series: Advances in Cognitive Systems. Arlington, VA.
 
-Wang, Y. (2011). *[Hierarchical Functional Category Learning for Efficient Value Function Approximation in Object-Based Environments.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/yongjiaw_1.pdf)* PhD Thesis, University of Michigan
+Wang, Y. (2011). *[Hierarchical Functional Category Learning for Efficient Value Function Approximation in Object-Based Environments.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/yongjiaw-1.pdf)* PhD Thesis, University of Michigan
 
-Xu, J. Z., Laird, J. E. (2011). *[Combining Learned Discrete and Continuous Action Models.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/xu_aaai2011.pdf)* Proceedings of the 25th AAAI Conference on Artificial Intelligence. San Francisco, CA.
+Xu, J. Z., Laird, J. E. (2011). *[Combining Learned Discrete and Continuous Action Models.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/xu-aaai2011.pdf)* Proceedings of the 25th AAAI Conference on Artificial Intelligence. San Francisco, CA.
 
 # 2010
 
-Derbinsky, N., Gorski, N.A.: *[Exploring the Space of Computational Memory Models.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aisb2010_rwwa_exploring.pdf)* Proceedings of the 1st Symposium on Human Memory for Artificial Agents, AISB, 38-41. Leicester, England.
+Derbinsky, N., Gorski, N.A.: *[Exploring the Space of Computational Memory Models.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aisb2010-rwwa-exploring.pdf)* Proceedings of the 1st Symposium on Human Memory for Artificial Agents, AISB, 38-41. Leicester, England.
 
-Derbinsky, N., Laird, J. E., Smith, B.: *[Towards Efficiently Supporting Large Symbolic Declarative Memories.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/iccm2010_smem.pdf)* Proceedings of the 10th International Conference on Cognitive Modeling, 49-54. Philadelphia, PA.
+Derbinsky, N., Laird, J. E., Smith, B.: *[Towards Efficiently Supporting Large Symbolic Declarative Memories.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/iccm2010-smem.pdf)* Proceedings of the 10th International Conference on Cognitive Modeling, 49-54. Philadelphia, PA.
 
-Derbinsky, N., Laird, J.E.: *[Extending Soar with Dissociated Symbolic Memories.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aisb2010_rwwa_soar9.pdf)* Proceedings of the 1st Symposium on Human Memory for Artificial Agents, AISB, 31-37. Leicester, England.
+Derbinsky, N., Laird, J.E.: *[Extending Soar with Dissociated Symbolic Memories.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/aisb2010-rwwa-soar9.pdf)* Proceedings of the 1st Symposium on Human Memory for Artificial Agents, AISB, 31-37. Leicester, England.
 
-Gunetti, Dodd, Thompson, _[A Software Architecture for Autonomous Mission Management and Control](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Software_Arch_Autonomous_UAV_Mission_Management.pdf), American Institute of Aeronautics and Astronautics, AIAA InfoTech Aerospace Conference 2010, Paper No. 2010-3305
+Gunetti, Dodd, Thompson, _[A Software Architecture for Autonomous Mission Management and Control](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Software-Arch-Autonomous-UAV-Mission-Management.pdf), American Institute of Aeronautics and Astronautics, AIAA InfoTech Aerospace Conference 2010, Paper No. 2010-3305
 
-Gunetti, Thompson, _[Development and Evaluation of a Multi-Agent System for Gas-Turbine Engine Health Management](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Dev_Eval_MAS_Gas-Turbine_Engine_Health_Management.pdf), Automatic Control in Aerospace Online Journal, Year 3, Number 1, May 2010
+Gunetti, Thompson, _[Development and Evaluation of a Multi-Agent System for Gas-Turbine Engine Health Management](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Dev-Eval-MAS-Gas-Turbine-Engine-Health-Management.pdf), Automatic Control in Aerospace Online Journal, Year 3, Number 1, May 2010
 
 Laird, J. E., Wray III, R. E.  (2010). *[Cognitive Architecture Requirements for Achieving AGI](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Laird-Wray-AGI.pdf)*. Proceedings of the Third Conference on Artificial General Intelligence (AGI)
 
@@ -105,15 +105,15 @@ Wang, Y., Laird, J. E. (2010). *[Efficient Value Function Approximation with Uns
 
 Wang, Y., Laird, J. E. (2010). *[A Computational Model of Functional Category Learning in a Cognitive Architecture.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Wang.pdf)* Proceedings of the Tenth International Conference on Cognitive Modeling (ICCM-10), Philadelphia, PA.
 
-Wintermute, S. (2010). *[Using Imagery to Simplify Perceptual Abstraction in Reinforcement Learning Agents](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/wintermute_aaai2010.pdf)*. Proceedings of the Twenty-Fourth AAAI Conference on Artificial Intelligence (AAAI-10), Atlanta, Georgia
+Wintermute, S. (2010). *[Using Imagery to Simplify Perceptual Abstraction in Reinforcement Learning Agents](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/wintermute-aaai2010.pdf)*. Proceedings of the Twenty-Fourth AAAI Conference on Artificial Intelligence (AAAI-10), Atlanta, Georgia
 
-Wintermute, S. (2010). *[Abstraction, Imagery, and Control in Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/wintermute_thesis.pdf)*. PhD Thesis, University of Michigan, Ann Arbor.
+Wintermute, S. (2010). *[Abstraction, Imagery, and Control in Cognitive Architecture](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/wintermute-thesis.pdf)*. PhD Thesis, University of Michigan, Ann Arbor.
 
-Xu, J. Z., Laird, J. E. (2010). *[Instance-Based Online Learning of Deterministic Relational Action Models](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/xu_aaai2010.pdf)*. Proceedings of the 24th AAAI Conference on Artificial Intelligence. Atlanta, GA.
+Xu, J. Z., Laird, J. E. (2010). *[Instance-Based Online Learning of Deterministic Relational Action Models](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/xu-aaai2010.pdf)*. Proceedings of the 24th AAAI Conference on Artificial Intelligence. Atlanta, GA.
 
 # 2009
 
-Bloch, M.K. *[Hierarchical Reinforcement Learning in the Taxicab Domain.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/bazald_-_tr1.pdf)* (Report No. CCA-TR-2009-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
+Bloch, M.K. *[Hierarchical Reinforcement Learning in the Taxicab Domain.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/bazald---tr1.pdf)* (Report No. CCA-TR-2009-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
 
 Derbinsky, N., Laird, J.E.: *[Efficiently Implementing Episodic Memory.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/iccbr09.pdf)* Proceedings of the 8th International Conference on Case-Based Reasoning, 403-417. Seattle, WA.
 
@@ -135,7 +135,7 @@ Langley, P., Laird, J.E., & Rogers, S. (2009). *[Cognitive architectures: Resear
 
 Lonsdale, D., !McGhee, J., Hendrickson, R. & Christensen, C. (2009). *[Incremental Processing and Resource Usage.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/paper259.pdf)* Proceedings of the 9th International Conference on Cognitive Modeling (ICCM-09). Manchester, UK.
 
-Mohan, S., Laird, J.E.: *[Learning to Play Mario.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan_laird_TR.pdf)* (Report No. CCA-TR-2009-03). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
+Mohan, S., Laird, J.E.: *[Learning to Play Mario.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/mohan-laird-TR.pdf)* (Report No. CCA-TR-2009-03). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
 
 Rosenbloom, P.S. (2009). *[Towards a New Cognitive Hourglass: Uniform Implementation of a Cognitive Architecture via Factor Graphs.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/paper129.pdf)* Proceedings of the 9th International Conference on Cognitive Modeling (ICCM-09). Manchester, UK.
 
@@ -151,15 +151,15 @@ Xu, J., Wintermute, S., Wang, Y. J., Laird, J. *[Transferring Learned Search Heu
 
 # 2008
 
-Gunetti, P., Thompson, H.:  *[A Soar-Based Planning Agent for Gas-Turbine Engine Control and Health Management](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Soar_Planning_Agent_for_Gas-Turbine_Engine_Control.pdf)*,  Proceedings of the 17th IFAC World Congress, 2008, Volume # 17, part 1.
+Gunetti, P., Thompson, H.:  *[A Soar-Based Planning Agent for Gas-Turbine Engine Control and Health Management](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Soar-Planning-Agent-for-Gas-Turbine-Engine-Control.pdf)*,  Proceedings of the 17th IFAC World Congress, 2008, Volume # 17, part 1.
 
-Gunetti, Mills, Thompson, _[A Distributed Intelligent Agent architecture for Gas-Turbine Engine Health Monitoring](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Distrib_Intell_Agent_Arch_Gas-Turbine_Engine_Management.pdf), Proceedings of the 46th AIAA Aerospace Sciences Meeting and Exhibit, Reno, NV, 2008
+Gunetti, Mills, Thompson, _[A Distributed Intelligent Agent architecture for Gas-Turbine Engine Health Monitoring](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Distrib-Intell-Agent-Arch-Gas-Turbine-Engine-Management.pdf), Proceedings of the 46th AIAA Aerospace Sciences Meeting and Exhibit, Reno, NV, 2008
 
 Laird, J. E. (2008). *[Extending the Soar Cognitive Architecture.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Laird%20-%202008%20-%20Extending%20the%20Soar%20Cognitive%20Architecture.pdf)* In Proceedings of the First Conference on Artificial General Intelligence (AGI-08).
 
-Marinier, R. and Laird, J. E. (2008). *[Emotion-Driven Reinforcement Learning.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier_laird_cogsci_2008_emotionrl.pdf)* !CogSci 2008, Washington, D.C.
+Marinier, R. and Laird, J. E. (2008). *[Emotion-Driven Reinforcement Learning.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier-laird-cogsci-2008-emotionrl.pdf)* !CogSci 2008, Washington, D.C.
 
-Marinier, R., Laird, J. E., and Lewis, R. L. (2008). *[A Computational Unification of Cognitive Behavior and Emotion.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier_laird_lewis_jcsr_2008_computationalunification.pdf)* Journal of Cognitive Systems Research.
+Marinier, R., Laird, J. E., and Lewis, R. L. (2008). *[A Computational Unification of Cognitive Behavior and Emotion.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier-laird-lewis-jcsr-2008-computationalunification.pdf)* Journal of Cognitive Systems Research.
 
 Stensrud, B., Taylor, G., Schricker, B., Montefusco, J. and Maddox, J. (2008), *[An Intelligent User Interface for Enhancing Computer Generated Forces](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/08F-SIW-039.pdf)* Proceedings of the 2008 Fall Simulation Interoperability Workshop (SIW), Orlando, FL, September 15-19, 2008.
 
@@ -173,7 +173,7 @@ Cohen, M. A., Ritter, F. E., Haynes, S. R. (2007). *[Using Reflective Learning t
 
 Gorski, N. A. and Laird, J. E. (2007). *[Investigating Transfer Learning in the Urban Combat Testbed.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/CCA-TR-2007-02.pdf)* (Report No. CCA-TR-2007-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan.
 
-Hogewoning, E., Broekens, J., Eggermont, J., Bovenkamp, E.G.P. *[Strategies for Affect-Controlled Action-Selection in Soar-RL.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Hogewoning_Broekens_Eggermont_Bovenkamp_IWINAC2007.pdf)* Proceedings of the 2nd. International Work-Conference on the Interplay between Natural and Artificial Computation (IWINAC), 2007. Murcia, Spain. LNCS 4528 (pp. 501-510), Springer.
+Hogewoning, E., Broekens, J., Eggermont, J., Bovenkamp, E.G.P. *[Strategies for Affect-Controlled Action-Selection in Soar-RL.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/Hogewoning-Broekens-Eggermont-Bovenkamp-IWINAC2007.pdf)* Proceedings of the 2nd. International Work-Conference on the Interplay between Natural and Artificial Computation (IWINAC), 2007. Murcia, Spain. LNCS 4528 (pp. 501-510), Springer.
 
 Jones, R. M., Lebiere, C., & Crossman, J. A. (2007). *Comparing modeling idioms in ACT-R and Soar.* Proceedings of the Eighth International Conference on Cognitive Modeling. Ann Arbor, MI.
 
@@ -181,15 +181,15 @@ Lathrop, S.D., and Laird, J.E. (2007). *Towards Incorporating Visual Imagery int
 
 Magerko, B. *Evaluating Preemptive Story Direction in the Interactive Drama Architecture.* Journal of Game Development, vol. 3, 2007. In press.
 
-Marinier, R.P., Laird, J.E. 2007. *[Computational Modeling of Mood and Feeling from Emotion.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier_laird_cogsci_2007_computationalmodeling.pdf)* !CogSci 2007. Nashville, TN.
+Marinier, R.P., Laird, J.E. 2007. *[Computational Modeling of Mood and Feeling from Emotion.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier-laird-cogsci-2007-computationalmodeling.pdf)* !CogSci 2007. Nashville, TN.
 
-Nuxoll, A. M. and Laird, J. E. (2007). *[Extending Cognitive Architecture with Episodic Memory.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI2007_NuxollLaird_ver14(final).pdf)* In Proceedings of the 22nd National Conference on Artificial Intelligence (AAAI).
+Nuxoll, A. M. and Laird, J. E. (2007). *[Extending Cognitive Architecture with Episodic Memory.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI2007-NuxollLaird-ver14(final).pdf)* In Proceedings of the 22nd National Conference on Artificial Intelligence (AAAI).
 
-Pearson, D., Gorski, N. A., Lewis, R. L., and Laird, J. E. (2007). *[Storm: A Framework for Biologically-Inspired Cognitive Architecture Research.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/StormFramework_iccm-07.pdf)* Proceedings of the 8th International Conference on Cognitive Modeling. Ann Arbor, MI.
+Pearson, D., Gorski, N. A., Lewis, R. L., and Laird, J. E. (2007). *[Storm: A Framework for Biologically-Inspired Cognitive Architecture Research.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/StormFramework-iccm-07.pdf)* Proceedings of the 8th International Conference on Cognitive Modeling. Ann Arbor, MI.
 
 Taylor, G., Stensrud, B., Eitelman, S. and Dunham, C. (2007), *Towards Automating Airspace Management*, Proceedings of the Computational Intelligence for Security and Defense Applications (CISDA) Conference, Honolulu, Hi. April 1-5, 2007.
 
-Wang, Y., and Laird, J.E. 2007. *[The Importance of Action History in Decision Making and Reinforcement Learning.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/ICCM_2007.pdf)*
+Wang, Y., and Laird, J.E. 2007. *[The Importance of Action History in Decision Making and Reinforcement Learning.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/ICCM-2007.pdf)*
 
 Wintermute, S. and Laird, J.E. *[Predicate Projection in a Bimodal Spatial Reasoning System.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/AAAI07-PredicateProjection.pdf)* Proceedings of the Twenty-Second AAAI Conference on Artificial Intelligence (AAAI-07), Vancouver, Canada
 
@@ -201,7 +201,7 @@ Yakir, A., and Kaminka, G. (2007). *An Integrated Development Environment and Ar
 
 # 2006
 
-Gorski, N.A., and Laird, J.E. *[Experiments in Transfer Across Multiple Learning Mechanisms.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/GorskiLaird_icmlTL-06.pdf)* Proceedings of the ICML-06 Workshop on Structural Knowledge Transfer for Machine Learning. Pittsburgh, PA.
+Gorski, N.A., and Laird, J.E. *[Experiments in Transfer Across Multiple Learning Mechanisms.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/GorskiLaird-icmlTL-06.pdf)* Proceedings of the ICML-06 Workshop on Structural Knowledge Transfer for Machine Learning. Pittsburgh, PA.
 
 Jones, R. M., & Wray, R. E. (2006). *Comparative analysis of frameworks for knowledge-intensive agents.* AI Magazine 27 (2), 45-56.
 
@@ -211,7 +211,7 @@ Kennedy, W.G., and Trafton, J.G. *[Long-Term Learning in Soar and ACT-R.](http:/
 
 Konik, T., and Laird, J. 2006. *[Learning Goal Hierarchies from Structured Observations and Expert Annotations](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/KonikLaird2006.pdf)*, Machine Learning. 64(1-3) 263-287.
 
-Lathrop, S., and Laird, J.E. 2006. *[Incorporating Visual Imagery into a Cognitive Architecture: An Initial Theory, Design and Implementation.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/cca_tech_report_2006-01.pdf)*
+Lathrop, S., and Laird, J.E. 2006. *[Incorporating Visual Imagery into a Cognitive Architecture: An Initial Theory, Design and Implementation.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/cca-tech-report-2006-01.pdf)*
 
 Magerko, B., Stensrud, B., and Holt, L. *Bringing the Schoolhouse Inside the Box - A Tool for Engaging, Individualized Training.* 25th Army Science Conference, 2006. Orlando, FL.
 
@@ -223,7 +223,7 @@ Rosenbloom, R. 2006, *A Cognitive Odyssey: From the Power Law of Practice to a G
 
 Stensrud, B., Taylor, G. and Crossman, J., (2006) *IF-Soar: A Virtual, Speech-Enabled Agent for Indirect Fire Training*, Proceedings of the 25th Army Science Conference, Orlando, FL.
 
-Wang, Y., and Laird, J.E. 2006.  *[Integrating Semantic Memory into a Cognitive Architecture.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/smem_tech.pdf)*
+Wang, Y., and Laird, J.E. 2006.  *[Integrating Semantic Memory into a Cognitive Architecture.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/smem-tech.pdf)*
 
 # 2005
 
@@ -263,7 +263,7 @@ Jones, R. M., & Wray, R. E. (2004). Toward an abstract machine architecture for 
 
 Jones, R. M., Wallace, A. J., & Wessling, J. (2004). An intelligent synthetic wingman for army rotary wing aircraft. /Proceedings of the Interservice/Industry Training/Simulation and Education Conference 2004./ Orlando, FL.
 
-Konik, T., and Laird, J. (2004). [Learning Goal Hierarchies from Structured Observations and Expert Annotations](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/konik_laird_ilp2004.pdf). In 14th International Conference on Inductive Logic Programming (ILP-2004), Lecture Notes in AI 3194. Springer
+Konik, T., and Laird, J. (2004). [Learning Goal Hierarchies from Structured Observations and Expert Annotations](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/konik-laird-ilp2004.pdf). In 14th International Conference on Inductive Logic Programming (ILP-2004), Lecture Notes in AI 3194. Springer
 
 Magerko, B. and Laird, J.E. Mediating the Tension Between Plot and Interaction. AAAI Workshop Series: Challenges in Game Artificial Intelligence, 2004. San Jose, California, 108-112.
 
@@ -297,7 +297,7 @@ Jones, R. M., & Wray, R. E., III. (2003). Design principles for heavy intelligen
 
 Kennedy, W.G., and De Jong, K.A. [Characteristics of long-term learning in Soar and its application to the utility problem](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/247.pdf). In Proceedings of the fifth international conference on machine learning (pp. 337-344). Menlo Park: AAAI Press.
 
-Magerko, B. and Laird, J. ["Building an Interactive Drama Architecture"](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/magerko.TIDSE_.03.pdf) 1st International Conference on Technologies for Interactive Digital Storytelling and Entertainment, Darmstadt, Germany, March 2003.
+Magerko, B. and Laird, J. ["Building an Interactive Drama Architecture"](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/magerko.TIDSE-.03.pdf) 1st International Conference on Technologies for Interactive Digital Storytelling and Entertainment, Darmstadt, Germany, March 2003.
 
 Pearson, D. J., Laird, J. E. ["Example-driven Diagrammatic Tools For Rapid Knowledge Acquisition"](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/vike03.pdf), Visualizing Information in Knowledge Engineering (2003). A workshop at K-CAP 2003 (Second International Conference on Knowledge Capture). Oct 2003.
 
@@ -307,7 +307,7 @@ Wallace. S. A., Laird, J. E. [Comparing Agents and Humans Using Behavioral Bound
 
 Wray, R.E., and Chong, R. S. Quantitative Explorations of Category Learning using Symbolic Concept Acquisition. Proceedings of the 5th International Conference on Cognitive Modeling. Bamberg, Germany. April, 2003.
 
-Wray, R.E., Laird, J. E. (2003) ["Variability in Human Behavior Modeling for Military Simulations"](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/VariabilityinHumanBehaviorModeling_WrayLaird_BRIMS2003.pdf), Behavior Representation in Modeling and Simulation Conference. Scottsdale, AZ.
+Wray, R.E., Laird, J. E. (2003) ["Variability in Human Behavior Modeling for Military Simulations"](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/VariabilityinHumanBehaviorModeling-WrayLaird-BRIMS2003.pdf), Behavior Representation in Modeling and Simulation Conference. Scottsdale, AZ.
 
 Wray, R.E., Laird, J. E. An architectural approach to consistency in hierarchical execution. Journal of Artificial Intelligence Research. 19. 355--398. 2003.
 

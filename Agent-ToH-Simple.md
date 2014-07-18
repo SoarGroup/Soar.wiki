@@ -13,7 +13,7 @@ The search control is as follows:
 
 ### Download Links
 
-- [Tower_Of_Hanoi_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Tower_Of_Hanoi_Simple_Agent.zip)
+- [Tower_Of_Hanoi_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Tower-Of-Hanoi-Simple-Agent.zip)
   
 ### External Environment
 

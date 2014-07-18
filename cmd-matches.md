@@ -62,7 +62,7 @@ matches command without a named production.
 
 In Soar 8, the execution cycle (decision cycle) is input, propose, decide,
 apply output; it no longer stops for user input after the decision phase when
-[running](cmd_run) by decision cycles (`run -d 1`). If a user
+[running](cmd-run) by decision cycles (`run -d 1`). If a user
 wishes to print the match set immediately after the decision phase and before
 the apply phase, then the user must run Soar by *phases* (`run -p 1`).
 

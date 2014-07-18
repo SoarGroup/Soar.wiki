@@ -1,4 +1,4 @@
-This is an agent that can solve simple algebra problems with one variable. It parses raw text input from [Soar Text I/O](Domains_SoarTextIO) into a tree structure, solves the problem in that representation and then prints out the answer.
+This is an agent that can solve simple algebra problems with one variable. It parses raw text input from [Soar Text I/O](Domains-SoarTextIO) into a tree structure, solves the problem in that representation and then prints out the answer.
 
 ### Soar capabilities
 
@@ -7,11 +7,11 @@ This is an agent that can solve simple algebra problems with one variable. It pa
 
 ### Download Links
 
-- [Algebra_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Algebra_Agent.zip)
+- [Algebra_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Algebra-Agent.zip)
   
 ### External Environment
 
-- [Soar Text I/O](Domains_SoarTextIO)
+- [Soar Text I/O](Domains-SoarTextIO)
 
 ### Default Rules
 

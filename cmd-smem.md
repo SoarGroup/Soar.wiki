@@ -229,4 +229,4 @@ this format and visualization tools, see http://www.graphviz.org. The `smem --pr
 
 ## See Also
 
-[watch](cmd_watch)
+[watch](cmd-watch)

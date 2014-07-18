@@ -5,11 +5,11 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
 - Each move consists of taking the upper disk from one of the rods and sliding it onto another rod, on top of the other disks that may already be present on that rod.
 - No disk may be placed on top of a smaller disk.
   
-{{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Towers_of_Hanoi) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
+{{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Towers-of-Hanoi) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Download Links
 
-- [Tower_Of_Hanoi_SML_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/Tower_Of_Hanoi_SML_Example.zip)
+- [Tower_Of_Hanoi_SML_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/Tower-Of-Hanoi-SML-Example.zip)
     
 ### Documentation
 

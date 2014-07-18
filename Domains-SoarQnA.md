@@ -11,7 +11,7 @@ SoarQnA facilitates agent access to external knowledge stores via the io system.
 
 ### Associated Agents
 
-- [QnA Test Agent](Agent_qna_test): An example agent is provided which runs and validates a non-comprehensive set of unit tests based upon available sample data source instances/queries.
+- [QnA Test Agent](Agent-qna-test): An example agent is provided which runs and validates a non-comprehensive set of unit tests based upon available sample data source instances/queries.
 
 ### Documentation
 

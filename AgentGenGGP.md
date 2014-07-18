@@ -1,4 +1,4 @@
-This tool will dynamically generate an agent based on the [Game Description Language](http://en.wikipedia.org/wiki/Game_Description_Language) used by the [General Game Playing project](http://games.stanford.edu/).  
+This tool will dynamically generate an agent based on the [Game Description Language](http://en.wikipedia.org/wiki/Game-Description-Language) used by the [General Game Playing project](http://games.stanford.edu/).  
 
 It contains a Python program that translates Game Description Language definitions (usually stored in files with .kif extension) into self-contained Soar agents that simulate the mechanic of the game in working memory and productions. 
 

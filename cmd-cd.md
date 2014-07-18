@@ -31,4 +31,4 @@ To move to the relative directory named `../home/soar/agents`:
 
 ## See Also
 
-[dirs](cmd_dirs) [ls](cmd_ls) [pushd](cmd_pushd) [popd](cmd_popd) [source](cmd_source) [pwd](cmd_pwd)
+[dirs](cmd-dirs) [ls](cmd-ls) [pushd](cmd-pushd) [popd](cmd-popd) [source](cmd-source) [pwd](cmd-pwd)

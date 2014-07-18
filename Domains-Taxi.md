@@ -12,12 +12,12 @@ putting down the passenger, and refueling. An attempt to move North, South, East
   
 ### Download Links
 
-- [Taxi (all platforms)](http://web.eecs.umich.edu/~soar/downloads/Domains/zeni_taxicab.zip)
+- [Taxi (all platforms)](http://web.eecs.umich.edu/~soar/downloads/Domains/zeni-taxicab.zip)
 
 ### Associated Agents
 
-- [Reinforcement Learning Taxi Driver Agent](Agent_Taxi_RL)
-- [Hierarchical Reinforcement Learning Taxi Driver Agent](Agent_Taxi_HRL)
+- [Reinforcement Learning Taxi Driver Agent](Agent-Taxi-RL)
+- [Hierarchical Reinforcement Learning Taxi Driver Agent](Agent-Taxi-HRL)
 
 ### Documentation
 
@@ -25,7 +25,7 @@ putting down the passenger, and refueling. An attempt to move North, South, East
 
 ### Associated Publications
 
-- Bloch, M.K. *[Hierarchical Reinforcement Learning in the Taxicab Domain.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/bazald_-_tr1.pdf)* (Report No. CCA-TR-2009-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
+- Bloch, M.K. *[Hierarchical Reinforcement Learning in the Taxicab Domain.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/bazald---tr1.pdf)* (Report No. CCA-TR-2009-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
   
 ### IO link Specification
 

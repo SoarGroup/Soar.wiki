@@ -15,7 +15,7 @@ The real purpose of this agent is to provide various test of Soar's execution:
 
 ### Download Links
 
-- [Counting_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Counting_Agent.zip)
+- [Counting_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Counting-Agent.zip)
   
 ### External Environment
 

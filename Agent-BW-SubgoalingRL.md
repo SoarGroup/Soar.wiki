@@ -7,7 +7,7 @@ This agent incorporates both operator subgoaling/means ends analysis with reinfo
   
 ### Download Links
 
-- [BlocksWorld_Subgoaling_RL_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld_Subgoaling_RL_Agent.zip)
+- [BlocksWorld_Subgoaling_RL_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Subgoaling-RL-Agent.zip)
   
 ### External Environment
 

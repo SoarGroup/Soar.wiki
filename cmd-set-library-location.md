@@ -19,4 +19,4 @@ command-names file for help to work.
 
 ## See Also
 
-[help](cmd_help)
+[help](cmd-help)

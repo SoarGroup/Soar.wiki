@@ -7,11 +7,11 @@
 
 ### Download Links
 
-- [Linux 32-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld_9.3.4-Linux_32bit.zip)
-- [Linux 64-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld_9.3.4-Linux_64bit.zip)
-- [Windows 32-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld_9.3.4-Windows_32bit.zip)
-- [Windows 64-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld_9.3.4-Windows_64bit.zip)
-- [MacOS X](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld_9.3.4-OSX.zip) (tested with Mountain Lion only)
+- [Linux 32-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld-9.3.4-Linux-32bit.zip)
+- [Linux 64-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld-9.3.4-Linux-64bit.zip)
+- [Windows 32-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld-9.3.4-Windows-32bit.zip)
+- [Windows 64-bit](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld-9.3.4-Windows-64bit.zip)
+- [MacOS X](http://web.eecs.umich.edu/~soar/downloads/Domains/RoomsWorld-9.3.4-OSX.zip) (tested with Mountain Lion only)
 
 ### Associated Agents
 
@@ -97,7 +97,7 @@ Configuration files contain the following stuff:
 - `size`: size of the object in meters: [height](width,)
 - `color`: color from the set defined in java.awt.Color
 - `ANY`: any property with any value, shows up on input-link
-- `placed`: array with triples: object name, x, y where object name is a prototype defined in this block, and x, y where it is supposed to go. Example: [-3.2, 4.1](green_cube,)
+- `placed`: array with triples: object name, x, y where object name is a prototype defined in this block, and x, y where it is supposed to go. Example: [-3.2, 4.1](green-cube,)
 
 Configuration files are usually started by hand but then tweaked and written out by the app. There are a few GUIs that mess around with various configuration files stuff in the app, and then write it out in a flat format. Nothing here is finished, it is all tailored to some research done in December.
 

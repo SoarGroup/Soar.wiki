@@ -52,4 +52,4 @@ using a **very** large amount of memory.
 
 ## See Also
 
-[matches](cmd_matches)
+[matches](cmd-matches)

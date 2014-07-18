@@ -2,7 +2,7 @@ A Python library that contains wrappers for SML library calls that can be used f
 
 ### Download Links
 
-- [Python_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/Python_Interface_Example.zip)
+- [Python_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/Python-Interface-Example.zip)
     
 ### Documentation
 

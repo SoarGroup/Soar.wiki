@@ -2,7 +2,7 @@ This is a python script that does simple find and replaces to quickly (but weakl
 
 ### Download Links
 
-- [Soar_Obfuscator.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Soar_Obfuscator.zip)
+- [Soar_Obfuscator.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Soar-Obfuscator.zip)
     
 ### Documentation
 

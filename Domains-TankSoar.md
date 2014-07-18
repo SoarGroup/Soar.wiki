@@ -9,19 +9,19 @@ The !TankSoar world consists of a rectangular grid, 14 squares wide by 14 square
 
 ### Download Links
 
-- [TankSoar for 32-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar_9.3.4-Windows_32bit.zip)
-- [TankSoar for 64-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar_9.3.4-Windows_64bit.zip)
-- [TankSoar for 32-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar_9.3.4-Linux_32bit.zip)
-- [TankSoar for 64-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar_9.3.4-Linux_64bit.zip)
-- [TankSoar for MacOS X](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar_9.3.4-OSX.zip)
+- [TankSoar for 32-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar-9.3.4-Windows-32bit.zip)
+- [TankSoar for 64-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar-9.3.4-Windows-64bit.zip)
+- [TankSoar for 32-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar-9.3.4-Linux-32bit.zip)
+- [TankSoar for 64-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar-9.3.4-Linux-64bit.zip)
+- [TankSoar for MacOS X](http://web.eecs.umich.edu/~soar/downloads/Domains/TankSoar-9.3.4-OSX.zip)
 
 ### Associated Agents
 
-- **[Simple Bot](Agent_TankSoar_Simple)**
-- **[Simple Sound Bot](Agent_TankSoar_SimpleSound)**
-- **[Obscure Bot](Agent_TankSoar_Obscure)**
-- **[Wander Bot](Agent_TankSoar_Wander)**
-- **[Mapping Bot](Agent_TankSoar_Mapping)**
+- **[Simple Bot](Agent-TankSoar-Simple)**
+- **[Simple Sound Bot](Agent-TankSoar-SimpleSound)**
+- **[Obscure Bot](Agent-TankSoar-Obscure)**
+- **[Wander Bot](Agent-TankSoar-Wander)**
+- **[Mapping Bot](Agent-TankSoar-Mapping)**
 
 ### Documentation
 

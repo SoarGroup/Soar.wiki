@@ -8,7 +8,7 @@ SoarQnA facilitates agent access to external knowledge stores via the io system.
 
 ### Download Links
 
-- [Algebra_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Algebra_Agent.zip)
+- [Algebra_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Algebra-Agent.zip)
   
 ### External Environment
 

@@ -6,7 +6,7 @@ The idea is that you could take this simple app and modify it to log what you ne
 
 ### Download Links
 
-- [LoggerWinC_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/LoggerWinC_Example.zip)
+- [LoggerWinC_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/LoggerWinC-Example.zip)
   
 ### Documentation
 

@@ -6,7 +6,7 @@ A very simple instance of an internally-simulated blocks world with three blocks
 
 ### Download Links
 
-- [BlocksWorld_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld_Simple_Agent.zip)
+- [BlocksWorld_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Simple-Agent.zip)
   
 ### External Environment
 

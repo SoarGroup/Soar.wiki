@@ -116,7 +116,7 @@ Cons:
 - Full command set needs to be known before hand (only get events when identifiers with registered attributes are added to the output link).
 - Do not save identifiers and return control back to Soar--they could be deleted.
 - Not good for commands that span multiple decision cycles, retained so that `^status complete` can be added.
-- Must follow "command" format: top level identifier. See [Command Interface](SMLOutputLinkGuide#Command_Interface) above.
+- Must follow "command" format: top level identifier. See [Command Interface](SMLOutputLinkGuide#Command-Interface) above.
 
 ----
 

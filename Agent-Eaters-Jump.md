@@ -10,7 +10,7 @@ A very simple eaters agent that will jump in the direction of a cell two steps a
   
 ### External Environment
 
-- [Eaters](Domains_Eaters)
+- [Eaters](Domains-Eaters)
 
 ### Default Rules
 

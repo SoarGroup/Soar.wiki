@@ -25,7 +25,7 @@ Controls indifferent preference arbitration.
   <tr><td>`parameter [exploration policy parameters (if value not given, returns the current value)</td></tr>
   <tr><td>`parameter [reduction_policy](value]`</td><td>Get/Set)`</td><td>Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)</td></tr>
   <tr><td>`parameter reduction_policy [exploration policy parameter reduction rate for a policy (if rate not give, returns the current)</td></tr>
-  <tr><td>`-a, --auto-reduce [on,off](reduction_rate]`</td><td>Get/Set)`</td><td>Get/Set auto-reduction setting (if setting not provided, returns the current)</td></tr>
+  <tr><td>`-a, --auto-reduce [on,off](reduction-rate]`</td><td>Get/Set)`</td><td>Get/Set auto-reduction setting (if setting not provided, returns the current)</td></tr>
 </table>
 
 ## Description
@@ -75,5 +75,5 @@ incurs a small performance cost.
 
 ## See Also
 
-[numeric-indifferent-mode](cmd_numeric_indifferent_mode)
-[rl](cmd_rl)
+[numeric-indifferent-mode](cmd-numeric-indifferent-mode)
+[rl](cmd-rl)

@@ -11,7 +11,7 @@ Updated October 22, 2013
   <tr><td>[AGI](http://agi-conf.org/)</td><td>Artificial General Intelligence</td><td></td><td>2013-07-31 to 2013-08-03</td><td>Beijing, China</td><td></td><td></td></tr>
   <tr><td>AIIDE</td><td>Artificial Intelligence and Interactive Digital Entertainment</td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr><td>[BRIMS](http://brimsconference.org/)</td><td>Behavior Representation in Modeling and Simulation</td><td></td><td>2013-03-12 to 2013-03-12</td><td>San Antonio, TX</td><td></td><td>2012-11-15</td></tr>
-  <tr><td>[CogSci](http://cognitivesciencesociety.org/conference_future.html)</td><td>Annual Conference of the Cognitive Science Society</td><td>0.92</td><td>2013-07-31 to 2012-08-03</td><td>Berlin, Germany</td><td></td><td></td></tr>
+  <tr><td>[CogSci](http://cognitivesciencesociety.org/conference-future.html)</td><td>Annual Conference of the Cognitive Science Society</td><td>0.92</td><td>2013-07-31 to 2012-08-03</td><td>Berlin, Germany</td><td></td><td></td></tr>
   <tr><td>ECAL</td><td>European Conference on Artificial Life</td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr><td>[FDG](http://www.fdg2012.org/)</td><td>Foundations of Digital Games</td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr><td>[GECCO](http://www.sigevo.org/gecco-2012/)</td><td>Genetic and Evolutionary Computation Conference</td><td>0.85</td><td></td><td></td><td></td><td></td></tr>

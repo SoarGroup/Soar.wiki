@@ -19,7 +19,7 @@ This agent uses four operators and one search control rule:
   
 ### External Environment
 
-- [TankSoar](Domains_TankSoar)
+- [TankSoar](Domains-TankSoar)
 
 ### Default Rules
 

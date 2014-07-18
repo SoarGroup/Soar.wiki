@@ -9,25 +9,25 @@ In Eaters, PACMAN-like eaters compete to consume food in a simple grid world. Th
 
 ### Download Links
 
-- [Eaters for 32-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters_9.3.4-Windows_32bit.zip)
-- [Eaters for 64-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters_9.3.4-Windows_64bit.zip)
-- [Eaters for 32-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters_9.3.4-Linux_32bit.zip)
-- [Eaters for 64-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters_9.3.4-Linux_64bit.zip)
-- [Eaters for MacOS X](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters_9.3.4-OSX.zip)
+- [Eaters for 32-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters-9.3.4-Windows-32bit.zip)
+- [Eaters for 64-bit Windows](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters-9.3.4-Windows-64bit.zip)
+- [Eaters for 32-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters-9.3.4-Linux-32bit.zip)
+- [Eaters for 64-bit Linux](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters-9.3.4-Linux-64bit.zip)
+- [Eaters for MacOS X](http://web.eecs.umich.edu/~soar/downloads/Domains/Eaters-9.3.4-OSX.zip)
 
 ### Associated Agents
 
-- **[Advanced Move Bot](Agent_Eaters_AdvancedMoveBot)**
-- **[Hello World Operator](Agent_HelloWorldOp)**
-- **[Hello World Rule](Agent_HelloWorldRule)**
-- **[Jump Bot](Agent_Eaters_Jump)**
-- **[Jump and Move Bot](Agent_Eaters_JumpMove)**
-- **[Move Bot](Agent_Eaters_Move)**
-- **[Move North Bot](Agent_Eaters_MoveNorth)**
-- **[Move North 2 Bot](Agent_Eaters_MoveNorth2)**
-- **[Move to Food Bot](Agent_Eaters_MoveToFood)**
-- **[Semantic Errors](Agent_Eaters_SemanticErrors)**
-- **[Syntax Errors](Agent_Eaters_SyntaxErrors)**
+- **[Advanced Move Bot](Agent-Eaters-AdvancedMoveBot)**
+- **[Hello World Operator](Agent-HelloWorldOp)**
+- **[Hello World Rule](Agent-HelloWorldRule)**
+- **[Jump Bot](Agent-Eaters-Jump)**
+- **[Jump and Move Bot](Agent-Eaters-JumpMove)**
+- **[Move Bot](Agent-Eaters-Move)**
+- **[Move North Bot](Agent-Eaters-MoveNorth)**
+- **[Move North 2 Bot](Agent-Eaters-MoveNorth2)**
+- **[Move to Food Bot](Agent-Eaters-MoveToFood)**
+- **[Semantic Errors](Agent-Eaters-SemanticErrors)**
+- **[Syntax Errors](Agent-Eaters-SyntaxErrors)**
 
 ### Documentation
 

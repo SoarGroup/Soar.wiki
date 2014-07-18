@@ -15,7 +15,7 @@ Delete Soar productions from production memory.
 ## Options
 
 <table>
-  <tr><td>`-a, --all`</td><td>Remove all productions from memory **and** perform an [init-soar](cmd_init_soar) command</td></tr>
+  <tr><td>`-a, --all`</td><td>Remove all productions from memory **and** perform an [init-soar](cmd-init-soar) command</td></tr>
   <tr><td>`-c, --chunks`</td><td>Remove all chunks (learned productions) and justifications from memory</td></tr>
   <tr><td>`-d, --default`</td><td>Remove all default productions (`:default`) from memory</td></tr>
   <tr><td>`-r, --rl`</td><td>Excise Soar-RL rules</td></tr>
@@ -38,10 +38,10 @@ This command removes the production `my*first*production` and all chunks:
 
         excise my*first*production --chunks
 
-This removes all productions and does an [init-soar](cmd_init_soar):
+This removes all productions and does an [init-soar](cmd-init-soar):
 
         excise --all
 
 ## See Also
 
-[init-soar](cmd_init_soar)
+[init-soar](cmd-init-soar)

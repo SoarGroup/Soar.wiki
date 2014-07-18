@@ -6,7 +6,7 @@ The idea is that you could take this simple app and modify it to log what you ne
 
 ### Download Links
 
-- [LoggerJava_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/LoggerJava_Example.zip)
+- [LoggerJava_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/LoggerJava-Example.zip)
   
 ### Documentation
 

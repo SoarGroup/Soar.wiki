@@ -9,7 +9,7 @@ The puzzle consists of fifteen sliding tiles, numbered by digits from 1 to 15 ar
 
 ### Download Links
 
-- [Fifteen_Puzzle_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Fifteen_Puzzle_Agent.zip)
+- [Fifteen_Puzzle_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Fifteen-Puzzle-Agent.zip)
   
 ### External Environment
 

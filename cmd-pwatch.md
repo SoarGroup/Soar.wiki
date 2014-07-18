@@ -23,7 +23,7 @@ Trace firings and retractions of specific productions.
 
 The pwatch command enables and disables the tracing of the firings and
 retractions of individual productions. This is a companion command to
-[watch](cmd_watch), which cannot specify individual productions
+[watch](cmd-watch), which cannot specify individual productions
 by name.
 
 With no arguments, pwatch lists the productions currently being traced. With
@@ -40,4 +40,4 @@ to watch multiple functions.
 
 ## See Also
 
-[watch](cmd_watch)
+[watch](cmd-watch)

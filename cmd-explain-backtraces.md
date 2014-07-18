@@ -38,7 +38,7 @@ explain why the chunk/justification exists. If not, the second variant, where
 productions which fired to obtain this condition in the chunk/justification
 (and the crucial WMEs tested along the way).
 
-[save-backtraces](cmd_save_backtraces) mode must be on when a
+[save-backtraces](cmd-save-backtraces) mode must be on when a
 chunk or justification is created or no explanation will be available. Calling
 explain-backtraces with no argument prints a list of all chunks and
 justifications for which backtracing information is available.
@@ -99,4 +99,4 @@ Further examining condition 21:
 
 ## See Also
 
-[save-backtraces](cmd_save_backtraces)
+[save-backtraces](cmd-save-backtraces)

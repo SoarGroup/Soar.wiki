@@ -1,4 +1,4 @@
-This agent demonstrates the use of semantic memory by extending the capabilities of the [Arithmetic Agent](Agent_Arithmetic).  The description of that agent also applies here.
+This agent demonstrates the use of semantic memory by extending the capabilities of the [Arithmetic Agent](Agent-Arithmetic).  The description of that agent also applies here.
 
 This agent supports using semantic memory through in three different ways controlled by parameters set in initialize-arithmetic. 
 1. If the semantic or working memory is pre-loaded with problems, it will use those problems. If not it will generate problems at random.
@@ -18,7 +18,7 @@ This agent supports using semantic memory through in three different ways contro
 
 ### Download Links
 
-- [Arithmetic-SMem_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Arithmetic-SMem_Agent.zip)
+- [Arithmetic-SMem_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Arithmetic-SMem-Agent.zip)
   
 ### External Environment
 

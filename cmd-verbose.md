@@ -21,4 +21,4 @@ to query the current setting.
 
 ## See Also
 
-[watch](cmd_watch)
+[watch](cmd-watch)

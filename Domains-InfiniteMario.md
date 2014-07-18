@@ -19,7 +19,7 @@ Get more details on the mario domain [here](http://2009.rl-competition.org/mario
 
 ### Associated Agents
 
-- [Infinite Mario Soar-RL Agent](Agent_InfiniteMario_RL)
+- [Infinite Mario Soar-RL Agent](Agent-InfiniteMario-RL)
 
 ### Documentation
 

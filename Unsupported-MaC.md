@@ -3,11 +3,11 @@ The classic missionaries and cannibals puzzle implemented as an external, graphi
 
 In the missionaries and cannibals problem, three missionaries and three cannibals must cross a river using a boat which can carry at most two people, under the constraint that, for both banks, if there are missionaries present on the bank, they cannot be outnumbered by cannibals (if they were, the cannibals would eat the missionaries.) The boat cannot cross the river by itself with no people on board.
 
-{{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Missionaries_and_cannibals_problem) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
+{{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Missionaries-and-cannibals-problem) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Download Links
 
-- [Java_Missionaries_and_Cannibals_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Java_Missionaries_and_Cannibals_Example.zip)
+- [Java_Missionaries_and_Cannibals_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Java-Missionaries-and-Cannibals-Example.zip)
 
 ### Associated Agents
 

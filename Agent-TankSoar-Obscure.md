@@ -14,7 +14,7 @@ Alternatively, you can create a tank using some other Soar project, {{{excise ñ
   
 ### External Environment
 
-- [TankSoar](Domains_TankSoar)
+- [TankSoar](Domains-TankSoar)
 
 ### Default Rules
 

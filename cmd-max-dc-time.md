@@ -17,7 +17,7 @@ Set a wall-clock time limit such that the agent will be interrupted when a singl
 ## Description
 
 After output phase, the elapsed decision cycle time is checked to see if it 
-is greater than the old maximum, and the maximum dc time stat is updated (see [stats](cmd_stats)). At this time, this threshold is also checked. If met or exceeded,
+is greater than the old maximum, and the maximum dc time stat is updated (see [stats](cmd-stats)). At this time, this threshold is also checked. If met or exceeded,
 Soar stops at the end of the current output phase with an interrupted state.
 
 ## Examples

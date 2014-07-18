@@ -17,7 +17,7 @@ Some more information regarding the [stats](CommandLineInterface#stats) command.
   <tr><td>Total CPU Time</td><td>timers_total_cpu_time</td><td>No</td><td>Most encompassing, includes some scheduling code and all callbacks.</td></tr>
   <tr><td>Kernel CPU Time</td><td>timers_total_kernel_time</td><td>No</td><td>Total CPU minus callbacks and a few other smaller things.</td></tr>
   <tr><td>Kernel / Phase (table)</td><td>`timers_decision_cycle_phase[spent in each phase but not in callbacks.</td></tr>
-  <tr><td>Callbcks / Phase (table)</td><td>`timers_monitors_cpu_time[NUM_PHASE_TYPES](NUM_PHASE_TYPES]`</td><td>No</td><td>Time)`</td><td>No</td><td>Time spent in callbacks for each phase, but not `INPUT_PHASE_CALLBACK` or output functions.</td></tr>
+  <tr><td>Callbcks / Phase (table)</td><td>`timers_monitors_cpu_time[NUM_PHASE_TYPES](NUM-PHASE-TYPES]`</td><td>No</td><td>Time)`</td><td>No</td><td>Time spent in callbacks for each phase, but not `INPUT_PHASE_CALLBACK` or output functions.</td></tr>
   <tr><td>Input fn (table)</td><td>`timers_input_function_cpu_time`</td><td>No</td><td>Time spent in `INPUT_PHASE_CALLBACK`.</td></tr>
   <tr><td>Outpt fn  (table)</td><td>`timers_output_function_cpu_time`</td><td>No</td><td>Time spent in output functions.</td></tr>
   <tr><td>`stats --max`</td><td>`timers_decision_cycle`, `max_dc_time_msec`</td><td>No</td><td>Used to collect max per-cycle statistics. Essentially a sum of `timers_decision_cycle_phase`</td></tr>

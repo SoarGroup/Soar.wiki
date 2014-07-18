@@ -12,7 +12,7 @@ The agent uses abstract operators that it decomposes into complex combinations o
   
 ### External Environment
 
-- [TankSoar](Domains_TankSoar)
+- [TankSoar](Domains-TankSoar)
 
 ### Default Rules
 

@@ -1,7 +1,7 @@
 
-This agent is a modification of the [Water Jug Simple Agent](Agent_WJ_Simple) that demonstrates using a tie impasse to subgoal and evaluate operators.  This is an excellent demonstration of look-ahead search and how the selection default rules work.
+This agent is a modification of the [Water Jug Simple Agent](Agent-WJ-Simple) that demonstrates using a tie impasse to subgoal and evaluate operators.  This is an excellent demonstration of look-ahead search and how the selection default rules work.
 
-Unlike the [Water Jug Look-Ahead Agent](Agent_WJ_LookAhead), the tie agent has knowledge that prefers certain moves over others, for example preferring a pour after a fill operator, so it is able to solve the problem much more efficiently.
+Unlike the [Water Jug Look-Ahead Agent](Agent-WJ-LookAhead), the tie agent has knowledge that prefers certain moves over others, for example preferring a pour after a fill operator, so it is able to solve the problem much more efficiently.
 
 ### Soar capabilities
 
@@ -9,7 +9,7 @@ Unlike the [Water Jug Look-Ahead Agent](Agent_WJ_LookAhead), the tie agent has k
 
 ### Download Links
 
-- [Water_Jug_Tie_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water_Jug_Tie_Agent.zip)
+- [Water_Jug_Tie_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water-Jug-Tie-Agent.zip)
   
 ### External Environment
 

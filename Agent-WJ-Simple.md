@@ -16,7 +16,7 @@ This agent contains a set of commented-out record productions for recording its 
 
 ### Download Links
 
-- [Water_Jug_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water_Jug_Simple_Agent.zip)
+- [Water_Jug_Simple_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water-Jug-Simple-Agent.zip)
   
 ### External Environment
 

@@ -10,7 +10,7 @@ This agent simulates an omniscient taxi driver that uses reinforcement learning 
   
 ### External Environment
 
-- [Taxi Domain](Domains_Taxi)
+- [Taxi Domain](Domains-Taxi)
 
 ### Default Rules
 
@@ -18,7 +18,7 @@ This agent simulates an omniscient taxi driver that uses reinforcement learning 
 
 ### Associated Publications
 
-- Bloch, M.K. *[Hierarchical Reinforcement Learning in the Taxicab Domain.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/bazald_-_tr1.pdf)* (Report No. CCA-TR-2009-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
+- Bloch, M.K. *[Hierarchical Reinforcement Learning in the Taxicab Domain.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/bazald---tr1.pdf)* (Report No. CCA-TR-2009-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
 
 ### Developer
 

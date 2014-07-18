@@ -14,7 +14,7 @@ memory-intensive agent. To mitigate this, blocks can be allocated before a run
 by using this command.
 
 Issuing the command with no parameters lists current pool usage, exactly like
-[stats](cmd_stats) command's memory flag.
+[stats](cmd-stats) command's memory flag.
 
 Issuing the command with part of a pool's name and a positive integer will
 allocate that many additional blocks for the specified pool. Only the first few
@@ -26,4 +26,4 @@ size determined during agent initialization.
 
 ## See Also
 
-[stats](cmd_stats)
+[stats](cmd-stats)

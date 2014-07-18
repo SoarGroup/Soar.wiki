@@ -15,7 +15,7 @@ Save the current Rete net, or restore a previous one.
 
 <table>
   <tr><td>`-s, --save`</td><td>Save the Rete net in the named file. Cannot be saved when there are justifications present. Use `excise -j`</td></tr>
-  <tr><td>`-l, -r, --load, --restore`</td><td>Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](cmd_excise)</td></tr>
+  <tr><td>`-l, -r, --load, --restore`</td><td>Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](cmd-excise)</td></tr>
   <tr><td>`filename`</td><td>The name of the file to save or load.</td></tr>
 </table>
 
@@ -31,7 +31,7 @@ platforms that support Soar.
 
 Normally users wish to save only production memory. Note that justifications
 cannot be present when saving the Rete net. Issuing an
-[init-soar](cmd_init_soar) before saving a Rete net will remove
+[init-soar](cmd-init-soar) before saving a Rete net will remove
 all justifications and working memory elements.
 
 If the filename contains a suffix of `.Z`, then the file is compressed
@@ -41,4 +41,4 @@ the same uncompress utility.
 
 ## See Also
 
-[excise](cmd_excise) [init-soar](cmd_init_soar)
+[excise](cmd-excise) [init-soar](cmd-init-soar)

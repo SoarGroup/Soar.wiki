@@ -12,7 +12,7 @@ Can be relative path name or fully specified.
 
 ## See Also
 
-[cd](cmd_cd) [dirs](cmd_dirs)
-[ls](cmd_ls)
-[popd](cmd_popd) [source](cmd_source)
-[pwd](cmd_pwd)
+[cd](cmd-cd) [dirs](cmd-dirs)
+[ls](cmd-ls)
+[popd](cmd-popd) [source](cmd-source)
+[pwd](cmd-pwd)

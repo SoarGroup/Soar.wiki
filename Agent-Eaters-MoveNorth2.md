@@ -11,7 +11,7 @@ A very simple eaters agent that repeatedly moves the eater north.
   
 ### External Environment
 
-- [Eaters](Domains_Eaters)
+- [Eaters](Domains-Eaters)
 
 ### Default Rules
 

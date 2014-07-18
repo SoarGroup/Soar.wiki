@@ -11,7 +11,7 @@ A very simple eaters agent that proposes the move-to-food operator in any direct
   
 ### External Environment
 
-- [Eaters](Domains_Eaters)
+- [Eaters](Domains-Eaters)
 
 ### Default Rules
 

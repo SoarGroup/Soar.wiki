@@ -127,4 +127,4 @@ Level one
 
 ## See Also
 
-[print](cmd_print)
+[print](cmd-print)

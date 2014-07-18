@@ -38,4 +38,4 @@ After this command, issuing just "select" will get "O2" as a return:
 
 ## See Also
 
-[predict](cmd_predict)
+[predict](cmd-predict)

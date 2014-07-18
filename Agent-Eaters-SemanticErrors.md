@@ -10,7 +10,7 @@ A very simple move to food agent that contains a few semantic errors for people 
   
 ### External Environment
 
-- [Eaters](Domains_Eaters)
+- [Eaters](Domains-Eaters)
 
 ### Default Rules
 

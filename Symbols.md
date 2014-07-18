@@ -195,7 +195,7 @@ required, which means there can be runtime failures.
 
 ## static polymorphism
 
-Static polymorphism ([link](http://en.wikipedia.org/wiki/Template_metaprogramming#Static_polymorphism)) is designed to mimic a class hierarchy, but it uses
+Static polymorphism ([link](http://en.wikipedia.org/wiki/Template-metaprogramming#Static-polymorphism)) is designed to mimic a class hierarchy, but it uses
 templates to generate everything as static casts, which avoids (at least some
 of) the runtime performance issues associated with a standard class hierarchy.
 For example, there are no virtual functions, and thus no virtual tables to
@@ -226,7 +226,7 @@ the type be known?)
 
 ## boost::variant
 
-[boost::variant](http://www.boost.org/doc/libs/1_35_0/doc/html/variant.html) is
+[boost::variant](http://www.boost.org/doc/libs/1-35-0/doc/html/variant.html) is
 a safe (downcast errors are detected at compile time) alternative to unions
 that supports user-defined types instead of just POD types.  We might use it
 like this:

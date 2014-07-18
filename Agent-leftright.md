@@ -6,7 +6,7 @@ A very simple agent that demonstrates reinforcement learning.  Agent chooses bet
 
 ### Download Links
 
-- [Left_Right_RL_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Left_Right_RL_Agent.zip)
+- [Left_Right_RL_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Left-Right-RL-Agent.zip)
   
 ### External Environment
 

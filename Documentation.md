@@ -17,4 +17,4 @@ A handy reference and [[the authoritative documentation|SoarManual]] for Soar.
 
 ## !VisualSoar Key Bindings
 
-A listing of all the [key binding shortcuts](VSKeyBindings) used in the [VisualSoar IDE](AgentDev_VisualSoar).
+A listing of all the [key binding shortcuts](VSKeyBindings) used in the [VisualSoar IDE](AgentDev-VisualSoar).

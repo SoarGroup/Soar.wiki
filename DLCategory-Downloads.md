@@ -9,41 +9,41 @@ If you are new to Soar, this is what you'll want to download.  [[This page|SoarT
 
 ## Agents
 
-[This category](DLCategory_Agents) contains a variety of agents developed for a wide range of different tasks and environments.  You will find a full description of the agent, its capabilities and problem solving approach as well, as a download link.  If the agent requires an environment, a link will be provided.
+[This category](DLCategory-Agents) contains a variety of agents developed for a wide range of different tasks and environments.  You will find a full description of the agent, its capabilities and problem solving approach as well, as a download link.  If the agent requires an environment, a link will be provided.
 
 ## Agent Development Tools
 
-[This category](DLCategory_AgentDev) contains tools to help you deveop your Soar agents.  This includes IDEs for developing Soar agents, a variety of both real-time and offline debugging tools and some syntax coloring add-ons for certain text editors.
+[This category](DLCategory-AgentDev) contains tools to help you deveop your Soar agents.  This includes IDEs for developing Soar agents, a variety of both real-time and offline debugging tools and some syntax coloring add-ons for certain text editors.
 
 ## Domains =
 
-[This category](DLCategory_Domains) contains an extensive list of domains you can develop agents in.  Some are game-like environment simulators while other provide access to an external knowledge source for your agent to process and manipulate, for example !WordNet or SoarQnA.
+[This category](DLCategory-Domains) contains an extensive list of domains you can develop agents in.  Some are game-like environment simulators while other provide access to an external knowledge source for your agent to process and manipulate, for example !WordNet or SoarQnA.
 
 All of these domains are fully interfaced with Soar already.
 
 ## Agent Generation Tools
 
-[This category](DLCategory_AgentGen) contains programs that will dynamically generate an agent based on some sort of declarative representation, for example the *Game Description Language* used by the General Game Playing project.
+[This category](DLCategory-AgentGen) contains programs that will dynamically generate an agent based on some sort of declarative representation, for example the *Game Description Language* used by the General Game Playing project.
 
 ## Domain Generation Tools
 
-[This category](DLCategory_DomainGen) contains programs that will dynamically generate a domain for your agents based on some sort of declarative representation, for example the Planning Domain Definition Language.
+[This category](DLCategory-DomainGen) contains programs that will dynamically generate a domain for your agents based on some sort of declarative representation, for example the Planning Domain Definition Language.
 
 ## Soar Experimental Modules
 
-[This category](DLCategory_SoarExperimental) contains possible extensions to Soar that are not yet ready to be included in the release version of Soar.
+[This category](DLCategory-SoarExperimental) contains possible extensions to Soar that are not yet ready to be included in the release version of Soar.
 
 ## Domain Development Code
 
-[This category](DLCategory_ExampleCode) contains example code and wrapper functions to help you build your own environments in a variety of language, namely C++, PhP, Python, Java and C.  There are two actual external environments among these examples.
+[This category](DLCategory-ExampleCode) contains example code and wrapper functions to help you build your own environments in a variety of language, namely C++, PhP, Python, Java and C.  There are two actual external environments among these examples.
 
 ## Unsupported Example Code
 
-[This category](DLCategory_Unsupported) contains a variety of small projects that you can use to learn more about how to interface to Soar.  While we no longer actively support these projects, they should still work.
+[This category](DLCategory-Unsupported) contains a variety of small projects that you can use to learn more about how to interface to Soar.  While we no longer actively support these projects, they should still work.
 
 ## Deprecated Projects
 
-[This category](DLCategory_Deprecated) contains projects that are now considered completely deprecated.  These projects are not supported in any way.  Any source code you may find in their wiki pages may or may not still work.  They are included here for historical/research purposes and as a possible source of example code.
+[This category](DLCategory-Deprecated) contains projects that are now considered completely deprecated.  These projects are not supported in any way.  Any source code you may find in their wiki pages may or may not still work.  They are included here for historical/research purposes and as a possible source of example code.
 
 ## Soar Suite Archives
 

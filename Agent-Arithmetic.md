@@ -26,7 +26,7 @@ Works with chunking (learn --on).
 
 ### Download Links
 
-- [Arithmetic_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Arithmetic_Agent.zip)
+- [Arithmetic_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Arithmetic-Agent.zip)
   
 ### External Environment
 

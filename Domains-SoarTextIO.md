@@ -13,7 +13,7 @@ Why is this useful? Imagine you have written a Soar agent that solves algebra pr
 
 ### Associated Agents
 
-- **[SoarTextIO Adder Demo Agent](Agent_SoarTextIO_Adder)**: A simple agent that computes the sum of two numbers recieved via SoarTextIO.  This agent is used in the SoarTextIO tutorial. The files for the agent are included with the SoarTextIO system.
+- **[SoarTextIO Adder Demo Agent](Agent-SoarTextIO-Adder)**: A simple agent that computes the sum of two numbers recieved via SoarTextIO.  This agent is used in the SoarTextIO tutorial. The files for the agent are included with the SoarTextIO system.
 
 ### Documentation
 

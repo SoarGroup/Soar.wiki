@@ -16,7 +16,7 @@ output when run is invoked with run-til-output args.
 
 This command sets and prints the maximum number of nil output cycles (output
 cycles that put nothing on the output link) allowed when
-[running](cmd_run) using run-til-output (`run --output`). If
+[running](cmd-run) using run-til-output (`run --output`). If
 `n` is not given, this command prints the current number of nil-output-cycles
 allowed. If `n` is given, it must be a positive integer and is used to reset
 the maximum number of allowed nil output cycles.
@@ -38,4 +38,4 @@ to set the maximum number of empty output cycles in one phase to 25:
 
 ## See Also
 
-[run](cmd_run)
+[run](cmd-run)

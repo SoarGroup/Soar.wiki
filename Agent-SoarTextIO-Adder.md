@@ -10,7 +10,7 @@ A simple agent that computes the sum of two numbers recieved via SoarTextIO. Thi
   
 ### External Environment
 
-- [SoarTextIO](Domains_SoarTextIO)
+- [SoarTextIO](Domains-SoarTextIO)
 
 ### Default Rules
 

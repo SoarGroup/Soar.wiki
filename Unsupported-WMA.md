@@ -2,7 +2,7 @@ This is a simple pair of scripts to help debug/visualize working-memory activati
 
 ### Download Links
 
-- [Working_Memory_Activation_Tracker_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Working_Memory_Activation_Tracker_Example.zip)
+- [Working_Memory_Activation_Tracker_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Working-Memory-Activation-Tracker-Example.zip)
   
 ### Documentation
 

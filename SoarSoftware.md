@@ -6,12 +6,12 @@
 
 This release of Soar continues the 9.3 line. It includes the ability to include search control knowledge into chunks, a new form of integrated Tcl support, improved episodic and semantic memory and a large assortment of bug fixes and user interface enhancements.  All learning mechanisms are disabled by default.
 
-- [9.3.4 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Windows_32bit.zip)
-- [9.3.4 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Windows_64bit.zip)
-- [9.3.4 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-OSX.zip)
-- [9.3.4 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Linux_32bit.zip)
-- [9.3.4 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-Linux_64bit.zip)
-- [9.3.4 platform-independent source](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-source.zip)
+- [9.3.4 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-32bit.zip)
+- [9.3.4 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-64bit.zip)
+- [9.3.4 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-OSX.zip)
+- [9.3.4 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-32bit.zip)
+- [9.3.4 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-64bit.zip)
+- [9.3.4 platform-independent source](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-source.zip)
 
 [Here are full release notes for the 9.3.4 release](ReleaseNotes#9.3.4).
 
@@ -20,12 +20,12 @@ This release of Soar continues the 9.3 line. It includes the ability to include 
 
 This release of Soar continues the 9.3 line which includes modules for reinforcement learning (RL), episodic memory (EpMem), and semantic memory (SMem), as well as everything from previous versions of Soar. It includes several bug fixes, a new distribution structure, and a simplification of how libraries are built in Soar.  All learning mechanisms are disabled by default.
 
-- [9.3.2 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite_9.3.2-Windows_32bit.zip)
-- [9.3.2 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite_9.3.2-Windows_64bit.zip)
-- [9.3.2 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite_9.3.2-OSX.zip)
-- [9.3.2 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite_9.3.2-Linux_32bit.zip)
-- [9.3.2 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite_9.3.2-Linux_64bit.zip)
-- [9.3.2 platform-independent source](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite_9.3.2-source.zip)
+- [9.3.2 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite-9.3.2-Windows-32bit.zip)
+- [9.3.2 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite-9.3.2-Windows-64bit.zip)
+- [9.3.2 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite-9.3.2-OSX.zip)
+- [9.3.2 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite-9.3.2-Linux-32bit.zip)
+- [9.3.2 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite-9.3.2-Linux-64bit.zip)
+- [9.3.2 platform-independent source](http://web.eecs.umich.edu/~soar/downloads2012/SoarSuite/SoarSuite-9.3.2-source.zip)
 
 [Here are full release notes for the 9.3.2 release](ReleaseNotes#9.3.2).
 
@@ -35,10 +35,10 @@ This release of Soar continues the 9.3 line which includes modules for reinforce
 This release of Soar continues the 9.3 line which includes modules for reinforcement learning, episodic memory, semantic memory, and working memory activation, as well as everything from previous versions of Soar. All learning mechanisms are disabled by default. This release is primarily a bug fix release.
 
 - [9.3.1 for Windows, 32-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-win-i686.zip)
-- [9.3.1 for Windows, 64-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-win-x86_64.zip)
-- [9.3.1 for Mac, 64-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-osx-x86_64.tar.gz)
+- [9.3.1 for Windows, 64-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-win-x86-64.zip)
+- [9.3.1 for Mac, 64-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-osx-x86-64.tar.gz)
 - [9.3.1 for Linux, 32-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-linux-i686.tar.gz)
-- [9.3.1 for Linux, 64-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-linux-x86_64.tar.gz)
+- [9.3.1 for Linux, 64-bit](http://soar.googlecode.com/files/SoarSuite-9.3.1-linux-x86-64.tar.gz)
 - [9.3.1 platform-independent source](http://soar.googlecode.com/files/SoarSuite-9.3.1-source.tar.gz)
 
 [Here are full release notes for the 9.3.1 release](ReleaseNotes#9.3.1).
@@ -56,13 +56,13 @@ Downloading and installing [Java](http://java.sun.com) is recommended since most
 *Important: the 64-bit Soar downloads require 64-bit Java!*
 
 - [9.3.0 for Windows, 32-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-win-x86.zip) (use this if not sure)
-- [9.3.0 for Windows, 64-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-win-x86_64.zip)
+- [9.3.0 for Windows, 64-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-win-x86-64.zip)
 
 - [9.3.0 for Mac, 32-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-osx-x86.zip) (use this if not sure)
-- [9.3.0 for Mac, 64-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-osx-x86_64.zip)
+- [9.3.0 for Mac, 64-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-osx-x86-64.zip)
 
 - [9.3.0 for Linux, 32-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-linux-x86.tar.gz) (use this if not sure)
-- [9.3.0 for Linux, 64-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-linux-x86_64.tar.gz)
+- [9.3.0 for Linux, 64-bit](http://soar.googlecode.com/files/Soar-Suite-9.3.0-linux-x86-64.tar.gz)
 
 - [9.3.0 platform-independent source](http://soar.googlecode.com/files/Soar-Suite-9.3.0-source.tar.gz)
 

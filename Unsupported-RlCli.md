@@ -2,7 +2,7 @@ This project contains an example of a C++ program that interfaces with Soar, whi
 
 ### Download Links
 
-- [RL_Command_Line_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/RL_Command_Line_Interface_Example.zip)
+- [RL_Command_Line_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/RL-Command-Line-Interface-Example.zip)
   
 ### Documentation
 

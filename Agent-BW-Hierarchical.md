@@ -17,7 +17,7 @@ Works with chunking, which compiles the actions in the substates into rules that
 
 ### Download Links
 
-- [BlocksWorld_Hierarchical_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld_Hierarchical_Agent.zip)
+- [BlocksWorld_Hierarchical_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Hierarchical-Agent.zip)
   
 ### External Environment
 

@@ -46,7 +46,7 @@ IF you want to play around with RL, you can add the following rule that converts
 
 ### Download Links
 
-- [Graph_Search_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Graph_Search_Agent.zip)
+- [Graph_Search_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Graph-Search-Agent.zip)
   
 ### External Environment
 

@@ -63,4 +63,4 @@ Examples using the water-jugs demo:
 
 ## See Also
 
-[sp](cmd_sp)
+[sp](cmd-sp)

@@ -95,5 +95,5 @@ used in a standard Soar program.
 
 ## See Also
 
-[excise](cmd_excise) [learn](cmd_learn)
-[watch](cmd_watch)
+[excise](cmd-excise) [learn](cmd-learn)
+[watch](cmd-watch)

@@ -8,7 +8,7 @@ This agent was designed primarily for unit-testing changes to the kernel. Howeve
 
 ### Download Links
 
-- [KB_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/KB_Agent.zip)
+- [KB_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/KB-Agent.zip)
   
 ### External Environment
 

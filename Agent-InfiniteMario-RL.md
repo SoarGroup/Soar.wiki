@@ -11,7 +11,7 @@ Various agents for learning and playing Infinite Mario domain from RLCompetition
   
 ### External Environment
 
-- [Infinite Mario](Domains_InfiniteMario)
+- [Infinite Mario](Domains-InfiniteMario)
 
 ### Default Rules
 
