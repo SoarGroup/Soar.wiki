@@ -7,6 +7,6 @@ There are two ways to get the source code:
   
   You can now skip to your operating system build notes:
 
-- [[Windows Build Notes|Build Windows]]
-- [[Linux Build Notes|Build Linux]]
-- [[Mac OS X Build Notes|Build Mac]]
+- [[Windows Build Notes|BuildWindows]]
+- [[Linux Build Notes|BuildLinux]]
+- [[Mac OS X Build Notes|BuildMac]]

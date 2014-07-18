@@ -100,7 +100,7 @@ See [[the build document|Build]] for more details.
 
 ## How can I use Eclipse to work with SML Java apps?
 
-See [[the Eclipse configuration document|Config Eclipse]] for information on how to get Eclipse running with Soar projects.
+See [[the Eclipse configuration document|ConfigEclipse]] for information on how to get Eclipse running with Soar projects.
 
 ## How do I get the trace for the initial S1 creation?
 
@@ -168,7 +168,7 @@ Another important difference is that in C++ and Tcl, the kernel object must be e
 
 ## How should I get started on my first C++/Java SML application?
 
-- See [[the HelloWorld document for simple example environments|Hello World]].
+- See [[the HelloWorld document for simple example environments|HelloWorld]].
 
 Start by building and running these and then replace the code with your code. Also don't forget to read the [SMLQuickStartGuide].
 
@@ -190,7 +190,7 @@ Your project needs to reference the !ClientSML, !ConnectionSML, and !ElementXML 
 
 ## What are the different modules in the Visual Studio SML solution?
 
-See the [[Project Layout|Project Layout]] document.
+See the [[Project Layout|ProjectLayout]] document.
 
 ## The Java Virtual Machine segfaults when running Soar
 

@@ -26,7 +26,7 @@ The !TankSoar world consists of a rectangular grid, 14 squares wide by 14 square
 
 ### Documentation
 
-- [[Soar Tutorial|Soar Tutorial]]: Chapter 3 of the Soar Tutorial is a great introduction to !TankSoar.
+- [[Soar Tutorial|SoarTutorial]]: Chapter 3 of the Soar Tutorial is a great introduction to !TankSoar.
 
 ### IO link Specification
 

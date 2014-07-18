@@ -3,11 +3,11 @@
 
 ## Soar Manual
 
-A handy reference and [[the authoritative documentation|Soar Manual]] for Soar. 
+A handy reference and [[the authoritative documentation|SoarManual]] for Soar. 
 
 ## Command Line Help
 
-[[An online reference|Command Index]] for Soar's command line. 
+[[An online reference|CommandIndex]] for Soar's command line. 
 
 ## Soar FAQ
 

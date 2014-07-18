@@ -34,7 +34,7 @@ Use `cd` to change to the `SoarSuite` directory, and type
 
 The batch file may ask you for the paths to Java, SWIG, or Python, if it can't find them automatically. After you enter them the first time, you no longer have to manually specify those paths in environment variables.  
 
-All of your resulting binaries will be in the /out folder.  You can build specific components by specifying a different target than 'all'.  There are also several settings to control how Soar is built.  For example, the '--opt' setting will create a faster, optimized build instead of the default debug build.  For more detailed information about the Scons script, see the [[SCons Script Documentation page|Build Scons Script]]. See the [FAQ] for common solutions to errors.
+All of your resulting binaries will be in the /out folder.  You can build specific components by specifying a different target than 'all'.  There are also several settings to control how Soar is built.  For example, the '--opt' setting will create a faster, optimized build instead of the default debug build.  For more detailed information about the Scons script, see the [[SCons Script Documentation page|BuildSconsScript]]. See the [FAQ] for common solutions to errors.
 
 ### Visual Studio Solution Generation
 

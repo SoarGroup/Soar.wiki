@@ -1,7 +1,7 @@
 - [[Soar Wiki Home|Home]]
 - [Downloads](DLCategory_Downloads)
 - [[Soar Suite|Downloads]]
-- [[Soar Tutorial|Soar Tutorial]]
+- [[Soar Tutorial|SoarTutorial]]
 - ----
 - [Agents](DLCategory_Agents)
 - [Algebra Agent](Agent_Algebra)
@@ -105,7 +105,7 @@
 - [PhP](ExampleCode_PhP)
 - [Soar Exp Python Library](ExampleCode_SoarExp)
 - [Soar Scratch Pad](ExampleCode_SoarScratchPad)
-- [[Soar on iOS|Soar Oni Phone]]
+- [[Soar on iOS|SoarOniPhone]]
 - [Towers of Hanoi SML (C++)](ExampleCode_ToHSML)
 - [Unsupported Example Code](DLCategory_Unsupported)
 - [FilterC](Unsupported_FilterC)
@@ -118,52 +118,52 @@
 - [Towers of Hanoi](Unsupported_ToH)
 - [WMA Tracker](Unsupported_WMA)
 - [Deprecated Projects](DLCategory_Deprecated)
-- [[Mission Lab|Mission Lab]]
+- [[Mission Lab|MissionLab]]
 - [[Microsoft Robotics Studio|Msrs]]
-- [[Player/Stage/Gazebo|Player Stage Gazebo]]
+- [[Player/Stage/Gazebo|PlayerStageGazebo]]
 - [[Splinter Soar|Sps]]
 - [[Room Environment|Room]]
 - [USARSim](USARSim)
 - ----
-- [[SoarSuite Archives|Soar Software]]
-- [[Release Note Archives|Release Notes]]
+- [[SoarSuite Archives|SoarSoftware]]
+- [[Release Note Archives|ReleaseNotes]]
 - [[Manuals and FAQs|Documentation]]
-- [[Soar Manual|Soar Manual]]
-- [[Command Line Help|Command Index]]
+- [[Soar Manual|SoarManual]]
+- [[Command Line Help|CommandIndex]]
 - [Soar FAQ](http://acs.ist.psu.edu/soar-faq/soar-faq.html)
 - [Soar Technical FAQ](FAQ)
 - [VisualSoar Key Bindings](VSKeyBindings)
 - [Tutorials](Programming_Soar_Agents)
-- [[Soar Tutorial|Soar Tutorial]]
-- [[Intro to the Soar Debugger|Intro Soar Debugger]]
-- [[Soar Dogma|Soar Dogma]]
+- [[Soar Tutorial|SoarTutorial]]
+- [[Intro to the Soar Debugger|IntroSoarDebugger]]
+- [[Soar Dogma|SoarDogma]]
 - [SML Quick Start Guide](SMLQuickStartGuide)
 - [How to compile SML clients](BuildingSMLClients)
 - [[Building Soar|Build]]
-- [[Getting the Source Code|Build Get Source]]
-- [[Building Windows|Build Windows]]
-- [[Building Linux|Build Linux]]
-- [[Building MacOS|Build Mac]]
+- [[Getting the Source Code|BuildGetSource]]
+- [[Building Windows|BuildWindows]]
+- [[Building Linux|BuildLinux]]
+- [[Building MacOS|BuildMac]]
 - ----
-- [[Building Individual Subcomponents|Build Overview]]
-- [[SCons Script Documentation|Build Scons Script]]
-- [[How Library Search Paths Work|Build Library Search Paths]]
-- [[Configuring Eclipse|Config Eclipse]]
+- [[Building Individual Subcomponents|BuildOverview]]
+- [[SCons Script Documentation|BuildSconsScript]]
+- [[How Library Search Paths Work|BuildLibrarySearchPaths]]
+- [[Configuring Eclipse|ConfigEclipse]]
 - [Technical Documentation](Developing_For_Soar)
-- [[Basic Kernel Terminology|Soar Kernel]]
-- [[Command Line Interface Parsing|Cli Dev]]
+- [[Basic Kernel Terminology|SoarKernel]]
+- [[Command Line Interface Parsing|CliDev]]
 - [[I/O and Reward Links|Links]]
-- [[Memory Leak Debugging|Memory Leaks]]
+- [[Memory Leak Debugging|MemoryLeaks]]
 - [SML Output Link Guide](SMLOutputLinkGuide)
 - [SML Threads](ThreadsInSML)
 - [Soar XML Interface Specification](SoarXMLInterfaceSpecification)
 - [[Soar Symbols|Symbols]]
 - [TankSoar/Eaters Configuration Files](Soar2D)
-- [[Timers|Soar Timers]]
+- [[Timers|SoarTimers]]
 - [[Waterfall Model|Waterfall]]
 - [[Publications]]
 - [[University of Michigan Related|Umich]]
-- [[Conferences|Conference Schedule]]
-- [[Robotics Notes|Robotics Notes]]
-- [[Soar Release Preparation|Release Preparation]]
+- [[Conferences|ConferenceSchedule]]
+- [[Robotics Notes|RoboticsNotes]]
+- [[Soar Release Preparation|ReleasePreparation]]
 - [Soar Workshop Proceedings](http://sitemaker.umich.edu/soar/soar_workshop_proceedings)

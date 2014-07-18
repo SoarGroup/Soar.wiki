@@ -31,7 +31,7 @@ These instructions are for [Ubuntu](http://www.ubuntu.com/), which is the only o
 Go into the !SoarSuite folder and run: 
     python scons/scons.py all
 
-All of your resulting binaries will be in the /out folder.  You can build specific components by specifying a different target than 'all'.  There are also several settings to control how Soar is built.  For example, the '--opt' setting will create a faster, optimized build instead of the default debug build.  For more detailed information about the Scons script, see the [[SCons Script Documentation page|Build Scons Script]]. See the [FAQ] for common solutions to errors.
+All of your resulting binaries will be in the /out folder.  You can build specific components by specifying a different target than 'all'.  There are also several settings to control how Soar is built.  For example, the '--opt' setting will create a faster, optimized build instead of the default debug build.  For more detailed information about the Scons script, see the [[SCons Script Documentation page|BuildSconsScript]]. See the [FAQ] for common solutions to errors.
 
 **Note**: If you are on 32-bit Ubuntu and get an error about libxss, try the command:
     sudo apt-get install install libxss1:i386
@@ -56,4 +56,4 @@ Certain functions in the kernel may also use the SOAR_HOME environment variable 
 
 You can add these commands to the `.bashrc` file in your home directory to automatically set these variables each time you start a Bash shell.
 
-For more detailed information about library search paths, see the wiki page on [[how library search paths work|Build Library Search Paths]].
+For more detailed information about library search paths, see the wiki page on [[how library search paths work|BuildLibrarySearchPaths]].
