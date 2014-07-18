@@ -1,5 +1,5 @@
 
-***This page is deprecated. The new documentation pages can be accessed at [[Command Index]].***
+***This page is deprecated. The new documentation pages can be accessed at [[CommandIndex]].***
 
 When issuing commands, the command name can be shortened so long as there is no
 ambiguity (e.g., `pref` instead of `preferences`). Arbitrary aliases may also

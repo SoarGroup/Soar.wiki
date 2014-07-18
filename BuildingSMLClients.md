@@ -22,7 +22,7 @@ If you are using the pre-built release package, the Soar shared library will be 
 The header will be in `SoarSuite/bin/include`.
 If you are building Soar from source, by default the build script will put the shared library in `SoarSuite/out`, and the headers in `SoarSuite/out/include`.
 Also note that when building from source, you need to build the "kernel" target (built by default) to get the shared library, and the "headers" target (not built by default) to produce the include directory.
-See [[Build Scons Script]] for more information. For the rest of this section, we will assume the reader is using the pre-built release package.
+See [[BuildSconsScript]] for more information. For the rest of this section, we will assume the reader is using the pre-built release package.
 
 
 For convenience, here's a Hello World program that you can use to test your compilation process:
@@ -54,7 +54,7 @@ The linker automatically figures out that `-lSoar` refers to the file `libSoar.s
 
 Note that even though the linker can find the Soar shared library at link-time, the OS will still not know where it is at run-time (unless you use the `RPATH` feature).
 Therefore, you still need to set the environment variables `LD_LIBRARY_PATH` on Linux and `DYLD_LIBRARY_PATH` on OSX to `/home/user/SoarSuite/bin` when running your compiled program.
-More details can be found in [[Build Library Search Paths]].
+More details can be found in [[BuildLibrarySearchPaths]].
 
 ## Windows with Visual Studio
 
@@ -76,11 +76,11 @@ We assume you extracted the release into `C:\SoarSuite`.
 1. Click "Okay" in the Properties window to save the changes.
 
 Now you should be able to build and run your project.
-Remember that if you want to run the program outside of the Visual Studio IDE, you need to add `C:\SoarSuite\bin` to your `PATH` environment variable, discussed in more detail in [[Build Library Search Paths]].
+Remember that if you want to run the program outside of the Visual Studio IDE, you need to add `C:\SoarSuite\bin` to your `PATH` environment variable, discussed in more detail in [[BuildLibrarySearchPaths]].
 
 ## Static Linking
 
-You can compile Soar as a static library, as described in [[Build Scons Script]].
+You can compile Soar as a static library, as described in [[BuildSconsScript]].
 To link your program to a static Soar library, the only change you have to make is to define the macro `STATIC_LINKED` before you include `sml_Client.h`.
 There are macros in the Soar headers that will expand to different values depending on whether `STATIC_LINKED` is defined.
 Specifically, the prefix `declspec(dllimport)` is prepended to all SML API functions when compiling with MSVC++.
@@ -120,7 +120,7 @@ The classes in `sml.jar` use [JNI](http://docs.oracle.com/javase/6/docs/technote
 The JNI functions are compiled into a native shared library named `libJava_sml_ClientInterface.so` (Linux), `libJava_sml_ClientInterface.dylib` (OSX), or `Java_sml_ClientInterface.dll` (Windows).
 This file should be in `SoarSuite/bin` or `SoarSuite/out`.
 When you run your program, you have to make sure the Java virtual machine can locate this library as well as the Soar shared library.
-This is explained in [[Build Library Search Paths]].
+This is explained in [[BuildLibrarySearchPaths]].
 
 After you set the library path correctly, you can run `HelloWorld.class` using the JVM. When you run the program, `sml.jar` should also be in the class path.
 Assuming `HelloWorld.class` is in the current directory, the command to run the program is:
