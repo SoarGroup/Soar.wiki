@@ -1,5 +1,3 @@
-#summary rete-net command documentation
-# rete-net
 
 Save the current Rete net, or restore a previous one.
 

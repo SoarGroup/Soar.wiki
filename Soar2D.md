@@ -1,4 +1,3 @@
-# Tank Soar and Eaters Configuration Files
 
 Soar2D is a general framework that includes both Eaters and !TankSoar.  This document describes how to modify these environments using the configuration settings files.
 

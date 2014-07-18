@@ -1,5 +1,3 @@
-#summary alias command documentation
-# alias
 
 Define a new alias, or command, using existing commands and arguments.
 

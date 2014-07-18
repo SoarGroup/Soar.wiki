@@ -1,4 +1,3 @@
-#summary USARSim environment notes.
 
 # Linux
 

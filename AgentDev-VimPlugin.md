@@ -1,4 +1,3 @@
-# Vim Soar Plug-In
 
 This package allows you to edit your Soar files in vim more easily by providing the following capabilities:
 - Syntax highlighting

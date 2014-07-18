@@ -1,5 +1,3 @@
-# Blocks-World Reinforcement Learning Agent
-
 This agent contains a version of blocks-world that uses reinforcement learning for move-block, which moves a block to a destination.
 
 ### Soar capabilities

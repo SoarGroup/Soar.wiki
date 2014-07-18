@@ -1,5 +1,3 @@
-# Eaters Jump and Move Agent
-
 An eaters agent that both moves and jumps to squares based on the number of points it gains from entering that square minus the number of points it loses for moving (0 for moving, -5 for jump).
 
 ### Soar capabilities

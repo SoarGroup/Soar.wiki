@@ -1,5 +1,3 @@
-# University of Michigan Soar Release Procedure
-
 (Updated 4/10/12 by Mazin Assanie)
 1. Prioritize bugs and decide which to do.  Fix them, test, then declare a code freeze.
 1. Update each platformís build instructions on wiki.

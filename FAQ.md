@@ -1,5 +1,3 @@
-#summary Frequently Asked Questions
-#labels Phase-Support,Phase-Implementation
 
 [General Soar FAQ hosted at PSU is here](http://acs.ist.psu.edu/soar-faq/soar-faq.html).
 

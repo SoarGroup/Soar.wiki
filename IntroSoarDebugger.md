@@ -1,4 +1,3 @@
-#summary Introduction to the Soar Debugger in Java
 
 <wiki:toc max_depth="3" />
 

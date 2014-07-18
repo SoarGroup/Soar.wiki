@@ -1,4 +1,3 @@
-#summary Getting started with Soar
 
 The easiest way to get started with Soar is to read through the Soar Tutorial
 and to do all of the exercises. Although it's tempting to skip the exercises,

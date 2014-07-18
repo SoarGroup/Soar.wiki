@@ -1,5 +1,3 @@
-#summary add-wme command documentation
-# add-wme
 
 Manually add an element to working memory.
 

@@ -1,5 +1,3 @@
-#summary command-to-file command documentation
-# command-to-file
 
 Dump the printed output and results of a command to a file.
 

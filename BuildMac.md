@@ -1,4 +1,3 @@
-# Building Soar on Mac OS X
 
 ## Install the Prerequisites
 

@@ -1,5 +1,3 @@
-#summary soarnews command documentation
-# soarnews
 
 Prints information about the current release.
 

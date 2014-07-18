@@ -1,5 +1,3 @@
-# Soar Scratch Pad
-
 This download contains the minimal C++ code needed to launch a Soar kernel using SML.
 
 ### Download Links

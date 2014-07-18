@@ -1,4 +1,3 @@
-﻿#summary Getting started with SML integration.
 
 # SML Quick Start Guide
 

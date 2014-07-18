@@ -1,5 +1,3 @@
-#summary load-library command documentation
-# load-library
 
 Load a shared library into the local client (for the purpose of, e.g.,
 providing custom event handling).

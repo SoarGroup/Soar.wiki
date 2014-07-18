@@ -1,5 +1,3 @@
-#summary preferences command documentation
-# preferences
 
 Examine details about the preferences that support the specified *identifier*
 and *attribute*.

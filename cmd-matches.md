@@ -1,5 +1,3 @@
-#summary matches command documentation
-# matches
 
 Prints information about partial matches and the match set.
 

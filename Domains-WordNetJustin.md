@@ -1,4 +1,3 @@
-# !WordNet for Soar with Parse Trees
 
 This project is a word sense disambiguation task that uses a different approach than [WordNet for Soar](Domains_WordNetNate).  While they both use the same corpus, this formulation gives the agent a syntactic parse tree (not a graph) and a word, and the agent is asked to disambiguate the word.  Many structures are repeated within the tree over multiple sentences.
 

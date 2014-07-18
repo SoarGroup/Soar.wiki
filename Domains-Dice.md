@@ -1,4 +1,3 @@
-# Dice
 
 Dice is a java implementation of a game often called *Liar's Dice*.
 

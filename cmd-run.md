@@ -1,5 +1,3 @@
-#summary run command documentation
-# run
 
 Begin Soar's execution cycle.
 

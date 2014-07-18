@@ -1,5 +1,3 @@
-# Eaters Jump Agent
-
 A very simple eaters agent that will jump in the direction of a cell two steps away in a direction if the location does not contain a wall.
 
 ### Soar capabilities

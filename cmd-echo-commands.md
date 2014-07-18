@@ -1,5 +1,3 @@
-#summary echo-commands command documentation
-# echo-commands
 
 Set whether or not commands are echoed to other connected debuggers.
 

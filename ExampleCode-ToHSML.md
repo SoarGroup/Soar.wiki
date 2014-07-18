@@ -1,5 +1,3 @@
-# Tower of Hanoi SML
-
 This project contains an example of a C++ based environment that interfaces with Soar. It implements a graphical version of the Towers of Hanoi.
 
 The Towers of Hanoi is a puzzle that consists of three rods and a number of disks of different sizes which can slide onto any rod. The puzzle starts with the disks in a neat stack in ascending order of size on one rod, the smallest at the top, thus making a conical shape. The objective of the puzzle is to move the entire stack to another rod, obeying the following rules:

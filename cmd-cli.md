@@ -1,5 +1,3 @@
-#summary cli command documentation
-# cli
 
 Manipulate external command line interface modules.
 

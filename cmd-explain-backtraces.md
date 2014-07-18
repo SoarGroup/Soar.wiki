@@ -1,5 +1,3 @@
-#summary explain-backtraces command documentation
-# explain-backtraces
 
 Print information about chunk and justification backtraces.
 

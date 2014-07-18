@@ -1,5 +1,3 @@
-#summary cd command documentation
-# cd
 
 Change directory.
 

@@ -1,5 +1,3 @@
-#labels Featured
-# Soar Downloads
 
 ## Soar Suite
 

@@ -1,5 +1,3 @@
-#summary numeric-indifferent-mode command documentation
-# numeric-indifferent-mode
 
 Select method for combining numeric preferences.
 

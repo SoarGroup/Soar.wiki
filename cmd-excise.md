@@ -1,5 +1,3 @@
-#summary excise command documentation
-# excise
 
 Delete Soar productions from production memory.
 

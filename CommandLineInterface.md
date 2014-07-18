@@ -1,4 +1,3 @@
-﻿#summary Command Line Interface help file.
 
 ***This page is deprecated. The new documentation pages can be accessed at [[Command Index]].***
 

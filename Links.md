@@ -1,4 +1,3 @@
-﻿#summary Soar Kernel links
 
 # Introduction
 

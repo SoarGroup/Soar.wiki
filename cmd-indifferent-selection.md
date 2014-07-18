@@ -1,5 +1,3 @@
-#summary indifferent-selection command documentation
-# indifferent-selection
 
 Controls indifferent preference arbitration.
 

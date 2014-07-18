@@ -1,5 +1,3 @@
-# Graph Search Agent
-
 An agent that performs graph search using the selection-astar default rules.  This approach can be modified to use any of the different selection approaches.
 
 The basic idea behind this agent is that there is a mission to go from place to place (in the mission structure) using go-to-location for each go-to-location use an iterative form of {{{A*}}} search to find the minimal path between each place iteratively select go-to-waypoint to move through the graph               

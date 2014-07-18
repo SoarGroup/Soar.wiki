@@ -1,5 +1,3 @@
-# Soar Visual System
-
 SVS augments the Soar cognitive architecture with specialized processing for spatial and visual information.  It combines the functionality of both Soar Visual Imagery (SVI, developed by Scott Lathrop) and the Spatial Reasoning for Soar system (SRS, developed by Sam Wintermute), with an increased emphasis on increasing agent functionality. The architecture includes short-term and long-term 
 memories for both spatial and visual information, along with mechanisms to access and modify those 
 memories. 

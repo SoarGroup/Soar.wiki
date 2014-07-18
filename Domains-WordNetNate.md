@@ -1,4 +1,3 @@
-# !WordNet for Soar
 
 This project is a word sense disambiguation task that involves some preliminary work importing a [WordNet](http://wordnet.princeton.edu) database into Soar's Semantic Memory.  It contains a set of PhP scripts that does various conversions to a format that Soar can use and an agent that uses that knowledge to disambiguate words in various sentences.
 

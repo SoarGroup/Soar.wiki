@@ -1,5 +1,3 @@
-#summary gds-print command documentation
-# gds-print
 
 Print the WMEs in the goal dependency set for each goal.
 

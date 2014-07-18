@@ -1,5 +1,3 @@
-#summary unalias command documentation
-# unalias
 
 Undefine an existing alias
 

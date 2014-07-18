@@ -1,5 +1,3 @@
-#summary set-stop-phase command documentation
-# set-stop-phase
 
 Controls the phase where agents stop when running by decision.
 

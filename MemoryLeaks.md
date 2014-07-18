@@ -1,4 +1,3 @@
-﻿#summary Tracking down memory leaks
 
 # Introduction
 

@@ -1,5 +1,3 @@
-#summary stop-soar command documentation
-# stop-soar
 
 Pause Soar.
 

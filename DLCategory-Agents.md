@@ -1,4 +1,3 @@
-# Agents
 
 In this category, you'll find a variety of agents developed for a wide range of different tasks and environments.  You will find a full description of the agent, its capabilities and problem solving approach as well, as a download link.  If the agent requires an environment, a link will be provided.
 

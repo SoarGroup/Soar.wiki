@@ -1,5 +1,3 @@
-#summary init-soar command documentation
-# init-soar
 
 Empties working memory and resets run-time statistics.
 

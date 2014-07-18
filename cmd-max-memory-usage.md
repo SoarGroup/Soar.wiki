@@ -1,5 +1,3 @@
-#summary max-memory-usage command documentation
-# max-memory-usage
 
 Get the number of bytes that when exceeded by an agent, will trigger the memory
 usage exceeded event.

@@ -1,5 +1,3 @@
-#summary Mission Lab environment notes
-#labels Phase-Support
 
 - [Home page](http://www.cc.gatech.edu/ai/robot-lab/research/MissionLab/)
 - [Installation](http://www.cc.gatech.edu/aimosaic/robot-lab/research/MissionLab/mlab_manual-7.0.pdf)

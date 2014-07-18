@@ -1,5 +1,3 @@
-#summary allocate command documentation
-# allocate
 
 Allocate additional 32 kilobyte blocks of memory for a specified memory pool without running Soar.
 

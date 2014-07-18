@@ -1,5 +1,3 @@
-#summary firing-counts command documentation
-# firing-counts
 
 Print the number of times each production has fired.
 

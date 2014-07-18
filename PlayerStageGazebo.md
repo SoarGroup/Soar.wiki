@@ -1,4 +1,3 @@
-#summary Some notes on Player/Stage/Gazebo as an environment for Soar
 
 Home page: http://playerstage.sourceforge.net/
 

@@ -1,4 +1,3 @@
-# Soar Tutorial
 
 ### What You'll Need
 

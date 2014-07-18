@@ -1,5 +1,3 @@
-#summary verbose command documentation
-# verbose
 
 Control detailed information printed as Soar runs.
 

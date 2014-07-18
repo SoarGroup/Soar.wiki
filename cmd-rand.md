@@ -1,5 +1,3 @@
-#summary rand command documentation
-# rand
 
 Generate a random number.
 

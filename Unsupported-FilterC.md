@@ -1,4 +1,3 @@
-# FilterC
 
 FilterC demonstrates how to write a client in C++ that intercepts commands to implement a simple command line.
 

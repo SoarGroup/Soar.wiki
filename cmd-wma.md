@@ -1,4 +1,3 @@
-#summary wma command documentation
 
 # wma
 

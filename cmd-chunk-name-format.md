@@ -1,5 +1,3 @@
-#summary chunk-name-format command documentation
-# chunk-name-format
 
 Specify format of the name to use for new chunks.
 

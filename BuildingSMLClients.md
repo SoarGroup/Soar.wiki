@@ -1,4 +1,3 @@
-#summary Instructions for building SML programs
 
 # Introduction
 

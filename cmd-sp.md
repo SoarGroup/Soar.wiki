@@ -1,5 +1,3 @@
-#summary sp command documentation
-# sp
 
 Define a Soar production.
 

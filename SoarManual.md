@@ -1,4 +1,3 @@
-# Soar Manual
 
 The official Soar Manual can be found [here](http://web.eecs.umich.edu/~soar/downloads/Documentation/SoarManual.pdf).
 

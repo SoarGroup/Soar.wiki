@@ -1,4 +1,3 @@
-# Building Soar on Linux
 
 These instructions are for [Ubuntu](http://www.ubuntu.com/), which is the only officially supported Linux distribution right now. However, we've used Soar on a variety of distributions without any problems.
 

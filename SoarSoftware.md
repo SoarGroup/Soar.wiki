@@ -1,4 +1,3 @@
-﻿#summary All Soar software
 
 <wiki:toc max_depth="1" />
 

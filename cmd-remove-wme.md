@@ -1,5 +1,3 @@
-#summary remove-wme command documentation
-# remove-wme
 
 Manually remove an element from working memory.
 

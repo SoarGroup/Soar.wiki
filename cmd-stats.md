@@ -1,5 +1,3 @@
-#summary stats command documentation
-# stats
 
 Print information on Soar's runtime statistics.
 

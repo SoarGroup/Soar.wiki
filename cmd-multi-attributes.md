@@ -1,5 +1,3 @@
-#summary multi-attributes command documentation
-# multi-attributes
 
 Declare a symbol to be multi-attributed.
 

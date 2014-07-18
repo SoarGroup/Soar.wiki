@@ -1,5 +1,3 @@
-#summary popd command documentation
-# popd
 
 Pop the current working directory off the stack and change to the next
 directory on the stack. Can be relative pathname or fully specified path.

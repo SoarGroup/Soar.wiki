@@ -1,5 +1,3 @@
-#summary source command documentation
-# source
 
 Load and evaluate the contents of a file.
 

@@ -1,5 +1,3 @@
-# SoarTextIO Adder Example Agent
-
 A simple agent that computes the sum of two numbers recieved via SoarTextIO. This agent is used in the SoarTextIO tutorial. SoarTextIO allows you to communicates with an agent via plain sentences that it translates into a linked list of words.
 
 ### Soar capabilities

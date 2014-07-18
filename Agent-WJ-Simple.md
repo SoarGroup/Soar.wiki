@@ -1,4 +1,3 @@
-# Water Jug Simple Agent
 
 These Soar productions implement the water-jug task. The task is to find the sequence of steps that fill the three gallon jug with one gallon of water.  There are a well that has an infinite amount of water, a five gallon jug, and a three gallon jug.
 

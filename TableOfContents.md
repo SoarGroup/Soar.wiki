@@ -1,4 +1,3 @@
-- [[Soar Wiki Home|Home]]
 - [Downloads](DLCategory_Downloads)
 - [[Soar Suite|Downloads]]
 - [[Soar Tutorial|SoarTutorial]]

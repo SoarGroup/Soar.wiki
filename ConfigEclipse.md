@@ -1,4 +1,3 @@
-# Setting up Eclipse
 
 If you want to build Java code that interfaces with Soar, the following instructions will help you set up Eclipse to do that.  This assumes that you've already installed Eclipse as per the build instructions for your particular platform.
 

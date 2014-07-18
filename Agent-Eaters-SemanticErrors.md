@@ -1,5 +1,3 @@
-# Eaters Semantic Error Example
-
 A very simple move to food agent that contains a few semantic errors for people new to Soar to debug and correct.
 
 ### Soar capabilities

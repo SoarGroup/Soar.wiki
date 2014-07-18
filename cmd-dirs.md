@@ -1,5 +1,3 @@
-#summary dirs command documentation
-# dirs
 
 List the directory stack.
 

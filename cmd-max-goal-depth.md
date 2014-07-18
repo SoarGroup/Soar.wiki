@@ -1,5 +1,3 @@
-#summary max-goal-depth command documentation
-# max-goal-depth
 
 Limit the sub-state stack depth.
 

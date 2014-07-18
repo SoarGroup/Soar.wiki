@@ -1,4 +1,3 @@
-#summary epmem command documentation
 
 # epmem
 

@@ -1,5 +1,3 @@
-# Eaters Hello World Rule Example Agent
-
 A very simple agent (1 production) that prints out "Hello World" and halts.
 
 ### Soar capabilities

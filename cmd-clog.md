@@ -1,5 +1,3 @@
-#summary clog command documentation
-# clog
 
 Record all user-interface input and output to a file.
 

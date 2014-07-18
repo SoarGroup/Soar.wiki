@@ -1,5 +1,3 @@
-#summary internal-symbols command documentation
-# internal-symbols
 
 Print information about the Soar symbol table.
 

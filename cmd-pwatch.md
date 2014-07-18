@@ -1,5 +1,3 @@
-#summary pwatch command documentation
-# pwatch
 
 Trace firings and retractions of specific productions.
 

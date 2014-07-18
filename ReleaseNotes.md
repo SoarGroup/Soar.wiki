@@ -1,4 +1,3 @@
-﻿#summary Soar release notes archive
 #
 <wiki:toc max_depth="1" />
 

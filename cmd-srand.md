@@ -1,5 +1,3 @@
-#summary srand command documentation
-# srand
 
 Seed the random number generator.
 

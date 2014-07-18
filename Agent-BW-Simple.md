@@ -1,5 +1,3 @@
-# Blocks-World Simple Agent
-
 A very simple instance of an internally-simulated blocks world with three blocks. Uses two operator evaluation rules to eliminate all search.
 
 ### Soar capabilities

@@ -1,5 +1,3 @@
-#labels Featured
-# Tutorials
 
 ## Soar Tutorial
 

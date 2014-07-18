@@ -1,5 +1,3 @@
-# Reinforcement Learning Taxi Driver Agent
-
 This agent simulates an omniscient taxi driver that uses reinforcement learning to improve its performance over runs.
 
 ### Soar capabilities

@@ -1,4 +1,3 @@
-# Soar on iOS
 
 This project demonstrates how you can run a Soar-enabled application on an iOS device like an iPhone or iPad.
 

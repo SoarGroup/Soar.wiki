@@ -1,5 +1,3 @@
-# Episodic Memory Tutorial Agent
-
 A very simple agent that shows how structures are stored in episodic memory and then retrieved.
 
 ### Soar capabilities

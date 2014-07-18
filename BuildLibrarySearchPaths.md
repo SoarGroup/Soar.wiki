@@ -1,4 +1,3 @@
-### OS-Specific Library Search Paths
 
 This section is not about building Soar, but running the executables that
 you've built. 

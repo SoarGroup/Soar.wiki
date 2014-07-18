@@ -1,4 +1,3 @@
-# Eaters
 
 Eaters is a Pac-Man like game implemented using Java and interfaced with Soar via SML.
 

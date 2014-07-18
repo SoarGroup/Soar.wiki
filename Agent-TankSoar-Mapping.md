@@ -1,5 +1,3 @@
-# !TankSoar Mapping Agent
-
 This agent extends the capabilities of both the !TankSoar simple agent (described [here](Agent_TankSoar_Simple)) and the !TankSoar simple sound agent (described [here](Agent_TankSoar_SimpleSound)) with the ability to create an internal representation of the environment map.  It uses this map to better control its radar and find chargers.
 
 ### Soar capabilities

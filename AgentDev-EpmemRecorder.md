@@ -1,5 +1,3 @@
-# Episodic Memory Recorder
-
 Records episodic memory.
 
 ### Download Links

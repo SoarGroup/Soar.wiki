@@ -1,5 +1,3 @@
-#summary select command documentation
-# select
 
 Force the next selected operator
 

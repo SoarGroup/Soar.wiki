@@ -1,5 +1,3 @@
-#summary gp command documentation
-# gp
 
 Generate productions according to a specified pattern.
 

@@ -1,4 +1,3 @@
-#summary Help on reading the output link on Soar agents using SML.
 
 # General Advice
 

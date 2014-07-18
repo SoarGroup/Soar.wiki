@@ -1,5 +1,3 @@
-#summary max-dc-time command documentation
-# max-dc-time
 
 Set a wall-clock time limit such that the agent will be interrupted when a single decision cycle exceeds this limit.
 

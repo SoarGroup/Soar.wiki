@@ -1,4 +1,3 @@
-﻿#summary Symbols in the Soar Kernel
 
 # Introduction
 

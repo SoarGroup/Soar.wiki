@@ -1,5 +1,3 @@
-#summary save-backtraces command documentation
-# save-backtraces
 
 Save trace information to explain chunks and justifications.
 

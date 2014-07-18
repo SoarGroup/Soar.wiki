@@ -1,4 +1,3 @@
-# !UltraEdit Syntax Coloring Wordfile
 
 This file allows you to edit Soar files in !UltraEdit more easily.  This file provides the following functionality:
 - Automatic indentation

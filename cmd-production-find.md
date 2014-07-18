@@ -1,5 +1,3 @@
-#summary production-find command documentation
-# production-find
 
 Find productions by condition or action patterns.
 

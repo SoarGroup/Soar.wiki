@@ -1,4 +1,3 @@
-﻿#summary Soar Kernel notes
 
 <wiki:toc max_depth="1" />
 

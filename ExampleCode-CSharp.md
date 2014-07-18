@@ -1,5 +1,3 @@
-# CSharp Example Project
-
 This project contains an example C# project that interfaces with Soar. 
 
 ### Download Links

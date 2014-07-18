@@ -1,5 +1,3 @@
-#summary help command documentation
-# help
 
 Provide formatted usage information about Soar commands.
 

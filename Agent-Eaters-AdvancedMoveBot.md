@@ -1,5 +1,3 @@
-# Eaters Advanced Move Agent
-
 An eaters agent that implements a generalized move operator that proposes moves to any adjacent position that is empty, has food or contains another eater.  It prefers operators that move towards bonus food and avoids operators that move to empy spots or ones with an eater in them.  Unlike the basic move agent, this one will avoid repeating the previous move.
 
 ### Soar capabilities

@@ -1,4 +1,3 @@
-#summary Rules and definitions that govern chunking and backtracing
 
 # Introduction
 

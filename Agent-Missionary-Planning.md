@@ -1,5 +1,3 @@
-# Missionaries and Cannibals Planning Agent
-
 This file provides a Soar system to solve the missionaries and cannibals problem using look-ahead planning.
 
 There are three missionaries and three cannibals on one side of a river. There is a boat on their bank of the river that can be used by either one or two persons at a time.  This boat must be used to cross the river in such a way that cannibals never outnumber missionaries on either bank of the river.

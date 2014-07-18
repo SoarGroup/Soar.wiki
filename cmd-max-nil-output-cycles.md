@@ -1,5 +1,3 @@
-#summary max-nil-output-cycles command documentation
-# max-nil-output-cycles
 
 Limit the maximum number of decision cycles that are executed without producing
 output when run is invoked with run-til-output args.

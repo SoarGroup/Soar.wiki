@@ -1,5 +1,3 @@
-#summary replay-input command documentation
-# replay-input
 
 Load input wmes for each decision cycle from a file.
 

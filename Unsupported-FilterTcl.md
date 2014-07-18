@@ -1,4 +1,3 @@
-# !FilterTcl
 
 !FilterTcl demonstrates how to write a client that intercepts commands to allow one to use Tcl from the command line (like earlier versions of Soar).
 

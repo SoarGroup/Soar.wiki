@@ -1,5 +1,3 @@
-# Soar-Exp
-
 A Python library that contains wrappers for SML library calls that can be used for running Python domains and experiments.  
 
 ### Download Links

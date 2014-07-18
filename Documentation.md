@@ -1,5 +1,3 @@
-#labels Featured
-# Manuals and Frequently Asked Questions
 
 ## Soar Manual
 

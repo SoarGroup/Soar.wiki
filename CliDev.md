@@ -1,4 +1,3 @@
-#summary Adding and changing commands, debugging the CLI core
 
 <wiki:toc max_depth="2" />
 

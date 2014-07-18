@@ -1,5 +1,3 @@
-#summary print command documentation
-# print
 
 Print items in working memory or production memory.
 

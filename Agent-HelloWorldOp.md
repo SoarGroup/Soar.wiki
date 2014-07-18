@@ -1,5 +1,3 @@
-# Eaters Hello World Operator Example Agent
-
 A very simple agent (2 productions) that prints out "Hello World" and halts.  This agent differs from the previous hello world agent insofar as proposes an operator and then prints its output in the operator's application.
 
 ### Soar capabilities

@@ -1,5 +1,3 @@
-# Counting Agent
-
 Agents that can count in nine different ways.  
 
 The real purpose of this agent is to provide various test of Soar's execution:

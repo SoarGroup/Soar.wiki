@@ -1,5 +1,3 @@
-#summary echo command documentation
-# echo
 
 Print a string to the current output device.
 

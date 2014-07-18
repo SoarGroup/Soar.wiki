@@ -1,5 +1,3 @@
-#summary waitsnc command documentation
-# waitsnc
 
 Generate a wait state rather than a state-no-change impasse.
 

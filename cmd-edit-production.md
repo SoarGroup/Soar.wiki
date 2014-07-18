@@ -1,5 +1,3 @@
-#summary edit-production command documentation
-# edit-production
 
 Move focus in an editor to this production.
 

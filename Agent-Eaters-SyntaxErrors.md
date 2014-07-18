@@ -1,5 +1,3 @@
-# Eaters Syntax Error Example
-
 A very simple move to food agent that contains a few syntax errors for people new to Soar to correct.
 
 ### Soar capabilities

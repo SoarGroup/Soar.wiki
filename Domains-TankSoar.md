@@ -1,4 +1,3 @@
-# !TankSoar
 
 !TankSoar is a multi-agent tank battle game implemented using Java and interfaced with Soar via SML.
 

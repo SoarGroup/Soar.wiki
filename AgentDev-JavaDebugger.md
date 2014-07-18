@@ -1,5 +1,3 @@
-# Soar Debugger
-
 A powerful Soar debugger implemented in Java that interfaces with Soar via SML.  The debugger can run a Soar agent within it or hook up remotely to agents running in an environment or another computer.
 
 ### Download Links

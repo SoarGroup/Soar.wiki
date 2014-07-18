@@ -1,4 +1,3 @@
-#summary VisualSoar key bindings help text
 
         VisualSoar Keybindings
         ----------------------

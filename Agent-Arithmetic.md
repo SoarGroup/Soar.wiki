@@ -1,6 +1,3 @@
-
-# Arithmetic Agent
-
 Multicolumn addition and subtraction with borrowing and carrying, all the way down to counting. No math functions are used.
 
 This program supports arithmetic ands subtraction between two multi-digit numbers. It formulates the problem in multiple columns. It does not use any math functions. As currently formulated, it uses a table of all single digit addition facts (for addition and one subtraction strategy) and tables of simple subtraction facts and addition by ten to single digits (for a second subtraction strategy). These facts can be converted to a semantic memory access (in the application of compute-result).

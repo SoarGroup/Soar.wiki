@@ -1,4 +1,3 @@
-#summary Notes on potential robotics environments and capabilities.
 
 <wiki:toc max_depth="1" />
 

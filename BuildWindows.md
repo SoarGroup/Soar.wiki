@@ -1,4 +1,3 @@
-# Building Soar on Windows
 
 Soar has been tested on 32-bit and 64-bit Windows 7.
 It might also run on older versions of Windows and Windows 8, but they have not been tested and are not officially supported.

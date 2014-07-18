@@ -1,5 +1,3 @@
-# !VisualSoar
-
 !VisualSoar is a development environment written in Java to aid in the creation of agents for use in Soar.  It provides syntax coloring, auto-indenting, data map construction and generation, attribute/value completion (using the data map) and agent file structure management.
 
 ### Download Links

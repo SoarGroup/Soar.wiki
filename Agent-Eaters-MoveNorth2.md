@@ -1,5 +1,3 @@
-# Eaters Move North Agent 2
-
 A very simple eaters agent that repeatedly moves the eater north.
 
 ### Soar capabilities

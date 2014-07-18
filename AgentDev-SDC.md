@@ -1,5 +1,3 @@
-# Soar Data Collector
-
 A Java library for collecting performance statistics for a running Soar agent.
 
 Statistics are collected at configurable intervals during a run and include:

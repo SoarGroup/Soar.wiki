@@ -1,5 +1,3 @@
-#summary capture-input command documentation
-# capture-input
 
 Store the input wmes in a file for reloading later.
 

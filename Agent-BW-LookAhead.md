@@ -1,5 +1,3 @@
-# Blocks-World Look-Ahead Agent
-
 This agent contains a version of blocks-world that involves one level of problem spaces and look-ahead. It is based on the simple blocks-world agent.
 
 ### Soar capabilities

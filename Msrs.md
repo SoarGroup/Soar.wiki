@@ -1,5 +1,3 @@
-#summary Microsoft Robotics Studio notes
-#labels Phase-Support
 
 Note: these notes are old (from 2007) and may contain stale information.
 

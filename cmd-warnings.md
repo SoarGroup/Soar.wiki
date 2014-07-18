@@ -1,5 +1,3 @@
-#summary warnings command documentation
-# warnings
 
 Enable or disable the printing of warning messages from the Soar kernel.
 

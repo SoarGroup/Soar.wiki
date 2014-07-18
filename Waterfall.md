@@ -1,4 +1,3 @@
-#summary Notes on Soar's waterfall mechanism
 
 # As described by Bob Marinier
 

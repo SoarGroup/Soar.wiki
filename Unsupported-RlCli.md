@@ -1,5 +1,3 @@
-# !RlCli
-
 This project contains an example of a C++ program that interfaces with Soar, which provides a command-line interface to collect reinforcement learning data. It is a good example of a minimal command-line application. 
 
 ### Download Links

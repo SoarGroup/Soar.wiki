@@ -1,5 +1,3 @@
-# JSoar
-
 JSoar is a pure Java implementation of Soar. Soar is a general cognitive architecture for developing systems that exhibit intelligent behavior.
 
 There are a few benefits to a pure-Java implementation of Soar:

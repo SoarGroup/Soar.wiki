@@ -1,4 +1,3 @@
-# Getting the Source
 
 There are two ways to get the source code:
 - Download the the [9.3.4 platform-independent source](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite_9.3.4-source.zip).  This will contain the last major release of the entire !SoarSuite.

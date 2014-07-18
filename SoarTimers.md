@@ -1,4 +1,3 @@
-#summary Documentation on the timers in Core Soar.
 
 # Preprocessor Symbols
 

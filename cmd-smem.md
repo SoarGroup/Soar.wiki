@@ -1,4 +1,3 @@
-#summary smem command documentation
 
 # smem
 

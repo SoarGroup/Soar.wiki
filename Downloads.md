@@ -1,4 +1,3 @@
-### Download Soar
 
 The current stable version of Soar is **9.3.4**.
 

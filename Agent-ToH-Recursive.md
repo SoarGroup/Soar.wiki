@@ -1,4 +1,3 @@
-# Tower of Hanoi Recursive Agent
 
 This agent solves the problem using a recursive strategy.  It tries to always moves the biggest out of place disk into its correct position.  The general description of the task from the [Simple Tower of Hanoi Agent](Agent_ToH_Simple) still applies.
   

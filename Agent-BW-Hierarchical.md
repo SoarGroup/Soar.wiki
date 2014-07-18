@@ -1,5 +1,3 @@
-# Blocks-World Hierarchical Agent
-
 This project contains a version of blocks world that is formulated for hierarchical task decomposition.  It involves three levels of problem spaces. There is sufficient evaluation knowledge so that there is no search/uncertainty at every level.
  
 The top level has a single operator: move-block, which moves a block (moving-block) to a destination.  The destination can be the top of another block or the table.

@@ -1,5 +1,3 @@
-#summary predict command documentation
-# predict
 
 Predict the next selected operator
 

@@ -1,5 +1,3 @@
-# Left-Right Reinforcement Learning Agent
-
 A very simple agent that demonstrates reinforcement learning.  Agent chooses between left and right and must learn that left is preferred.
 
 ### Soar capabilities

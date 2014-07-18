@@ -1,4 +1,3 @@
-# Water Jug Tie Agent (Look-Ahead with State Evaluation)
 
 This agent is a modification of the [Water Jug Simple Agent](Agent_WJ_Simple) that demonstrates using a tie impasse to subgoal and evaluate operators.  This is an excellent demonstration of look-ahead search and how the selection default rules work.
 

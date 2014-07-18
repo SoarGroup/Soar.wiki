@@ -1,4 +1,3 @@
-# Towers of Hanoi
 
 The classic Towers of Hanoi puzzle implemented as an external, graphical environment using Java and interfaced with Soar via SML.  To see how the agent performs the task, you must launch the Soar debugger and tell it to connect to a remote Soar agent.
 

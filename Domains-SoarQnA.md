@@ -1,4 +1,3 @@
-# Soar QnA
 
 SoarQnA facilitates agent access to external knowledge stores via the io system.  It is an efficient, unified agent interface that allows your system to access arbitrary external data sources.
 

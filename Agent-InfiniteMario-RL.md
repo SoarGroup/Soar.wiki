@@ -1,4 +1,3 @@
-# Infinite Mario Soar-RL Agent
 
 Various agents for learning and playing Infinite Mario domain from RLCompetition 2009. They encode different state representations and learning strategies.
 

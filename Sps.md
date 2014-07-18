@@ -1,5 +1,3 @@
-#summary Splinter Soar project notes (sps)
-#labels Phase-Support
 
 Note: This help refers to the trunk and future releases, and is not included with the latest round of Soar releases (9.0.1, 9.1.1, 9.2.0).
 

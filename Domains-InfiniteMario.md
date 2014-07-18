@@ -1,4 +1,3 @@
-# Infinite Mario
 
 This environment is derived from the Infinite Mario domain from RLCompetition2009 (based on RL-Glue) and uses SML to connect to Soar.
 

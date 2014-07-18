@@ -1,5 +1,3 @@
-# Semantic Memory Tutorial Agent
-
 A very simple agent that shows how structures are stored in semantic memory and then retrieved.
 
 ### Soar capabilities

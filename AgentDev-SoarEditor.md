@@ -1,5 +1,3 @@
-# !SoarEditor
-
 The !SoarEditor is an Eclipse plugin that allows you to use the powerful Eclipse IDE for writing Soar agents.  It provides syntax coloring, auto-indenting, data map construction and generation, attribute/value completion (using the data map) and agent file structure management.
 
 ### Download Links

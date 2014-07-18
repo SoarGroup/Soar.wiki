@@ -1,5 +1,3 @@
-#summary learn command documentation
-# learn
 
 Set the parameters for chunking.
 

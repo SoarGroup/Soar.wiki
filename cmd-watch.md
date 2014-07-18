@@ -1,5 +1,3 @@
-#summary watch command documentation
-# watch
 
 Control the run-time tracing of Soar.
 

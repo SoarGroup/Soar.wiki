@@ -1,5 +1,3 @@
-# Reinforcement Learning Unit Test Agent
-
 An agent that tests four rl-rule sequence cases to behaviorally test the Soar reinforcement learning update mechanism.  Learning/discount-rate are set to known values and other parameters can be tweaked.  Some of the expected behavior is documented in the README file included.
 
 ### Soar capabilities

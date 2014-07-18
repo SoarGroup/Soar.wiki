@@ -1,4 +1,3 @@
-As of version 9.3.2, Soar is built by a single SCons script for all operating systems. SCons tries to be smart and uses the appropriate compilers, linkers, and other commands for your OS. A version of SCons is distributed in the Soar source tree, so you don't need to install it separately. To run the builder, start a shell (Visual Studio Command Prompt in Windows, see below), cd into the !SoarSuite directory and type
           python scons/scons.py <options>
 or if you want to use the SCons version you've installed separately,
           scons <options>

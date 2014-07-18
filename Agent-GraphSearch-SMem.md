@@ -1,5 +1,3 @@
-# Graph Search Agent with Semantic Memory
-
 This agent demonstrates the use of semantic memory by extending the capabilities of the [Graph Search Agent](Agent_GraphSearch).  The description of that agent also applies here.
 
 Has two different uses of semantic memory:

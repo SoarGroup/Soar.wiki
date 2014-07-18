@@ -1,5 +1,3 @@
-# Eaters Move To Food Agent
-
 A very simple eaters agent that proposes the move-to-food operator in any direction that contains normal or bonus food.  If there is no food nearby, no instances of the operator will be proposed and the halt operator will be proposed.
 
 ### Soar capabilities

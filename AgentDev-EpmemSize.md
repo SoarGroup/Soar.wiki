@@ -1,4 +1,3 @@
-# Episodic Memory Size Tool
 
 This tool is a command-line python script to determine the size of episodes in episodic memory.
 

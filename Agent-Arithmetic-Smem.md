@@ -1,5 +1,3 @@
-# Arithmetic Agent with Semantic Memory
-
 This agent demonstrates the use of semantic memory by extending the capabilities of the [Arithmetic Agent](Agent_Arithmetic).  The description of that agent also applies here.
 
 This agent supports using semantic memory through in three different ways controlled by parameters set in initialize-arithmetic. 

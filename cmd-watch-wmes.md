@@ -1,5 +1,3 @@
-#summary watch-wmes command documentation
-# watch-wmes
 
 Print information about wmes matching a certain pattern as they are added and
 removed.

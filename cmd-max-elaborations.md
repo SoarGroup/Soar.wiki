@@ -1,5 +1,3 @@
-#summary max-elaborations command documentation
-# max-elaborations
 
 Limit the maximum number of elaboration cycles in a given phase. Print a
 warning message if the limit is reached during a run.

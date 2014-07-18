@@ -1,4 +1,3 @@
-﻿#summary Threads in SML
 
 # Threads in SML =
 

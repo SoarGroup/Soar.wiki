@@ -1,5 +1,3 @@
-# Eaters Move North Agent
-
 A very simple eaters agent that moves the eater north once.
 
 ### Soar capabilities

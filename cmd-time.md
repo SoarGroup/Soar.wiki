@@ -1,5 +1,3 @@
-#summary time command documentation
-# time
 
 Use a default system clock timer to record the wall time required while
 executing a command.

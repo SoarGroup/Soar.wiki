@@ -1,5 +1,3 @@
-#summary Publications related to the Soar project.
-#labels Featured
 
 # 2013
 

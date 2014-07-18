@@ -1,4 +1,3 @@
-# Episodic Memory Counting Agent
 
 This agent is a self-validating unit test for episodic memory.
 
