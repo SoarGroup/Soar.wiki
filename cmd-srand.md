@@ -1,0 +1,27 @@
+# srand command documentation
+
+# srand
+
+Seed the random number generator.
+
+## Synopsis
+
+
+    srand [seed]
+
+## Options
+
+<table>
+  <tr><td>`seed`</td><td>Random number generator seed.</td></tr>
+</table>
+
+## Description
+
+Seeds the random number generator with the passed seed. Calling srand without
+providing a seed will seed the generator based on the contents of /dev/urandom
+(if available) or else based on time() and clock() values.
+
+## Examples
+
+
+    srand 0
