@@ -8,8 +8,8 @@ A powerful Soar debugger implemented in Java that interfaces with Soar via SML. 
 
 ### Documentation
 
-- An introductory tutorial to the Soar debugger can be found at [[Intro Soar Debugger|this page]] on the wiki.
-- [[Soar Java Debugger|Soar Java Debugger Wishlist]] (some items may be outdated)
+- An introductory tutorial to the Soar debugger can be found at [[this page|Intro Soar Debugger]] on the wiki.
+- [[Soar Java Debugger Wishlist|Soar Java Debugger]] (some items may be outdated)
 
 ### Developers
 

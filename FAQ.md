@@ -12,7 +12,7 @@
 
 ## Where are the latest Soar releases?
 
-Check the [[Downloads|downloads page]] for pointers to downloads and release notes. Alternatively you can check out the development trunk from git. See the [[Build|build document]] for more information.
+Check the [[downloads page|Downloads]] for pointers to downloads and release notes. Alternatively you can check out the development trunk from git. See the [[build document|Build]] for more information.
 
 # Installing Soar
 
@@ -96,11 +96,11 @@ Seeing something like this means you should define `JAVA_HOME`:
     -I/usr/include/bits -I/usr/include/netipx -I/usr/include/uuid
     -I/usr/include/python2.5 -I/usr/include/sys -I/usr/include/python2.6
 
-See [[Build|the build document]] for more details.
+See [[the build document|Build]] for more details.
 
 ## How can I use Eclipse to work with SML Java apps?
 
-See [[Config Eclipse|the Eclipse configuration document]] for information on how to get Eclipse running with Soar projects.
+See [[the Eclipse configuration document|Config Eclipse]] for information on how to get Eclipse running with Soar projects.
 
 ## How do I get the trace for the initial S1 creation?
 
@@ -168,7 +168,7 @@ Another important difference is that in C++ and Tcl, the kernel object must be e
 
 ## How should I get started on my first C++/Java SML application?
 
-- See [[Hello World|the HelloWorld document for simple example environments]].
+- See [[the HelloWorld document for simple example environments|Hello World]].
 
 Start by building and running these and then replace the code with your code. Also don't forget to read the [SMLQuickStartGuide].
 

@@ -3,11 +3,11 @@
 
 ## Soar Suite
 
-[[Downloads|This category]] contains pre-compiled binaries of the Soar Suite.  This is the most common form of Soar that people will download.
+[[This category|Downloads]] contains pre-compiled binaries of the Soar Suite.  This is the most common form of Soar that people will download.
 
 ## Soar Tutorial
 
-If you are new to Soar, this is what you'll want to download.  [[Soar Tutorial|This page]] contains a single self-contained package with all the things you'll need to go through the Soar Tutorial, namely Soar, the Java Debugger, !VisualSoar, Eaters, !TankSoar, sample agents, and Soar documentation.  It's also an excellent companion download for those reading [The Soar Cognitive Architecture](http://mitpress.mit.edu/catalog/item/default.asp?ttype=2&tid=12784).
+If you are new to Soar, this is what you'll want to download.  [[This page|Soar Tutorial]] contains a single self-contained package with all the things you'll need to go through the Soar Tutorial, namely Soar, the Java Debugger, !VisualSoar, Eaters, !TankSoar, sample agents, and Soar documentation.  It's also an excellent companion download for those reading [The Soar Cognitive Architecture](http://mitpress.mit.edu/catalog/item/default.asp?ttype=2&tid=12784).
 
 ## Agents
 
@@ -49,8 +49,8 @@ All of these domains are fully interfaced with Soar already.
 
 ## Soar Suite Archives
 
-[[Soar Software|This category]] contains an archive of all previous releases of Soar.
+[[This category|Soar Software]] contains an archive of all previous releases of Soar.
 
 ## Release Note Archives
 
-[[Release Notes|This category]] contains release notes for all previous releases of Soar.
+[[This category|Release Notes]] contains release notes for all previous releases of Soar.

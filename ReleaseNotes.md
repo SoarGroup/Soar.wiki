@@ -28,7 +28,7 @@ of Soar programs are also available.  The newly expanded download
 section of the wiki allows you to browse and download all of the
 different distributions, tools and agents.
 
-[[Help|and Contact information]]
+[[and Contact information|Help]]
 
 You can find many helpful resources on the Soar wiki at:
 
@@ -528,7 +528,7 @@ Soar programs are also available.  The newly expanded download section
 of the wiki allows you to browse and download all of the different
 distributions, tools and agents.
 
-[[Help|and Contact information]]
+[[and Contact information|Help]]
 
 Please do not hesitate to contact the Soar group by sending mail to:
 
@@ -543,7 +543,7 @@ duplicates first):
 
         http://code.google.com/p/soar/issues/list       
 
-[[Important|Changes for 9.3.2]]
+[[Changes for 9.3.2|Important]]
 
 Soar's build process has undergone significant modifications, and as a
 result
@@ -800,7 +800,7 @@ external environment.  There is support for integrating Soar with C++,
 Java, and Python applications.  Many tools that aid in development of
 Soar programs are also included.
 
-[[Help|and Contact information]]
+[[and Contact information|Help]]
 
 Please do not hesitate to contact the Soar group by sending mail to:
 
@@ -815,7 +815,7 @@ duplicates first):
 
         http://code.google.com/p/soar/issues/list       
 
-[[Important|Changes for 9.3.1]]
+[[Changes for 9.3.1|Important]]
 
 Inequality comparisons on string constants and identifiers are now
 evaluated lexically rather than always returning false. Watch out--we
@@ -1063,7 +1063,7 @@ Python applications.  Many tools that aid in development of Soar
 programs
 are also included.
 
-[[Reinforcement|Learning (RL)]]
+[[Learning (RL)|Reinforcement]]
 
 RL is the architectural integration of reinforcement learning with Soar.
 The RL mechanism will automatically tune the values of
@@ -1083,7 +1083,7 @@ occasionally
 perform non-optimal behavior even after it has converged because of its
 exploration policy. See the RL manual and tutorial for details).
 
-[[Episodic|Memory (EpMem)]]
+[[Memory (EpMem)|Episodic]]
 
 EpMem is a task-independent, architectural integration of an artificial
 episodic memory with Soar. The EpMem mechanism will automatically record
@@ -1092,13 +1092,13 @@ and
 retrieved in order to improve performance on future tasks. See the EpMem
 manual for details.
 
-[[Semantic|Memory (SMem)]]
+[[Memory (SMem)|Semantic]]
 
 SMem is a task-independent, architectural integration of an artificial
 semantic memory with Soar. The SMem mechanism facilitates deliberate
 recording and querying of semantic chunks as a Soar agent executes.
 
-[[Help|and Contact information]]
+[[and Contact information|Help]]
 
 Please do not hesitate to contact the Soar group by sending mail to:
 
@@ -1113,7 +1113,7 @@ duplicates first):
 
 	http://code.google.com/p/soar/issues/list	
 
-[[Important|Changes]]
+[[Changes|Important]]
 
 There have been performance, correctness, and stability improvements
 across

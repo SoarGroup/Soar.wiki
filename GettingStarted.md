@@ -7,7 +7,7 @@ necessary to get you up and running with Soar.
 
 ## Step 1: Download Soar
 
-Download the latest version of Soar from [[Downloads|the download page]]. Be sure
+Download the latest version of Soar from [[the download page|Downloads]]. Be sure
 to install the appropriate version of Java for your system (32-bit downloads
 will not work with 64-bit Java virtual machines and vice versa).
 

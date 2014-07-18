@@ -1,4 +1,4 @@
-The Soar suite has several individually buildable targets.  This document describes each component. See the [[Build Scons Script|SCons Script documentation]] for information on how to build individual components.
+The Soar suite has several individually buildable targets.  This document describes each component. See the [[SCons Script documentation|Build Scons Script]] for information on how to build individual components.
 
 ### The Soar Kernel Library
 

@@ -21,7 +21,7 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
         
 ### Documentation
 
-- While there is no explicit documentation, the [[Intro Soar Debugger|Soar Debugger tutorial]] does have a section that explains how to hook up the debugger to this type of environment.
+- While there is no explicit documentation, the [[Soar Debugger tutorial|Intro Soar Debugger]] does have a section that explains how to hook up the debugger to this type of environment.
   
 ### IO link Specification
 
