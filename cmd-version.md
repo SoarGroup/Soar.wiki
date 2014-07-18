@@ -1,11 +1,9 @@
-# version command documentation
-
+#summary version command documentation
 # version
 
 Returns the version number of the Soar kernel.
 
 ## Synopsis
-
 
     version
 

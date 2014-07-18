@@ -1,11 +1,9 @@
-# max-dc-time command documentation
-
+#summary max-dc-time command documentation
 # max-dc-time
 
 Set a wall-clock time limit such that the agent will be interrupted when a single decision cycle exceeds this limit.
 
 ## Synopsis
-
 
     max-dc-time [--seconds] [n]
     max-dc-time -d
@@ -25,7 +23,6 @@ is greater than the old maximum, and the maximum dc time stat is updated (see [s
 Soar stops at the end of the current output phase with an interrupted state.
 
 ## Examples
-
 
     max-dc-time -s 0.05
     max-dc-time 4000

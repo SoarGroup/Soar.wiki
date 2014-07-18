@@ -11,7 +11,6 @@ It contains a Python program that translates Game Description Language definitio
 ### Documentation
 
 Run the translator as follows:
-
     python translate.py < input.kif > output.soar
 where "<" redirects the input file to the program's standard input and ">" redirects the program's standard output to the output file. For Windows users not familiar with this convention please see
 
@@ -31,10 +30,9 @@ The generated agent contains productions that initialize the game state, proposa
 
 The generated agent will reference the file "common.soar", so please make sure it's in the same directory or edit the first line of the generated agent file.
 
-Generated agents will create two WMEs on the state - `(<S1> ^facts <F1>)` and `(<S1> ^gs <G1>)`. All static relations in the game are stored under the facts WME, while dynamic relations are stored under the gs (game state) WME.
+Generated agents will create two WMEs on the state - {{{(<S1> ^facts <F1>)}}} and {{{(<S1> ^gs <G1>)}}}. All static relations in the game are stored under the facts WME, while dynamic relations are stored under the gs (game state) WME.
 
 A GDL relation (on A B) will take the following form in working memory:
-
     (<G1> ^on <O1>)
     (<O1> ^p1 A ^p2 B)
 Most of the kif files on games.stanford.edu were written for backward-chaining systems. This means that when deducing the truths of relations based on the game rules, many unnecessary intermediate relations are automatically ignored. On the other hand, the generated Soar agents calculate truth values in a forward-chaining style, preventing them from pruning unnecessary intermediate relations. Many of the agents generated from these kif files will experience explosions in working memory and partial production match sizes, and will slow to a crawl or crash completely after running out of system memory. If you experience these symptoms, you need to do two things:

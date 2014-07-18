@@ -1,11 +1,9 @@
-# rand command documentation
-
+#summary rand command documentation
 # rand
 
 Generate a random number.
 
 ## Synopsis
-
 
     rand                # returns a real number in [0,1] (calls SoarRand())
     rand n              # returns a real number in [0,n] (calls SoarRand(max))
@@ -23,6 +21,5 @@ Generate a random number.
 Generates a random non-negative number, returning the result in a string.
 
 ## Examples
-
 
     rand --integer 10 # returns 0..10, for example: "4"

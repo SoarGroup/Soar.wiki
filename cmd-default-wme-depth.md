@@ -1,11 +1,9 @@
-# default-wme-depth command documentation
-
+#summary default-wme-depth command documentation
 # default-wme-depth
 
 Set the level of detail used to print WMEs.
 
 ## Synopsis
-
 
     default-wme-depth [depth]
 

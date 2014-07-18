@@ -14,7 +14,6 @@ TestClientSML or some other program that can repeatably cause leaks.
 
 At the top of the file containing main.cpp, add this:
 
-
     #ifdef _MSC_VER
     // Use Visual C++'s memory checking functionality
     #define _CRTDBG_MAP_ALLOC
@@ -25,7 +24,6 @@ This enables the leak-detection versions of the memory allocation and
 deallocation functions.
 
 At the beginning of the main function, add this code:
-
 
     #ifdef _MSC_VER
     	//_crtBreakAlloc = 1828;
@@ -45,7 +43,6 @@ I will describe the purpose of the commented line in a moment.
 This is enough to get your test program to report any leaks.  The program (and
 any code you're testing) needs to be compiled in Debug mode for this to work.
 A leak report will look something like this:
-
 
     Detected memory leaks!
     Dumping objects ->
@@ -148,7 +145,6 @@ in DLLs used by that .exe will also be reported.
 
 If the above conditions are not met and you want to check for leaks in a DLL,
 you need to add some special code to the DLL:
-
 
     // Check for memory leaks
     #if defined(_DEBUG) && defined(_WIN32)

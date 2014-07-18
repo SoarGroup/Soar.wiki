@@ -1,11 +1,9 @@
-# sp command documentation
-
+#summary sp command documentation
 # sp
 
 Define a Soar production.
 
 ## Synopsis
-
 
     sp {production_body}
 
@@ -21,7 +19,6 @@ The sp command creates a new production and loads it into production memory.
 `production_body` is a single argument parsed by the Soar kernel, so it should
 be enclosed in curly braces to avoid being parsed by other scripting languages
 that might be in the same process. The overall syntax of a rule is as follows:
-
 
       name
           ["documentation-string"]
@@ -60,7 +57,6 @@ Manual for further details.
 The optional FLAGs are given below. Note that these switches are preceeded by a
 colon instead of a dash -- this is a Soar parser convention.
 
-
     :o-support      specifies that all the RHS actions are to be given
                     o-support when the production fires
     
@@ -90,7 +86,6 @@ and `no-support` flags are included to help with debugging, but should not be
 used in a standard Soar program.
 
 ## Examples
-
 
     sp {blocks*create-problem-space
          "This creates the top-level space"

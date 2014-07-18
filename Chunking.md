@@ -1,4 +1,4 @@
-# Rules and definitions that govern chunking and backtracing
+#summary Rules and definitions that govern chunking and backtracing
 
 # Introduction
 
@@ -66,14 +66,12 @@ a precursor to implementing them in a clearer fashion.
 
 	For example, if the following wmes are in working memory
 
-
     (S1 ^foo F1)
     (S2 ^bar F1)
     (F1 ^baz B1)
     (S2 ^superstate S1)
 
 	and this production was backtraced through
-
 
     sp {example
        (<s> ^bar <b>)

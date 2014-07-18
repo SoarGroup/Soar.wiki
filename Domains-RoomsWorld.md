@@ -45,7 +45,6 @@ The GUI uses a configuration file or prompts the user to find one. Defaults exis
 ### = Configuration Files =
 
 Configuration files are based on a configuration file utility in the april libraries. See april.config.Config and friends. !ConfigUtil is used to load configuration files initially. Config files are key-value pairs with syntactic sugar to make things easy to read.
-
         splinters = seek;
         seek 
         {
@@ -55,7 +54,6 @@ Configuration files are based on a configuration file utility in the april libra
 This snippet has exactly three key value pairs and can be rewritten to emphasize this:
 994675d70d5190a622c4ee2c165ae335
 The pound sign comments out the rest of a line. Brackets form blocks that prepend the block name to each key in the block. Nested blocks are allowed, along with keys that share the names as block names:
-
         alpha = foo;
         alpha
         {
@@ -66,12 +64,10 @@ The pound sign comments out the rest of a line. Brackets form blocks that prepen
             bravo = charlie;
         }
 Yields:
-
         alpha = foo;
         alpha.bravo = charlie;
         alpha.bravo.bravo = bar;
 All entries should end on a semicolon. All whitespace is ignored unless "it is in quotes like this." All values are actually stored as arrays and writing entries with only one value without array notation is optional. To encode multiple values, just add values in square brackets with commas separating things.
-
        encoding_a_single_value = foo;
        another_way = [foo];
        yet_another = [bar,];
@@ -244,13 +240,14 @@ The Soar interface allows agents to define arbitrary points in space as named wa
 The messaging system places messages to and from the agent under the __received-messages__ identifier. Each message has a unique id number (used with the messaging commands) and a __from__ field and a linked list of space-delimited words ended when __next__ is set to a string instead of being an identifier pointing to the next __word__. 
 
 For example, matching on "go to waypoint alpha" from alice:
-
-        (<s> ^io.input-link.received-messages.message <m>)
-        (<m> ^id 1 ^from alice ^first <w1>)
-        (<w1> ^word go ^next <w2>)
-        (<w2> ^word to ^next <w3>)
-        (<w3> ^word waypoint ^next <w4>)
-        (<w4> ^word alpha ^next nil)
+{{{    
+    (<s> ^io.input-link.received-messages.message <m>)
+    (<m> ^id 1 ^from alice ^first <w1>)
+    (<w1> ^word go ^next <w2>)
+    (<w2> ^word to ^next <w3>)
+    (<w3> ^word waypoint ^next <w4>)
+    (<w4> ^word alpha ^next nil)
+}}}
 ### = Lidar =
 
 - *range*: One per range to be measured (default is 5).
@@ -311,9 +308,10 @@ Objects in the world are sensed with some of these application-specific properti
 A note about status error: most commands that return with status error will have an error message attached for debugging. Example:
 
 - Parsing failure for set-velocity
-
-        (<s> ^io.output-link.set-velocity <sv>)
-        (<sv> ^status error ^message |set-velocity: Unable to parse linear-velocity| )
+{{{    
+    (<s> ^io.output-link.set-velocity <sv>)
+    (<sv> ^status error ^message |set-velocity: Unable to parse linear-velocity| )
+}}}
 ### = Drive Commands =
 
 Only *one* of the drive commands can be issued at a time. If more than one command is issued, the system arbitrarily picks one unless one of them is __estop__, which overrides all other drive commands.
@@ -321,14 +319,15 @@ Only *one* of the drive commands can be issued at a time. If more than one comma
 All parameters for the command must be on the same identifier of the command.
 
 For example, all parameters for the command must be on the same identifier:
-
-        (<s>  ^io.output-link <ol>)
-        (<ol> ^set-velocity <sv>)
-        (<sv> ^linear-velocity 1. ^angular velocity 1.) # Good
-        
-        (<ol>  ^set-velocity <sv1> ^set-velocity <sv2>)  # BAD: two separate commands
-        (<sv1> ^linear-velocity 1.)    # BAD: missing angular velocity argument
-        (<sv2> ^angular velocity 1.)   # BAD: missing linear velocity argument
+{{{    
+    (<s>  ^io.output-link <ol>)
+    (<ol> ^set-velocity <sv>)
+    (<sv> ^linear-velocity 1. ^angular velocity 1.) # Good
+    
+    (<ol>  ^set-velocity <sv1> ^set-velocity <sv2>)  # BAD: two separate commands
+    (<sv1> ^linear-velocity 1.)    # BAD: missing angular velocity argument
+    (<sv2> ^angular velocity 1.)   # BAD: missing linear velocity argument
+}}}
 For all drive commands:
 
 - __throttle__ (*float*) A number from -1.0 to 1.0 representing percent throttle (or effort), negative is reverse.

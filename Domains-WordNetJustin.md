@@ -19,7 +19,6 @@ This project is a word sense disambiguation task that uses a different approach 
 
 ### I/O Link Specification
 
-
     ^io
     	^input-link
     		^structure

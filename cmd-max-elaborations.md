@@ -1,12 +1,10 @@
-# max-elaborations command documentation
-
+#summary max-elaborations command documentation
 # max-elaborations
 
 Limit the maximum number of elaboration cycles in a given phase. Print a
 warning message if the limit is reached during a run.
 
 ## Synopsis
-
 
     max-elaborations [n]
 
@@ -47,10 +45,8 @@ has not been reached.
 
 The command issued with no arguments, returns the max elaborations allowed:
 
-
     max-elaborations
 
 to set the maximum number of elaborations in one phase to 50:
-
 
     max-elaborations 50

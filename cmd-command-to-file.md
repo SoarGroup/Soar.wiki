@@ -1,11 +1,9 @@
-# command-to-file command documentation
-
+#summary command-to-file command documentation
 # command-to-file
 
 Dump the printed output and results of a command to a file.
 
 ## Synopsis
-
 
     command-to-file [-a] filename command [args]
 

@@ -1,11 +1,9 @@
-# learn command documentation
-
+#summary learn command documentation
 # learn
 
 Set the parameters for chunking.
 
 ## Synopsis
-
 
     learn [-l]
     learn [-d|E|o]
@@ -98,11 +96,9 @@ Learning can be turned on or off at any point during a run.
 
 To enable learning only at the lowest subgoal level:
 
-
     learn -e b
 
 To see all the `force-learn` and `dont-learn` states registered by RHS actions
-
 
     learn -l
 

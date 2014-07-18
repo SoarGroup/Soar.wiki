@@ -1,11 +1,9 @@
-# ls command documentation
-
+#summary ls command documentation
 # ls
 
 List the contents of the current working directory.
 
 ## Synopsis
-
 
     ls
 

@@ -1,11 +1,9 @@
-# timers command documentation
-
+#summary timers command documentation
 # timers
 
 Toggle on or off the internal timers used to profile Soar.
 
 ## Synopsis
-
 
     timers [options]
 

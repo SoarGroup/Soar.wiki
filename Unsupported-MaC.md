@@ -4,7 +4,7 @@ The classic missionaries and cannibals puzzle implemented as an external, graphi
 
 In the missionaries and cannibals problem, three missionaries and three cannibals must cross a river using a boat which can carry at most two people, under the constraint that, for both banks, if there are missionaries present on the bank, they cannot be outnumbered by cannibals (if they were, the cannibals would eat the missionaries.) The boat cannot cross the river by itself with no people on board.
 
-`*`*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Missionaries_and_cannibals_problem) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
+{{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Missionaries_and_cannibals_problem) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Download Links
 
@@ -18,10 +18,9 @@ In the missionaries and cannibals problem, three missionaries and three cannibal
         
 ### Documentation
 
-- While there is no explicit documentation, the [[IntroSoarDebugger|Soar Debugger tutorial]] does have a section that explains how to hook up the debugger to this type of environment.
+- While there is no explicit documentation, the [[Intro Soar Debugger|Soar Debugger tutorial]] does have a section that explains how to hook up the debugger to this type of environment.
   
 ### IO link Specification
-
 
     (I2 ^left-bank L1 ^right-bank R4)
       (L1 ^boat 1 ^cannibals 3 ^missionaries 3 ^other-bank R4)

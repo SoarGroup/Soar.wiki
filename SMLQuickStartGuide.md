@@ -26,7 +26,6 @@ This example is something of a "hello world" example of how to use the major
 elements of the SML API.  Once you understand this example, you'll be pretty much
 ready to dive in.
 
-
     // Generally only need this one header file
     #include "sml_Client.h"
     
@@ -129,7 +128,6 @@ ready to dive in.
 
 ### Creating the kernel
 
-
     // Create an instance of the Soar kernel in our process
     Kernel* pKernel = Kernel::CreateKernelInNewThread() ;
 
@@ -156,7 +154,6 @@ system.  If you find you need higher performance later, switching over to the
 
 ### Creating input link wme's
 
-
     // Create (I3 ^plane P1) (P1 ^type Boeing747 ^speed 200 ^direction 50.5) on
     // the input link.  (We don't own any of the returned objects).
     Identifier* pID 	 = pAgent->CreateIdWME(pInputLink, "plane") ;
@@ -179,7 +176,6 @@ value as an existing identifier.  (E.g. given `pOrig = (P7 ^object O3)` then
 
 ### Committing changes
 
-
     // Send the changes to working memory to Soar
     pAgent->Commit() ;
 
@@ -192,7 +188,6 @@ changes are not collected together into a single packet) so to get maximum
 performance call `SetAutoCommit(false)` and write the manual commit calls.
 
 ### Running Soar
-
 
     // Run Soar until it generates output or 15 decision cycles have passed
     pAgent->RunSelfTilOutput() ;
@@ -208,7 +203,6 @@ environment from a debugger as well as from the environment.
 There's more discussion of this in Section 2 of this document.
 
 ### Retrieving Output
-
 
     // Go through all the commands we've received (if any) since we last ran Soar.
     int numberCommands = pAgent->GetNumberCommands() ;
@@ -266,7 +260,6 @@ model shown above.
 
 ### The Command Line
 
-
     // Create an example Soar command line
     std::string cmd = "excise --all" ;
     
@@ -291,7 +284,6 @@ event which will be called periodically during the course of the run. To do
 this you need to define a handler function which will be called during the run.
 Here's a simple example:
 
-
     void MyPrintEventHandler(smlPrintEventId id, void* pUserData, Agent* pAgent, char const* pMessage)
     {
     	// In this case the user data is a string we're building up
@@ -303,14 +295,12 @@ Here's a simple example:
 The method includes a piece of "userData" which is defined by you when you
 register for the event.  In this case we would have:
 
-
     	std::string trace ;
     	int callbackp = pAgent->RegisterForPrintEvent(smlEVENT_PRINT, MyPrintEventHandler, &trace) ;
 
 Note how the string "trace" is passed into the registration function.  This
 object is then passed back to the handler, which uses it to build up a complete
 trace.  After this handler has been registered calling:
-
 
     	result = pAgent->Run(4) ;
 
@@ -332,7 +322,6 @@ they're checked at runtime not at compile time):
 
 C++ event handlers (if you're not sure how to convert these types into
 functions look at the example of the print handler in the previous section):
-
 
     // Handler for Run events.
     // Passed back the event ID, the agent and the phase together with whatever user data we registered with the client
@@ -368,7 +357,6 @@ Java event handlers are based on implementing an interface within an object:
 
 **From Kernel**:
 
-
       public interface SystemEventInterface {
          public void systemEventHandler(int eventID, Object data, Kernel kernel) ;
       }
@@ -393,7 +381,6 @@ Java event handlers are based on implementing an interface within an object:
       		public String clientMessageHandler(int eventID, Object data, String agentName, String functionName, String argument) ;
 
 **From Agent**:
-
 
       public interface RunEventInterface {
     	public void runEventHandler(int eventID, Object data, Agent agent, int phase) ;
@@ -420,7 +407,6 @@ Java event handlers are based on implementing an interface within an object:
       }
 
 Examples of implementations:
-
 
     public void runEventHandler(int eventID, Object data, Agent agent, int phase)
     {
@@ -492,7 +478,6 @@ Therefore for Tcl we recommend shutting down this event thread and polling
 explicitly for incoming events.  This can be done in a few lines of code like
 this:
 
-
     # We want to make sure to handle events in the Tcl thread
     # so we turn off the event thread and poll for events instead.
     $_kernel StopEventThread
@@ -532,7 +517,6 @@ reported to the user.
 
 **Initialization Code Sample**
        
-
      // create our Soar kernel
      kernel = Kernel.CreateKernelInNewThread();
             
@@ -554,7 +538,6 @@ reported to the user.
 
 Mapping from the environment's state to input values involves calls to create,
 update and destroy working memory elements using calls like these:
-
 
     agent.Create<type>WME (e.g. agent.CreateIntWME)
     agent.Update()
@@ -581,7 +564,6 @@ The most common way to examine output from an agent is to use the "Commands"
 model.  With this method the agent places each output command on the
 output-link using the format:
 
-
     (X ^output-link I3)
     (I3 ^command-name C1)
     (C1 ^param1 value ^param2 value)
@@ -595,7 +577,6 @@ retrieved by the environment using code like this:
 
 **Update World Code Sample -- get Output, Change-World-State, then send Input**
  
-
     private void updateWorld()      
             // See if any commands were generated on the output link
         	// (In general we might want to update the world when the agent
@@ -683,7 +664,6 @@ correctly.
 
 Let's assume we have the `updateWorld()` method from above, which should have the form:
 
-
     void updateWorld()
     {
     	check-for-output() ;
@@ -697,7 +677,6 @@ Then the code samples below show how to connect up the system so that
 
 **Run Sample Code**
     
-
         public void run()
         {
         	m_StopNow = false ;
@@ -724,7 +703,6 @@ Then the code samples below show how to connect up the system so that
 
 **Event-based method for updating the world**
     
-
     public void registerForUpdateWorldEvent()
     {
     int updateCallback = kernel.RegisterForUpdateEvent(sml.smlUpdateEventId.smlEVENT_AFTER_ALL_OUTPUT_PHASES, this, "updateEventHandler", null) ;
@@ -756,7 +734,6 @@ The way `updateWorld()` is called is after the
 `smlEVENT_AFTER_ALL_OUTPUT_PHASES` event fires.  Why bother to do this rather
 than writing run as:
 
-
     while (!stopped)
     {
         run(1) ;
@@ -787,7 +764,6 @@ values in this enum:
 
 **Run Flags**
     
-
     typedef enum
     {
     	sml_NONE		=  0,		// No special flags set
@@ -829,7 +805,6 @@ these to enable/disable the UI in the environment in appropriate ways.
 Here's an example for implementing this support:
 
 **Registering and Handling Start/Stop Sample Code**
-
 
     public void registerForStartStopEvents()
     {
@@ -888,7 +863,6 @@ existing solutions.
 A Tcl package, called `Tcl_sml_ClientInterface` is available.  On Windows it is
 located in the soar-library directory.  This can be used by including the
 following line in your Tcl code:
-
 
     package require tcl_sml_clientinterface
 

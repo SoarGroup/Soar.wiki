@@ -1,11 +1,9 @@
-# pwd command documentation
-
+#summary pwd command documentation
 # pwd
 
 Print the current working directory.
 
 ## Synopsis
-
 
     pwd
 

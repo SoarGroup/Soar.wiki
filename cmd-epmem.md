@@ -1,11 +1,10 @@
-# epmem command documentation
+#summary epmem command documentation
 
 # epmem
 
 Control the behavior of episodic memory.
 
 ## Synopsis
-
 
     epmem
     epmem -e|--enable|--on

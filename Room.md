@@ -1,4 +1,5 @@
-# Room environment notes.
+#summary Room environment notes.
+#labels Phase-Support
 
 Note: This help refers to the trunk and future releases, and is not included with the latest round of Soar releases (9.0.1, 9.1.1, 9.2.0).
 
@@ -7,7 +8,6 @@ The Room environment is included in the soar-java/soar-soar2d folder in the Soar
 # Configuration
 
 See configuration help on the [Soar2D help page](Soar2D). Here is an example:
-
 
     general.game = "room";
     general.map = "config/maps/room/default.txt";
@@ -122,7 +122,6 @@ Attributes in *italics* are identifier WMEs, **bold** are leaves or possible lea
 
 A note about status error: most commands that return with status error will have an error message attached for debugging. Example, `<m>` below could contain `set-velocity: Unable to parse linear-velocity`
 
-
     <s> ^io.output-link.set-velocity <sv>
     <sv> ^status error ^message <m>
 
@@ -131,7 +130,6 @@ A note about status error: most commands that return with status error will have
 Only **one** of the drive commands can be issued at a time. If more than one command is issued, the system arbitrarily picks one unless one of them is *estop*, which overrides all other drive commands.
 
 All parameters for the command must be on the same identifier of the command. For example:
-
 
     <s> ^io.output-link.set-velocity <sv>
     <sv> ^linear-velocity 1. ^angular velocity 1.

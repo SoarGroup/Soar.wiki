@@ -1,11 +1,9 @@
-# edit-production command documentation
-
+#summary edit-production command documentation
 # edit-production
 
 Move focus in an editor to this production.
 
 ## Synopsis
-
 
     edit-production production_name
 
@@ -26,7 +24,6 @@ open the Visual Soar project that you're working on. At that point, you're set
 up and edit-production will start to work.
 
 ## Examples
-
 
     edit-production my*production*name
 

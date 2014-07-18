@@ -1,11 +1,9 @@
-# numeric-indifferent-mode command documentation
-
+#summary numeric-indifferent-mode command documentation
 # numeric-indifferent-mode
 
 Select method for combining numeric preferences.
 
 ## Synopsis
-
 
     numeric-indifferent-mode [-as]
 

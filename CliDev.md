@@ -1,4 +1,4 @@
-# Adding and changing commands, debugging the CLI core
+#summary Adding and changing commands, debugging the CLI core
 
 <wiki:toc max_depth="2" />
 
@@ -120,7 +120,6 @@ the CLI. Structured output is built up using a form of XML.
 The tokenizer used by the CLI follows most of the rules of Tcl. Here
 they are, copied from the tokenizer header (Core/shared/tokenizer.h):
 
-
     [1] A Tcl script is a string containing one or more commands. Semi-colons
     and newlines are command separators unless quoted as described below.  Close
     brackets are command terminators during command substitution (see below)
@@ -234,7 +233,6 @@ Options can have arguments associated with them. The argument, if it
 accepts one, can be required or optional. This is specified when the
 option is defined in its parse function:
 
-
     // Short option, long option, one of none, optional, required
     {'f', "fullwmes",    OPTARG_NONE},
     {'b', "backtracing", OPTARG_OPTIONAL},
@@ -253,7 +251,6 @@ their same relative order.** The number of options remaining can be
 obtained with `GetNonOptionArguments()` and the actual options starting
 with the length of the token vector.
 
-
     cli::Options opt; // Option parsing utility instance
     
     // ... define options, parse options
@@ -267,7 +264,6 @@ with the length of the token vector.
 
 Processing options and their arguments has a lot of boiler plate code,
 something that could totally be improved. Write tests first.  
-
 
     cli::Options opt; // Option parsing utility instance
     
@@ -312,7 +308,6 @@ something that could totally be improved. Write tests first.
 Non-options are often tested for existance, count, there's a utility
 function for that:
 
-
     // returns true if there is one or no non-option argument
     opt.CheckNumNonOptArgs(0, 1); // min, max
     
@@ -323,7 +318,6 @@ function for that:
 
 Once a command and its options are parsed, a function is called to `Do`
 the work. Looking at the excise command definition (cli_Cli.h):
-
 
     // parsing distills the command line options down to this list
     enum eExciseOptions 
@@ -366,11 +360,9 @@ Call `SetError()` on the `cli::Cli` instance to set the error text.
 Return false. `SetError()` always returns false so you can just return
 that.
 
-
     // during parsing, you should have a reference to cli
     if (argv.size() > 2) 
         return cli.SetError("Only one argument (a directory) is allowed. Paths with spaces should be enclosed in quotes.");
-
 
     // during execution, you are the cli
     if (!pScheduler->VerifyStepSizeForRunType(forever, runType, interleave))
@@ -381,7 +373,6 @@ that.
 - Open cli_Cli.h and define your command's functional interface.
 - Open cli_Commands.h and create a new `cli::ParserCommand` instance for your command.
 - Find a similar command and copy and paste it, changing what you need, or use a template:
-
 
     // no option parsing
     class TheCommand : public cli::ParserCommand
@@ -416,7 +407,6 @@ that.
         // no copy
         TheCommand& operator=(const TheCommand&);
     };
-
 
     // option parsing
     class TheCommand : public cli::ParserCommand

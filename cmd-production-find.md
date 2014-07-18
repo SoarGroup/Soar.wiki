@@ -1,11 +1,9 @@
-# production-find command documentation
-
+#summary production-find command documentation
 # production-find
 
 Find productions by condition or action patterns.
 
 ## Synopsis
-
 
     production-find [-lrs[n|c]] pattern
 
@@ -45,7 +43,6 @@ Find productions that test that some object `gumby` has an attribute `alive`
 with value `t`. In addition, limit the rules to only those that test an
 operator named `foo`:
 
-
     production-find (<state> ^gumby <gv> ^operator.name foo)(<gv> ^alive t)
 
 Note that in the above command, `<state>` does not have to match the exact
@@ -53,16 +50,13 @@ variable name used in the production.
 
 Find productions that propose the operator `foo`:
 
-
     production-find --rhs (<x> ^operator <op> +)(<op> ^name foo)
 
 Find chunks that test the attribute ^pokey:
 
-
     production-find --chunks (<x> ^pokey *)
 
 Examples using the water-jugs demo:
-
 
     source demos/water-jug/water-jug.soar
     production-find (<s> ^name *)(<j> ^volume *)

@@ -1,11 +1,9 @@
-# cli command documentation
-
+#summary cli command documentation
 # cli
 
 Manipulate external command line interface modules.
 
 ## Synopsis
-
 
     cli <module-name> on|off
 
@@ -43,10 +41,8 @@ commands.
 
 To turn on Tcl mode:
 
-
     cli tcl on
 
 To turn off Tcl mode:
-
 
     cli tcl off

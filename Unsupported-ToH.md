@@ -7,7 +7,7 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
 - Each move consists of taking the upper disk from one of the rods and sliding it onto another rod, on top of the other disks that may already be present on that rod.
 - No disk may be placed on top of a smaller disk.
   
-`*`*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Towers_of_Hanoi) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
+{{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Towers_of_Hanoi) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Download Links
 
@@ -21,10 +21,9 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
         
 ### Documentation
 
-- While there is no explicit documentation, the [[IntroSoarDebugger|Soar Debugger tutorial]] does have a section that explains how to hook up the debugger to this type of environment.
+- While there is no explicit documentation, the [[Intro Soar Debugger|Soar Debugger tutorial]] does have a section that explains how to hook up the debugger to this type of environment.
   
 ### IO link Specification
-
 
     (I2 ^disk 1 ^disk 11 ^disk 2 ^disk 10 ^disk 3 ^disk 9 ^disk 4 ^disk 8 ^disk 5
            ^disk 7 ^disk 6 ^holds H6 ^holds H7 ^holds H5 ^holds H8 ^holds H4

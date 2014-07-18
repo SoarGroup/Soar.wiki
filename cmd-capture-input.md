@@ -1,11 +1,9 @@
-# capture-input command documentation
-
+#summary capture-input command documentation
 # capture-input
 
 Store the input wmes in a file for reloading later.
 
 ## Synopsis
-
 
     capture-input --open filename [--flush]
     capture-input [--query]

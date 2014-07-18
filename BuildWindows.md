@@ -30,17 +30,15 @@ It might also run on older versions of Windows and Windows 8, but they have not 
 
 Use `cd` to change to the `SoarSuite` directory, and type
 
-
       build all
 
 The batch file may ask you for the paths to Java, SWIG, or Python, if it can't find them automatically. After you enter them the first time, you no longer have to manually specify those paths in environment variables.  
 
-All of your resulting binaries will be in the /out folder.  You can build specific components by specifying a different target than 'all'.  There are also several settings to control how Soar is built.  For example, the '--opt' setting will create a faster, optimized build instead of the default debug build.  For more detailed information about the Scons script, see the [[BuildSconsScript|SCons Script Documentation page]]. See the [FAQ] for common solutions to errors.
+All of your resulting binaries will be in the /out folder.  You can build specific components by specifying a different target than 'all'.  There are also several settings to control how Soar is built.  For example, the '--opt' setting will create a faster, optimized build instead of the default debug build.  For more detailed information about the Scons script, see the [[Build Scons Script|SCons Script Documentation page]]. See the [FAQ] for common solutions to errors.
 
 ### Visual Studio Solution Generation
 
 SCons can generate Visual Studio project and solution files that allow users to more easily modify and debug the kernel source code.  When performing 'build all', these files will also be generated.  You can also manually generate these files by typing
-
       build msvs
 Note that the generated projects are not stand-alone, they still call SCons under the hood to build targets.
 

@@ -1,11 +1,9 @@
-# multi-attributes command documentation
-
+#summary multi-attributes command documentation
 # multi-attributes
 
 Declare a symbol to be multi-attributed.
 
 ## Synopsis
-
 
     multi-attributes [symbol [n]]
 
@@ -37,6 +35,5 @@ loaded into soar or this command will have no effect.
 
 Declare the symbol "thing" to be an attribute likely to take more than 1 but no
 more than 4 values:
-
 
     multi-attributes thing 4

@@ -24,7 +24,7 @@ Download the archive and expand it into $HOME/.vim (C:\Documents and Settings\us
 </table>
 
 
-Next, add the following lines to your .vimrc ( `_`vimrc in Windows):
+Next, add the following lines to your .vimrc ( {{{_}}}vimrc in Windows):
 
 <pre>
 filetype on            " enable filetype detection
@@ -33,13 +33,13 @@ filetype indent on     " enable custom indentation
 syntax on              " enable syntax highlighting
 </pre>
 
-Note that if you're using terminal vim in `*`nix, you may also need to enable colors with
+Note that if you're using terminal vim in {{{*}}}nix, you may also need to enable colors with
 
 <pre>
 set t_Co=256
 </pre>
 
-Now any file you open with the .soar extension should be highlighted and auto-indented. You should also be able to fold and unfold single productions using the standard zc and zo commands (see `:help folding`). Furthermore, there are some convenient keyboard shortcuts defined:
+Now any file you open with the .soar extension should be highlighted and auto-indented. You should also be able to fold and unfold single productions using the standard zc and zo commands (see {{{:help folding}}}). Furthermore, there are some convenient keyboard shortcuts defined:
 
 In normal mode
 
@@ -50,7 +50,7 @@ In normal mode
   <tr><td>Alt-a</td><td>Create an application rule for the proposal rule the cursor is in</td></tr>
 </table>
 
-In insert mode, right after you finish typing a condition or action that ends with a variable, you can "chain" the variable into the next condition by pressing Alt-e. For example, if your cursor is at the location of the `X` here:
+In insert mode, right after you finish typing a condition or action that ends with a variable, you can "chain" the variable into the next condition by pressing Alt-e. For example, if your cursor is at the location of the {{{X}}} here:
 
 <pre>
 sp {test
@@ -65,7 +65,7 @@ sp {test
    (<ss> ^X
 </pre>
 
-and your cursor will have moved to the location of the `X`, ready for typing the attribute test.
+and your cursor will have moved to the location of the {{{X}}}, ready for typing the attribute test.
 
 ### Tag Lists
 
@@ -80,9 +80,9 @@ The taglist plugin for vim allows you to open a window that lists all the tags g
 --regex-soar=/^[ \t]**[\t](gs]p[)**\{[ \t]**([-a-zA-Z0-9_\**\|]**)/\1/p,production/
 </pre>
 
-  Note: Depending on your version of ctags, you may have to replace the escaped brace `\{` with a regular brace. ctags should complain loudly about an unmatched brace if the syntax is wrong.
+  Note: Depending on your version of ctags, you may have to replace the escaped brace {{{\{}}} with a regular brace. ctags should complain loudly about an unmatched brace if the syntax is wrong.
 
-Now when you're editing a .soar file, you should be able to run the command `:TlistOpen` and get a list of all the productions in the current file. You can also use `:TlistAddFiles **.soar` to add all files in the directory.
+Now when you're editing a .soar file, you should be able to run the command {{{:TlistOpen}}} and get a list of all the productions in the current file. You can also use {{{:TlistAddFiles **.soar}}} to add all files in the directory.
 
 ### Developer
 

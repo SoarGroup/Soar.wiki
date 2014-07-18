@@ -1,4 +1,4 @@
-# Conferences that are relevant to the Soar group at UM.
+#summary Conferences that are relevant to the Soar group at UM.
 
 # Workshop and Symposium Information
 

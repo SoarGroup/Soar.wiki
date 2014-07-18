@@ -1,11 +1,9 @@
-# memories command documentation
-
+#summary memories command documentation
 # memories
 
 Print memory usage for partial matches.
 
 ## Synopsis
-
 
     memories [options] [number]
     memories production_name

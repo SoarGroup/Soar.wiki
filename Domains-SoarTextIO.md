@@ -25,7 +25,6 @@ Why is this useful? Imagine you have written a Soar agent that solves algebra pr
 
 ### IO link Specification
 
-
     ^input-link
     	^text
     		^text-input-number <num>

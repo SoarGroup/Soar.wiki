@@ -1,12 +1,10 @@
-# load-library command documentation
-
+#summary load-library command documentation
 # load-library
 
 Load a shared library into the local client (for the purpose of, e.g.,
 providing custom event handling).
 
 ## Synopsis
-
 
     load-library [library_name] [arguments]
 
@@ -28,7 +26,6 @@ Load-library creates extensions in the local client, making it orders of
 magnitude faster than a remote client.
 
 To create a loadable library, the library must contain the following function:
-
 
     #ifdef __cplusplus
     extern "C" {
@@ -66,10 +63,8 @@ library.
 
 To load `TestExternalLibraryLib`:
 
-
     load-library TestExternalLibraryLib
 
 To load a library that takes arguments (say, a logger):
-
 
     load-library my-logger -filename mylog.log

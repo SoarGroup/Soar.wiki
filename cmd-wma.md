@@ -1,11 +1,10 @@
-# wma command documentation
+#summary wma command documentation
 
 # wma
 
 Control the behavior of working memory activation.
 
 ## Synopsis
-
 
     wma
     wma -g|--get <parameter>
@@ -31,7 +30,6 @@ The `wma` command changes the behavior of and displays information about working
 To get the activation of individual WMEs, use `print -i`.
 To get the reference history of an individual WME, use `wma -h|--history `<`timetag`>. For example:
 
-
     print --internal s1
     (4000016: S1 ^ct 1000000 [3.6])
     (4: S1 ^epmem E1 [1])
@@ -47,7 +45,6 @@ To get the reference history of an individual WME, use `wma -h|--history `<`time
     (1: S1 ^type state [1])
 
 The bracketed values are activation. To get the history of an individual element:
-
 
     wma --history 18
     history (60/5999999, first @ d1):

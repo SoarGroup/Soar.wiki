@@ -5,7 +5,6 @@ These Soar productions implement the water-jug task. The task is to find the seq
 The task problem space has three operators: empty, fill, and pour. Empty empties a jug into the well. Fill fills up a jug from the well. Pour pours some or all of the contents from one jug into the other jug. Pour can only pour out the contents  of the jug until the source is empty or the destination is full.
 
 State Structure: Each jug has slots to record its capacity (volume), the amount of water it contains (contents), and the capacity available (empty) which is the volume minus the contents.
-
       (state s1 ^jug j1)
       (jug j1 ^volume v1 ^contents c1 ^empty f1)
 where v1, c1, and f1 are numbers.

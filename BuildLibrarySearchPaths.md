@@ -64,10 +64,8 @@ to look. In Linux, this means setting the LD_LIBRARY_PATH environment
 variable to include the directory libSoar.so is in. Similarly on Mac OSX,
 you should set DYLD_LIBRARY_PATH. On both operating systems, the command
 for setting the environment variable should look like:
-
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/directory/of/your/Soar/library
 or
-
     export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/directory/of/your/Soar/library
 Note that you can't put spaces around the =, and you have to use export
 so that the variable will be inherited by child processes.
@@ -89,20 +87,18 @@ both correctly.
 The SWIG generated SML wrapper classes are contained in sml.jar,
 so you need to include its path (not the path to the directory
 containing the jar) in the class path. Those classes in turn load the
-`Java_sml_ClientInterface` and Soar native libraries, so the directory
+{{{Java_sml_ClientInterface}}} and Soar native libraries, so the directory
 containing these libraries must be in the library path.
 
 You can set the class path either by setting the CLASSPATH environment
 variable (remember to export in Linux and OSX), or passing a command
 line switch to the java executable:
-
     java -cp /path/to/sml.jar
 By default, the JVM will include the LD_LIBRARY_PATH and DYLD_LIBRARY_PATH
 environment variables in the library path in Linux and OS X,
 respectively. In Windows the current working directory and the PATH
 environment variable is included by default. You can manually set the
 library path by passing a command line switch to the java executable:
-
     java -Djava.library.path=/directory/of/your/Soar/library
 Note that while you can also set java.library.path at runtime using Java
 code, you have to use some hacks to make the virtual machine actually
@@ -113,14 +109,13 @@ http://stackoverflow.com/questions/5419039/is-djava-library-path-equivalent-to-s
 ### Python Search Paths
 
 Like with Java, SWIG also generates a Python wrapper, called
-`Python_sml_ClientInterface.py` as well as a native library called
-`_Python_sml_ClientInterface.so` (.pyd in Windows) for the Python
+{{{Python_sml_ClientInterface.py}}} as well as a native library called
+{{{_Python_sml_ClientInterface.so}}} (.pyd in Windows) for the Python
 interface. Unlike Java, Python only has one list of directories where it
 looks for both files, contained in sys.path. On all operating systems,
 this list will include the directories in the environment variable
 PYTHONPATH. You can also set sys.path directly in your python script. For
 example:
-
     import sys
     sys.path.append('/directory/of/your/Soar/library')
     import Python_sml_ClientInterface as sml

@@ -1,16 +1,17 @@
+#labels Featured
 # Tutorials
 
 ## Soar Tutorial
 
-A [[SoarTutorial|step-by-step introduction]] to all the major aspects of the Soar architecture and how to develop agents for it.
+A [[Soar Tutorial|step-by-step introduction]] to all the major aspects of the Soar architecture and how to develop agents for it.
 
 ## Intro to the Soar Debugger
 
-An [[IntroSoarDebugger|overview and tutorial]] covering all the basic functions of the Soar agent debugger.
+An [[Intro Soar Debugger|overview and tutorial]] covering all the basic functions of the Soar agent debugger.
 
 ## Soar Dogma
 
-A [[SoarDogma|document]] containing a collection of suggestions that may help when first learning how to write Soar agents.
+A [[Soar Dogma|document]] containing a collection of suggestions that may help when first learning how to write Soar agents.
 
 ## SML Quick Start Guide
 

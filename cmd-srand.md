@@ -1,11 +1,9 @@
-# srand command documentation
-
+#summary srand command documentation
 # srand
 
 Seed the random number generator.
 
 ## Synopsis
-
 
     srand [seed]
 
@@ -22,6 +20,5 @@ providing a seed will seed the generator based on the contents of /dev/urandom
 (if available) or else based on time() and clock() values.
 
 ## Examples
-
 
     srand 0

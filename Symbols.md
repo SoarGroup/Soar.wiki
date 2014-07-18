@@ -21,7 +21,6 @@ The implementation was designed for C (so no classes) and for speed.
 Basically, each kind of symbol is defined as a structure, and then all of the
 structures are put together in a union:
 
-
     typedef union symbol_union {
       variable var;
       identifier id;
@@ -33,7 +32,6 @@ structures are put together in a union:
 Each symbol type shares some common information, which is defined in the
 common_symbol_data structure.  Note that some of this in unnecessary for a
 basic implementation (i.e., the decider and fastsave/load stuff):
-
 
     typedef struct symbol_common_data_struct {
       union symbol_union *next_in_hash_table;  /* next item in hash bucket */
@@ -54,7 +52,6 @@ uniformly without needing to know the symbol type ahead of time.
 Below are the definitions of the various kinds of symbols.  Note that, as far
 as I know, the actual symbol value itself (e.g., the string, integer, etc.) is
 intended to be write-once:  
-
 
     typedef struct sym_constant_struct {
       symbol_common_data common_symbol_info;
@@ -85,7 +82,6 @@ The identifier structure is the most complex.  Note that most of the structure
 is used to assist various other aspects of the implementation of Soar; the core
 aspects of the identifier are really just the first 3 members.  Also note that
 a "dll" is a "doubly-linked list":
-
 
     /* Note: I arranged the fields below to try to minimize space */
     typedef struct identifier_struct {
@@ -184,7 +180,6 @@ Also, in C++, unions can have public/protected/private member functions
 A class hierarchy might take the form of an abstract base class with subclasses
 for each type:
 
-
     class Symbol {
     };
     
@@ -208,7 +203,6 @@ For example, there are no virtual functions, and thus no virtual tables to
 store and traverse.
 
 The general pattern looks like this:
-
 
     template <class Derived>
     struct base
@@ -237,7 +231,6 @@ the type be known?)
 a safe (downcast errors are detected at compile time) alternative to unions
 that supports user-defined types instead of just POD types.  We might use it
 like this:
-
 
     typedef boost::variant< variable, identifier, sym_constant int_constant float_constant > Symbol;
 

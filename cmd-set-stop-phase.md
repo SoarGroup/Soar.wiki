@@ -1,11 +1,9 @@
-# set-stop-phase command documentation
-
+#summary set-stop-phase command documentation
 # set-stop-phase
 
 Controls the phase where agents stop when running by decision.
 
 ## Synopsis
-
 
     set-stop-phase -[ABadiop]
 
@@ -45,7 +43,6 @@ the output phase, however you like to think of it).
 Setting the stop phase applies to all agents.
 
 ## Examples
-
 
     set-stop-phase -Bi                 // stop before input phase
     set-stop-phase -Ad                 // stop after decision phase (before apply phase)

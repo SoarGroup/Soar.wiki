@@ -22,7 +22,6 @@ All of these steps are discussed in more detail below:
 1. Describe driver instances in configuration files
 1. Create a Soar kernel instance accessible remotely (such as a debugger)
 1. From a terminal, run the following with host/port/agent corresponding to step #4 and config to step #3
-
     java SoarQnA <host> <port> <agent> <config>
 1. Run your agent
 

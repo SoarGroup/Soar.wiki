@@ -32,10 +32,9 @@ In Eaters, PACMAN-like eaters compete to consume food in a simple grid world. Th
 
 ### Documentation
 
-- [[SoarTutorial|Soar Tutorial]]: Chapter 2 of the Soar Tutorial is a great introduction to Eaters.
+- [[Soar Tutorial|Soar Tutorial]]: Chapter 2 of the Soar Tutorial is a great introduction to Eaters.
 
 ### IO link Specification
-
 
     ^io
        ^input-link

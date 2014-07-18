@@ -1,11 +1,9 @@
-# explain-backtraces command documentation
-
+#summary explain-backtraces command documentation
 # explain-backtraces
 
 Print information about chunk and justification backtraces.
 
 ## Synopsis
-
 
     explain-backtraces [options] [prod_name]
 
@@ -30,7 +28,6 @@ chunking.
 
 The two most useful variants are:
 
-
     explain-backtraces prodname
     explain-backtraces -c n prodname
 
@@ -53,7 +50,6 @@ Use with no arguments to list all productions that can be "explained."
 ## Examples
 
 Examining the chunk `chunk-65*d13*tie*2` generated in a water-jug task:
-
 
     soar> explain-backtraces chunk-65*d13*tie*2
      (sp chunk-65*d13*tie*2
@@ -94,7 +90,6 @@ Examining the chunk `chunk-65*d13*tie*2` generated in a water-jug task:
     22 :  (<o1> ^jug <n2>)                 Ground : (O18 ^jug N4)
 
 Further examining condition 21:
-
 
     soar> explain-backtraces -c 21 chunk-65*d13*tie*2
     Explanation of why condition  (N4 ^contents 3) was included in chunk-65*d13*tie*2

@@ -1,11 +1,10 @@
-# smem command documentation
+#summary smem command documentation
 
 # smem
 
 Control the behavior of semantic memory.
 
 ## Synopsis
-
 
     smem
     smem -e|--enable|--on
@@ -95,7 +94,6 @@ removed.  Consequently,
 will reinitialize episodic, semantic, procedural, and working
 memories.  It is equivalent to wiping the semantic store and executing
 these commands:
-
 
     epmem --close
     excise --all
@@ -206,7 +204,6 @@ Concepts can be manually added to the semantic store using the
 `smem --add <concept>`
 command.  The format for specifying the concept is similar to that of
 adding WMEs to working memory on the RHS of productions.  For example:
-
 
     smem --add {
        (<arithmetic> ^add10-facts <a01> <a02> <a03>)

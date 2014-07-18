@@ -28,7 +28,6 @@ cat WNChunks.data | php wnlexical.php smem > wn.soar
 
 This conversion is very fast (~30s) and produces about 84MB of text data. Sourcing the resulting data into Soar takes a few minutes and a good amount of memory (~1GB). To make this a one-time cost, switch semantic memory to write to a file before sourcing the data:
 
-
     smem --set database file
     smem --set path /path/to/wn.db) 
 

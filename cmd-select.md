@@ -1,11 +1,9 @@
-# select command documentation
-
+#summary select command documentation
 # select
 
 Force the next selected operator
 
 ## Synopsis
-
 
     select id
 
@@ -34,11 +32,9 @@ one exists.
 Assuming operator "O2" is a valid operator, this would select it as the next
 operator to be selected:
 
-
     select O2
 
 After this command, issuing just "select" will get "O2" as a return:
-
 
     select
 

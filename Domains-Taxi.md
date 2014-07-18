@@ -31,7 +31,6 @@ putting down the passenger, and refueling. An attempt to move North, South, East
   
 ### IO link Specification
 
-
     ^input-link
         ^self
             ^position

@@ -1,4 +1,4 @@
-# Instructions for building SML programs
+#summary Instructions for building SML programs
 
 # Introduction
 
@@ -23,11 +23,10 @@ If you are using the pre-built release package, the Soar shared library will be 
 The header will be in `SoarSuite/bin/include`.
 If you are building Soar from source, by default the build script will put the shared library in `SoarSuite/out`, and the headers in `SoarSuite/out/include`.
 Also note that when building from source, you need to build the "kernel" target (built by default) to get the shared library, and the "headers" target (not built by default) to produce the include directory.
-See [[BuildSconsScript]] for more information. For the rest of this section, we will assume the reader is using the pre-built release package.
+See [[Build Scons Script]] for more information. For the rest of this section, we will assume the reader is using the pre-built release package.
 
 
 For convenience, here's a Hello World program that you can use to test your compilation process:
-
 
     #include <iostream>
     #include "sml_Client.h"
@@ -49,7 +48,6 @@ For convenience, here's a Hello World program that you can use to test your comp
 
 It's fairly straightforward to compile an SML client program from a shell using g++ or clang++. Both compilers take the same arguments. Supposing you unpacked the release into `/home/user/SoarSuite`, the compilation command should be:
 
-
     g++ -L/home/user/SoarSuite/bin -I/home/user/SoarSuite/bin/include your_program.cpp -lSoar
 
 `-L` specifies additional library search directories, `-I` specifies additional include search directories, and `-l` specifies libraries to link to.
@@ -57,7 +55,7 @@ The linker automatically figures out that `-lSoar` refers to the file `libSoar.s
 
 Note that even though the linker can find the Soar shared library at link-time, the OS will still not know where it is at run-time (unless you use the `RPATH` feature).
 Therefore, you still need to set the environment variables `LD_LIBRARY_PATH` on Linux and `DYLD_LIBRARY_PATH` on OSX to `/home/user/SoarSuite/bin` when running your compiled program.
-More details can be found in [[BuildLibrarySearchPaths]].
+More details can be found in [[Build Library Search Paths]].
 
 ## Windows with Visual Studio
 
@@ -79,11 +77,11 @@ We assume you extracted the release into `C:\SoarSuite`.
 1. Click "Okay" in the Properties window to save the changes.
 
 Now you should be able to build and run your project.
-Remember that if you want to run the program outside of the Visual Studio IDE, you need to add `C:\SoarSuite\bin` to your `PATH` environment variable, discussed in more detail in [[BuildLibrarySearchPaths]].
+Remember that if you want to run the program outside of the Visual Studio IDE, you need to add `C:\SoarSuite\bin` to your `PATH` environment variable, discussed in more detail in [[Build Library Search Paths]].
 
 ## Static Linking
 
-You can compile Soar as a static library, as described in [[BuildSconsScript]].
+You can compile Soar as a static library, as described in [[Build Scons Script]].
 To link your program to a static Soar library, the only change you have to make is to define the macro `STATIC_LINKED` before you include `sml_Client.h`.
 There are macros in the Soar headers that will expand to different values depending on whether `STATIC_LINKED` is defined.
 Specifically, the prefix `declspec(dllimport)` is prepended to all SML API functions when compiling with MSVC++.
@@ -99,7 +97,6 @@ This file should be located in `SoarSuite/bin/java` in the release, and `SoarSui
 
 In the following, I assume you're compiling a source file `HelloWorld.java` with the following contents:
 
-
     import sml.Kernel;
     import sml.Agent;
     
@@ -114,7 +111,6 @@ In the following, I assume you're compiling a source file `HelloWorld.java` with
 To compile your program using javac directly from the command line, add `sml.jar` to the class path using the `-cp` flag.
 The command is essentially the same for all operating systems:
 
-
     javac -cp /home/user/SoarSuite/bin/java/sml.jar HelloWorld.java   (for Linux/OSX)
     javac -cp C:\SoarSuite\bin\java\sml.jar HelloWorld.java           (for Windows)
 
@@ -125,18 +121,16 @@ The classes in `sml.jar` use [JNI](http://docs.oracle.com/javase/6/docs/technote
 The JNI functions are compiled into a native shared library named `libJava_sml_ClientInterface.so` (Linux), `libJava_sml_ClientInterface.dylib` (OSX), or `Java_sml_ClientInterface.dll` (Windows).
 This file should be in `SoarSuite/bin` or `SoarSuite/out`.
 When you run your program, you have to make sure the Java virtual machine can locate this library as well as the Soar shared library.
-This is explained in [[BuildLibrarySearchPaths]].
+This is explained in [[Build Library Search Paths]].
 
 After you set the library path correctly, you can run `HelloWorld.class` using the JVM. When you run the program, `sml.jar` should also be in the class path.
 Assuming `HelloWorld.class` is in the current directory, the command to run the program is:
-
 
     java -cp /home/user/SoarSuite/bin/java/sml.jar:. HelloWorld   (for Linux/OSX)
     java -cp C:\SoarSuite\bin\java\sml.jar;. HelloWorld           (for Windows)
 
 You should see "Hello World" printed to the console.
 If you didn't set the library search path correctly, running your program will produce an error that looks something like this:
-
 
     java.lang.UnsatisfiedLinkError: no Java_sml_ClientInterface in java.library.path
     Exception in thread "main" java.lang.UnsatisfiedLinkError: no Java_sml_ClientInterface in java.library.path
@@ -178,7 +172,6 @@ There are two ways to make the Python interpreter locate these files.
 
 Here is the Hello World program in Python, using the second method:
 
-
     import sys
     sys.path.append('/home/user/SoarSuite/bin')
     import Python_sml_ClientInterface as sml
@@ -189,7 +182,6 @@ Here is the Hello World program in Python, using the second method:
 
 If you use the first method to modify the search path, the first two lines of the script are not needed.
 In any case, you should be able to run the script like a normal Python program:
-
 
     $ python helloworld.py 
     hello world

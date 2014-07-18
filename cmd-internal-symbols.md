@@ -1,11 +1,9 @@
-# internal-symbols command documentation
-
+#summary internal-symbols command documentation
 # internal-symbols
 
 Print information about the Soar symbol table.
 
 ## Synopsis
-
 
     internal-symbols
 
@@ -16,7 +14,6 @@ Such information is typically only useful for users attempting to debug Soar by
 locating memory leaks or examining I/O structure.
 
 ## Example
-
 
      soar> internal-symbols
      --- Symbolic Constants: ---

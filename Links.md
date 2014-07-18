@@ -35,7 +35,6 @@ This includes link names (the attribute of the link wme).  Let's suppose I want
 the following link structure (I'm using concrete identifiers for clarity; the
 actual identifiers that get created may be different):
 
-
     S1 ^emotion E1
     E1 ^appraisal-link A1
        ^feeling-link F1
@@ -47,7 +46,6 @@ To do this, go to the agent structure (agent.h) and find the section labeled
 "Predefined Symbols".  At the end of this section, add a Symbol pointer for
 each new symbol:
 
-
     Symbol * emotion_symbol;
     Symbol * appraisal_link_symbol;
     Symbol * feeling_link_symbol;
@@ -56,7 +54,6 @@ Now find the part of the agent structure labeled "I/O stuff" and add the
 Symbols corresponding to the identifier values of the wmes and the wme
 structures themselves (generally speaking, you only need to save the wmes that
 you plan on directly manipulating in other code):
-
 
     Symbol            * emotion_header;
     wme               * emotion_header_link;
@@ -67,14 +64,12 @@ you plan on directly manipulating in other code):
 Now go to the create_predefined_symbols function (in symtab.cpp) and create
 your symbols at the end:
 
-
     thisAgent->emotion_symbol = make_sym_constant (thisAgent, "emotion");
     thisAgent->appraisal_link_symbol = make_sym_constant( thisAgent, "appraisal-link" );
     thisAgent->feeling_link_symbol = make_sym_constant( thisAgent, "feeling-link" );
 
 Finally, go to the init_agent_memory function in init_soar.cpp and create the
 identifier values and wmes corresponding to the desired structure:
-
 
     thisAgent->emotion_header = get_new_io_identifier (thisAgent, 'E'); // E1
     thisAgent->emotion_header_appraisal = get_new_io_identifier (thisAgent, 'A');  // A1
@@ -100,7 +95,6 @@ On agent destruction, we need to remove all of those symbols we saved on the
 agent structure.  To do this, go to the release_predefined_symbols function (in
 symtab.cpp) and add the following to the end:
 
-
     release_helper( thisAgent, &( thisAgent->emotion_symbol ) );
     release_helper( thisAgent, &( thisAgent->appraisal_link_symbol ) );
     release_helper( thisAgent, &( thisAgent->feeling_link_symbol ) );
@@ -123,7 +117,6 @@ Find the part of do_input_cycle inside the if clause labeled "top state was
 just removed" and release the identifier values we created and set the
 corresponding pointers (including to wmes) on the agent structure to NIL:
 
-
     release_io_symbol (thisAgent, thisAgent->emotion_header);
     release_io_symbol (thisAgent, thisAgent->emotion_header_appraisal);
     release_io_symbol (thisAgent, thisAgent->emotion_header_feeling);
@@ -140,7 +133,6 @@ init-soar.
 To read things off the link, you need to loop over any wmes that might be on
 the link.  In our example, suppose the following structure exists:
 
-
     S1 ^emotion E1
     E1 ^appraisal-link A1
     A1 ^frame F1
@@ -150,7 +142,6 @@ We have a pointer to the appraisal-link on the agent structure already, so we
 can start there.  First, make sure it exists (depending on when you call this
 function, it might not):
 
-
     void get_appraisals(agent* thisAgent)
     {
       if(!thisAgent->emotion_header_appraisal) return;
@@ -159,7 +150,6 @@ Next, we have to loop over the slots.  Slots are simply a list of wmes that
 have the same id and attribute -- that is, they support multivalued attributes.
 If you don't have any multivalued attributes, then each slot will only have one
 wme.
-
 
       slot* frame_slot = thisAgent->emotion_header_appraisal->id.slots;
       slot* appraisal_slot;
@@ -173,7 +163,6 @@ wme.
 Each slot has an id, attr, and list of wmes.  In this case, we are looking for
 the "frame" slot.  We will skip any other slots we see:
 
-
           if(    frame_slot->attr->sc.common_symbol_info.symbol_type == SYM_CONSTANT_SYMBOL_TYPE
     	      && !strcmp(frame_slot->attr->sc.name, "frame")) /* BADBAD: should store "frame" symbol in common symbols so can do direct comparison */
           {
@@ -182,7 +171,6 @@ When we find a "frame" slot, we will loop over its wmes (each of which have the
 same id and the "frame" attribute).  For the structure above, the only wme on
 this list will be A1 ^frame F1.  For each wme that has an id value (just one in
 this case), we will loop over its slots and wmes:
-
 
             for ( frame = frame_slot->wmes ; frame; frame = frame->next)
             {
@@ -196,7 +184,6 @@ this case), we will loop over its slots and wmes:
                   }
  
 Here's the complete example:
-
 
     void get_appraisals(agent* thisAgent)
     {
@@ -236,7 +223,6 @@ we'll read this link during the input phase, so we'll call it from
 do_input_cycle (in io.cpp), in the block of code marked "if there is a top
 state, do the normal input cycle":
 
-
     /* --- if there is a top state, do the normal input cycle --- */
     
     if (thisAgent->top_state) {
@@ -251,7 +237,6 @@ To put things on the link, you'll want to use these two functions:
 add_input_wme and remove_input_wme.  In my example, I want to replace a wme
 that may exist on the feeling-link:
 
-
     S1 ^emotion E1
     E1 ^feeling-link F1
     F1 ^frame F2  <-- I want to blink this
@@ -259,20 +244,17 @@ that may exist on the feeling-link:
 First, let's suppose I already have a pointer to this wme saved on the agent
 structure:
 
-
     ...
     wme* feeling_frame;
     ...
 
 And also assume that I initialized this to 0 in init_agent_memory:
 
-
     ...
     thisAgent->feeling_frame = 0;
     ...
 
 Now I can update it like this:
-
 
     void generate_feeling_frame(agent* thisAgent)
     {
@@ -293,7 +275,6 @@ still leaving it with a non-zero ref count.  The way to fix this is to
 decrement the ref count after we pass the Symbol off to add_input_wme (in
 effect, we are relinquishing control of the Symbol to the wme):
 
-
     void generate_feeling_frame(agent* thisAgent)
     {
       // clear previous feeling frame (stored on agent structure)
@@ -310,7 +291,6 @@ Of course, we need to call this function from somewhere.  In this example, we
 want to generate a new frame right after we read in the appraisals, so we call
 the function from the same block of code as above (in do_input_phase in
 io.cpp):
-
 
     /* --- if there is a top state, do the normal input cycle --- */
     

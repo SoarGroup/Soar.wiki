@@ -1,11 +1,9 @@
-# echo command documentation
-
+#summary echo command documentation
 # echo
 
 Print a string to the current output device.
 
 ## Synopsis
-
 
     echo [--nonewline] [string]
 
@@ -27,7 +25,6 @@ comments or identification strings in a log file.
 ## Examples
 
 This example will add these comments to the screen and any open log file.
-
 
     echo This is the first run with disks = 12
 

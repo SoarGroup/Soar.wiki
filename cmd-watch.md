@@ -1,11 +1,9 @@
-# watch command documentation
-
+#summary watch command documentation
 # watch
 
 Control the run-time tracing of Soar.
 
 ## Synopsis
-
 
     watch [options]
     watch level
@@ -154,20 +152,17 @@ The most common uses of watch are by using the numeric arguments which indicate
 watch levels. To turn off all printing of Soar internals, do any one of the
 following (not all possibilities listed):
 
-
     watch --level 0
     watch -l 0
     watch -N
 
 Although the `--level` flag is optional, its use is recommended:
 
-
     watch --level 5   # OK
     watch 5           # OK, avoid
 
 Be careful of where the level is on the command line, for example, if you want
 level 2 and preferences:
-
 
     watch -r -l 2 # Incorrect: -r flag ignored, level 2 parsed after it and overrides the setting
     watch -r 2    # Syntax error: 0 or remove expected as optional argument to -r
@@ -178,7 +173,6 @@ level 2 and preferences:
 To turn on printing of decisions, phases and productions, do any one of the
 following (not all possibilities listed):
 
-
     watch --level 3
     watch -l 3
     watch --decisions --phases --productions
@@ -187,7 +181,6 @@ following (not all possibilities listed):
 Individual options can be changed as well. To turn on printing of decisions and
 wmes, but not phases and productions, do any one of the following (not all
 possibilities listed):
-
 
     watch --level 1 --wmes
     watch -l 1 -w
@@ -199,7 +192,6 @@ possibilities listed):
 To turn on printing of decisions, productions and wmes, and turns phases off,
 do any one of the following (not all possibilities listed):
 
-
     watch --level 4 --phases remove
     watch -l 4 -p remove
     watch -l 4 -p 0
@@ -208,14 +200,12 @@ do any one of the following (not all possibilities listed):
 To watch the firing and retraction of decisions and *only* user productions, do
 any one of the following (not all possibilities listed):
 
-
     watch -l 1 -u
     watch -d -u
 
 To watch decisions, phases and all productions *except* user productions and
 justifications, and to see full wmes, do any one of the following (not all
 possibilities listed):
-
 
     watch --decisions --phases --productions --user remove --justifications remove --fullwmes
     watch -d -p -P -f -u remove -j 0

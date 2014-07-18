@@ -1,11 +1,9 @@
-# matches command documentation
-
+#summary matches command documentation
 # matches
 
 Prints information about partial matches and the match set.
 
 ## Synopsis
-
 
     matches [options] production_name
     matches [options] -[a|r]
@@ -75,10 +73,8 @@ the apply phase, then the user must run Soar by *phases* (`run -p 1`).
 This example prints the productions which are about to fire and the wmes that
 match the productions on their left-hand sides:
 
-
     matches --assertions --wmes
 
 This example prints the wme timetags for a single production.
-
 
     matches -t my*first*production

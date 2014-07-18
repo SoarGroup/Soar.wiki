@@ -1,11 +1,9 @@
-# gp command documentation
-
+#summary gp command documentation
 # gp
 
 Generate productions according to a specified pattern.
 
 ## Synopsis
-
 
     gp { production_body }
 
@@ -45,7 +43,6 @@ is some incrementing number).
 
 Template version of rule:
 
-
     sp {water-jug*fill
        :template
        (state <s1> ^name water-jug ^operator <op> +
@@ -59,7 +56,6 @@ Template version of rule:
 
 `gp` version of rule (generates 144 rules):
 
-
     gp {water-jug*fill
        (state <s1> ^name water-jug ^operator <op> +
                    ^jug <j1> <j2>)
@@ -71,7 +67,6 @@ Template version of rule:
     }
 
 Esoteric example (generates 24 rules):
-
 
     gp {strange-example
        (state <s1> ^<< [att1 att2] [att3 att4] >> [ val |another val| |strange val\|| ])

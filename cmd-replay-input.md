@@ -1,11 +1,9 @@
-# replay-input command documentation
-
+#summary replay-input command documentation
 # replay-input
 
 Load input wmes for each decision cycle from a file.
 
 ## Synopsis
-
 
     replay-input --open filename
     replay-input [--query]

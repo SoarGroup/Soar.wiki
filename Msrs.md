@@ -1,4 +1,5 @@
-# Microsoft Robotics Studio notes
+#summary Microsoft Robotics Studio notes
+#labels Phase-Support
 
 Note: these notes are old (from 2007) and may contain stale information.
 
@@ -46,8 +47,9 @@ Next, check out Soar project:
 
 Copy to bin folder from a running Soar installation or trunk:
 
-
-    CSharp_sml_ClientInterface.dll ElementXML.dll Java_SMLClientInterface.dll sml.jar smlCSharp.dll SoarJavaDebugger.jar SoarKernelSML.dll swt.jar
+{{{ 
+CSharp_sml_ClientInterface.dll ElementXML.dll Java_SMLClientInterface.dll sml.jar smlCSharp.dll SoarJavaDebugger.jar SoarKernelSML.dll swt.jar
+}}}
 
 Open SoarMSRService solution and build
 

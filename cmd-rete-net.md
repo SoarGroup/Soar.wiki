@@ -1,11 +1,9 @@
-# rete-net command documentation
-
+#summary rete-net command documentation
 # rete-net
 
 Save the current Rete net, or restore a previous one.
 
 ## Synopsis
-
 
     rete-net -s|l filename
 

@@ -1,11 +1,9 @@
-# unalias command documentation
-
+#summary unalias command documentation
 # unalias
 
 Undefine an existing alias
 
 ## Synopsis
-
 
     unalias name
 
@@ -23,7 +21,6 @@ one argument: the name of the alias to remove. Use the
 aliases.
 
 ## Examples
-
 
     unalias varprint
 

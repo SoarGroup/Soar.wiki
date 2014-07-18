@@ -37,7 +37,6 @@ Get more details on the mario domain [here](http://2009.rl-competition.org/mario
 
 ### IO link Specification
 
-
     pending
 
 ### Developer

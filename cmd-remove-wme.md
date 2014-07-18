@@ -1,11 +1,9 @@
-# remove-wme command documentation
-
+#summary remove-wme command documentation
 # remove-wme
 
 Manually remove an element from working memory.
 
 ## Synopsis
-
 
     remove-wme timetag
 

@@ -1,11 +1,9 @@
-# verbose command documentation
-
+#summary verbose command documentation
 # verbose
 
 Control detailed information printed as Soar runs.
 
 ## Synopsis
-
 
     verbose [-ed]
 

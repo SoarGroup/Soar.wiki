@@ -1,12 +1,10 @@
-# watch-wmes command documentation
-
+#summary watch-wmes command documentation
 # watch-wmes
 
 Print information about wmes matching a certain pattern as they are added and
 removed.
 
 ## Synopsis
-
 
     watch-wmes -[a|r]  -t type  pattern
     watch-wmes -[l|R] [-t type]
@@ -24,7 +22,6 @@ removed.
 ### Pattern
 
 The pattern is an id-attribute-value triplet:
-
 
     id attribute value
 
@@ -59,16 +56,13 @@ for addition, removal or both, as they go in and out of working memory.
 Users can watch an `attribute` of a particular object (as long as that object
 already exists):
 
-
     soar> watch-wmes --add-filter -t both D1 speed *
 
 or print WMEs that retract in a specific state (provided the `state` already
 exists):
 
-
     soar> watch-wmes --add-filter -t removes S3 * *
 
 or watch any relationship between objects:
-
 
     soar> watch-wmes --add-filter -t both * ontop *

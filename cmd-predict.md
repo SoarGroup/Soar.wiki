@@ -1,11 +1,9 @@
-# predict command documentation
-
+#summary predict command documentation
 # predict
 
 Predict the next selected operator
 
 ## Synopsis
-
 
     predict
 

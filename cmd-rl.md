@@ -1,4 +1,4 @@
-# rl command documentation
+#summary rl command documentation
 
 # rl
 
@@ -6,7 +6,6 @@ Control how numeric indifferent preference values in RL rules are
 updated via reinforcement learning.
 
 ## Synopsis
-
 
     rl -g|--get <parameter>
     rl -s|--set <parameter> <value>

@@ -1,4 +1,5 @@
-# Frequently Asked Questions
+#summary Frequently Asked Questions
+#labels Phase-Support,Phase-Implementation
 
 [General Soar FAQ hosted at PSU is here](http://acs.ist.psu.edu/soar-faq/soar-faq.html).
 
@@ -51,7 +52,6 @@ Without any remote options we start a local kernel
 
 The problem here is that the trace window in the debugger is using more and more memory over time, since it doesn't get rid of old stuff until you clear the window. Especially at watch 5, there's a lot of text being stored (even if it's mostly hidden). Long before your OS runs out of memory, though, Java runs out of heap space. You can allocate more heap space to most Java implementations using the -Xmxm flag when executing Java. For example: 
 
-
     java -Xmx512m -jar SoarJavaDebugger.jar
 
 This will allocate 512 megs of memory for Java's heap (the default is 64 megs), and should allow you to run the debugger significantly longer.
@@ -79,7 +79,6 @@ There are several ways to do this:
 
 Seeing something like this means you should define `JAVA_HOME`:
 
-
     g++ -o Core/CLI/CommandLineInterface.o -c -DSCONS -fvisibility=hidden
     -g3 -Wall -Werror -O3 -m64 -fPIC -ICore/CLI/src -ICore/CLI/include
     -ICore/SoarKernel/include -ICore/ElementXML/include
@@ -101,7 +100,7 @@ See [[Build|the build document]] for more details.
 
 ## How can I use Eclipse to work with SML Java apps?
 
-See [[ConfigEclipse|the Eclipse configuration document]] for information on how to get Eclipse running with Soar projects.
+See [[Config Eclipse|the Eclipse configuration document]] for information on how to get Eclipse running with Soar projects.
 
 ## How do I get the trace for the initial S1 creation?
 
@@ -112,7 +111,6 @@ To get these initial print callbacks, you need to register for the after-agent-c
 ## How can I look up a wme on the input link if I know its attribute?
 
 Use the Indentifier::FindByAttribute method like this:
-
 
     pAgent->GetInputLink()->FindByAttribute("location", 0);
 
@@ -170,7 +168,7 @@ Another important difference is that in C++ and Tcl, the kernel object must be e
 
 ## How should I get started on my first C++/Java SML application?
 
-- See [[HelloWorld|the HelloWorld document for simple example environments]].
+- See [[Hello World|the HelloWorld document for simple example environments]].
 
 Start by building and running these and then replace the code with your code. Also don't forget to read the [SMLQuickStartGuide].
 
@@ -192,7 +190,7 @@ Your project needs to reference the !ClientSML, !ConnectionSML, and !ElementXML 
 
 ## What are the different modules in the Visual Studio SML solution?
 
-See the [[ProjectLayout|Project Layout]] document.
+See the [[Project Layout|Project Layout]] document.
 
 ## The Java Virtual Machine segfaults when running Soar
 

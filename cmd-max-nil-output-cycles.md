@@ -1,12 +1,10 @@
-# max-nil-output-cycles command documentation
-
+#summary max-nil-output-cycles command documentation
 # max-nil-output-cycles
 
 Limit the maximum number of decision cycles that are executed without producing
 output when run is invoked with run-til-output args.
 
 ## Synopsis
-
 
     max-nil-output-cycles [n]
 
@@ -34,11 +32,9 @@ limit has been reached, Soar stops. The default initial setting of `n` is 15.
 The command issued with no arguments, returns the max empty output cycles
 allowed:
 
-
     max-nil-output-cycles
 
 to set the maximum number of empty output cycles in one phase to 25:
-
 
     max-nil-output-cycles 25
 

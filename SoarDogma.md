@@ -50,7 +50,6 @@ read but also provides a potentially useful WME for use by other productions.
 The revised production and its companion elaboration are shown in the second
 example.
 
-
     sp {propose*recharge*health-BAD
        (state <s> ^name tanksoar
                   ^io.input-link <il>)
@@ -63,7 +62,6 @@ example.
        (<s> ^operator <o> +)
        (<o> ^name recharge-health)
     }
-
 
     sp {elaborate*in-danger
        (state <s> ^name tanksoar
@@ -176,7 +174,6 @@ conditions of a rule.
 
 **Example**:
 
-
     sp {apply*remove-foo
        (state <s> ^name my-state
                   ^operator <o>)
@@ -184,7 +181,6 @@ conditions of a rule.
     -->
        (<s> ^foo bar -)           # BAD!
     }
-
 
     sp {apply*remove-foo
        (state <s> ^name my-state
@@ -225,10 +221,11 @@ rules.
 
 **Example**:
 
-
-    sp {my-rule
-       (state <s> ^name mystate)
-    # etc...
+{{{ 
+sp {my-rule
+   (state <s> ^name mystate)
+# etc...
+}}}
 
 **Justification**: By being specific about the context of a rule, you prevent it
 from firing when least expected! This also often prevents more subtle problems
@@ -239,7 +236,6 @@ like vanishing o-supported WMEs (see previous section).
 When possible, avoid rules that test multiple states.
 
 **Example**:
-
 
     sp {my-rule
        (state <s> ^name state1)
@@ -278,7 +274,6 @@ operator).
 
 **Example**:
 
-
     sp {xxyyzz
        (state <s> ^att <v>
                   ^operator <o>)
@@ -299,7 +294,6 @@ proposal and selection. It is ok to propose an operator and create a unary
 preference at the same time.
 
 **Example**:
-
 
     sp {xxyyzz
        (state <s> ^att <v>

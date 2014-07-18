@@ -1,11 +1,9 @@
-# cd command documentation
-
+#summary cd command documentation
 # cd
 
 Change directory.
 
 ## Synopsis
-
 
     cd [directory]
 
@@ -30,7 +28,6 @@ the *home* directory.
 ## Examples
 
 To move to the relative directory named `../home/soar/agents`:
-
 
     cd ../home/soar/agents
 

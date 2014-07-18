@@ -6,7 +6,7 @@ This release of Soar continues the 9.3 line which includes modules for reinforce
 
 [Here are full release notes for the 9.3.4 release](ReleaseNotes#9.3.4).
 
-**Note**: If you are new to Soar, you'll probably want to download the [[SoarTutorial|Soar Tutorial package]], which is a single self-contained package with all the things you'll need to go through the Soar Tutorial, namely Soar, the Java Debugger, !VisualSoar, Eaters, !TankSoar, sample agents, and Soar documentation.  It's also an excellent companion download for those reading [The Soar Cognitive Architecture](http://mitpress.mit.edu/catalog/item/default.asp?ttype=2&tid=12784).  The downloads below only contain Soar, !VisualSoar and the debugger.
+**Note**: If you are new to Soar, you'll probably want to download the [[Soar Tutorial|Soar Tutorial package]], which is a single self-contained package with all the things you'll need to go through the Soar Tutorial, namely Soar, the Java Debugger, !VisualSoar, Eaters, !TankSoar, sample agents, and Soar documentation.  It's also an excellent companion download for those reading [The Soar Cognitive Architecture](http://mitpress.mit.edu/catalog/item/default.asp?ttype=2&tid=12784).  The downloads below only contain Soar, !VisualSoar and the debugger.
 
 ### Prerequisites
 

@@ -2,7 +2,7 @@
 
 An agent that performs graph search using the selection-astar default rules.  This approach can be modified to use any of the different selection approaches.
 
-The basic idea behind this agent is that there is a mission to go from place to place (in the mission structure) using go-to-location for each go-to-location use an iterative form of `A*` search to find the minimal path between each place iteratively select go-to-waypoint to move through the graph               
+The basic idea behind this agent is that there is a mission to go from place to place (in the mission structure) using go-to-location for each go-to-location use an iterative form of {{{A*}}} search to find the minimal path between each place iteratively select go-to-waypoint to move through the graph               
 
 Key data structures (initialized in initialize-graph-search)
 - waypoints: set of waypoints in the system that can be visited
@@ -28,8 +28,7 @@ Key operators
 
 All of the search is controlled in selection-astar.soar
 
-IF you want to play around with RL, you can add the following rule that converts the evaluation into an expected value, that with chunking "learn --only" will create RL rules. The end result is an agent that learns slower because the `A*` search finds the minimal path in one shot.
-
+IF you want to play around with RL, you can add the following rule that converts the evaluation into an expected value, that with chunking "learn --only" will create RL rules. The end result is an agent that learns slower because the {{{A*}}} search finds the minimal path in one shot.
     sp {Impasse__Operator_Tie*convert-total-estimated-cost*expected-value
        :default
        (state <s> ^name selection
@@ -44,7 +43,7 @@ IF you want to play around with RL, you can add the following rule that converts
 
 ### Soar capabilities
 
-- A demonstration of the application for the `A*` (a-star) default knowledge
+- A demonstration of the application for the {{{A*}}} (a-star) default knowledge
 - Reinforcement learning (optional)
 
 ### Download Links

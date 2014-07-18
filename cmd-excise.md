@@ -1,11 +1,9 @@
-# excise command documentation
-
+#summary excise command documentation
 # excise
 
 Delete Soar productions from production memory.
 
 ## Synopsis
-
 
     excise production_name
     excise options
@@ -40,11 +38,9 @@ also causes an init-soar.
 
 This command removes the production `my*first*production` and all chunks:
 
-
     excise my*first*production --chunks
 
 This removes all productions and does an [init-soar](cmd_init_soar):
-
 
     excise --all
 

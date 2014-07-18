@@ -1,4 +1,4 @@
-# Notes on Soar's waterfall mechanism
+#summary Notes on Soar's waterfall mechanism
 
 # As described by Bob Marinier
 
@@ -27,7 +27,6 @@ Minor quiescence: no more i-assertions (or any retractions) ready to fire in the
 Consistency check: making sure that the currently selected operator is still legal (e.g., it's still acceptable, it shouldn't be replaced by a better operator or an impasse)
 
 # Available compile flags (in consistency.h)
-
 
     /* For information on the consistency check routines */
     /* #define DEBUG_CONSISTENCY_CHECK */
@@ -78,7 +77,6 @@ Could change it to do this:
 1. proceed to next phase
 
 # Test Case
-
 
     # Test case for revised waterfall model
     #

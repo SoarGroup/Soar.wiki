@@ -1,4 +1,4 @@
-# Documentation on the timers in Core Soar.
+#summary Documentation on the timers in Core Soar.
 
 # Preprocessor Symbols
 
@@ -36,7 +36,6 @@ There is a [timers](CommandLineInterface#timers) command to enable/disable timer
 
 The timers are currently implemented using the [STLSoft](http://www.stlsoft.org/) library. The STLSoft code is wrapped in another layer in `Core/shared/misc.h` which define `soar_wallclock_timer` and `soar_process_timer`. Here are the comments from that file:
 
-
     // Instantiate soar_wallclock_timer or soar_process_timer objects to measure
     // "wall" (real) time or process (cpu) time. Call reset if you are unsure of 
     // the timer's state and want to make sure it is stopped. Call start and then
@@ -64,7 +63,6 @@ The timers are currently implemented using the [STLSoft](http://www.stlsoft.org/
 
 ## Simple Usage
 
-
         soar_process_timer timer;
         soar_timer_accumulator stat;
         ...
@@ -85,7 +83,6 @@ By default, the `soar_process_timer` uses an STLSoft interface called `processti
 To increase resolution on Windows system, uncomment the symbol `USE_PERFORMANCE_FOR_BOTH` in `Core/shared/misc.h` so that `soar_process_timer` uses the `performance_counter`. Note that this higher-resolution timer is measuring things in different way than the `processtimes_counter` and the results should probably not be compared.
 
 # Old Stats Comments in Kernel
-
 
     /* 
     For Soar 7, the timing code has been completely revamped.  When the compile

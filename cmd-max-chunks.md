@@ -1,11 +1,9 @@
-# max-chunks command documentation
-
+#summary max-chunks command documentation
 # max-chunks
 
 Limit the number of chunks created during a decision cycle.
 
 ## Synopsis
-
 
     max-chunks [n]
 

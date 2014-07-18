@@ -1,12 +1,13 @@
+#labels Featured
 # Manuals and Frequently Asked Questions
 
 ## Soar Manual
 
-A handy reference and [[SoarManual|the authoritative documentation]] for Soar. 
+A handy reference and [[Soar Manual|the authoritative documentation]] for Soar. 
 
 ## Command Line Help
 
-[[CommandIndex|An online reference]] for Soar's command line. 
+[[Command Index|An online reference]] for Soar's command line. 
 
 ## Soar FAQ
 

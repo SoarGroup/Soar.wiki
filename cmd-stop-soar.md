@@ -1,11 +1,9 @@
-# stop-soar command documentation
-
+#summary stop-soar command documentation
 # stop-soar
 
 Pause Soar.
 
 ## Synopsis
-
 
     stop-soar [-s] [reason string]
 

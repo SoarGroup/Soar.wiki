@@ -1,11 +1,9 @@
-# indifferent-selection command documentation
-
+#summary indifferent-selection command documentation
 # indifferent-selection
 
 Controls indifferent preference arbitration.
 
 ## Synopsis
-
 
     indifferent-selection
     indifferent-selection [-s]

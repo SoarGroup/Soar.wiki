@@ -1,12 +1,10 @@
-# preferences command documentation
-
+#summary preferences command documentation
 # preferences
 
 Examine details about the preferences that support the specified *identifier*
 and *attribute*.
 
 ## Synopsis
-
 
     preferences [options] [identifier [attribute]]
 
@@ -61,7 +59,6 @@ print the timetags. To change this, the kernel can be recompiled with
 This example prints the preferences on `(S1 ^operator)` and the production
 names which created the preferences:
 
-
     soar> preferences S1 operator --names
     Preferences for S1 ^operator:
     acceptables:
@@ -78,11 +75,9 @@ names which created the preferences:
 
 If the current state is `S1`, then the above syntax is equivalent to:
 
-
     preferences -n
 
 This example shows the support for the WMEs with the ^jug attribute:
-
 
     soar> preferences s1 jug
     
@@ -95,7 +90,6 @@ This example shows the support for the WMEs with the ^jug attribute:
 This example shows the support for the WMEs with value `J1`, and the
 productions that generated them:
 
-
     soar> pref J1 -1
     
      Support for (31: O3 ^jug J1)
@@ -107,7 +101,6 @@ productions that generated them:
          From water-jug*apply*initialize-water-jug-look-ahead
 
 This example shows the support for all WMEs that make up the object `S1`:
-
 
     soar> pref -o s1
     

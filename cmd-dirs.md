@@ -1,11 +1,9 @@
-# dirs command documentation
-
+#summary dirs command documentation
 # dirs
 
 List the directory stack.
 
 ## Synopsis
-
 
     dirs
 

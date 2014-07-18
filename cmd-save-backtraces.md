@@ -1,11 +1,9 @@
-# save-backtraces command documentation
-
+#summary save-backtraces command documentation
 # save-backtraces
 
 Save trace information to explain chunks and justifications.
 
 ## Synopsis
-
 
     save-backtraces [-ed]
 

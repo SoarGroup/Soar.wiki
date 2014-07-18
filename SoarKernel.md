@@ -47,14 +47,12 @@ from the current goal.
 
 For example, if the following wmes are in working memory
 
-
     (S1 ^foo F1)
     (S2 ^bar F1)
     (F1 ^baz B1)
     (S2 ^superstate S1)
 
 and this production was backtraced through
-
 
     sp {example
        (<s> ^bar <b>)
@@ -196,7 +194,6 @@ of date terminology."
 
 ## TODOs
 
-
     agent.cpp:405:     TODO: Not clear why callbacks need to take the agent pointer essentially twice.
     
     init_soar.cpp:1650:    // TODO: Make sure that this ifdef is neccessary for the timeing code
@@ -204,7 +201,6 @@ of date terminology."
     rhsfun.cpp:647:   /* TODO: We need a serious reference counting audit of the kernel But I think
 
 ## BUGBUGs
-
 
     agent.h:59:/* RBD BUGBUG more comments here, or should this stuff be here at all? */
        some #define's for enums -- might want to fix this...

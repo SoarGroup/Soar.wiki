@@ -1,4 +1,4 @@
-# USARSim environment notes.
+#summary USARSim environment notes.
 
 # Linux
 
@@ -17,69 +17,61 @@ Summary of forum thread
 - Install package unshield
 - Copy relevant files
 
-       voigtjr@cuckoo:~$ mkdir ut2004dvd
-       voigtjr@cuckoo:~$ cd ut2004dvd/
-       voigtjr@cuckoo:~/ut2004dvd$ cp /media/cdrom/Disk?/data?.* .
+    voigtjr@cuckoo:~$ mkdir ut2004dvd
+    voigtjr@cuckoo:~$ cd ut2004dvd/
+    voigtjr@cuckoo:~/ut2004dvd$ cp /media/cdrom/Disk?/data?.* .
 
 - extract/install
 
-
-       voigtjr@cuckoo:~/ut2004dvd$ unshield -d /home/voigtjr/ut2004 -D3 x data1.cab
+    voigtjr@cuckoo:~/ut2004dvd$ unshield -d /home/voigtjr/ut2004 -D3 x data1.cab
 
 - remove sources
 
-
-       voigtjr@cuckoo:~$ rm -rf ut2004dvd/
+    voigtjr@cuckoo:~$ rm -rf ut2004dvd/
 
 - directory stuff
 
-
-       voigtjr@cuckoo:~$ cd ut2004/
-       voigtjr@cuckoo:~/ut2004$ rm -rf _* All_UT2004.EXE
-       voigtjr@cuckoo:~/ut2004$ cd English_Sounds_Speech_System_Help
-       voigtjr@cuckoo:~/ut2004/English_Sounds_Speech_System_Help$ mv Sounds/ Speech/ System/ ..
-       voigtjr@cuckoo:~/ut2004/English_Sounds_Speech_System_Help$ cd ..
-       voigtjr@cuckoo:~/ut2004$ mv All_Animations Animations
-       voigtjr@cuckoo:~/ut2004$ mv All_Benchmark Benchmark
-       voigtjr@cuckoo:~/ut2004$ mv All_ForceFeedback ForceFeedback
-       voigtjr@cuckoo:~/ut2004$ mv All_Help Help
-       voigtjr@cuckoo:~/ut2004$ mv All_KarmaData KarmaData
-       voigtjr@cuckoo:~/ut2004$ mv All_Maps Maps
-       voigtjr@cuckoo:~/ut2004$ mv All_Music Music
-       voigtjr@cuckoo:~/ut2004$ mv All_StaticMeshes StaticMeshes
-       voigtjr@cuckoo:~/ut2004$ mv All_Textures Textures
-       voigtjr@cuckoo:~/ut2004$ mv All_Web Web
+    voigtjr@cuckoo:~$ cd ut2004/
+    voigtjr@cuckoo:~/ut2004$ rm -rf _* All_UT2004.EXE
+    voigtjr@cuckoo:~/ut2004$ cd English_Sounds_Speech_System_Help
+    voigtjr@cuckoo:~/ut2004/English_Sounds_Speech_System_Help$ mv Sounds/ Speech/ System/ ..
+    voigtjr@cuckoo:~/ut2004/English_Sounds_Speech_System_Help$ cd ..
+    voigtjr@cuckoo:~/ut2004$ mv All_Animations Animations
+    voigtjr@cuckoo:~/ut2004$ mv All_Benchmark Benchmark
+    voigtjr@cuckoo:~/ut2004$ mv All_ForceFeedback ForceFeedback
+    voigtjr@cuckoo:~/ut2004$ mv All_Help Help
+    voigtjr@cuckoo:~/ut2004$ mv All_KarmaData KarmaData
+    voigtjr@cuckoo:~/ut2004$ mv All_Maps Maps
+    voigtjr@cuckoo:~/ut2004$ mv All_Music Music
+    voigtjr@cuckoo:~/ut2004$ mv All_StaticMeshes StaticMeshes
+    voigtjr@cuckoo:~/ut2004$ mv All_Textures Textures
+    voigtjr@cuckoo:~/ut2004$ mv All_Web Web
 
 - download and apply patch
 
-
-       voigtjr@cuckoo:~/ut2004$ mv ../Desktop/ut2004-lnxpatch3369-2.tar.bz2 .
-       voigtjr@cuckoo:~/ut2004$ tar -jxf ut2004-lnxpatch3369.tar.bz2
-       voigtjr@cuckoo:~/ut2004$ cd UT2004-Patch
-       voigtjr@cuckoo:~/ut2004/UT2004-Patch$ tar cf - . |( cd .. ; tar xvf -)
+    voigtjr@cuckoo:~/ut2004$ mv ../Desktop/ut2004-lnxpatch3369-2.tar.bz2 .
+    voigtjr@cuckoo:~/ut2004$ tar -jxf ut2004-lnxpatch3369.tar.bz2
+    voigtjr@cuckoo:~/ut2004$ cd UT2004-Patch
+    voigtjr@cuckoo:~/ut2004/UT2004-Patch$ tar cf - . |( cd .. ; tar xvf -)
 
 - Install package libopenal0a
 - sdl
 
-
-       voigtjr@cuckoo:~/ut2004/UT2004-Patch$ cd ~/ut2004/System
-       voigtjr@cuckoo:~/ut2004/System$ cp /usr/lib/libSDL-1.2.so.0 .
+    voigtjr@cuckoo:~/ut2004/UT2004-Patch$ cd ~/ut2004/System
+    voigtjr@cuckoo:~/ut2004/System$ cp /usr/lib/libSDL-1.2.so.0 .
 
 - openal
 
-
-       voigtjr@cuckoo:~/ut2004/System$ cp /usr/lib/libopenal.so.0.0.0 ./openal.so
+    voigtjr@cuckoo:~/ut2004/System$ cp /usr/lib/libopenal.so.0.0.0 ./openal.so
 
 - cdkey
 
-
-       voigtjr@cuckoo:~/ut2004/System$ vi CDkey
+    voigtjr@cuckoo:~/ut2004/System$ vi CDkey
 
 - input key by itself with dashes
 - run it
 
-
-       voigtjr@cuckoo:~/ut2004/System$ ./ut2004-bin
+    voigtjr@cuckoo:~/ut2004/System$ ./ut2004-bin
 
 - Installation of dedicated server on ubuntu server
 
@@ -124,12 +116,12 @@ Update: Doesn't seem to work.
 - wine UCC.exe make -ini=USARSim.ini
 - Test run
 - create new file start_usar.sh
-- \#!/bin/sh
+- #!/bin/sh
 - ./ut2004-bin DM-USAR_yellow_250?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
-- \#./ut2004-bin ONS-PointLookout_250?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
-- \#./ut2004-bin DM-ISA_Pit_250?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
-- \#./ut2004-bin DM-compWorldDay2_250?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
-- \#./ut2004-bin DM-MixanYellow?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
+- #./ut2004-bin ONS-PointLookout_250?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
+- #./ut2004-bin DM-ISA_Pit_250?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
+- #./ut2004-bin DM-compWorldDay2_250?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
+- #./ut2004-bin DM-MixanYellow?game=USARBot.USARDeathMatch?spectatoronly=1?TimeLimit=0?quickstart=true -ini=usarsim.ini
 - chmod to 755
 - ./start_usar.sh should run
 
@@ -216,8 +208,8 @@ Update: Doesn't seem to work.
 - usar_s.sh:
 - #!/bin/sh
 - ./ucc-bin server DM-ARDA_250?game=USARBot.USARDeathMatch?TimeLimit=0?GameStats=False -ini=USARSim.ini -log=usar_server.log
-- \#./ucc-bin server DM-USAR_yellow_250?game=USARBot.USARDeathMatch?TimeLimit=0?GameStats=False -ini=USARSim.ini -log=usar_server.log
-- \#./ucc-bin server DM-Metrology?game=USARBot.USARDeathMatch?TimeLimit=0 -ini=USARSim.ini -log=usar_server.log
+- #./ucc-bin server DM-USAR_yellow_250?game=USARBot.USARDeathMatch?TimeLimit=0?GameStats=False -ini=USARSim.ini -log=usar_server.log
+- #./ucc-bin server DM-Metrology?game=USARBot.USARDeathMatch?TimeLimit=0 -ini=USARSim.ini -log=usar_server.log
 - usar_c.sh:
 - #!/bin/sh
 - ./ut2004-bin 127.0.0.1?spectatoronly=1?quickstart=true -ini=USARSim.ini

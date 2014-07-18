@@ -1,11 +1,9 @@
-# set-library-location command documentation
-
+#summary set-library-location command documentation
 # set-library-location
 
 Set the top level directory containing demos/help/etc.
 
 ## Synopsis
-
 
     set-library-location [directory]
 

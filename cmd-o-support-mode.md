@@ -1,11 +1,9 @@
-# o-support-mode command documentation
-
+#summary o-support-mode command documentation
 # o-support-mode
 
 Choose experimental variations of o-support.
 
 ## Synopsis
-
 
     o-support-mode [n]
 

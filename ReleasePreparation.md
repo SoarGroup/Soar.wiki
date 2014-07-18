@@ -8,8 +8,8 @@
 1. Update all version numbers on web site
 - Can just grep 9.3.1 over the wiki directory.
 1. Bump version number in code files
-- `Core/shared/soarversion.h`
-- `Java/SMLJava/ edu.umich.soar.SoarProperties.VERSION`
+- {{{Core/shared/soarversion.h}}}
+- {{{Java/SMLJava/ edu.umich.soar.SoarProperties.VERSION}}}
 - Inside the root SConstruct file
 1. Prepare release notes
 - See a previous version's release notes for a template.: http://code.google.com/p/soar/wiki/ReleaseNotes

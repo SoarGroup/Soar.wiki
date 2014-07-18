@@ -1,11 +1,9 @@
-# soarnews command documentation
-
+#summary soarnews command documentation
 # soarnews
 
 Prints information about the current release.
 
 ## Synopsis
-
 
     soarnews
 

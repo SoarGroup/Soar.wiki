@@ -13,7 +13,7 @@ Here is an abbreviated description of the rules used in our implementation of th
   
 - If the current player thinks the previous player's bid is wrong, he challenges it, and then all dice are revealed to determine whether the bid was valid. If the number of the relevant face revealed is at least as high as the bid, then the bid is valid, in which case the bidder wins. Otherwise, the challenger wins.
 
-`*`*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Liar's_dice) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
+{{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Liar's_dice) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Environment Properties
 
@@ -41,7 +41,6 @@ Here is an abbreviated description of the rules used in our implementation of th
 - To run, right-click on the SoarMatch.java file and select Run As > Java Application.
   
 ### IO link Specification
-
 
     input-link
     	dice-probability

@@ -1,11 +1,9 @@
-# alias command documentation
-
+#summary alias command documentation
 # alias
 
 Define a new alias, or command, using existing commands and arguments.
 
 ## Synopsis
-
 
     alias [name [cmd [args]]]
 
@@ -31,21 +29,17 @@ only the name given, alias returns the current definition.
 
 The alias `wmes` is defined as:
 
-
     alias wmes print -i
 
 If the user executes a command such as:
-
 
     wmes {(* ^superstate nil)}
 
 ... it is as if the user had typed this command:
 
-
     print -i {(* ^superstate nil)}
 
 To check what a specific alias is defined as, you would type
-
 
     alias wmes
 

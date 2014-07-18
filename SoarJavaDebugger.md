@@ -1,4 +1,4 @@
-# Notes about the Soar Java Debugger
+#summary Notes about the Soar Java Debugger
 
 # Old Wish List
 

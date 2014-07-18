@@ -1,11 +1,9 @@
-# source command documentation
-
+#summary source command documentation
 # source
 
 Load and evaluate the contents of a file.
 
 ## Synopsis
-
 
     source [options] filename
 
@@ -28,7 +26,6 @@ directory from which the command was issued.
 After the source completes, the number of productions sourced and excised is
 printed:
 
-
     agent> source demos/mac/mac.soar
     ******************
     Total: 18 productions sourced.
@@ -40,7 +37,6 @@ printed:
 
 This can be disabled by using the `-d` flag:
 
-
     agent> source demos/mac/mac.soar -d
     ******************
     Source finished.
@@ -49,7 +45,6 @@ This can be disabled by using the `-d` flag:
     Source finished.
 
 A list of excised productions is available using the `-v` flag:
-
 
     agent> source demos/mac/mac.soar -v
     #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*
@@ -62,7 +57,6 @@ A list of excised productions is available using the `-v` flag:
     ...
 
 A separate summary for each file sourced can be enabled using the `-a` flag:
-
 
     agent> source demos/mac/mac.soar -a
     _firstload.soar: 0 productions sourced.
