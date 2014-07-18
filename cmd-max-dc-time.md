@@ -5,8 +5,8 @@ Set a wall-clock time limit such that the agent will be interrupted when a singl
 
 ## Synopsis
 
-    max-dc-time [--seconds] [n]
-    max-dc-time -d
+        max-dc-time [--seconds] [n]
+        max-dc-time -d
 
 ## Options
 
@@ -24,5 +24,5 @@ Soar stops at the end of the current output phase with an interrupted state.
 
 ## Examples
 
-    max-dc-time -s 0.05
-    max-dc-time 4000
+        max-dc-time -s 0.05
+        max-dc-time 4000

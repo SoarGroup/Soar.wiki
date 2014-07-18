@@ -5,7 +5,7 @@ Generate a wait state rather than a state-no-change impasse.
 
 ## Synopsis
 
-    wait -[e|d]
+        wait -[e|d]
 
 ## Options
 

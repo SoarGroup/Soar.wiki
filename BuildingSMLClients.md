@@ -28,27 +28,27 @@ See [[Build Scons Script]] for more information. For the rest of this section, w
 
 For convenience, here's a Hello World program that you can use to test your compilation process:
 
-    #include <iostream>
-    #include "sml_Client.h"
-    
-    using namespace std;
-    using namespace sml;
-    
-    int main(int argc, char *argv[]) {
-    	Kernel *k = Kernel::CreateKernelInNewThread();
-    	Agent *a = k->CreateAgent("soar");
-    	cout << a->ExecuteCommandLine("echo Hello World") << endl;
-    	
-    	string dummy;
-    	cin >> dummy;
-    	return 0;
-    }
+        #include <iostream>
+        #include "sml_Client.h"
+        
+        using namespace std;
+        using namespace sml;
+        
+        int main(int argc, char *argv[]) {
+        	Kernel *k = Kernel::CreateKernelInNewThread();
+        	Agent *a = k->CreateAgent("soar");
+        	cout << a->ExecuteCommandLine("echo Hello World") << endl;
+        	
+        	string dummy;
+        	cin >> dummy;
+        	return 0;
+        }
 
 ## Linux / Mac OS X
 
 It's fairly straightforward to compile an SML client program from a shell using g++ or clang++. Both compilers take the same arguments. Supposing you unpacked the release into `/home/user/SoarSuite`, the compilation command should be:
 
-    g++ -L/home/user/SoarSuite/bin -I/home/user/SoarSuite/bin/include your_program.cpp -lSoar
+        g++ -L/home/user/SoarSuite/bin -I/home/user/SoarSuite/bin/include your_program.cpp -lSoar
 
 `-L` specifies additional library search directories, `-I` specifies additional include search directories, and `-l` specifies libraries to link to.
 The linker automatically figures out that `-lSoar` refers to the file `libSoar.so` on Linux or `libSoar.dylib` on OSX.
@@ -97,22 +97,22 @@ This file should be located in `SoarSuite/bin/java` in the release, and `SoarSui
 
 In the following, I assume you're compiling a source file `HelloWorld.java` with the following contents:
 
-    import sml.Kernel;
-    import sml.Agent;
-    
-    public class HelloWorld {
-    	public static void main(String[] args) {
-    		Kernel k = Kernel.CreateKernelInNewThread();
-    		Agent a = k.CreateAgent("soar");
-    		System.out.println(a.ExecuteCommandLine("echo Hello World"));
-    	}
-    }
+        import sml.Kernel;
+        import sml.Agent;
+        
+        public class HelloWorld {
+        	public static void main(String[] args) {
+        		Kernel k = Kernel.CreateKernelInNewThread();
+        		Agent a = k.CreateAgent("soar");
+        		System.out.println(a.ExecuteCommandLine("echo Hello World"));
+        	}
+        }
 
 To compile your program using javac directly from the command line, add `sml.jar` to the class path using the `-cp` flag.
 The command is essentially the same for all operating systems:
 
-    javac -cp /home/user/SoarSuite/bin/java/sml.jar HelloWorld.java   (for Linux/OSX)
-    javac -cp C:\SoarSuite\bin\java\sml.jar HelloWorld.java           (for Windows)
+        javac -cp /home/user/SoarSuite/bin/java/sml.jar HelloWorld.java   (for Linux/OSX)
+        javac -cp C:\SoarSuite\bin\java\sml.jar HelloWorld.java           (for Windows)
 
 This should produce a file `HelloWorld.class`.
 
@@ -126,20 +126,20 @@ This is explained in [[Build Library Search Paths]].
 After you set the library path correctly, you can run `HelloWorld.class` using the JVM. When you run the program, `sml.jar` should also be in the class path.
 Assuming `HelloWorld.class` is in the current directory, the command to run the program is:
 
-    java -cp /home/user/SoarSuite/bin/java/sml.jar:. HelloWorld   (for Linux/OSX)
-    java -cp C:\SoarSuite\bin\java\sml.jar;. HelloWorld           (for Windows)
+        java -cp /home/user/SoarSuite/bin/java/sml.jar:. HelloWorld   (for Linux/OSX)
+        java -cp C:\SoarSuite\bin\java\sml.jar;. HelloWorld           (for Windows)
 
 You should see "Hello World" printed to the console.
 If you didn't set the library search path correctly, running your program will produce an error that looks something like this:
 
-    java.lang.UnsatisfiedLinkError: no Java_sml_ClientInterface in java.library.path
-    Exception in thread "main" java.lang.UnsatisfiedLinkError: no Java_sml_ClientInterface in java.library.path
-            at java.lang.ClassLoader.loadLibrary(ClassLoader.java:1856)
-            at java.lang.Runtime.loadLibrary0(Runtime.java:845)
-            at java.lang.System.loadLibrary(System.java:1084)
-            at sml.smlJNI.<clinit>(smlJNI.java:15)
-            at sml.Kernel.CreateKernelInNewThread(Kernel.java:133)
-            at HelloWorld.main(HelloWorld.java:6)
+        java.lang.UnsatisfiedLinkError: no Java_sml_ClientInterface in java.library.path
+        Exception in thread "main" java.lang.UnsatisfiedLinkError: no Java_sml_ClientInterface in java.library.path
+                at java.lang.ClassLoader.loadLibrary(ClassLoader.java:1856)
+                at java.lang.Runtime.loadLibrary0(Runtime.java:845)
+                at java.lang.System.loadLibrary(System.java:1084)
+                at sml.smlJNI.<clinit>(smlJNI.java:15)
+                at sml.Kernel.CreateKernelInNewThread(Kernel.java:133)
+                at HelloWorld.main(HelloWorld.java:6)
 
 
 ## Eclipse
@@ -172,16 +172,16 @@ There are two ways to make the Python interpreter locate these files.
 
 Here is the Hello World program in Python, using the second method:
 
-    import sys
-    sys.path.append('/home/user/SoarSuite/bin')
-    import Python_sml_ClientInterface as sml
-    
-    k = sml.Kernel.CreateKernelInNewThread()
-    a = k.CreateAgent('soar')
-    print a.ExecuteCommandLine('echo hello world')
+        import sys
+        sys.path.append('/home/user/SoarSuite/bin')
+        import Python_sml_ClientInterface as sml
+        
+        k = sml.Kernel.CreateKernelInNewThread()
+        a = k.CreateAgent('soar')
+        print a.ExecuteCommandLine('echo hello world')
 
 If you use the first method to modify the search path, the first two lines of the script are not needed.
 In any case, you should be able to run the script like a normal Python program:
 
-    $ python helloworld.py 
-    hello world
+        $ python helloworld.py 
+        hello world

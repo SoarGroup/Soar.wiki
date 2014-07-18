@@ -5,7 +5,7 @@ Select method for combining numeric preferences.
 
 ## Synopsis
 
-    numeric-indifferent-mode [-as]
+        numeric-indifferent-mode [-as]
 
 ## Options
 

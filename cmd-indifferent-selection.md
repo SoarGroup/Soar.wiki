@@ -5,13 +5,13 @@ Controls indifferent preference arbitration.
 
 ## Synopsis
 
-    indifferent-selection
-    indifferent-selection [-s]
-    indifferent-selection [-bgfxl]
-    indifferent-selection [-et] [value]
-    indifferent-selection [-p] parameter [reduction_policy]
-    indifferent-selection [-r] parameter reduction_policy [reduction_rate]
-    indifferent-selection [-a] [setting]
+        indifferent-selection
+        indifferent-selection [-s]
+        indifferent-selection [-bgfxl]
+        indifferent-selection [-et] [value]
+        indifferent-selection [-p] parameter [reduction_policy]
+        indifferent-selection [-r] parameter reduction_policy [reduction_rate]
+        indifferent-selection [-a] [setting]
 
 ### Default Aliases
 

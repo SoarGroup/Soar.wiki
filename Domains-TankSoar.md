@@ -30,24 +30,24 @@ The !TankSoar world consists of a rectangular grid, 14 squares wide by 14 square
 
 ### IO link Specification
 
-    ^input-link
-      (^blocked B1 ^clock 0 ^current-score C3 ^direction north ^energy 1000
-           ^energyrecharger no ^health 1000 ^healthrecharger no ^incoming I4
-           ^missiles 15 ^my-color blue ^radar-distance 0 ^radar-setting 0
-           ^radar-status off ^random 0.07299846410751343 ^resurrect yes ^rwaves R4
-           ^shield-status off ^smell S3 ^sound silent ^x 6 ^y 3)
-      (B1 ^backward no ^forward yes ^left no ^right no)
-      (C3 ^blue 0)
-      (I4 ^backward no ^forward no ^left no ^right no)
-      (R4 ^backward no ^forward no ^left no ^right no)
-      (S3 ^color none ^distance none)
-    ^output-link
-      ^move.direction left/right/forward/backward/none
-      ^rotate.direction left/right
-      ^fire.weapon missile
-      ^radar.switch on/off
-      ^radar-power.setting 1-14
-      ^shields.switch on/off
+        ^input-link
+          (^blocked B1 ^clock 0 ^current-score C3 ^direction north ^energy 1000
+               ^energyrecharger no ^health 1000 ^healthrecharger no ^incoming I4
+               ^missiles 15 ^my-color blue ^radar-distance 0 ^radar-setting 0
+               ^radar-status off ^random 0.07299846410751343 ^resurrect yes ^rwaves R4
+               ^shield-status off ^smell S3 ^sound silent ^x 6 ^y 3)
+          (B1 ^backward no ^forward yes ^left no ^right no)
+          (C3 ^blue 0)
+          (I4 ^backward no ^forward no ^left no ^right no)
+          (R4 ^backward no ^forward no ^left no ^right no)
+          (S3 ^color none ^distance none)
+        ^output-link
+          ^move.direction left/right/forward/backward/none
+          ^rotate.direction left/right
+          ^fire.weapon missile
+          ^radar.switch on/off
+          ^radar-power.setting 1-14
+          ^shields.switch on/off
 
 ### Developer
 

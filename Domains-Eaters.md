@@ -36,36 +36,36 @@ In Eaters, PACMAN-like eaters compete to consume food in a simple grid world. Th
 
 ### IO link Specification
 
-    ^io
-       ^input-link
-          ^eater
-             ^direction east/north/south/west
-             ^name red/blue/yellow/green/purple/black
-             ^score 0-1000
-             ^x 1-15
-             ^y 1-15
-          ^my-location	
-             ^content bonusfood/normalfood/eater/empty/wall
-             ^east
-                ^content bonusfood/normalfood/eater/empty/wall
-                ...
-             ^north 
-                ^content bonusfood/normalfood/eater/empty/wall
-                ...
-             ^south
-                ^content bonusfood/normalfood/eater/empty/wall
-                ...
-             ^west
-                ^content bonusfood/normalfood/eater/empty/wall
-                ...
-       ^output-link
-          ^move
-             ^direction east/north/south/west
-             ^status complete   - created by Soar as feedback 
-          ^jump
-             ^direction east/north/south/west 
-             ^status complete   - created by Soar as feedback 
-    
+        ^io
+           ^input-link
+              ^eater
+                 ^direction east/north/south/west
+                 ^name red/blue/yellow/green/purple/black
+                 ^score 0-1000
+                 ^x 1-15
+                 ^y 1-15
+              ^my-location	
+                 ^content bonusfood/normalfood/eater/empty/wall
+                 ^east
+                    ^content bonusfood/normalfood/eater/empty/wall
+                    ...
+                 ^north 
+                    ^content bonusfood/normalfood/eater/empty/wall
+                    ...
+                 ^south
+                    ^content bonusfood/normalfood/eater/empty/wall
+                    ...
+                 ^west
+                    ^content bonusfood/normalfood/eater/empty/wall
+                    ...
+           ^output-link
+              ^move
+                 ^direction east/north/south/west
+                 ^status complete   - created by Soar as feedback 
+              ^jump
+                 ^direction east/north/south/west 
+                 ^status complete   - created by Soar as feedback 
+        
 
 ### Developer
 

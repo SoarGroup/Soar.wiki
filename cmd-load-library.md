@@ -6,7 +6,7 @@ providing custom event handling).
 
 ## Synopsis
 
-    load-library [library_name] [arguments]
+        load-library [library_name] [arguments]
 
 ## Options
 
@@ -27,17 +27,17 @@ magnitude faster than a remote client.
 
 To create a loadable library, the library must contain the following function:
 
-    #ifdef __cplusplus
-    extern "C" {
-    #endif
-    
-        EXPORT char* sml_InitLibrary(Kernel* pKernel, int argc, char** argv) {
-            // Your code here
-        }
-    
-    #ifdef __cplusplus
-    } // extern "C"
-    #endif
+        #ifdef __cplusplus
+        extern "C" {
+        #endif
+        
+            EXPORT char* sml_InitLibrary(Kernel* pKernel, int argc, char** argv) {
+                // Your code here
+            }
+        
+        #ifdef __cplusplus
+        } // extern "C"
+        #endif
 
 This function is called when load-library loads your library. It is responsible
 for any initialization that you want to take place (e.g.  registering custom
@@ -63,8 +63,8 @@ library.
 
 To load `TestExternalLibraryLib`:
 
-    load-library TestExternalLibraryLib
+        load-library TestExternalLibraryLib
 
 To load a library that takes arguments (say, a logger):
 
-    load-library my-logger -filename mylog.log
+        load-library my-logger -filename mylog.log

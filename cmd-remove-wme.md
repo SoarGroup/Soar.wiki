@@ -5,7 +5,7 @@ Manually remove an element from working memory.
 
 ## Synopsis
 
-    remove-wme timetag
+        remove-wme timetag
 
 ### Default Aliases
 

@@ -52,7 +52,7 @@ Without any remote options we start a local kernel
 
 The problem here is that the trace window in the debugger is using more and more memory over time, since it doesn't get rid of old stuff until you clear the window. Especially at watch 5, there's a lot of text being stored (even if it's mostly hidden). Long before your OS runs out of memory, though, Java runs out of heap space. You can allocate more heap space to most Java implementations using the -Xmxm flag when executing Java. For example: 
 
-    java -Xmx512m -jar SoarJavaDebugger.jar
+        java -Xmx512m -jar SoarJavaDebugger.jar
 
 This will allocate 512 megs of memory for Java's heap (the default is 64 megs), and should allow you to run the debugger significantly longer.
 
@@ -79,22 +79,22 @@ There are several ways to do this:
 
 Seeing something like this means you should define `JAVA_HOME`:
 
-    g++ -o Core/CLI/CommandLineInterface.o -c -DSCONS -fvisibility=hidden
-    -g3 -Wall -Werror -O3 -m64 -fPIC -ICore/CLI/src -ICore/CLI/include
-    -ICore/SoarKernel/include -ICore/ElementXML/include
-    -ICore/ConnectionSML/include -ICore/KernelSML/include -ICore/shared
-    -I/usr/include -I/usr/include/netatalk -I/usr/include/netinet
-    -I/usr/include/protocols -I/usr/include/dbus-1.0 -I/usr/include/blkid
-    -I/usr/include/netax25 -I/usr/include/nfs -I/usr/include/rdma
-    -I/usr/include/netpacket -I/usr/include/X11 -I/usr/include/c++
-    -I/usr/include/neteconet -I/usr/include/xen -I/usr/include/rpc
-    -I/usr/include/gnu -I/usr/include/netash -I/usr/include/asm
-    -I/usr/include/sound -I/usr/include/mtd -I/usr/include/asm-generic
-    -I/usr/include/netrom -I/usr/include/compiz -I/usr/include/arpa
-    -I/usr/include/net -I/usr/include/rpcsvc -I/usr/include/netiucv
-    -I/usr/include/linux -I/usr/include/netrose -I/usr/include/video
-    -I/usr/include/bits -I/usr/include/netipx -I/usr/include/uuid
-    -I/usr/include/python2.5 -I/usr/include/sys -I/usr/include/python2.6
+        g++ -o Core/CLI/CommandLineInterface.o -c -DSCONS -fvisibility=hidden
+        -g3 -Wall -Werror -O3 -m64 -fPIC -ICore/CLI/src -ICore/CLI/include
+        -ICore/SoarKernel/include -ICore/ElementXML/include
+        -ICore/ConnectionSML/include -ICore/KernelSML/include -ICore/shared
+        -I/usr/include -I/usr/include/netatalk -I/usr/include/netinet
+        -I/usr/include/protocols -I/usr/include/dbus-1.0 -I/usr/include/blkid
+        -I/usr/include/netax25 -I/usr/include/nfs -I/usr/include/rdma
+        -I/usr/include/netpacket -I/usr/include/X11 -I/usr/include/c++
+        -I/usr/include/neteconet -I/usr/include/xen -I/usr/include/rpc
+        -I/usr/include/gnu -I/usr/include/netash -I/usr/include/asm
+        -I/usr/include/sound -I/usr/include/mtd -I/usr/include/asm-generic
+        -I/usr/include/netrom -I/usr/include/compiz -I/usr/include/arpa
+        -I/usr/include/net -I/usr/include/rpcsvc -I/usr/include/netiucv
+        -I/usr/include/linux -I/usr/include/netrose -I/usr/include/video
+        -I/usr/include/bits -I/usr/include/netipx -I/usr/include/uuid
+        -I/usr/include/python2.5 -I/usr/include/sys -I/usr/include/python2.6
 
 See [[the build document|Build]] for more details.
 
@@ -112,7 +112,7 @@ To get these initial print callbacks, you need to register for the after-agent-c
 
 Use the Indentifier::FindByAttribute method like this:
 
-    pAgent->GetInputLink()->FindByAttribute("location", 0);
+        pAgent->GetInputLink()->FindByAttribute("location", 0);
 
 This works for any identifier, not just at the top level of the input link.
 

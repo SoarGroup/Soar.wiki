@@ -5,7 +5,7 @@ Generate productions according to a specified pattern.
 
 ## Synopsis
 
-    gp { production_body }
+        gp { production_body }
 
 ## Description
 
@@ -43,36 +43,36 @@ is some incrementing number).
 
 Template version of rule:
 
-    sp {water-jug*fill
-       :template
-       (state <s1> ^name water-jug ^operator <op> +
-                   ^jug <j1> <j2>)
-       (<op> ^name fill ^fill-jug.volume <fvol>)
-       (<j1> ^volume 3 ^contents <c1>)
-       (<j2> ^volume 5 ^contents <c2>)
-    -->
-       (<s1> ^operator <op> = 0)
-    }
+        sp {water-jug*fill
+           :template
+           (state <s1> ^name water-jug ^operator <op> +
+                       ^jug <j1> <j2>)
+           (<op> ^name fill ^fill-jug.volume <fvol>)
+           (<j1> ^volume 3 ^contents <c1>)
+           (<j2> ^volume 5 ^contents <c2>)
+        -->
+           (<s1> ^operator <op> = 0)
+        }
 
 `gp` version of rule (generates 144 rules):
 
-    gp {water-jug*fill
-       (state <s1> ^name water-jug ^operator <op> +
-                   ^jug <j1> <j2>)
-       (<op> ^name fill ^fill-jug.volume [3 5])
-       (<j1> ^volume 3 ^contents [0 1 2 3])
-       (<j2> ^volume 5 ^contents [0 1 2 3 4 5])
-    -->
-       (<s1> ^operator <op> = 0)
-    }
+        gp {water-jug*fill
+           (state <s1> ^name water-jug ^operator <op> +
+                       ^jug <j1> <j2>)
+           (<op> ^name fill ^fill-jug.volume [3 5])
+           (<j1> ^volume 3 ^contents [0 1 2 3])
+           (<j2> ^volume 5 ^contents [0 1 2 3 4 5])
+        -->
+           (<s1> ^operator <op> = 0)
+        }
 
 Esoteric example (generates 24 rules):
 
-    gp {strange-example
-       (state <s1> ^<< [att1 att2] [att3 att4] >> [ val |another val| |strange val\|| ])
-    -->
-       (<s1> ^foo [bar <bar>])
-    }
+        gp {strange-example
+           (state <s1> ^<< [att1 att2] [att3 att4] >> [ val |another val| |strange val\|| ])
+        -->
+           (<s1> ^foo [bar <bar>])
+        }
 
 [testgp.soar](http://code.google.com/p/soar/source/browse/trunk/SoarSuite/Core/Tests/Agents/testgp.soar) contains many more examples.
 

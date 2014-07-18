@@ -5,7 +5,7 @@ Control detailed information printed as Soar runs.
 
 ## Synopsis
 
-    verbose [-ed]
+        verbose [-ed]
 
 ## Options
 

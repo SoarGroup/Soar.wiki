@@ -28,11 +28,11 @@ Consistency check: making sure that the currently selected operator is still leg
 
 # Available compile flags (in consistency.h)
 
-    /* For information on the consistency check routines */
-    /* #define DEBUG_CONSISTENCY_CHECK */
-    
-    /* For information on aspects of determining the active level */
-    /* #define DEBUG_DETERMINE_LEVEL_PHASE */
+        /* For information on the consistency check routines */
+        /* #define DEBUG_CONSISTENCY_CHECK */
+        
+        /* For information on aspects of determining the active level */
+        /* #define DEBUG_DETERMINE_LEVEL_PHASE */
 
 # Available kernel functions
 
@@ -78,41 +78,41 @@ Could change it to do this:
 
 # Test Case
 
-    # Test case for revised waterfall model
-    #
-    # In Soar8/9.0.0 waterfall model, the change*substate rule will never fire. This is because the 
-    # change*top-state rule will fire first, which will cause the proposal to unmatch and thus the
-    # substate will retract
-    #
-    # In the revised waterfall model, change*substate will fire in parallel with change*top-state, since
-    # the effects cannot possibly conflict.
-    
-    learn --off
-    
-    sp {propose*test
-    (state  ^superstate nil
-              -^result true)
-    -->
-    ( ^operator  +)
-    ( ^name test)
-    }
-    
-    sp {change*top-state
-    (state  ^superstate )
-    ( ^operator.name test)
-    -->
-    ( ^result true)
-    (write (crlf) |Changed top-state|)
-    }
-    
-    sp {change*substate
-    (state  ^superstate )
-    ( ^operator.name test
-          ^result true)
-    -->
-    ( ^substate changed)
-    (write (crlf) |Changed substate|)
-    }
+        # Test case for revised waterfall model
+        #
+        # In Soar8/9.0.0 waterfall model, the change*substate rule will never fire. This is because the 
+        # change*top-state rule will fire first, which will cause the proposal to unmatch and thus the
+        # substate will retract
+        #
+        # In the revised waterfall model, change*substate will fire in parallel with change*top-state, since
+        # the effects cannot possibly conflict.
+        
+        learn --off
+        
+        sp {propose*test
+        (state  ^superstate nil
+                  -^result true)
+        -->
+        ( ^operator  +)
+        ( ^name test)
+        }
+        
+        sp {change*top-state
+        (state  ^superstate )
+        ( ^operator.name test)
+        -->
+        ( ^result true)
+        (write (crlf) |Changed top-state|)
+        }
+        
+        sp {change*substate
+        (state  ^superstate )
+        ( ^operator.name test
+              ^result true)
+        -->
+        ( ^substate changed)
+        (write (crlf) |Changed substate|)
+        }
 
 # Test case in jSoar
 

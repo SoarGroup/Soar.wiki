@@ -5,7 +5,7 @@ Save trace information to explain chunks and justifications.
 
 ## Synopsis
 
-    save-backtraces [-ed]
+        save-backtraces [-ed]
 
 ## Options
 

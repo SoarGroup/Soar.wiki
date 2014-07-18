@@ -150,23 +150,23 @@ callbacks would come in on the event thread.  The fact that run does block is
 largely an artifact of how we used to design environments.  The main run loop
 used to look something like:
 
-    while (!stopped)
-    {
-        Run-agents-1-step()
-        Update-world()
-    }
+        while (!stopped)
+        {
+            Run-agents-1-step()
+            Update-world()
+        }
 
 With this model we really want the run call to block so that each single step
 was a single call (writing this where Run-agents-1-step is non-blocking would
 be much harder).  But over the development of 8.6 we learned that we really
 didn't want this model and instead we now have a model more like this:
 
-    RegisterCallback(update-after-output-event, updateWorld)
+        RegisterCallback(update-after-output-event, updateWorld)
 
-    While (!stopped)
-    {
-        Run-agents-forever()
-    }
+        While (!stopped)
+        {
+            Run-agents-forever()
+        }
 
 This new event driven model means that having `run-agents-forever` be a
 non-blocking call wouldn't really present a problem at all.  In fact it would

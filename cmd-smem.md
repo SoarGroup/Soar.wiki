@@ -6,18 +6,18 @@ Control the behavior of semantic memory.
 
 ## Synopsis
 
-    smem
-    smem -e|--enable|--on
-    smem -d|--disable|--off
-    smem -i|--init
-    smem -g|--get <parameter>
-    smem -s|--set <parameter> <value>
-    smem -S|--stats [<statistic>]
-    smem -t|--timers [<timer>]
-    smem -a|--add <concept>
-    smem -p|--print [<lti>] [<depth>]
-    smem -v|--viz [<lti>] [<depth>]
-    smem -b|--backup <file name>
+        smem
+        smem -e|--enable|--on
+        smem -d|--disable|--off
+        smem -i|--init
+        smem -g|--get <parameter>
+        smem -s|--set <parameter> <value>
+        smem -S|--stats [<statistic>]
+        smem -t|--timers [<timer>]
+        smem -a|--add <concept>
+        smem -p|--print [<lti>] [<depth>]
+        smem -v|--viz [<lti>] [<depth>]
+        smem -b|--backup <file name>
 
 ## Options
 
@@ -95,9 +95,9 @@ will reinitialize episodic, semantic, procedural, and working
 memories.  It is equivalent to wiping the semantic store and executing
 these commands:
 
-    epmem --close
-    excise --all
-    init-soar
+        epmem --close
+        excise --all
+        init-soar
 
 The `merge` parameter controls how the augmentations of retrieved long-term identifiers (LTIs) interact with an existing LTI in working memory. If the LTI is not in working memory or has no augmentations in working memory, this parameter has no effect. If the augmentation is in working memory and has augmentations, by default (`add`), semantic memory will add any augmentations that augmented the LTI in a retrieved LTI are added to working memory. If the parameter is set to `none` then semantic memory will not augment the LTI. Note this is opposite of the value of the same parameter in episodic memory.
 
@@ -205,12 +205,12 @@ Concepts can be manually added to the semantic store using the
 command.  The format for specifying the concept is similar to that of
 adding WMEs to working memory on the RHS of productions.  For example:
 
-    smem --add {
-       (<arithmetic> ^add10-facts <a01> <a02> <a03>)
-       (<a01> ^digit1 1 ^digit-10 11)
-       (<a02> ^digit1 2 ^digit-10 12)
-       (<a03> ^digit1 3 ^digit-10 13)
-    }
+        smem --add {
+           (<arithmetic> ^add10-facts <a01> <a02> <a03>)
+           (<a01> ^digit1 1 ^digit-10 11)
+           (<a02> ^digit1 2 ^digit-10 12)
+           (<a03> ^digit1 3 ^digit-10 13)
+        }
 
 Although not shown here, the common "dot-notation" format used in
 writing productions can also be used for this command.  Unlike agent

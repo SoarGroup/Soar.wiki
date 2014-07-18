@@ -5,7 +5,7 @@ List the contents of the current working directory.
 
 ## Synopsis
 
-    ls
+        ls
 
 ### Default Aliases
 

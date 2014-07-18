@@ -5,7 +5,7 @@ Choose experimental variations of o-support.
 
 ## Synopsis
 
-    o-support-mode [n]
+        o-support-mode [n]
 
 ## Options
 

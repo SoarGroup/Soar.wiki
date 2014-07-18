@@ -5,7 +5,7 @@ Set whether or not commands are echoed to other connected debuggers.
 
 ## Synopsis
 
-    echo-commands [-yn]
+        echo-commands [-yn]
 
 ## Options
 

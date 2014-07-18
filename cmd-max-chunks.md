@@ -5,7 +5,7 @@ Limit the number of chunks created during a decision cycle.
 
 ## Synopsis
 
-    max-chunks [n]
+        max-chunks [n]
 
 ## Options
 

@@ -5,7 +5,7 @@ Limit the sub-state stack depth.
 
 ## Synopsis
 
-    max-goal-depth [n]
+        max-goal-depth [n]
 
 ## Options
 

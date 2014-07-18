@@ -14,21 +14,21 @@ TestClientSML or some other program that can repeatably cause leaks.
 
 At the top of the file containing main.cpp, add this:
 
-    #ifdef _MSC_VER
-    // Use Visual C++'s memory checking functionality
-    #define _CRTDBG_MAP_ALLOC
-    #include <crtdbg.h>
-    #endif // _MSC_VER
+        #ifdef _MSC_VER
+        // Use Visual C++'s memory checking functionality
+        #define _CRTDBG_MAP_ALLOC
+        #include <crtdbg.h>
+        #endif // _MSC_VER
 
 This enables the leak-detection versions of the memory allocation and
 deallocation functions.
 
 At the beginning of the main function, add this code:
 
-    #ifdef _MSC_VER
-    	//_crtBreakAlloc = 1828;
-    	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF ); 
-    #endif // _MSC_VER
+        #ifdef _MSC_VER
+        	//_crtBreakAlloc = 1828;
+        	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF ); 
+        #endif // _MSC_VER
 
 The #ifdef's make sure that we don't try this with any other compiler.  The
 _CrtSetDbgFlag line says "report detected leaks when the program exits."  This
@@ -44,23 +44,23 @@ This is enough to get your test program to report any leaks.  The program (and
 any code you're testing) needs to be compiled in Debug mode for this to work.
 A leak report will look something like this:
 
-    Detected memory leaks!
-    Dumping objects ->
-    {19907} normal block at 0x00B24688, 11 bytes long.
-    Data: <    <#d*1> > 0B 00 00 00 3C 23 64 2A 31 3E 00 
-    {19906} normal block at 0x00B60360, 104 bytes long.
-     Data: <                > 00 00 00 00 01 00 00 00 00 CD CD CD CD CD CD CD 
-    {3840} normal block at 0x00B2B240, 12 bytes long.
-     Data: <    desired > 0C 00 00 00 64 65 73 69 72 65 64 00 
-    {3839} normal block at 0x00B2B198, 104 bytes long.
-     Data: <                > 00 00 00 00 01 00 00 00 02 CD CD CD CD CD CD CD 
-    {1828} normal block at 0x00AE4BC8, 8 bytes long.
-     Data: <H       > 48 02 AF 00 00 00 00 00 
-    {1699} normal block at 0x00B195C0, 56 bytes long.
-     Data: <                > 00 00 00 00 CD CD CD CD CD CD CD CD CD CD CD CD 
-    {1698} normal block at 0x00B19550, 48 bytes long.
-     Data: <@               > 40 CD CD CD CD CD CD CD 00 00 00 00 00 00 00 00 
-    Object dump complete.
+        Detected memory leaks!
+        Dumping objects ->
+        {19907} normal block at 0x00B24688, 11 bytes long.
+        Data: <    <#d*1> > 0B 00 00 00 3C 23 64 2A 31 3E 00 
+        {19906} normal block at 0x00B60360, 104 bytes long.
+         Data: <                > 00 00 00 00 01 00 00 00 00 CD CD CD CD CD CD CD 
+        {3840} normal block at 0x00B2B240, 12 bytes long.
+         Data: <    desired > 0C 00 00 00 64 65 73 69 72 65 64 00 
+        {3839} normal block at 0x00B2B198, 104 bytes long.
+         Data: <                > 00 00 00 00 01 00 00 00 02 CD CD CD CD CD CD CD 
+        {1828} normal block at 0x00AE4BC8, 8 bytes long.
+         Data: <H       > 48 02 AF 00 00 00 00 00 
+        {1699} normal block at 0x00B195C0, 56 bytes long.
+         Data: <                > 00 00 00 00 CD CD CD CD CD CD CD CD CD CD CD CD 
+        {1698} normal block at 0x00B19550, 48 bytes long.
+         Data: <@               > 40 CD CD CD CD CD CD CD 00 00 00 00 00 00 00 00 
+        Object dump complete.
 
 What this means is that there were 7 leaks in this run.  The number in {} is
 the allocation number of the leaked memory (e.g. {1698} means the 1698th malloc
@@ -146,21 +146,21 @@ in DLLs used by that .exe will also be reported.
 If the above conditions are not met and you want to check for leaks in a DLL,
 you need to add some special code to the DLL:
 
-    // Check for memory leaks
-    #if defined(_DEBUG) && defined(_WIN32)
-    #define _CRTDBG_MAP_ALLOC
-    #include <stdlib.h>
-    #include <crtdbg.h>
-    
-    bool __stdcall DllMain( void * hModule, 
-                           unsigned long  ul_reason_for_call, 
-                           void * lpReserved)
-    {
-    	//_crtBreakAlloc = 1397;
-    	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF ); 
-           return 1;
-    }
-    #endif
+        // Check for memory leaks
+        #if defined(_DEBUG) && defined(_WIN32)
+        #define _CRTDBG_MAP_ALLOC
+        #include <stdlib.h>
+        #include <crtdbg.h>
+        
+        bool __stdcall DllMain( void * hModule, 
+                               unsigned long  ul_reason_for_call, 
+                               void * lpReserved)
+        {
+        	//_crtBreakAlloc = 1397;
+        	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF ); 
+               return 1;
+        }
+        #endif
 
 This will report leaks for the DLL just as the .exe did before.  Note that if
 you have the leak detection in both places, then the DLL leaks will get

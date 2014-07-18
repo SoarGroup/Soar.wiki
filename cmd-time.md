@@ -6,7 +6,7 @@ executing a command.
 
 ## Synopsis
 
-    time command [arguments]
+        time command [arguments]
 
 ## Options
 

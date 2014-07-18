@@ -5,7 +5,7 @@ Change directory.
 
 ## Synopsis
 
-    cd [directory]
+        cd [directory]
 
 ### Default Aliases
 
@@ -29,7 +29,7 @@ the *home* directory.
 
 To move to the relative directory named `../home/soar/agents`:
 
-    cd ../home/soar/agents
+        cd ../home/soar/agents
 
 ## See Also
 

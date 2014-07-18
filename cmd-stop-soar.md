@@ -5,7 +5,7 @@ Pause Soar.
 
 ## Synopsis
 
-    stop-soar [-s] [reason string]
+        stop-soar [-s] [reason string]
 
 ### Default Aliases
 

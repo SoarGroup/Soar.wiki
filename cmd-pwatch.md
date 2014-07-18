@@ -5,7 +5,7 @@ Trace firings and retractions of specific productions.
 
 ## Synopsis
 
-    pwatch [-d|e] [production name]
+        pwatch [-d|e] [production name]
 
 ### Default Aliases
 

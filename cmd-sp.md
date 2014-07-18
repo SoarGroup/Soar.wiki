@@ -5,7 +5,7 @@ Define a Soar production.
 
 ## Synopsis
 
-    sp {production_body}
+        sp {production_body}
 
 ## Options
 
@@ -20,12 +20,12 @@ The sp command creates a new production and loads it into production memory.
 be enclosed in curly braces to avoid being parsed by other scripting languages
 that might be in the same process. The overall syntax of a rule is as follows:
 
-      name
-          ["documentation-string"]
-          [FLAG*]
-          LHS
-          -->
-          RHS
+          name
+              ["documentation-string"]
+              [FLAG*]
+              LHS
+              -->
+              RHS
 
 The first element of a rule is its name. Conventions for names are given in the
 Soar Users Manual. If given, the documentation-string must be enclosed in
@@ -57,25 +57,25 @@ Manual for further details.
 The optional FLAGs are given below. Note that these switches are preceeded by a
 colon instead of a dash -- this is a Soar parser convention.
 
-    :o-support      specifies that all the RHS actions are to be given
-                    o-support when the production fires
-    
-    :no-support     specifies that all the RHS actions are only to be given
-                    i-support when the production fires
-    
-    :default        specifies that this production is a default production
-                    (this matters for excise -task and watch task)
-    
-    :chunk          specifies that this production is a chunk
-                    (this matters for learn trace)
-    
-    :interrupt      specifies that Soar should stop running when this
-                    production matches but before it fires
-                    (this is a useful debugging tool)
-    
-    :template       specifies that this production should be used to generate
-                    new reinforcement learning rules by filling in those
-                    variables that match constants in working memory
+        :o-support      specifies that all the RHS actions are to be given
+                        o-support when the production fires
+        
+        :no-support     specifies that all the RHS actions are only to be given
+                        i-support when the production fires
+        
+        :default        specifies that this production is a default production
+                        (this matters for excise -task and watch task)
+        
+        :chunk          specifies that this production is a chunk
+                        (this matters for learn trace)
+        
+        :interrupt      specifies that Soar should stop running when this
+                        production matches but before it fires
+                        (this is a useful debugging tool)
+        
+        :template       specifies that this production should be used to generate
+                        new reinforcement learning rules by filling in those
+                        variables that match constants in working memory
 
 Multiple flags may be used, but not both of `o-support` and `no-support`.
 
@@ -87,13 +87,13 @@ used in a standard Soar program.
 
 ## Examples
 
-    sp {blocks*create-problem-space
-         "This creates the top-level space"
-         (state <s1> ^superstate nil)
-         -->
-         (<s1> ^name solve-blocks-world ^problem-space <p1>)
-         (<p1> ^name blocks-world)
-    }
+        sp {blocks*create-problem-space
+             "This creates the top-level space"
+             (state <s1> ^superstate nil)
+             -->
+             (<s1> ^name solve-blocks-world ^problem-space <p1>)
+             (<p1> ^name blocks-world)
+        }
 
 ## See Also
 

@@ -5,7 +5,7 @@ Predict the next selected operator
 
 ## Synopsis
 
-    predict
+        predict
 
 ## Description
 

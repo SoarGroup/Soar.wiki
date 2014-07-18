@@ -5,7 +5,7 @@ Print information about the Soar symbol table.
 
 ## Synopsis
 
-    internal-symbols
+        internal-symbols
 
 ## Description
 
@@ -15,26 +15,26 @@ locating memory leaks or examining I/O structure.
 
 ## Example
 
-     soar> internal-symbols
-     --- Symbolic Constants: ---
-     operator
-     accept
-     evaluate-object
-     problem-space
-     sqrt
-     interrupt
-     mod
-     goal
-     io
-     (...additional symbols deleted for brevity...)
-     --- Integer Constants: ---
-     --- Floating-Point Constants: ---
-     --- Identifiers: ---
-     --- Variables: ---
-     <o>
-     <sso>
-     <to>
-     <ss>
-     <ts>
-     <so>
-     <sss>
+         soar> internal-symbols
+         --- Symbolic Constants: ---
+         operator
+         accept
+         evaluate-object
+         problem-space
+         sqrt
+         interrupt
+         mod
+         goal
+         io
+         (...additional symbols deleted for brevity...)
+         --- Integer Constants: ---
+         --- Floating-Point Constants: ---
+         --- Identifiers: ---
+         --- Variables: ---
+         <o>
+         <sso>
+         <to>
+         <ss>
+         <ts>
+         <so>
+         <sss>

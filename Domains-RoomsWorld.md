@@ -45,35 +45,35 @@ The GUI uses a configuration file or prompts the user to find one. Defaults exis
 ### = Configuration Files =
 
 Configuration files are based on a configuration file utility in the april libraries. See april.config.Config and friends. !ConfigUtil is used to load configuration files initially. Config files are key-value pairs with syntactic sugar to make things easy to read.
-        splinters = seek;
-        seek 
-        {
-            position = [2, -2];
-            productions = "agents/robot3/clean-house-new.soar";
-        }
+            splinters = seek;
+            seek 
+            {
+                position = [2, -2];
+                productions = "agents/robot3/clean-house-new.soar";
+            }
 This snippet has exactly three key value pairs and can be rewritten to emphasize this:
 994675d70d5190a622c4ee2c165ae335
 The pound sign comments out the rest of a line. Brackets form blocks that prepend the block name to each key in the block. Nested blocks are allowed, along with keys that share the names as block names:
-        alpha = foo;
-        alpha
-        {
-            bravo
+            alpha = foo;
+            alpha
             {
-                bravo = bar;
+                bravo
+                {
+                    bravo = bar;
+                }
+                bravo = charlie;
             }
-            bravo = charlie;
-        }
 Yields:
-        alpha = foo;
-        alpha.bravo = charlie;
-        alpha.bravo.bravo = bar;
+            alpha = foo;
+            alpha.bravo = charlie;
+            alpha.bravo.bravo = bar;
 All entries should end on a semicolon. All whitespace is ignored unless "it is in quotes like this." All values are actually stored as arrays and writing entries with only one value without array notation is optional. To encode multiple values, just add values in square brackets with commas separating things.
-       encoding_a_single_value = foo;
-       another_way = [foo];
-       yet_another = [bar,];
-       careful with spaces = becomes; # carefulwithspaces = becomes;
-       values_too = "spaces must be in quotes";
-       many = ["one", "two", "three"];
+           encoding_a_single_value = foo;
+           another_way = [foo];
+           yet_another = [bar,];
+           careful with spaces = becomes; # carefulwithspaces = becomes;
+           values_too = "spaces must be in quotes";
+           many = ["one", "two", "three"];
 Everything is stored as a string. It is converted to a type when you read it. If you know that robot.pose is an array of floats, you'll call getDoubles(). If any fail to convert, you'll get an exception.
 
 ### = Configuration Content =

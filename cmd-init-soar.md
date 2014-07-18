@@ -5,7 +5,7 @@ Empties working memory and resets run-time statistics.
 
 ## Synopsis
 
-    init-soar
+        init-soar
 
 ### Default Aliases
 

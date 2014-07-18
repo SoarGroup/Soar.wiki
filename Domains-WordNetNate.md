@@ -28,8 +28,8 @@ cat WNChunks.data | php wnlexical.php smem > wn.soar
 
 This conversion is very fast (~30s) and produces about 84MB of text data. Sourcing the resulting data into Soar takes a few minutes and a good amount of memory (~1GB). To make this a one-time cost, switch semantic memory to write to a file before sourcing the data:
 
-    smem --set database file
-    smem --set path /path/to/wn.db) 
+        smem --set database file
+        smem --set path /path/to/wn.db) 
 
 This script also can create SQL statements to populate a "sqlite" or "mysql" database (swap the quoted strings for "smem" in the above command). This may be useful to search/analyze/understand the !WordNet chunks.
 

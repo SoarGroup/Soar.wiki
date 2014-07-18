@@ -5,8 +5,8 @@ Print the number of times each production has fired.
 
 ## Synopsis
 
-    firing-counts [n]
-    firing-counts production_name
+        firing-counts [n]
+        firing-counts production_name
 
 ### Default Aliases
 
@@ -36,11 +36,11 @@ Note that firing counts are reset by a call to [init-soar](cmd_init_soar).
 This example prints the 10 productions which have fired the most times along
 with their firing counts:
 
-    firing-counts 10
+        firing-counts 10
 
 This example prints the firing counts of production `my*first*production`:
 
-    firing-counts my*first*production
+        firing-counts my*first*production
 
 ## Warnings
 

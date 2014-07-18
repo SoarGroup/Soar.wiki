@@ -6,8 +6,8 @@ removed.
 
 ## Synopsis
 
-    watch-wmes -[a|r]  -t type  pattern
-    watch-wmes -[l|R] [-t type]
+        watch-wmes -[a|r]  -t type  pattern
+        watch-wmes -[l|R] [-t type]
 
 ## Options
 
@@ -23,7 +23,7 @@ removed.
 
 The pattern is an id-attribute-value triplet:
 
-    id attribute value
+        id attribute value
 
 Note that `*` can be used in place of the id, attribute or value as a wildcard
 that maches any string. Note that braces are not used anymore.
@@ -56,13 +56,13 @@ for addition, removal or both, as they go in and out of working memory.
 Users can watch an `attribute` of a particular object (as long as that object
 already exists):
 
-    soar> watch-wmes --add-filter -t both D1 speed *
+        soar> watch-wmes --add-filter -t both D1 speed *
 
 or print WMEs that retract in a specific state (provided the `state` already
 exists):
 
-    soar> watch-wmes --add-filter -t removes S3 * *
+        soar> watch-wmes --add-filter -t removes S3 * *
 
 or watch any relationship between objects:
 
-    soar> watch-wmes --add-filter -t both * ontop *
+        soar> watch-wmes --add-filter -t both * ontop *

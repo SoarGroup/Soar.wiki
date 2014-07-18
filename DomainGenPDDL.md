@@ -11,7 +11,7 @@ This tool will dynamically generate a domain based on the [Planning Domain Defin
 PDDL domains are usually described in two files - one that defines the domain dynamics, and one that defines the initial conditions of a specific problem within that domain. You must translate both of these files into Python SML code in order to run the environment.
 
 To run the translator, make sure that antlr-3.1.3.jar and pddl_trans.jar are in your Java classpath, and enter the following command to the shell:
-    java translate <pddl file>
+        java translate <pddl file>
 If the PDDL file is a domain definition, the translator will output two files:
 <pre>
 output/<domain_name>/<domain_name>.py

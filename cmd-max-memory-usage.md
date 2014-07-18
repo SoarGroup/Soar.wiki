@@ -6,7 +6,7 @@ usage exceeded event.
 
 ## Synopsis
 
-    max-memory-usage [n]
+        max-memory-usage [n]
 
 ## Options
 

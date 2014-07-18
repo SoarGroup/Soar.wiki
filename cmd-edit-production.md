@@ -5,7 +5,7 @@ Move focus in an editor to this production.
 
 ## Synopsis
 
-    edit-production production_name
+        edit-production production_name
 
 ## Options
 
@@ -25,7 +25,7 @@ up and edit-production will start to work.
 
 ## Examples
 
-    edit-production my*production*name
+        edit-production my*production*name
 
 ## See Also
 

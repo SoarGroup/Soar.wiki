@@ -29,17 +29,17 @@ Key operators
 All of the search is controlled in selection-astar.soar
 
 IF you want to play around with RL, you can add the following rule that converts the evaluation into an expected value, that with chunking "learn --only" will create RL rules. The end result is an agent that learns slower because the {{{A*}}} search finds the minimal path in one shot.
-    sp {Impasse__Operator_Tie*convert-total-estimated-cost*expected-value
-       :default
-       (state <s> ^name selection
-                  ^operator <op1> +)
-       (<op1> ^name evaluate-operator
-              ^evaluation <e>)
-       (<e> ^total-estimated-cost <ec>)
-    -->
-       (<e> ^expected-value <ec>)
-    }
-    rl -s learning on
+        sp {Impasse__Operator_Tie*convert-total-estimated-cost*expected-value
+           :default
+           (state <s> ^name selection
+                      ^operator <op1> +)
+           (<op1> ^name evaluate-operator
+                  ^evaluation <e>)
+           (<e> ^total-estimated-cost <ec>)
+        -->
+           (<e> ^expected-value <ec>)
+        }
+        rl -s learning on
 
 ### Soar capabilities
 

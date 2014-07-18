@@ -5,7 +5,7 @@ Print the WMEs in the goal dependency set for each goal.
 
 ## Synopsis
 
-    gds-print
+        gds-print
 
 ### Default Aliases
 

@@ -5,7 +5,7 @@ Print the current working directory.
 
 ## Synopsis
 
-    pwd
+        pwd
 
 ### Default Aliases
 

@@ -20,16 +20,16 @@ Recommended: Register for the Update event `smlEVENT_AFTER_ALL_OUTPUT_PHASES`.
 
 Run Events (agent-specific):
 
-    # Register using Agent::RegisterForRunEvent
-    smlEVENT_AFTER_OUTPUT_PHASE   # All three of these are essentially equivalent
-    smlEVENT_AFTER_DECISION_PHASE
-    smlEVENT_AFTER_DECISION_CYCLE
+        # Register using Agent::RegisterForRunEvent
+        smlEVENT_AFTER_OUTPUT_PHASE   # All three of these are essentially equivalent
+        smlEVENT_AFTER_DECISION_PHASE
+        smlEVENT_AFTER_DECISION_CYCLE
 
 Update Events:
 
-    # Register using Kernel::RegisterForUpdateEvent
-    smlEVENT_AFTER_ALL_OUTPUT_PHASES    # Fires after all agents' output phases are done
-    smlEVENT_AFTER_ALL_GENERATED_OUTPUT # Fires as above but only after all agents also have output or reached max-nil-output-cycles
+        # Register using Kernel::RegisterForUpdateEvent
+        smlEVENT_AFTER_ALL_OUTPUT_PHASES    # Fires after all agents' output phases are done
+        smlEVENT_AFTER_ALL_GENERATED_OUTPUT # Fires as above but only after all agents also have output or reached max-nil-output-cycles
 
 ----
 
@@ -67,14 +67,14 @@ Cons:
 - Not good for commands that span multiple decision cycles, retained so that `^status complete` can be added.
 - Must follow "command" format: top level identifier.
 
-    # "Command" format
-    <s> ^io.output-link <ol>
-    <ol> ^move <c>            # Command name "move"
-    <c> ^direction north      # Parameter "direction"
-    
-    # Not "Command" format
-    <s> ^io.output-link <ol>
-    <ol> ^move north
+        # "Command" format
+        <s> ^io.output-link <ol>
+        <ol> ^move <c>            # Command name "move"
+        <c> ^direction north      # Parameter "direction"
+        
+        # Not "Command" format
+        <s> ^io.output-link <ol>
+        <ol> ^move north
 
 ## Changes Interface
 
@@ -92,14 +92,14 @@ Cons:
 
 - Need to parse changes to figure out what's attached to what.
 
-    # This structure:
-    <s> ^io.output-link <ol>
-    <ol> ^move <c>            # Command name "move"
-    <c> ^direction north      # Parameter "direction"
-    
-    # ... generates these two separate changes:
-    (I3 ^move M1)
-    (M1 ^direction north)
+        # This structure:
+        <s> ^io.output-link <ol>
+        <ol> ^move <c>            # Command name "move"
+        <c> ^direction north      # Parameter "direction"
+        
+        # ... generates these two separate changes:
+        (I3 ^move M1)
+        (M1 ^direction north)
 
 ## Output Handler
 

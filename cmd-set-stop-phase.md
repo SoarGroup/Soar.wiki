@@ -5,7 +5,7 @@ Controls the phase where agents stop when running by decision.
 
 ## Synopsis
 
-    set-stop-phase -[ABadiop]
+        set-stop-phase -[ABadiop]
 
 ## Options
 
@@ -44,8 +44,8 @@ Setting the stop phase applies to all agents.
 
 ## Examples
 
-    set-stop-phase -Bi                 // stop before input phase
-    set-stop-phase -Ad                 // stop after decision phase (before apply phase)
-    set-stop-phase -d                  // stop before decision phase
-    set-stop-phase --after --output    // stop after output phase
-    set-stop-phase                     // reports the current stop phase
+        set-stop-phase -Bi                 // stop before input phase
+        set-stop-phase -Ad                 // stop after decision phase (before apply phase)
+        set-stop-phase -d                  // stop before decision phase
+        set-stop-phase --after --output    // stop after output phase
+        set-stop-phase                     // reports the current stop phase

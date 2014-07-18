@@ -5,7 +5,7 @@ Push a directory onto the directory stack, changing to it.
 
 ## Synopsis
 
-    pushd directory
+        pushd directory
 
 ## Description
 

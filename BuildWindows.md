@@ -30,7 +30,7 @@ It might also run on older versions of Windows and Windows 8, but they have not 
 
 Use `cd` to change to the `SoarSuite` directory, and type
 
-      build all
+          build all
 
 The batch file may ask you for the paths to Java, SWIG, or Python, if it can't find them automatically. After you enter them the first time, you no longer have to manually specify those paths in environment variables.  
 
@@ -39,7 +39,7 @@ All of your resulting binaries will be in the /out folder.  You can build specif
 ### Visual Studio Solution Generation
 
 SCons can generate Visual Studio project and solution files that allow users to more easily modify and debug the kernel source code.  When performing 'build all', these files will also be generated.  You can also manually generate these files by typing
-      build msvs
+          build msvs
 Note that the generated projects are not stand-alone, they still call SCons under the hood to build targets.
 
 Also note that you can debug a running instance of Soar without a project. To do this, start the Soar program, such as the Java Debugger, then in Visual Studio choose "Debug->Attach to Process", and select the Soar process. As long as you compiled Soar.dll in debug mode (**without** the --opt flag), the debug symbols and locations of source files will be embedded in the library itself, and you will get most of the debugging functionality this way.

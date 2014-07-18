@@ -7,10 +7,10 @@ updated via reinforcement learning.
 
 ## Synopsis
 
-    rl -g|--get <parameter>
-    rl -s|--set <parameter> <value>
-    rl -t|--trace <parameter> <value>
-    rl -S|--stats <statistic>
+        rl -g|--get <parameter>
+        rl -s|--set <parameter> <value>
+        rl -t|--trace <parameter> <value>
+        rl -S|--stats <statistic>
 
 ## Options
 

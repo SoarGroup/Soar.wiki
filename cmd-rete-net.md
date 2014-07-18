@@ -5,7 +5,7 @@ Save the current Rete net, or restore a previous one.
 
 ## Synopsis
 
-    rete-net -s|l filename
+        rete-net -s|l filename
 
 ### Default Aliases
 

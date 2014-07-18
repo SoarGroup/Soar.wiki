@@ -9,10 +9,10 @@ The Room environment is included in the soar-java/soar-soar2d folder in the Soar
 
 See configuration help on the [Soar2D help page](Soar2D). Here is an example:
 
-    general.game = "room";
-    general.map = "config/maps/room/default.txt";
-    players.active_players = [ "robot" ];
-    players.robot.productions = "agents/room/simple-robot.soar";
+        general.game = "room";
+        general.map = "config/maps/room/default.txt";
+        players.active_players = [ "robot" ];
+        players.robot.productions = "agents/room/simple-robot.soar";
 
 # I/O
 
@@ -122,8 +122,8 @@ Attributes in *italics* are identifier WMEs, **bold** are leaves or possible lea
 
 A note about status error: most commands that return with status error will have an error message attached for debugging. Example, `<m>` below could contain `set-velocity: Unable to parse linear-velocity`
 
-    <s> ^io.output-link.set-velocity <sv>
-    <sv> ^status error ^message <m>
+        <s> ^io.output-link.set-velocity <sv>
+        <sv> ^status error ^message <m>
 
 ### Drive Commands
 
@@ -131,8 +131,8 @@ Only **one** of the drive commands can be issued at a time. If more than one com
 
 All parameters for the command must be on the same identifier of the command. For example:
 
-    <s> ^io.output-link.set-velocity <sv>
-    <sv> ^linear-velocity 1. ^angular velocity 1.
+        <s> ^io.output-link.set-velocity <sv>
+        <sv> ^linear-velocity 1. ^angular velocity 1.
 
 - ~~*motor*~~
 - ~~**left** (float) (-1.0..1.0) percent throttle~~

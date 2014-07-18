@@ -5,7 +5,7 @@ Toggle on or off the internal timers used to profile Soar.
 
 ## Synopsis
 
-    timers [options]
+        timers [options]
 
 ## Options
 

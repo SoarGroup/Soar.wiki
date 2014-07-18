@@ -26,110 +26,110 @@ This example is something of a "hello world" example of how to use the major
 elements of the SML API.  Once you understand this example, you'll be pretty much
 ready to dive in.
 
-    // Generally only need this one header file
-    #include "sml_Client.h"
-    
-    using namespace sml ;
-    using namespace std ;
-    
-    void main() {
-    
-    // Create an instance of the Soar kernel in our process
-    Kernel* pKernel = Kernel::CreateKernelInNewThread() ;
-    
-    // Check that nothing went wrong.  We will always get back a kernel object
-    // even if something went wrong and we have to abort.
-    if (pKernel->HadError())
-    {
-    cout << pKernel->GetLastErrorDescription() << endl ;
-    	return ;
-    }
-    
-    // Create a Soar agent named "test"
-    // NOTE: We don't delete the agent pointer.  It's owned by the kernel
-    sml::Agent* pAgent = pKernel->CreateAgent("test") ;
-    
-    // Check that nothing went wrong
-    // NOTE: No agent gets created if there's a problem, so we have to check for
-    // errors through the kernel object.
-    if (pKernel->HadError())
-    {
-    cout << pKernel->GetLastErrorDescription() << endl ;
-    	return ;
-    }
-    
-    // Load some productions
-    pAgent->LoadProductions("testsml.soar") ;
-    
-    if (pAgent->HadError())
-    {
-    	cout << pAgent->GetLastErrorDescription() << endl ;
-    	return ;
-    }
-    Identifier* pInputLink = pAgent->GetInputLink() ;
-    
-    // Create (I3 ^plane P1) (P1 ^type Boeing747 ^speed 200 ^direction 50.5) on
-    // the input link.  (We don't own any of the returned objects).
-    Identifier* pID 	 = pAgent->CreateIdWME(pInputLink, "plane") ;
-    StringElement* pWME1 = pAgent->CreateStringWME(pID, "type", "Boeing747") ;
-    IntElement* pWME2    = pAgent->CreateIntWME(pID, "speed", 200) ;
-    FloatElement* pWME3  = pAgent->CreateFloatWME(pID, "direction", 50.5) ;
-    
-    // Send the changes to working memory to Soar
-    // With 8.6.2 this call is optional as changes are sent automatically.
-    pAgent->Commit() ;
-    
-    // Run Soar for 2 decisions
-    pAgent->RunSelf(2) ;
-    
-    // Change (P1 ^speed) to 300 and send that change to Soar
-    pAgent->Update(pWME2, 300) ;
-    pAgent->Commit() ;
-    // Run Soar until it generates output or 15 decision cycles have passed
-    // (More normal case is to just run for a decision rather than until output).
-    pAgent->RunSelfTilOutput() ;
-    
-    // Go through all the commands we've received (if any) since we last ran Soar.
-    int numberCommands = pAgent->GetNumberCommands() ;
-    for (int i = 0 ; i < numberCommands ; i++)
-    {
-    	Identifier* pCommand = pAgent->GetCommand(i) ;
-    
-    	std::string name  = pCommand->GetCommandName() ;
-    std::string speed = pCommand->GetParameterValue("speed") ;
-    
-    	// Update environment here to reflect agent's command
-    
-    	// Then mark the command as completed
-    	pCommand->AddStatusComplete() ;
-    	
-    // Or could do the same manually like this:
-    	// pAgent->CreateStringWME(pCommand, "status", "complete") ;
-    }
-    
-    // See if anyone (e.g. a debugger) has sent commands to Soar
-    // Without calling this method periodically, remote connections will be ignored if
-    // we choose the "CreateKernelInCurrentThread" method.
-    pKernel->CheckForIncomingCommands() ;
-    
-    // Create an example Soar command line
-    std::string cmd = "excise --all" ;
-    
-    // Execute the command
-    char const* pResult = pKernel->ExecuteCommandLine(cmd.c_str(),pAgent->GetAgentName()) ;
-    
-    // Shutdown and clean up
-    pKernel->Shutdown() ;	// Deletes all agents (unless using a remote connection)
-    delete pKernel ;		// Deletes the kernel itself
-    
-    } // end main
+        // Generally only need this one header file
+        #include "sml_Client.h"
+        
+        using namespace sml ;
+        using namespace std ;
+        
+        void main() {
+        
+        // Create an instance of the Soar kernel in our process
+        Kernel* pKernel = Kernel::CreateKernelInNewThread() ;
+        
+        // Check that nothing went wrong.  We will always get back a kernel object
+        // even if something went wrong and we have to abort.
+        if (pKernel->HadError())
+        {
+        cout << pKernel->GetLastErrorDescription() << endl ;
+        	return ;
+        }
+        
+        // Create a Soar agent named "test"
+        // NOTE: We don't delete the agent pointer.  It's owned by the kernel
+        sml::Agent* pAgent = pKernel->CreateAgent("test") ;
+        
+        // Check that nothing went wrong
+        // NOTE: No agent gets created if there's a problem, so we have to check for
+        // errors through the kernel object.
+        if (pKernel->HadError())
+        {
+        cout << pKernel->GetLastErrorDescription() << endl ;
+        	return ;
+        }
+        
+        // Load some productions
+        pAgent->LoadProductions("testsml.soar") ;
+        
+        if (pAgent->HadError())
+        {
+        	cout << pAgent->GetLastErrorDescription() << endl ;
+        	return ;
+        }
+        Identifier* pInputLink = pAgent->GetInputLink() ;
+        
+        // Create (I3 ^plane P1) (P1 ^type Boeing747 ^speed 200 ^direction 50.5) on
+        // the input link.  (We don't own any of the returned objects).
+        Identifier* pID 	 = pAgent->CreateIdWME(pInputLink, "plane") ;
+        StringElement* pWME1 = pAgent->CreateStringWME(pID, "type", "Boeing747") ;
+        IntElement* pWME2    = pAgent->CreateIntWME(pID, "speed", 200) ;
+        FloatElement* pWME3  = pAgent->CreateFloatWME(pID, "direction", 50.5) ;
+        
+        // Send the changes to working memory to Soar
+        // With 8.6.2 this call is optional as changes are sent automatically.
+        pAgent->Commit() ;
+        
+        // Run Soar for 2 decisions
+        pAgent->RunSelf(2) ;
+        
+        // Change (P1 ^speed) to 300 and send that change to Soar
+        pAgent->Update(pWME2, 300) ;
+        pAgent->Commit() ;
+        // Run Soar until it generates output or 15 decision cycles have passed
+        // (More normal case is to just run for a decision rather than until output).
+        pAgent->RunSelfTilOutput() ;
+        
+        // Go through all the commands we've received (if any) since we last ran Soar.
+        int numberCommands = pAgent->GetNumberCommands() ;
+        for (int i = 0 ; i < numberCommands ; i++)
+        {
+        	Identifier* pCommand = pAgent->GetCommand(i) ;
+        
+        	std::string name  = pCommand->GetCommandName() ;
+        std::string speed = pCommand->GetParameterValue("speed") ;
+        
+        	// Update environment here to reflect agent's command
+        
+        	// Then mark the command as completed
+        	pCommand->AddStatusComplete() ;
+        	
+        // Or could do the same manually like this:
+        	// pAgent->CreateStringWME(pCommand, "status", "complete") ;
+        }
+        
+        // See if anyone (e.g. a debugger) has sent commands to Soar
+        // Without calling this method periodically, remote connections will be ignored if
+        // we choose the "CreateKernelInCurrentThread" method.
+        pKernel->CheckForIncomingCommands() ;
+        
+        // Create an example Soar command line
+        std::string cmd = "excise --all" ;
+        
+        // Execute the command
+        char const* pResult = pKernel->ExecuteCommandLine(cmd.c_str(),pAgent->GetAgentName()) ;
+        
+        // Shutdown and clean up
+        pKernel->Shutdown() ;	// Deletes all agents (unless using a remote connection)
+        delete pKernel ;		// Deletes the kernel itself
+        
+        } // end main
 
 ## Simple example explained
 
 ### Creating the kernel
 
-    // Create an instance of the Soar kernel in our process
-    Kernel* pKernel = Kernel::CreateKernelInNewThread() ;
+        // Create an instance of the Soar kernel in our process
+        Kernel* pKernel = Kernel::CreateKernelInNewThread() ;
 
 The client can either create a local Soar kernel or a remote connection to an existing Soar kernel (where commands
 are sent over a socket to a separate process on the same or a different
@@ -154,10 +154,10 @@ system.  If you find you need higher performance later, switching over to the
 
 ### Creating input link wme's
 
-    // Create (I3 ^plane P1) (P1 ^type Boeing747 ^speed 200 ^direction 50.5) on
-    // the input link.  (We don't own any of the returned objects).
-    Identifier* pID 	 = pAgent->CreateIdWME(pInputLink, "plane") ;
-    StringElement* pWME1 = pAgent->CreateStringWME(pID, "type", "Boeing747") ;
+        // Create (I3 ^plane P1) (P1 ^type Boeing747 ^speed 200 ^direction 50.5) on
+        // the input link.  (We don't own any of the returned objects).
+        Identifier* pID 	 = pAgent->CreateIdWME(pInputLink, "plane") ;
+        StringElement* pWME1 = pAgent->CreateStringWME(pID, "type", "Boeing747") ;
 
 The client can build up an arbitrarily complex graph of working memory elements
 (WMEs) attached to the input-link.  Each WME consists of a triplet: (identifier
@@ -176,8 +176,8 @@ value as an existing identifier.  (E.g. given `pOrig = (P7 ^object O3)` then
 
 ### Committing changes
 
-    // Send the changes to working memory to Soar
-    pAgent->Commit() ;
+        // Send the changes to working memory to Soar
+        pAgent->Commit() ;
 
 The client must explicitly request that changes to working memory be sent over
 to Soar.  This explicit command allows the communication layer to be more
@@ -189,11 +189,11 @@ performance call `SetAutoCommit(false)` and write the manual commit calls.
 
 ### Running Soar
 
-    // Run Soar until it generates output or 15 decision cycles have passed
-    pAgent->RunSelfTilOutput() ;
-    
-    // Run Soar for 2 decisions
-    pAgent->RunSelf(2) ;
+        // Run Soar until it generates output or 15 decision cycles have passed
+        pAgent->RunSelfTilOutput() ;
+        
+        // Run Soar for 2 decisions
+        pAgent->RunSelf(2) ;
 
 In most real environments, Soar should be run with
 `pKernel->RunAllAgentsForever()` and then use a call to
@@ -204,23 +204,23 @@ There's more discussion of this in Section 2 of this document.
 
 ### Retrieving Output
 
-    // Go through all the commands we've received (if any) since we last ran Soar.
-    int numberCommands = pAgent->GetNumberCommands() ;
-    for (int i = 0 ; i < numberCommands ; i++)
-    {
-    	Identifier* pCommand = pAgent->GetCommand(i) ;
-    
-    	std::string name  = pCommand->GetCommandName() ;
-    std::string speed = pCommand->GetParameterValue("speed") ;
-    
-    	// Update environment here to reflect agent's command
-    
-    	// Then mark the command as completed
-    	pCommand->AddStatusComplete() ;
-    	
-    // Or could do the same manually like this:
-    	// pAgent->CreateStringWME(pCommand, "status", "complete") ;
-    }
+        // Go through all the commands we've received (if any) since we last ran Soar.
+        int numberCommands = pAgent->GetNumberCommands() ;
+        for (int i = 0 ; i < numberCommands ; i++)
+        {
+        	Identifier* pCommand = pAgent->GetCommand(i) ;
+        
+        	std::string name  = pCommand->GetCommandName() ;
+        std::string speed = pCommand->GetParameterValue("speed") ;
+        
+        	// Update environment here to reflect agent's command
+        
+        	// Then mark the command as completed
+        	pCommand->AddStatusComplete() ;
+        	
+        // Or could do the same manually like this:
+        	// pAgent->CreateStringWME(pCommand, "status", "complete") ;
+        }
 
 There is direct support provided for an output model where "commands" are
 represented as distinction identifier's on the output-link.  For example, if
@@ -260,11 +260,11 @@ model shown above.
 
 ### The Command Line
 
-    // Create an example Soar command line
-    std::string cmd = "excise --all" ;
-    
-    // Execute the command
-    char const* pResult = pKernel->ExecuteCommandLine(cmd.c_str(),pAgent->GetAgentName()) ;
+        // Create an example Soar command line
+        std::string cmd = "excise --all" ;
+        
+        // Execute the command
+        char const* pResult = pKernel->ExecuteCommandLine(cmd.c_str(),pAgent->GetAgentName()) ;
 
 To this point the discussion has been purely about environments and supporting
 I/O.  However, the `ExecuteCommandLine` methods allow a client to send any
@@ -284,25 +284,25 @@ event which will be called periodically during the course of the run. To do
 this you need to define a handler function which will be called during the run.
 Here's a simple example:
 
-    void MyPrintEventHandler(smlPrintEventId id, void* pUserData, Agent* pAgent, char const* pMessage)
-    {
-    	// In this case the user data is a string we're building up
-    	std::string* pTrace = (std::string*)pUserData ;
-    
-    	(*pTrace) += pMessage ;
-    }
+        void MyPrintEventHandler(smlPrintEventId id, void* pUserData, Agent* pAgent, char const* pMessage)
+        {
+        	// In this case the user data is a string we're building up
+        	std::string* pTrace = (std::string*)pUserData ;
+        
+        	(*pTrace) += pMessage ;
+        }
 
 The method includes a piece of "userData" which is defined by you when you
 register for the event.  In this case we would have:
 
-    	std::string trace ;
-    	int callbackp = pAgent->RegisterForPrintEvent(smlEVENT_PRINT, MyPrintEventHandler, &trace) ;
+        	std::string trace ;
+        	int callbackp = pAgent->RegisterForPrintEvent(smlEVENT_PRINT, MyPrintEventHandler, &trace) ;
 
 Note how the string "trace" is passed into the registration function.  This
 object is then passed back to the handler, which uses it to build up a complete
 trace.  After this handler has been registered calling:
 
-    	result = pAgent->Run(4) ;
+        	result = pAgent->Run(4) ;
 
 would run Soar for 4 decisions and the trace output would be collected in the
 string "trace".
@@ -323,145 +323,145 @@ they're checked at runtime not at compile time):
 C++ event handlers (if you're not sure how to convert these types into
 functions look at the example of the print handler in the previous section):
 
-    // Handler for Run events.
-    // Passed back the event ID, the agent and the phase together with whatever user data we registered with the client
-    typedef void (*RunEventHandler)(smlRunEventId id, void* pUserData, Agent* pAgent, smlPhase phase);
-    
-    // Handler for Agent events (such as creation/destruction etc.).
-    typedef void (*AgentEventHandler)(smlAgentEventId id, void* pUserData, Agent* pAgent) ;
-    
-    // Handler for Print events.
-    typedef void (*PrintEventHandler)(smlPrintEventId id, void* pUserData, Agent* pAgent, char const* pMessage) ;
-    
-    // Handler for Production manager events.
-    typedef void (*ProductionEventHandler)(smlProductionEventId id, void* pUserData, Agent* pAgent, char const* pProdName, char const* pInstantion) ;
-    
-    // Handler for System events.
-    typedef void (*SystemEventHandler)(smlSystemEventId id, void* pUserData, Kernel* pKernel) ;
-    
-    // Handler for XML events.  The data for the event is passed back in pXML.
-    // NOTE: To keep a copy of the ClientXML* you are passed use ClientXML* pMyXML = new ClientXML(pXML) to create
-    // a copy of the object.  This is very efficient and just adds a reference to the underlying XML message object.
-    // You need to delete ClientXML objects you create and you should not delete the pXML object you are passed.
-    typedef void (*XMLEventHandler)(smlXMLEventId id, void* pUserData, Agent* pAgent, ClientXML* pXML) ;
-    
-    // Handler for RHS (right hand side) function firings
-    // pFunctionName and pArgument define the RHS function being called (the client may parse pArgument to extract other values)
-    // The return value is a string which allows the RHS function to create a symbol: e.g. ^att (exec plus 2 2) producting ^att 4
-    // NOTE: This is the one place in clientSML where we use a std::string in an interface.  If you wish to compile with a pure "C" interface
-    // this can be replaced by a handler that is passed a buffer and a length.  The length is passed within the framework already (from the kernel to here)
-    // so this is an easy transition.
-    typedef std::string (*RhsEventHandler)(smlRhsEventId id, void* pUserData, Agent* pAgent, char const* pFunctionName, char const* pArgument) ;
+        // Handler for Run events.
+        // Passed back the event ID, the agent and the phase together with whatever user data we registered with the client
+        typedef void (*RunEventHandler)(smlRunEventId id, void* pUserData, Agent* pAgent, smlPhase phase);
+        
+        // Handler for Agent events (such as creation/destruction etc.).
+        typedef void (*AgentEventHandler)(smlAgentEventId id, void* pUserData, Agent* pAgent) ;
+        
+        // Handler for Print events.
+        typedef void (*PrintEventHandler)(smlPrintEventId id, void* pUserData, Agent* pAgent, char const* pMessage) ;
+        
+        // Handler for Production manager events.
+        typedef void (*ProductionEventHandler)(smlProductionEventId id, void* pUserData, Agent* pAgent, char const* pProdName, char const* pInstantion) ;
+        
+        // Handler for System events.
+        typedef void (*SystemEventHandler)(smlSystemEventId id, void* pUserData, Kernel* pKernel) ;
+        
+        // Handler for XML events.  The data for the event is passed back in pXML.
+        // NOTE: To keep a copy of the ClientXML* you are passed use ClientXML* pMyXML = new ClientXML(pXML) to create
+        // a copy of the object.  This is very efficient and just adds a reference to the underlying XML message object.
+        // You need to delete ClientXML objects you create and you should not delete the pXML object you are passed.
+        typedef void (*XMLEventHandler)(smlXMLEventId id, void* pUserData, Agent* pAgent, ClientXML* pXML) ;
+        
+        // Handler for RHS (right hand side) function firings
+        // pFunctionName and pArgument define the RHS function being called (the client may parse pArgument to extract other values)
+        // The return value is a string which allows the RHS function to create a symbol: e.g. ^att (exec plus 2 2) producting ^att 4
+        // NOTE: This is the one place in clientSML where we use a std::string in an interface.  If you wish to compile with a pure "C" interface
+        // this can be replaced by a handler that is passed a buffer and a length.  The length is passed within the framework already (from the kernel to here)
+        // so this is an easy transition.
+        typedef std::string (*RhsEventHandler)(smlRhsEventId id, void* pUserData, Agent* pAgent, char const* pFunctionName, char const* pArgument) ;
 
 Java event handlers are based on implementing an interface within an object:
 
 **From Kernel**:
 
-      public interface SystemEventInterface {
-         public void systemEventHandler(int eventID, Object data, Kernel kernel) ;
-      }
-    
-      public interface UpdateEventInterface {  
-      	public void updateEventHandler(int eventID, Object data, Kernel kernel, int runFlags) ;
-      }
-    
-      public interface StringEventInterface {  
-      	public void stringEventHandler(int eventID, Object userData, Kernel kernel, String callbackData) ;
-      }
-    
-      public interface AgentEventInterface {  
-      		public void agentEventHandler(int eventID, Object data, String agentName) ;
-      }
-    
-      public interface RhsFunctionInterface {  
-      		public String rhsFunctionHandler(int eventID, Object data, String agentName, String functionName, String argument) ;
-      }
-    
-      public interface ClientMessageInterface {  
-      		public String clientMessageHandler(int eventID, Object data, String agentName, String functionName, String argument) ;
+          public interface SystemEventInterface {
+             public void systemEventHandler(int eventID, Object data, Kernel kernel) ;
+          }
+        
+          public interface UpdateEventInterface {  
+          	public void updateEventHandler(int eventID, Object data, Kernel kernel, int runFlags) ;
+          }
+        
+          public interface StringEventInterface {  
+          	public void stringEventHandler(int eventID, Object userData, Kernel kernel, String callbackData) ;
+          }
+        
+          public interface AgentEventInterface {  
+          		public void agentEventHandler(int eventID, Object data, String agentName) ;
+          }
+        
+          public interface RhsFunctionInterface {  
+          		public String rhsFunctionHandler(int eventID, Object data, String agentName, String functionName, String argument) ;
+          }
+        
+          public interface ClientMessageInterface {  
+          		public String clientMessageHandler(int eventID, Object data, String agentName, String functionName, String argument) ;
 
 **From Agent**:
 
-      public interface RunEventInterface {
-    	public void runEventHandler(int eventID, Object data, Agent agent, int phase) ;
-      }
-    
-      public interface ProductionEventInterface {
-         public void productionEventHandler(int eventID, Object data, Agent agent, String prodName, String instantiation) ;
-      }
-      
-      public interface PrintEventInterface { 
-      		public void printEventHandler(int eventID, Object data, Agent agent, String message) ;
-      }
-      
-      public interface xmlEventInterface {
-      		public void xmlEventHandler(int eventID, Object data, Agent agent, ClientXML xml) ;
-      }
-    
-      public interface OutputEventInterface {  
-      		public void outputEventHandler(Object data, String agentName, String attributeName, WMElement pWmeAdded) ;
-      }
-      
-      public interface OutputNotificationInterface {
-      		public void outputNotificationHandler(Object data, Agent agent) ;
-      }
+          public interface RunEventInterface {
+        	public void runEventHandler(int eventID, Object data, Agent agent, int phase) ;
+          }
+        
+          public interface ProductionEventInterface {
+             public void productionEventHandler(int eventID, Object data, Agent agent, String prodName, String instantiation) ;
+          }
+          
+          public interface PrintEventInterface { 
+          		public void printEventHandler(int eventID, Object data, Agent agent, String message) ;
+          }
+          
+          public interface xmlEventInterface {
+          		public void xmlEventHandler(int eventID, Object data, Agent agent, ClientXML xml) ;
+          }
+        
+          public interface OutputEventInterface {  
+          		public void outputEventHandler(Object data, String agentName, String attributeName, WMElement pWmeAdded) ;
+          }
+          
+          public interface OutputNotificationInterface {
+          		public void outputNotificationHandler(Object data, Agent agent) ;
+          }
 
 Examples of implementations:
 
-    public void runEventHandler(int eventID, Object data, Agent agent, int phase)
-    {
-    	System.out.println("Received run event in Java") ;
-    }
-    
-    // We pass back the agent's name because the Java Agent object may not yet
-    // exist for this agent yet.  The underlying C++ object *will* exist by the 
-    // time this method is called.  So instead we look up the Agent object
-    // from the kernel with GetAgent().
-    public void agentEventHandler(int eventID, Object data, String agentName)
-    {
-    	System.out.println("Received agent event in Java") ;
-    }
-    
-    public void productionEventHandler(int eventID, Object data, Agent agent, String prodName, String instantiation)
-    {
-    	System.out.println("Received production event in Java") ;
-    }
-    		
-    public void systemEventHandler(int eventID, Object data, Kernel kernel)
-    {
-    	System.out.println("Received system event in Java") ;
-    }
-    
-    public void printEventHandler(int eventID, Object data, Agent agent, String message)
-    {
-    	System.out.println("Received print event in Java: " + message) ;
-    }
-    
-    public void xmlEventHandler(int eventID, Object data, Agent agent, ClientXML xml)
-    {
-    	String xmlText = xml.GenerateXMLString(true) ;
-    	System.out.println("Received xml trace event in Java: " + xmlText) ;
-    
-    	String allChildren = "" ;
-    			
-    	if (xml.GetNumberChildren() > 0)
-    	{
-    		ClientXML child = new ClientXML() ;
-    		xml.GetChild(child, 0) ;
-    				
-    		String childText = child.GenerateXMLString(true) ;
-    		allChildren += childText ;
-    				
-    		child.delete() ;
-    	}
-    	
-    }
-    
-    public String testRhsHandler(int eventID, Object data, String agentName, String functionName, String argument)
-    {
-    	System.out.println("Received rhs function event in Java for function: " + functionName + "(" + argument + ")") ;
-    	return "My rhs result " + argument ;
-    }
+        public void runEventHandler(int eventID, Object data, Agent agent, int phase)
+        {
+        	System.out.println("Received run event in Java") ;
+        }
+        
+        // We pass back the agent's name because the Java Agent object may not yet
+        // exist for this agent yet.  The underlying C++ object *will* exist by the 
+        // time this method is called.  So instead we look up the Agent object
+        // from the kernel with GetAgent().
+        public void agentEventHandler(int eventID, Object data, String agentName)
+        {
+        	System.out.println("Received agent event in Java") ;
+        }
+        
+        public void productionEventHandler(int eventID, Object data, Agent agent, String prodName, String instantiation)
+        {
+        	System.out.println("Received production event in Java") ;
+        }
+        		
+        public void systemEventHandler(int eventID, Object data, Kernel kernel)
+        {
+        	System.out.println("Received system event in Java") ;
+        }
+        
+        public void printEventHandler(int eventID, Object data, Agent agent, String message)
+        {
+        	System.out.println("Received print event in Java: " + message) ;
+        }
+        
+        public void xmlEventHandler(int eventID, Object data, Agent agent, ClientXML xml)
+        {
+        	String xmlText = xml.GenerateXMLString(true) ;
+        	System.out.println("Received xml trace event in Java: " + xmlText) ;
+        
+        	String allChildren = "" ;
+        			
+        	if (xml.GetNumberChildren() > 0)
+        	{
+        		ClientXML child = new ClientXML() ;
+        		xml.GetChild(child, 0) ;
+        				
+        		String childText = child.GenerateXMLString(true) ;
+        		allChildren += childText ;
+        				
+        		child.delete() ;
+        	}
+        	
+        }
+        
+        public String testRhsHandler(int eventID, Object data, String agentName, String functionName, String argument)
+        {
+        	System.out.println("Received rhs function event in Java for function: " + functionName + "(" + argument + ")") ;
+        	return "My rhs result " + argument ;
+        }
 
 To see more about events look at the `sml_ClientEvents.h` header file or the
 TestSMLEvents test program (currently located in the Tools folder).
@@ -478,16 +478,16 @@ Therefore for Tcl we recommend shutting down this event thread and polling
 explicitly for incoming events.  This can be done in a few lines of code like
 this:
 
-    # We want to make sure to handle events in the Tcl thread
-    # so we turn off the event thread and poll for events instead.
-    $_kernel StopEventThread
-    checkForEvents $_kernel
-    
-    # Explicitly check for incoming commands and events every n milliseconds
-    proc checkForEvents {k} {
-       $k CheckForIncomingCommands
-       after 10 checkForEvents $k
-    }
+        # We want to make sure to handle events in the Tcl thread
+        # so we turn off the event thread and poll for events instead.
+        $_kernel StopEventThread
+        checkForEvents $_kernel
+        
+        # Explicitly check for incoming commands and events every n milliseconds
+        proc checkForEvents {k} {
+           $k CheckForIncomingCommands
+           after 10 checkForEvents $k
+        }
 
 This assumes `$_kernel` is a variable set to the SML kernel object.  Note, the
 `after 10` triggers another call to the `checkForEvents()` method after a 10ms
@@ -517,31 +517,31 @@ reported to the user.
 
 **Initialization Code Sample**
        
-     // create our Soar kernel
-     kernel = Kernel.CreateKernelInNewThread();
-            
-     if (kernel.HadError())
-     {
-         // Better to use a Message Box to display this if your platform/toolkit allows.
-         System.out.println("Error creating kernel: " + kernel.GetLastErrorDescription()) ;
-         System.exit(1);
-     }
-    
-     agent = kernel.CreateAgent(AGENT_NAME);
-     boolean load = agent.LoadProductions("towers-of-hanoi-SML.soar");
-     if (!load || agent.HadError()) {
-          throw new IllegalStateException("Error loading productions: "
-                + agent.GetLastErrorDescription());
-     }
+         // create our Soar kernel
+         kernel = Kernel.CreateKernelInNewThread();
+                
+         if (kernel.HadError())
+         {
+             // Better to use a Message Box to display this if your platform/toolkit allows.
+             System.out.println("Error creating kernel: " + kernel.GetLastErrorDescription()) ;
+             System.exit(1);
+         }
+        
+         agent = kernel.CreateAgent(AGENT_NAME);
+         boolean load = agent.LoadProductions("towers-of-hanoi-SML.soar");
+         if (!load || agent.HadError()) {
+              throw new IllegalStateException("Error loading productions: "
+                    + agent.GetLastErrorDescription());
+         }
 
 ## Input
 
 Mapping from the environment's state to input values involves calls to create,
 update and destroy working memory elements using calls like these:
 
-    agent.Create<type>WME (e.g. agent.CreateIntWME)
-    agent.Update()
-    agent.DestroyWME
+        agent.Create<type>WME (e.g. agent.CreateIntWME)
+        agent.Update()
+        agent.DestroyWME
 
 Working memory elements are linked together to form a tree (actually a graph)
 with the input link as the root of the tree.  To get the input link identifier
@@ -564,9 +564,9 @@ The most common way to examine output from an agent is to use the "Commands"
 model.  With this method the agent places each output command on the
 output-link using the format:
 
-    (X ^output-link I3)
-    (I3 ^command-name C1)
-    (C1 ^param1 value ^param2 value)
+        (X ^output-link I3)
+        (I3 ^command-name C1)
+        (C1 ^param1 value ^param2 value)
 
 Thus the name of the command appears directly under the output-link and all
 parameters are added to the command identifier and can only be one level deep.
@@ -577,46 +577,46 @@ retrieved by the environment using code like this:
 
 **Update World Code Sample -- get Output, Change-World-State, then send Input**
  
-    private void updateWorld()      
-            // See if any commands were generated on the output link
-        	// (In general we might want to update the world when the agent
-        	// takes no action in which case some code would be outside this if statement
-        	// but for this environment that's not necessary).
-            if (agent.Commands())
-            {
-    	        // perform the command on the output link        
-    	        Identifier command = agent.GetCommand(0);
-    	        if (!command.GetCommandName().equals(MOVE_DISK)) {
-    	            throw new IllegalStateException("Unknown Command: "
-    	                    + command.GetCommandName());
-    	        }
-    	        if (command.GetParameterValue(SOURCE_PEG) == null ||
-    	                command.GetParameterValue(DESTINATION_PEG) == null) {
-    	            throw new IllegalStateException("Parameter(s) missing for Command "
-    	                    + MOVE_DISK);
-    	        }
-    	        int srcPeg = command.GetParameterValue("source-peg").charAt(0) - 'A';
-    	        int dstPeg = command.GetParameterValue("destination-peg").charAt(0) - 'A';
-    	        
-    	        // Change the state of the world and generate new input
-    	        moveDisk(srcPeg, dstPeg);
-    	        
-    	        // Tell the agent that this command has executed in the environment.
-    	        command.AddStatusComplete();
-    
-    	        // Send the new input link changes to the agent
-    	        agent.Commit();
-            
-    	    	// "agent.GetCommand(n)" is based on watching for changes to the output link
-    	    	// so before we do a run we clear the last set of changes.
-    	    	// (You can always read the output link directly and not use the
-    	    	//  commands model to determine what has changed between runs).
-    	    	agent.ClearOutputLinkChanges() ;
-    
-    	        if (isAtGoalState())
-    	            fireAtGoalState();
-            }
-    }
+        private void updateWorld()      
+                // See if any commands were generated on the output link
+            	// (In general we might want to update the world when the agent
+            	// takes no action in which case some code would be outside this if statement
+            	// but for this environment that's not necessary).
+                if (agent.Commands())
+                {
+        	        // perform the command on the output link        
+        	        Identifier command = agent.GetCommand(0);
+        	        if (!command.GetCommandName().equals(MOVE_DISK)) {
+        	            throw new IllegalStateException("Unknown Command: "
+        	                    + command.GetCommandName());
+        	        }
+        	        if (command.GetParameterValue(SOURCE_PEG) == null ||
+        	                command.GetParameterValue(DESTINATION_PEG) == null) {
+        	            throw new IllegalStateException("Parameter(s) missing for Command "
+        	                    + MOVE_DISK);
+        	        }
+        	        int srcPeg = command.GetParameterValue("source-peg").charAt(0) - 'A';
+        	        int dstPeg = command.GetParameterValue("destination-peg").charAt(0) - 'A';
+        	        
+        	        // Change the state of the world and generate new input
+        	        moveDisk(srcPeg, dstPeg);
+        	        
+        	        // Tell the agent that this command has executed in the environment.
+        	        command.AddStatusComplete();
+        
+        	        // Send the new input link changes to the agent
+        	        agent.Commit();
+                
+        	    	// "agent.GetCommand(n)" is based on watching for changes to the output link
+        	    	// so before we do a run we clear the last set of changes.
+        	    	// (You can always read the output link directly and not use the
+        	    	//  commands model to determine what has changed between runs).
+        	    	agent.ClearOutputLinkChanges() ;
+        
+        	        if (isAtGoalState())
+        	            fireAtGoalState();
+                }
+        }
 
 The method `GetCommandName` and `GetParameterValue` extract the appropriate
 attributes and values from the output link and return them to the environment.
@@ -664,12 +664,12 @@ correctly.
 
 Let's assume we have the `updateWorld()` method from above, which should have the form:
 
-    void updateWorld()
-    {
-    	check-for-output() ;
-    	update-world-state() ;
-    	send-new-input() ;
-    }
+        void updateWorld()
+        {
+        	check-for-output() ;
+        	update-world-state() ;
+        	send-new-input() ;
+        }
 
 Then the code samples below show how to connect up the system so that
 `updateWorld()` is only called once all agents have completed the output phase
@@ -677,53 +677,53 @@ Then the code samples below show how to connect up the system so that
 
 **Run Sample Code**
     
-        public void run()
-        {
-        	m_StopNow = false ;
-    
-        	// Start a run
-        	// (since this is single agent could use agent.RunSelfForever() instead, but this shows how to run multi-agent environments)
-        	kernel.RunAllAgentsForever() ;
-        }
-    
-        public void step()
-        {
-        	// Run one decision
-        	kernel.RunAllAgents(1) ;
-        }
-    
-        public void stop()
-        {    	
-        	// We'd like to call StopSoar() directly from here but we're in a different
-        	// thread and right now this waits patiently for the runForever call to finish
-        	// before it executes...not really the right behavior.  So instead we use a flag and
-        	// issue StopSoar() in a callback.
-        	m_StopNow = true ;
-        }
+            public void run()
+            {
+            	m_StopNow = false ;
+        
+            	// Start a run
+            	// (since this is single agent could use agent.RunSelfForever() instead, but this shows how to run multi-agent environments)
+            	kernel.RunAllAgentsForever() ;
+            }
+        
+            public void step()
+            {
+            	// Run one decision
+            	kernel.RunAllAgents(1) ;
+            }
+        
+            public void stop()
+            {    	
+            	// We'd like to call StopSoar() directly from here but we're in a different
+            	// thread and right now this waits patiently for the runForever call to finish
+            	// before it executes...not really the right behavior.  So instead we use a flag and
+            	// issue StopSoar() in a callback.
+            	m_StopNow = true ;
+            }
 
 **Event-based method for updating the world**
     
-    public void registerForUpdateWorldEvent()
-    {
-    int updateCallback = kernel.RegisterForUpdateEvent(sml.smlUpdateEventId.smlEVENT_AFTER_ALL_OUTPUT_PHASES, this, "updateEventHandler", null) ;
+        public void registerForUpdateWorldEvent()
+        {
+        int updateCallback = kernel.RegisterForUpdateEvent(sml.smlUpdateEventId.smlEVENT_AFTER_ALL_OUTPUT_PHASES, this, "updateEventHandler", null) ;
+            }
+        
+        public void updateEventHandler(int eventID, Object data, Kernel kernel, int runFlags)
+        {
+        	// Might not call updateWorld() depending on runFlags in a fuller environment.
+        	// See the section below for more on this.
+        	updateWorld() ;
+        
+        	// We have a problem at the moment with calling Stop() from arbitrary threads
+        	// so for now we'll make sure to call it within an event callback.
+                // Do this test after calling updateWorld() so that method can set m_StopNow if it
+                // wishes and trigger an immediate stop.
+        	if (m_StopNow)
+        	{
+            	m_StopNow = false ;	    	
+            	kernel.StopAllAgents() ;
+        	}
         }
-    
-    public void updateEventHandler(int eventID, Object data, Kernel kernel, int runFlags)
-    {
-    	// Might not call updateWorld() depending on runFlags in a fuller environment.
-    	// See the section below for more on this.
-    	updateWorld() ;
-    
-    	// We have a problem at the moment with calling Stop() from arbitrary threads
-    	// so for now we'll make sure to call it within an event callback.
-            // Do this test after calling updateWorld() so that method can set m_StopNow if it
-            // wishes and trigger an immediate stop.
-    	if (m_StopNow)
-    	{
-        	m_StopNow = false ;	    	
-        	kernel.StopAllAgents() ;
-    	}
-    }
 
 The Run code is pretty simple.  The only issues to be aware of are:
 
@@ -734,11 +734,11 @@ The way `updateWorld()` is called is after the
 `smlEVENT_AFTER_ALL_OUTPUT_PHASES` event fires.  Why bother to do this rather
 than writing run as:
 
-    while (!stopped)
-    {
-        run(1) ;
-        update-world() ;
-    }
+        while (!stopped)
+        {
+            run(1) ;
+            update-world() ;
+        }
 
 There are two basic reasons.  First, there are no guarantees that `run(1)` will
 run for a decision.  If we include breakpoints on productions or phase
@@ -764,14 +764,14 @@ values in this enum:
 
 **Run Flags**
     
-    typedef enum
-    {
-    	sml_NONE		=  0,		// No special flags set
-    	sml_RUN_SELF		=  1 << 0,	// User included --self flag when running agent
-    	sml_RUN_ALL		=  1 << 1,	// User ran all agents
-    	sml_UPDATE_WORLD	=  1 << 2,	// User explicitly requested world to update
-    	sml_DONT_UPDATE_WORLD	=  1 << 3,	// User explicitly requested world to not update
-    } smlRunFlags ;
+        typedef enum
+        {
+        	sml_NONE		=  0,		// No special flags set
+        	sml_RUN_SELF		=  1 << 0,	// User included --self flag when running agent
+        	sml_RUN_ALL		=  1 << 1,	// User ran all agents
+        	sml_UPDATE_WORLD	=  1 << 2,	// User explicitly requested world to update
+        	sml_DONT_UPDATE_WORLD	=  1 << 3,	// User explicitly requested world to not update
+        } smlRunFlags ;
 
 Based on these flags, the environment should decide whether to update or not.
 We leave this entirely to the discretion of the designer because different
@@ -806,41 +806,41 @@ Here's an example for implementing this support:
 
 **Registering and Handling Start/Stop Sample Code**
 
-    public void registerForStartStopEvents()
-    {
-        if (kernel != null)
+        public void registerForStartStopEvents()
         {
-    	int startCallback = kernel.RegisterForSystemEvent(smlSystemEventId.smlEVENT_SYSTEM_START, this, systemEventHandler, null) ;
-    	int stopCallback  = kernel.RegisterForSystemEvent(smlSystemEventId.smlEVENT_SYSTEM_STOP, this, systemEventHandler, null) ;
+            if (kernel != null)
+            {
+        	int startCallback = kernel.RegisterForSystemEvent(smlSystemEventId.smlEVENT_SYSTEM_START, this, systemEventHandler, null) ;
+        	int stopCallback  = kernel.RegisterForSystemEvent(smlSystemEventId.smlEVENT_SYSTEM_STOP, this, systemEventHandler, null) ;
+            }
         }
-    }
-    
-    public void systemEventHandler(int eventID, Object data, Kernel kernel)
-    {
-    	if (eventID == sml.smlSystemEventId.smlEVENT_SYSTEM_START.swigValue())
-    	{
-    		// The callback comes in on Soar's thread and we have to update the buttons
-    		// on the UI thread, so switch threads.
-    		dpy.asyncExec(new Runnable() { public void run() { updateButtons(true) ; } } ) ;
-    	}
-    
-    	if (eventID == sml.smlSystemEventId.smlEVENT_SYSTEM_STOP.swigValue())
-    	{
-    		// The callback comes in on Soar's thread and we have to update the buttons
-    		// on the UI thread, so switch threads.
-    		dpy.asyncExec(new Runnable() { public void run() { updateButtons(false) ; } } ) ;
-    	}
-    } 
-    
-    public void updateButtons(boolean running)    
-    {
-        	boolean done = game.isAtGoalState() ;
-        	
-        	startButton.setEnabled(!running && !done) ;
-        	stopButton.setEnabled(running) ;
-        	resetButton.setEnabled(!running && !done) ;
-        	stepButton.setEnabled(!running && !done) ; 
-    }
+        
+        public void systemEventHandler(int eventID, Object data, Kernel kernel)
+        {
+        	if (eventID == sml.smlSystemEventId.smlEVENT_SYSTEM_START.swigValue())
+        	{
+        		// The callback comes in on Soar's thread and we have to update the buttons
+        		// on the UI thread, so switch threads.
+        		dpy.asyncExec(new Runnable() { public void run() { updateButtons(true) ; } } ) ;
+        	}
+        
+        	if (eventID == sml.smlSystemEventId.smlEVENT_SYSTEM_STOP.swigValue())
+        	{
+        		// The callback comes in on Soar's thread and we have to update the buttons
+        		// on the UI thread, so switch threads.
+        		dpy.asyncExec(new Runnable() { public void run() { updateButtons(false) ; } } ) ;
+        	}
+        } 
+        
+        public void updateButtons(boolean running)    
+        {
+            	boolean done = game.isAtGoalState() ;
+            	
+            	startButton.setEnabled(!running && !done) ;
+            	stopButton.setEnabled(running) ;
+            	resetButton.setEnabled(!running && !done) ;
+            	stepButton.setEnabled(!running && !done) ; 
+        }
  
 # Further details
 
@@ -864,7 +864,7 @@ A Tcl package, called `Tcl_sml_ClientInterface` is available.  On Windows it is
 located in the soar-library directory.  This can be used by including the
 following line in your Tcl code:
 
-    package require tcl_sml_clientinterface
+        package require tcl_sml_clientinterface
 
 Note that the directory where the package resides must be added to Tcl's
 auto_path variable.  The available functions are direct translations of their

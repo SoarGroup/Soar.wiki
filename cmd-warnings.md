@@ -5,7 +5,7 @@ Enable or disable the printing of warning messages from the Soar kernel.
 
 ## Synopsis
 
-    warnings [options]
+        warnings [options]
 
 ## Options
 

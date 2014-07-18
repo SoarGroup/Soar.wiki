@@ -5,7 +5,7 @@ List the directory stack.
 
 ## Synopsis
 
-    dirs
+        dirs
 
 ## Description
 

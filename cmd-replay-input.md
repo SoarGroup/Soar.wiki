@@ -5,9 +5,9 @@ Load input wmes for each decision cycle from a file.
 
 ## Synopsis
 
-    replay-input --open filename
-    replay-input [--query]
-    replay-input --close
+        replay-input --open filename
+        replay-input [--query]
+        replay-input --close
 
 ## Options
 

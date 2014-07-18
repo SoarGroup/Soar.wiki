@@ -5,7 +5,7 @@ Undefine an existing alias
 
 ## Synopsis
 
-    unalias name
+        unalias name
 
 ### Default Aliases
 
@@ -22,7 +22,7 @@ aliases.
 
 ## Examples
 
-    unalias varprint
+        unalias varprint
 
 ## See Also
 

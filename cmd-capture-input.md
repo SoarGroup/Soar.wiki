@@ -5,9 +5,9 @@ Store the input wmes in a file for reloading later.
 
 ## Synopsis
 
-    capture-input --open filename [--flush]
-    capture-input [--query]
-    capture-input --close
+        capture-input --open filename [--flush]
+        capture-input [--query]
+        capture-input --close
 
 ## Options
 

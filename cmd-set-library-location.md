@@ -5,7 +5,7 @@ Set the top level directory containing demos/help/etc.
 
 ## Synopsis
 
-    set-library-location [directory]
+        set-library-location [directory]
 
 ## Options
 

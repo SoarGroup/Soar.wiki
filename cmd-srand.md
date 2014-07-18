@@ -5,7 +5,7 @@ Seed the random number generator.
 
 ## Synopsis
 
-    srand [seed]
+        srand [seed]
 
 ## Options
 
@@ -21,4 +21,4 @@ providing a seed will seed the generator based on the contents of /dev/urandom
 
 ## Examples
 
-    srand 0
+        srand 0

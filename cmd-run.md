@@ -5,7 +5,7 @@ Begin Soar's execution cycle.
 
 ## Synopsis
 
-    run -[d|e|o|p][g][u|n][s] [count] [-i e|p|d|o]
+        run -[d|e|o|p][g][u|n][s] [count] [-i e|p|d|o]
 
 ### Default Aliases
 

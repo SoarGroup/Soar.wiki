@@ -5,9 +5,9 @@ Set the parameters for chunking.
 
 ## Synopsis
 
-    learn [-l]
-    learn [-d|E|o]
-    learn [-eabnNpP]
+        learn [-l]
+        learn [-d|E|o]
+        learn [-eabnNpP]
 
 ### Default Aliases
 
@@ -96,11 +96,11 @@ Learning can be turned on or off at any point during a run.
 
 To enable learning only at the lowest subgoal level:
 
-    learn -e b
+        learn -e b
 
 To see all the `force-learn` and `dont-learn` states registered by RHS actions
 
-    learn -l
+        learn -l
 
 ## See Also
 

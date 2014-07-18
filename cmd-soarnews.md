@@ -5,7 +5,7 @@ Prints information about the current release.
 
 ## Synopsis
 
-    soarnews
+        soarnews
 
 ### Default Aliases
 

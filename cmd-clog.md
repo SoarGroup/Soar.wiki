@@ -5,9 +5,9 @@ Record all user-interface input and output to a file.
 
 ## Synopsis
 
-    clog -[Ae] filename
-    clog -a string
-    clog [-cdoq]
+        clog -[Ae] filename
+        clog -a string
+        clog [-cdoq]
 
 ## Options
 
@@ -33,15 +33,15 @@ line interface's home directory). Use the `close` option to stop logging.
 
 To initiate logging and place the record in foo.log:
 
-    clog foo.log
+        clog foo.log
 
 To append log data to an existing foo.log file:
 
-    clog -A foo.log
+        clog -A foo.log
 
 To terminate logging and close the open log file:
 
-    clog -c
+        clog -c
 
 ## Known Issues
 

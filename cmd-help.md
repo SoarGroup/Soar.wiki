@@ -5,7 +5,7 @@ Provide formatted usage information about Soar commands.
 
 ## Synopsis
 
-    help [command_name]
+        help [command_name]
 
 ### Default Aliases
 

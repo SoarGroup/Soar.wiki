@@ -5,7 +5,7 @@ Set the level of detail used to print WMEs.
 
 ## Synopsis
 
-    default-wme-depth [depth]
+        default-wme-depth [depth]
 
 ### Default Aliases
 

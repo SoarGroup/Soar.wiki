@@ -5,10 +5,10 @@ This agent is a self-validating unit test for episodic memory.
 Parameter settings for EpMem are set in _firstload. Parameters for the agent (as described below) are set in the action of the initialization application rule.
 
 It first counts to some number (max), triggering episodic storage at each tick (this is mode "recording"). Episodes include both an integer count (S1 {{{^}}}symbolic.episode) as well as a digit-by-digit symbolic representation (S1 {{{^}}}symbolic.converted.{{{*}}}). The symbolic representation re-uses a linked-list of identifier "digits" (S1 {{{^}}}digit), each of which contains "word" and "number" WMEs. The number of places is designated by a number "size" (S1 {{{^}}}size). For example, the number 144 with size 4 will have something like the following representation:
-    (<number> ^one <four>
-              ^two <four>
-              ^three <one>
-              ^four <zero>)
+        (<number> ^one <four>
+                  ^two <four>
+                  ^three <one>
+                  ^four <zero>)
 The "max" alluded to previously determined at runtime to be the largest number that can be represented with *size* digits (i.e. 10{{{^}}}(size)-1. At the end of storage, the agent will interrupt, waiting for confirmation to proceed.
 
 Once all episodes have been stored, the agent proceeds to "testing" mode. This is a sequence of "max" queries to episodic memory. There are two testing modes (set by S1 {{{^}}}test-mode). The default is "increment" where it will try to retrieve episode 1, then 2, then 3, ... max. The "single" testing mode will try to retrieve the same episode (S1 {{{^}}}test-ep) max number of times.

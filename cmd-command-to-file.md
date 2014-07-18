@@ -5,7 +5,7 @@ Dump the printed output and results of a command to a file.
 
 ## Synopsis
 
-    command-to-file [-a] filename command [args]
+        command-to-file [-a] filename command [args]
 
 ## Options
 

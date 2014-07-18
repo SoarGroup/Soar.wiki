@@ -5,8 +5,8 @@ Print memory usage for partial matches.
 
 ## Synopsis
 
-    memories [options] [number]
-    memories production_name
+        memories [options] [number]
+        memories production_name
 
 ## Options
 

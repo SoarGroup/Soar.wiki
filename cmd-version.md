@@ -5,7 +5,7 @@ Returns the version number of the Soar kernel.
 
 ## Synopsis
 
-    version
+        version
 
 ## Description
 

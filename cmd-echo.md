@@ -5,7 +5,7 @@ Print a string to the current output device.
 
 ## Synopsis
 
-    echo [--nonewline] [string]
+        echo [--nonewline] [string]
 
 ## Options
 
@@ -26,7 +26,7 @@ comments or identification strings in a log file.
 
 This example will add these comments to the screen and any open log file.
 
-    echo This is the first run with disks = 12
+        echo This is the first run with disks = 12
 
 ## See Also
 

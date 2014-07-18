@@ -6,12 +6,12 @@ Control the behavior of working memory activation.
 
 ## Synopsis
 
-    wma
-    wma -g|--get <parameter>
-    wma -s|--set <parameter> <value>
-    wma -S|--stats [<statistic>]
-    wma -t|--timers [<timer>]
-    wma -h|--history <timetag>
+        wma
+        wma -g|--get <parameter>
+        wma -s|--set <parameter> <value>
+        wma -S|--stats [<statistic>]
+        wma -t|--timers [<timer>]
+        wma -h|--history <timetag>
 
 ## Options
 
@@ -30,36 +30,36 @@ The `wma` command changes the behavior of and displays information about working
 To get the activation of individual WMEs, use `print -i`.
 To get the reference history of an individual WME, use `wma -h|--history `<`timetag`>. For example:
 
-    print --internal s1
-    (4000016: S1 ^ct 1000000 [3.6])
-    (4: S1 ^epmem E1 [1])
-    (11: S1 ^io I1 [1])
-    (20: S1 ^max 1000000 [3.4])
-    (18: S1 ^name ct [3.4])
-    (4000018: S1 ^operator O1000001 [1] +)
-    (4000019: S1 ^operator O1000001 [1])
-    (3: S1 ^reward-link R1 [1])
-    (8: S1 ^smem S2 [1])
-    (2: S1 ^superstate nil [1])
-    (14: S1 ^top-state S1 [1])
-    (1: S1 ^type state [1])
+        print --internal s1
+        (4000016: S1 ^ct 1000000 [3.6])
+        (4: S1 ^epmem E1 [1])
+        (11: S1 ^io I1 [1])
+        (20: S1 ^max 1000000 [3.4])
+        (18: S1 ^name ct [3.4])
+        (4000018: S1 ^operator O1000001 [1] +)
+        (4000019: S1 ^operator O1000001 [1])
+        (3: S1 ^reward-link R1 [1])
+        (8: S1 ^smem S2 [1])
+        (2: S1 ^superstate nil [1])
+        (14: S1 ^top-state S1 [1])
+        (1: S1 ^type state [1])
 
 The bracketed values are activation. To get the history of an individual element:
 
-    wma --history 18
-    history (60/5999999, first @ d1):
-     6 @ d1000000 (-1)
-     6 @ d999999 (-2)
-     6 @ d999998 (-3)
-     6 @ d999997 (-4)
-     6 @ d999996 (-5)
-     6 @ d999995 (-6)
-     6 @ d999994 (-7)
-     6 @ d999993 (-8)
-     6 @ d999992 (-9)
-     6 @ d999991 (-10)
-    
-    considering WME for decay @ d1019615
+        wma --history 18
+        history (60/5999999, first @ d1):
+         6 @ d1000000 (-1)
+         6 @ d999999 (-2)
+         6 @ d999998 (-3)
+         6 @ d999997 (-4)
+         6 @ d999996 (-5)
+         6 @ d999995 (-6)
+         6 @ d999994 (-7)
+         6 @ d999993 (-8)
+         6 @ d999992 (-9)
+         6 @ d999991 (-10)
+        
+        considering WME for decay @ d1019615
 
 This shows the last 60 references (of 5999999 in total, where the first occurred at decision cycle 1). For each reference, it says how many references occurred in the cycle (such as 6 at decision 1000000, which was one cycle ago at the time of executing this command). Note that references during the current cycle will not be reflected in this command (or computed activation value) until the end of output phase. If `forgetting` is `on`, this command will also display the cycle during which the WME will be considered for decay. Even if the WME is not referenced until then, this is not necessarily the cycle at which the WME will be forgotten. However, it is guaranteed that the WME will not be forgotten before this cycle.
 

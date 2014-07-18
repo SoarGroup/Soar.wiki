@@ -5,8 +5,8 @@ Print items in working memory or production memory.
 
 ## Synopsis
 
-    print [options] [production_name]
-    print [options] identifier|timetag|pattern
+        print [options] [production_name]
+        print [options] identifier|timetag|pattern
 
 ### Default Aliases
 
@@ -70,7 +70,7 @@ memory. It can take several kinds of arguments. When printing items from
 working memory, the Soar objects are printed unless the `--internal` flag is
 used, in which case the wmes themselves are printed.
 
-    (identifier ^attribute value [activation] [+])
+        (identifier ^attribute value [activation] [+])
 
 The activation value is only printed if activation is turned on. See [wma](cmd_wma).
 
@@ -87,33 +87,33 @@ Print the objects in working memory (and their timetags) which have wmes with
 identifier `s1` and value `v2` (note: this will print the entire `s1` object
 for each match found):
 
-    print --internal (s1 ^* v2)
+        print --internal (s1 ^* v2)
 
 Print the Soar stack which includes states and operators:
 
-    print --stack
+        print --stack
 
 Print the named production in its RETE form:
 
-    print -if named*production
+        print -if named*production
 
 Print the names of all user productions currently loaded:
 
-    print -u
+        print -u
 
 Default print vs tree print:
 
-    print s1 --depth 2
-    (S1 ^io I1 ^reward-link R1 ^superstate nil ^type state)
-      (I1 ^input-link I2 ^output-link I3)
-    
-    print s1 --depth 2 --tree
-    (S1 ^io I1)
-      (I1 ^input-link I2)
-      (I1 ^output-link I3)
-    (S1 ^reward-link R1)
-    (S1 ^superstate nil)
-    (S1 ^type state)
+        print s1 --depth 2
+        (S1 ^io I1 ^reward-link R1 ^superstate nil ^type state)
+          (I1 ^input-link I2 ^output-link I3)
+        
+        print s1 --depth 2 --tree
+        (S1 ^io I1)
+          (I1 ^input-link I2)
+          (I1 ^output-link I3)
+        (S1 ^reward-link R1)
+        (S1 ^superstate nil)
+        (S1 ^type state)
 
 ## See Also
 

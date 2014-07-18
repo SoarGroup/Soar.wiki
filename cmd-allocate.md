@@ -5,7 +5,7 @@ Allocate additional 32 kilobyte blocks of memory for a specified memory pool wit
 
 ## Synopsis
 
-    allocate [pool blocks]
+        allocate [pool blocks]
 
 ## Description
 

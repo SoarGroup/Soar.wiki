@@ -5,8 +5,8 @@ Specify format of the name to use for new chunks.
 
 ## Synopsis
 
-    chunk-name-format [-sl] -p [prefix]
-    chunk-name-format [-sl] -c [count]
+        chunk-name-format [-sl] -p [prefix]
+        chunk-name-format [-sl] -c [count]
 
 ## Options
 
@@ -21,11 +21,11 @@ Specify format of the name to use for new chunks.
 
 The short format for naming newly-created chunks is: 
 
-    <prefix><chunknum>
+        <prefix><chunknum>
 
 The long (default) format for naming chunks is:
 
-    <prefix>-<chunknum>*<dc>*<impassetype>*<dcChunknum>
+        <prefix>-<chunknum>*<dc>*<impassetype>*<dcChunknum>
 
 where:
 - `prefix` is a user-definable prefix string; `prefix` defaults to *chunk* when unspecified by the user. It many not contain the character `*`,

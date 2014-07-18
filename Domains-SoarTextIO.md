@@ -25,32 +25,32 @@ Why is this useful? Imagine you have written a Soar agent that solves algebra pr
 
 ### IO link Specification
 
-    ^input-link
-    	^text
-    		^text-input-number <num>
-    		^length <num-words>
-    		^next
-    			^value <word-one>
-    			^next
-    				^value <word-two>
-    				^next 
-    					^value <word-three>
-    					^next
-    						^value nil
-    
-    ^output-link
-    	^text
-    		^text-input-number 1 # Optional
-    		^length 5		   # Optional
-    		^get next-line	   # Optional - used for loading from files
-    		^next
-    			^value <word-one>
-    			^next
-    				^value <word-two>
-    				^next 
-    					^value <word-three>
-    					^next
-    						^value nil
+        ^input-link
+        	^text
+        		^text-input-number <num>
+        		^length <num-words>
+        		^next
+        			^value <word-one>
+        			^next
+        				^value <word-two>
+        				^next 
+        					^value <word-three>
+        					^next
+        						^value nil
+        
+        ^output-link
+        	^text
+        		^text-input-number 1 # Optional
+        		^length 5		   # Optional
+        		^get next-line	   # Optional - used for loading from files
+        		^next
+        			^value <word-one>
+        			^next
+        				^value <word-two>
+        				^next 
+        					^value <word-three>
+        					^next
+        						^value nil
 ### Developer
 
 - Taylor Lafrinere

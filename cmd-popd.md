@@ -6,7 +6,7 @@ directory on the stack. Can be relative pathname or fully specified path.
 
 ## Synopsis
 
-    popd
+        popd
 
 # = Description
 

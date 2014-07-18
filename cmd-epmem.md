@@ -6,17 +6,17 @@ Control the behavior of episodic memory.
 
 ## Synopsis
 
-    epmem
-    epmem -e|--enable|--on
-    epmem -d|--disable|--off
-    epmem -i|--init
-    epmem -g|--get <parameter>
-    epmem -s|--set <parameter> <value>
-    epmem -S|--stats [<statistic>]
-    epmem -t|--timers [<timer>]
-    epmem -v|--viz <episode id>
-    epmem -p|--print <episode id>
-    epmem -b|--backup <file name>
+        epmem
+        epmem -e|--enable|--on
+        epmem -d|--disable|--off
+        epmem -i|--init
+        epmem -g|--get <parameter>
+        epmem -s|--set <parameter> <value>
+        epmem -S|--stats [<statistic>]
+        epmem -t|--timers [<timer>]
+        epmem -v|--viz <episode id>
+        epmem -p|--print <episode id>
+        epmem -b|--backup <file name>
 
 ## Options
 

@@ -25,24 +25,24 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
   
 ### IO link Specification
 
-    (I2 ^disk 1 ^disk 11 ^disk 2 ^disk 10 ^disk 3 ^disk 9 ^disk 4 ^disk 8 ^disk 5
-           ^disk 7 ^disk 6 ^holds H6 ^holds H7 ^holds H5 ^holds H8 ^holds H4
-           ^holds H9 ^holds H3 ^holds H10 ^holds H2 ^holds H11 ^holds H1 ^peg B
-           ^peg A ^peg C)
-      (H6 ^above 7 ^disk 6 ^on A)
-      (H7 ^above 6 ^disk 5 ^on A)
-      (H5 ^above 8 ^disk 7 ^on A)
-      (H8 ^above 5 ^disk 4 ^on A)
-      (H4 ^above 9 ^disk 8 ^on A)
-      (H9 ^above 4 ^disk 3 ^on A)
-      (H3 ^above 10 ^disk 9 ^on A)
-      (H10 ^above 3 ^disk 2 ^on A)
-      (H2 ^above 11 ^disk 10 ^on A)
-      (H11 ^above 2 ^disk 1 ^on A)
-      (H1 ^above none ^disk 11 ^on A)
-    
-    (I3 ^move-disk M1)
-      (M1 ^destination-peg C ^source-peg A)
+        (I2 ^disk 1 ^disk 11 ^disk 2 ^disk 10 ^disk 3 ^disk 9 ^disk 4 ^disk 8 ^disk 5
+               ^disk 7 ^disk 6 ^holds H6 ^holds H7 ^holds H5 ^holds H8 ^holds H4
+               ^holds H9 ^holds H3 ^holds H10 ^holds H2 ^holds H11 ^holds H1 ^peg B
+               ^peg A ^peg C)
+          (H6 ^above 7 ^disk 6 ^on A)
+          (H7 ^above 6 ^disk 5 ^on A)
+          (H5 ^above 8 ^disk 7 ^on A)
+          (H8 ^above 5 ^disk 4 ^on A)
+          (H4 ^above 9 ^disk 8 ^on A)
+          (H9 ^above 4 ^disk 3 ^on A)
+          (H3 ^above 10 ^disk 9 ^on A)
+          (H10 ^above 3 ^disk 2 ^on A)
+          (H2 ^above 11 ^disk 10 ^on A)
+          (H11 ^above 2 ^disk 1 ^on A)
+          (H1 ^above none ^disk 11 ^on A)
+        
+        (I3 ^move-disk M1)
+          (M1 ^destination-peg C ^source-peg A)
 ### Developer
 
 - Taylor Lafrinere

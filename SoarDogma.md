@@ -50,39 +50,39 @@ read but also provides a potentially useful WME for use by other productions.
 The revised production and its companion elaboration are shown in the second
 example.
 
-    sp {propose*recharge*health-BAD
-       (state <s> ^name tanksoar
-                  ^io.input-link <il>)
-       (<il> ^radar.tank.distance > 0
-             ^health < 300
-            -^smell.distance < 4
-            -^sound
-            -^incoming)
-    -->
-       (<s> ^operator <o> +)
-       (<o> ^name recharge-health)
-    }
+        sp {propose*recharge*health-BAD
+           (state <s> ^name tanksoar
+                      ^io.input-link <il>)
+           (<il> ^radar.tank.distance > 0
+                 ^health < 300
+                -^smell.distance < 4
+                -^sound
+                -^incoming)
+        -->
+           (<s> ^operator <o> +)
+           (<o> ^name recharge-health)
+        }
 
-    sp {elaborate*in-danger
-       (state <s> ^name tanksoar
-                  ^io.input-link <il>)
-       (<il> ^radar.tank.distance > 0
-            -^smell.distance < 4
-            -^sound
-            -^incoming)
-    -->
-       (<s> ^in-danger yes)
-    }
-    
-    sp {propose*recharge*health
-       (state <s> ^name tanksoar
-                  ^in-danger yes
-                  ^io.input-link <il>)
-       (<il> ^health < 300)
-    -->
-       (<s> ^operator <o> +)
-       (<o> ^name recharge-health)
-    }
+        sp {elaborate*in-danger
+           (state <s> ^name tanksoar
+                      ^io.input-link <il>)
+           (<il> ^radar.tank.distance > 0
+                -^smell.distance < 4
+                -^sound
+                -^incoming)
+        -->
+           (<s> ^in-danger yes)
+        }
+        
+        sp {propose*recharge*health
+           (state <s> ^name tanksoar
+                      ^in-danger yes
+                      ^io.input-link <il>)
+           (<il> ^health < 300)
+        -->
+           (<s> ^operator <o> +)
+           (<o> ^name recharge-health)
+        }
 
 **Justification**: Smaller productions are easier to re-use and easier to
 understand when you return to them later. Smaller rules also lead to more
@@ -174,22 +174,22 @@ conditions of a rule.
 
 **Example**:
 
-    sp {apply*remove-foo
-       (state <s> ^name my-state
-                  ^operator <o>)
-       (<o> ^name remove-foo)
-    -->
-       (<s> ^foo bar -)           # BAD!
-    }
+        sp {apply*remove-foo
+           (state <s> ^name my-state
+                      ^operator <o>)
+           (<o> ^name remove-foo)
+        -->
+           (<s> ^foo bar -)           # BAD!
+        }
 
-    sp {apply*remove-foo
-       (state <s> ^name my-state
-                  ^operator <o>
-                  ^foo bar)       # Correct
-       (<o> ^name remove-foo)
-    -->
-       (<s> ^foo bar -)
-    }
+        sp {apply*remove-foo
+           (state <s> ^name my-state
+                      ^operator <o>
+                      ^foo bar)       # Correct
+           (<o> ^name remove-foo)
+        -->
+           (<s> ^foo bar -)
+        }
 
 **Justification**: The purpose of a rule is to minimize implicit assumptions.
 
@@ -237,10 +237,10 @@ When possible, avoid rules that test multiple states.
 
 **Example**:
 
-    sp {my-rule
-       (state <s> ^name state1)
-       (state <s> ^name state2)
-    # etc...
+        sp {my-rule
+           (state <s> ^name state1)
+           (state <s> ^name state2)
+        # etc...
 
 **Justification**: This creates multiple matches on the RETE and may, as a
 result, create performance bottlenecks.
@@ -274,14 +274,14 @@ operator).
 
 **Example**:
 
-    sp {xxyyzz
-       (state <s> ^att <v>
-                  ^operator <o>)
-       (<o> ^name xxyyzz
-    -->
-       (<s> ^operator <o> +)
-       (<o> ^name dance)
-    }
+        sp {xxyyzz
+           (state <s> ^att <v>
+                      ^operator <o>)
+           (<o> ^name xxyyzz
+        -->
+           (<s> ^operator <o> +)
+           (<o> ^name dance)
+        }
 
 **Justification**: By violating the intent of the Soar language you will likely
 achieve undesirable results. There is almost certainly a better way of doing
@@ -295,15 +295,15 @@ preference at the same time.
 
 **Example**:
 
-    sp {xxyyzz
-       (state <s> ^att <v>
-                  ^operator <o>)
-       (<o> ^name xxyyzz
-    -->
-       (<s> ^operator <o> +
-            ^att <v> -)
-       (<o> ^name dance)
-    }
+        sp {xxyyzz
+           (state <s> ^att <v>
+                      ^operator <o>)
+           (<o> ^name xxyyzz
+        -->
+           (<s> ^operator <o> +
+                ^att <v> -)
+           (<o> ^name dance)
+        }
 
 **Justification**: By violating the intent of the Soar language you will likely
 achieve undesirable results. There is almost certainly a better way of doing

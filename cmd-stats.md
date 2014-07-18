@@ -5,7 +5,7 @@ Print information on Soar's runtime statistics.
 
 ## Synopsis
 
-    stats [options]
+        stats [options]
 
 ### Default Aliases
 
@@ -118,22 +118,22 @@ code by defining `NO_TIMING_STUFF` (in `kernel.h`) before compilation.
 
 Track per-cycle stats then print them out using default sort:
 
-    stats --track
-    run
-    stop
-    stats --cycle
+        stats --track
+        run
+        stop
+        stats --cycle
 
 Print out per-cycle stats sorting by decision cycle time
 
-    stats --cycle --sort 2
+        stats --cycle --sort 2
 
 Print out per-cycle stats sorting by firing counts, descending
 
-    stats --cycle --sort -4
+        stats --cycle --sort -4
 
 Save per-cycle stats to file `stats.csv`
 
-    ctf stats.csv stats --cycle-csv
+        ctf stats.csv stats --cycle-csv
 
 ## See Also
 

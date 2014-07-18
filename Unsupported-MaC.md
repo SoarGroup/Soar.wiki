@@ -22,12 +22,12 @@ In the missionaries and cannibals problem, three missionaries and three cannibal
   
 ### IO link Specification
 
-    (I2 ^left-bank L1 ^right-bank R4)
-      (L1 ^boat 1 ^cannibals 3 ^missionaries 3 ^other-bank R4)
-      (R4 ^boat 0 ^cannibals 0 ^missionaries 0 ^other-bank L1))
-    
-    (I3 ^move-boat M1)
-      (M1 ^boat 1 ^cannibals 2 ^from-bank L1)
+        (I2 ^left-bank L1 ^right-bank R4)
+          (L1 ^boat 1 ^cannibals 3 ^missionaries 3 ^other-bank R4)
+          (R4 ^boat 0 ^cannibals 0 ^missionaries 0 ^other-bank L1))
+        
+        (I3 ^move-boat M1)
+          (M1 ^boat 1 ^cannibals 2 ^from-bank L1)
 ### Developer
 
 - Taylor Lafrinere
