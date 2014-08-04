@@ -13,6 +13,3 @@
 [Publications](Publications)
 
 [Umich](Umich)
-
-[Back](Home)
-
