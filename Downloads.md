@@ -1,45 +1,54 @@
 
-The current stable version of Soar is **9.3.4**.
+## Soar Suite
 
-This release of Soar continues the 9.3 line which includes modules for reinforcement learning (RL), episodic memory (EpMem), and semantic memory (SMem), as well as everything from previous versions of Soar. It includes a new "forgetting" mechanism, several bug fixes, a new distribution structure, and a simplification of how libraries are built in Soar.  All learning mechanisms are disabled by default.
+[[This category|Downloads]] contains pre-compiled binaries of the Soar Suite.  This is the most common form of Soar that people will download.
 
-[Here are full release notes for the 9.3.4 release](ReleaseNotes#9.3.4).
+## Soar Tutorial
 
-**Note**: If you are new to Soar, you'll probably want to download the [[Soar Tutorial package|SoarTutorial]], which is a single self-contained package with all the things you'll need to go through the Soar Tutorial, namely Soar, the Java Debugger, !VisualSoar, Eaters, !TankSoar, sample agents, and Soar documentation.  It's also an excellent companion download for those reading [The Soar Cognitive Architecture](http://mitpress.mit.edu/catalog/item/default.asp?ttype=2&tid=12784).  The downloads below only contain Soar, !VisualSoar and the debugger.
+If you are new to Soar, this is what you'll want to download.  [[This page|SoarTutorial]] contains a single self-contained package with all the things you'll need to go through the Soar Tutorial, namely Soar, the Java Debugger, !VisualSoar, Eaters, !TankSoar, sample agents, and Soar documentation.  It's also an excellent companion download for those reading [The Soar Cognitive Architecture](http://mitpress.mit.edu/catalog/item/default.asp?ttype=2&tid=12784).
 
-### Prerequisites
+## Agents
 
-Downloading and installing Java is required since most users will want to use the Soar Java Debugger and other Soar components written in Java. 
+[This category](DLCategory-Agents) contains a variety of agents developed for a wide range of different tasks and environments.  You will find a full description of the agent, its capabilities and problem solving approach as well, as a download link.  If the agent requires an environment, a link will be provided.
 
-- If you are running Ubuntu Linux or OSX, you probably already have Java installed.
-- Otherwise, you can download the [latest version of the Sun JRE or JDK here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
-- **Important**: the 64-bit version of Soar require the 64-bit version Java!  Make sure to download the correct one.
+## Agent Development Tools
 
-### = Windows =
+[This category](DLCategory-AgentDev) contains tools to help you deveop your Soar agents.  This includes IDEs for developing Soar agents, a variety of both real-time and offline debugging tools and some syntax coloring add-ons for certain text editors.
 
-1. Determine if you're running 32- or 64-bit Windows.[Click here if you need help figuring out which type of Windows you are running.](http://windows.microsoft.com/en-US/windows-vista/32-bit-and-64-bit-Windows-frequently-asked-questions)
-1. Download the appropriate version of Soar
-- [9.3.4 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-32bit.zip)
-- [9.3.4 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-64bit.zip)
+## Domains =
 
-### = OS X =
+[This category](DLCategory-Domains) contains an extensive list of domains you can develop agents in.  Some are game-like environment simulators while other provide access to an external knowledge source for your agent to process and manipulate, for example !WordNet or SoarQnA.
 
-- [9.3.4 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-OSX.zip)
+All of these domains are fully interfaced with Soar already.
 
-### = Linux =
+## Agent Generation Tools
 
-1. Determine if you're running 32- or 64-bit Linux. If the command `uname -m` yields `x86_64`, you have a 64-bit Linux OS.
-1. Download the appropriate version of Soar
-- [9.3.4 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-32bit.zip)
-- [9.3.4 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-64bit.zip)
+[This category](DLCategory-AgentGen) contains programs that will dynamically generate an agent based on some sort of declarative representation, for example the *Game Description Language* used by the General Game Playing project.
 
-### = Others =
+## Domain Generation Tools
 
-- Follow the [[instructions|Build]] for building Soar from the platform-independent source code.
+[This category](DLCategory-DomainGen) contains programs that will dynamically generate a domain for your agents based on some sort of declarative representation, for example the Planning Domain Definition Language.
 
-### Usage
+## Soar Experimental Modules
 
-1. Download
-1. Extract to the folder of your choice
-1. Navigate to the folder you extracted to
-1. Double click batch/shell/command files such as `SoarJavaDebugger.bat`.
+[This category](DLCategory-SoarExperimental) contains possible extensions to Soar that are not yet ready to be included in the release version of Soar.
+
+## Domain Development Code
+
+[This category](DLCategory-ExampleCode) contains example code and wrapper functions to help you build your own environments in a variety of language, namely C++, PhP, Python, Java and C.  There are two actual external environments among these examples.
+
+## Unsupported Example Code
+
+[This category](DLCategory-Unsupported) contains a variety of small projects that you can use to learn more about how to interface to Soar.  While we no longer actively support these projects, they should still work.
+
+## Deprecated Projects
+
+[This category](DLCategory-Deprecated) contains projects that are now considered completely deprecated.  These projects are not supported in any way.  Any source code you may find in their wiki pages may or may not still work.  They are included here for historical/research purposes and as a possible source of example code.
+
+## Soar Suite Archives
+
+[[This category|SoarSoftware]] contains an archive of all previous releases of Soar.
+
+## Release Note Archives
+
+[[This category|ReleaseNotes]] contains release notes for all previous releases of Soar.
