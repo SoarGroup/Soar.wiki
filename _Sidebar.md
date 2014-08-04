@@ -4,7 +4,7 @@
 
 [Documentation](Documentation)
 
-[Downloads](Downloads)
+[Downloads](DLCategory-Downloads)
 
 [Home](Home)
 
