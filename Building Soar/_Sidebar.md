@@ -1,18 +1,21 @@
-[BuildGetSource](BuildGetSource)
+[Soar Wiki Home](Home)
 
-[BuildLibrarySearchPaths](BuildLibrarySearchPaths)
+***
 
-[BuildLinux](BuildLinux)
+[Getting the Source Code](BuildGetSource)
 
-[BuildMac](BuildMac)
+[Building Linux](BuildLinux)
 
-[BuildOverview](BuildOverview)
+[Building OS X](BuildMac)
 
-[BuildSconsScript](BuildSconsScript)
+[Building Windows](BuildWindows)
 
-[BuildWindows](BuildWindows)
+***
 
-[ConfigEclipse](ConfigEclipse)
+[Building Individual Subcomponents](BuildOverview)
 
-[Back](Home)
+[SCons Script Documentation](BuildSconsScript)
 
+[How Library Search Paths Work](BuildLibrarySearchPaths)
+
+[Configuring Eclipse](ConfigEclipse)

@@ -1,22 +1,23 @@
-[Domains-Dice](Domains-Dice)
+[Downloads](Downloads)
 
-[Domains-Eaters](Domains-Eaters)
+***
 
-[Domains-InfiniteMario](Domains-InfiniteMario)
+[Dice](Domains-Dice)
 
-[Domains-RoomsWorld](Domains-RoomsWorld)
+[Eaters](Domains-Eaters)
 
-[Domains-SoarQnA](Domains-SoarQnA)
+[Infinite Mario](Domains-InfiniteMario)
 
-[Domains-SoarTextIO](Domains-SoarTextIO)
+[Rooms World](Domains-RoomsWorld)
 
-[Domains-TankSoar](Domains-TankSoar)
+[Soar QnA](Domains-SoarQnA)
 
-[Domains-Taxi](Domains-Taxi)
+[Soar Text IO](Domains-SoarTextIO)
 
-[Domains-WordNetJustin](Domains-WordNetJustin)
+[TankSoar](Domains-TankSoar)
 
-[Domains-WordNetNate](Domains-WordNetNate)
+[Taxi](Domains-Taxi)
 
-[Back](Downloads)
+[WordNet](Domains-WordNetNate)
 
+[WordNet with Parse Trees](Domains-WordNetJustin)

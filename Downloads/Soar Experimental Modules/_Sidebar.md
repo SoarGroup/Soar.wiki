@@ -1,4 +1,7 @@
-[SoarExperimentalSVS](SoarExperimentalSVS)
+[Downloads](Downloads)
 
-[Back](Downloads)
+***
+
+[Soar Visual System](SoarExperimentalSVS)
+
 

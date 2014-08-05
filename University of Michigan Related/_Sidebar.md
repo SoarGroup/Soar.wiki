@@ -1,8 +1,11 @@
-[ConferenceSchedule](ConferenceSchedule)
+[Soar Wiki Home](Home)
 
-[ReleasePreparation](ReleasePreparation)
+***
 
-[RoboticsNotes](RoboticsNotes)
+[Conferences](ConferenceSchedule)
 
-[Back](Home)
+[Robotics Notes](RoboticsNotes)
 
+[Soar Release Preparation](ReleasePreparation)
+
+[Soar Workshop Proceedings](http://sitemaker.umich.edu/soar/soar_workshop_proceedings)

@@ -1,4 +1,6 @@
-[AgentGenGGP](AgentGenGGP)
+[Downloads](Downloads)
 
-[Back](Downloads)
+***
+
+[GGP Translator](AgentGenGGP)
 

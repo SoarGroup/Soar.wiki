@@ -1,108 +1,53 @@
-[Agent-Algebra](Agent-Algebra)
+[Downloads](Downloads)
 
-[Agent-Arithmetic-Smem](Agent-Arithmetic-Smem)
+***
 
-[Agent-Arithmetic](Agent-Arithmetic)
+[Algebra Agent](Agent-Algebra)
 
-[Agent-BW-Hierarchical](Agent-BW-Hierarchical)
+[Arithmetic Agent](Agent-Arithmetic)
 
-[Agent-BW-HierarchicalLookAhead](Agent-BW-HierarchicalLookAhead)
+[Arithmetic Semantic Memory Agent](Agent-Arithmetic-Smem)
 
-[Agent-BW-LookAhead](Agent-BW-LookAhead)
+[Blocks World Agents](Agent-BW-Simple)
 
-[Agent-BW-LookAheadStateEvaluation](Agent-BW-LookAheadStateEvaluation)
+[Counting Agent](Agent-Count-Test)
 
-[Agent-BW-RL](Agent-BW-RL)
+[Eaters Agents](Agent-Eaters-AdvancedMovebot)
 
-[Agent-BW-Simple](Agent-BW-Simple)
+[Episodic Memory Counting](Agent-countepmem)
 
-[Agent-BW-Subgoaling](Agent-BW-Subgoaling)
+[Epsidoci Memory Tutorial](Agent-epmemtutorial)
 
-[Agent-BW-SubgoalingRL](Agent-BW-SubgoalingRL)
+[Graph Search Agent](Agent-GraphSearch)
 
-[Agent-Count-Test](Agent-Count-Test)
+[Graph Search SMem Agent](Agent-GraphSearch-SMem)
 
-[Agent-countepmem](Agent-countepmem)
+[Hello World Rule Agent](Agent-HelloWorldRule)
 
-[Agent-Eaters-AdvancedMoveBot](Agent-Eaters-AdvancedMoveBot)
+[Hello World Operator Agent](Agent-HelloWorldOp)
 
-[Agent-Eaters-Jump](Agent-Eaters-Jump)
+[Infinite Mario RL](Agent-InfiniteMario-RL)
 
-[Agent-Eaters-JumpMove](Agent-Eaters-JumpMove)
+[KB Agent](Agent-kb)
 
-[Agent-Eaters-Move](Agent-Eaters-Move)
+[Left Right Agent](Agent-leftright)
 
-[Agent-Eaters-MoveNorth](Agent-Eaters-MoveNorth)
+[Missionaries and Cannibals](Agent-Missionary-Simple)
 
-[Agent-Eaters-MoveNorth2](Agent-Eaters-MoveNorth2)
+[RL Unit Tests Agents](Agent-rlunit)
 
-[Agent-Eaters-MoveToFood](Agent-Eaters-MoveToFood)
+[Semantic Memory Tutorial](Agent-semmemtutorial)
 
-[Agent-Eaters-SemanticErrors](Agent-Eaters-SemanticErrors)
+[Soar 7 Agents](Agent-soar7)
 
-[Agent-Eaters-SyntaxErrors](Agent-Eaters-SyntaxErrors)
+[SoarTextIO Adder Demo AGent](Agent-SoarTextIO-Adder)
 
-[Agent-eightpuzzle](Agent-eightpuzzle)
+[TankSoar Agents](Agent-TankSoar-Wander)
 
-[Agent-epmemtutorial](Agent-epmemtutorial)
+[Taxi Agents](Agent-Taxi-RL)
 
-[Agent-fifteenpuzzle](Agent-fifteenpuzzle)
+[Tile Puzzle Agents](Agent-eightpuzzle)
 
-[Agent-GraphSearch-SMem](Agent-GraphSearch-SMem)
+[Towers of Hanoi Agents](Agent-ToH-Simple)
 
-[Agent-GraphSearch](Agent-GraphSearch)
-
-[Agent-HelloWorldOp](Agent-HelloWorldOp)
-
-[Agent-HelloWorldRule](Agent-HelloWorldRule)
-
-[Agent-InfiniteMario-RL](Agent-InfiniteMario-RL)
-
-[Agent-kb](Agent-kb)
-
-[Agent-leftright](Agent-leftright)
-
-[Agent-Missionary-Planning](Agent-Missionary-Planning)
-
-[Agent-Missionary-Simple](Agent-Missionary-Simple)
-
-[Agent-qna-test](Agent-qna-test)
-
-[Agent-rlunit](Agent-rlunit)
-
-[Agent-semmemtutorial](Agent-semmemtutorial)
-
-[Agent-soar7](Agent-soar7)
-
-[Agent-SoarTextIO-Adder](Agent-SoarTextIO-Adder)
-
-[Agent-TankSoar-Mapping](Agent-TankSoar-Mapping)
-
-[Agent-TankSoar-Obscure](Agent-TankSoar-Obscure)
-
-[Agent-TankSoar-Simple](Agent-TankSoar-Simple)
-
-[Agent-TankSoar-SimpleSound](Agent-TankSoar-SimpleSound)
-
-[Agent-TankSoar-Wander](Agent-TankSoar-Wander)
-
-[Agent-Taxi-HRL](Agent-Taxi-HRL)
-
-[Agent-Taxi-RL](Agent-Taxi-RL)
-
-[Agent-ToH-Recursive](Agent-ToH-Recursive)
-
-[Agent-ToH-Simple](Agent-ToH-Simple)
-
-[Agent-WJ-Hierarchical](Agent-WJ-Hierarchical)
-
-[Agent-WJ-LookAhead](Agent-WJ-LookAhead)
-
-[Agent-WJ-RL](Agent-WJ-RL)
-
-[Agent-WJ-Simple](Agent-WJ-Simple)
-
-[Agent-WJ-Tie](Agent-WJ-Tie)
-
-[Back](Downloads)
-
+[Water Jug Agents](Agent-WJ-Simple)

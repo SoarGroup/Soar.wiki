@@ -1,20 +1,36 @@
-[DLCategory-AgentDev](DLCategory-AgentDev)
+[Soar Wiki Home](Home)
 
-[DLCategory-AgentGen](DLCategory-AgentGen)
+***
 
-[DLCategory-Agents](DLCategory-Agents)
+[Download Soar Suite](Downloads)
 
-[DLCategory-Deprecated](DLCategory-Deprecated)
+[Soar Tutorial](SoarTutorial)
 
-[DLCategory-DomainGen](DLCategory-DomainGen)
+***
 
-[DLCategory-Domains](DLCategory-Domains)
+[Agents](DLCategory-Agents)
 
-[DLCategory-ExampleCode](DLCategory-ExampleCode)
+[Agent Development Tools](DLCategory-AgentDev)
 
-[DLCategory-SoarExperimental](DLCategory-SoarExperimental)
+[Domains](DLCategory-Domains)
 
-[DLCategory-Unsupported](DLCategory-Unsupported)
+***
 
-[Back](Home)
+[Agent Generation Tools](DLCategory-AgentGen)
+
+[Domain Generation Tools](DLCategory-DomainGen)
+
+[Soar Experimental Modules](DLCategory-SoarExperimental)
+
+[Domain Development Code](DLCategory-ExampleCode)
+
+[Unsupported Example Code](DLCategory-Unsupported)
+
+[Deprecated Projects](DLCategory-Deprecated)
+
+***
+
+[Soar Suite Archives](SoarSoftware)
+
+[Release Note Archives](ReleaseNotes)
 

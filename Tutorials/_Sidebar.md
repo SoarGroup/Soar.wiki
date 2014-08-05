@@ -1,12 +1,13 @@
-[BuildingSMLClients](BuildingSMLClients)
+[Soar Wiki Home](Home)
 
-[IntroSoarDebugger](IntroSoarDebugger)
+***
 
-[SMLQuickStartGuide](SMLQuickStartGuide)
+[Soar Tutorial](SoarTutorial)
 
-[SoarDogma](SoarDogma)
+[Intro to the Soar Debugger](IntroSoarDebugger)
 
-[SoarTutorial](SoarTutorial)
+[Soar Dogma](SoarDogma)
 
-[Back](Home)
+[SML Quick Start Guide](SMLQuickStartGuide)
 
+[How to compile SML clients](BuildingSMLClients)

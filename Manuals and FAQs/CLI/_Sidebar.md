@@ -1,4 +1,4 @@
-[Back](Documentation)
+[Manuals and FAQs](Documentation)
 
 [cmd-add-wme](cmd-add-wme)
 

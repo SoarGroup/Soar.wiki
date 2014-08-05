@@ -1,12 +1,13 @@
-[CommandIndex](CommandIndex)
+[Soar Wiki Home](Home)
 
-[CommandLineInterface](CommandLineInterface)
+***
 
-[FAQ](FAQ)
+[Soar Manual](SoarManual)
 
-[SoarManual](SoarManual)
+[Command Line Help](CommandLineInterface)
 
-[VSKeyBindings](VSKeyBindings)
+[Soar FAQ](http://acs.ist.psu.edu/soar-faq/soar-faq.html)
 
-[Back](Home)
+[Soar Technical FAQ](FAQ)
 
+[VisualSoar Key Bindings](VSKeyBindings)

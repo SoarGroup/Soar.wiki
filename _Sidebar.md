@@ -1,15 +1,15 @@
-[Build](Build)
-
-[Developing-For-Soar](Developing-For-Soar)
-
-[Documentation](Documentation)
+[Soar Wiki Home](Home)
 
 [Downloads](DLCategory-Downloads)
 
-[Home](Home)
+[Manuals and FAQs](Documentation)
 
-[Programming-Soar-Agents](Programming-Soar-Agents)
+[Tutorials](Programming-Soar-Agents)
+
+[Building Soar](Build)
+
+[Technical Documentation](Developing-For-Soar)
 
 [Publications](Publications)
 
-[Umich](Umich)
+[University of Michigan Related](Umich)

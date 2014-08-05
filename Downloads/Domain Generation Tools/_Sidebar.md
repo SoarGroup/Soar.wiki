@@ -1,4 +1,5 @@
-[DomainGenPDDL](DomainGenPDDL)
+[Downloads](Downloads)
 
-[Back](Downloads)
+***
 
+[PDDL Translator](DomainGenPDDL)
