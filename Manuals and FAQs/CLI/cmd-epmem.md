@@ -8,6 +8,7 @@ Control the behavior of episodic memory.
         epmem -e|--enable|--on
         epmem -d|--disable|--off
         epmem -i|--init
+        epmem -c|--close
         epmem -g|--get <parameter>
         epmem -s|--set <parameter> <value>
         epmem -S|--stats [<statistic>]
