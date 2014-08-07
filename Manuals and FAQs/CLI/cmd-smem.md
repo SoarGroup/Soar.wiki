@@ -47,7 +47,7 @@ Due to the large number of parameters, the `smem` command uses the
 switches for each parameter.  Running `smem` without any switches
 displays a summary of the parameter settings.
 
-### = Main Parameters =
+### Main Parameters
 
 <table>
   <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
@@ -102,7 +102,7 @@ The `merge` parameter controls how the augmentations of retrieved long-term iden
 
 The `mirroring` parameter controls a useful form of automatic encoding. If enabled (`on`), all changes to long-term identifiers (LTIs) in working memory are "mirrored" to semantic memory (assuming the LTI in working memory has at least one augmentation - i.e. no accidental clearing). The `mirrors` statistic is incremented for each LTI that is updated in this way.
 
-### = Activation Parameters =
+### Activation Parameters
 
 <table>
   <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
@@ -116,7 +116,7 @@ The `mirroring` parameter controls a useful form of automatic encoding. If enabl
 
 If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set.
 
-### = Performance Parameters =
+### Performance Parameters
 
 <table>
   <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>

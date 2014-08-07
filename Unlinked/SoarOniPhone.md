@@ -16,11 +16,11 @@ Here are the basic steps, with more detail below:
 1. Rename appropriate source files to .mm (to enable C++)
 1. Include the appropriate headers in your source
 
-### = Soar Includes =
+### Soar Includes
 
 The easiest way to do this is to download a release and point XCode to the "include" directory. In Build Path, look for "Header Search Paths".
 
-### = Soar Static Libraries =
+### Soar Static Libraries
 
 The basic process is to compile Soar statically for an iPhone-specific architecture and SDK:
 
@@ -29,11 +29,11 @@ The basic process is to compile Soar statically for an iPhone-specific architect
 
 All lib`*`.a files in the out/lib folder should be added to your project (drag+drop), except for SQLite.
 
-### = Rename Source Files =
+### Rename Source Files
 
 XCode allows you to use C++ if your source file is named with a .mm (vs. .m) extension. This will make for the easiest transition for non-Objective-C programmers.
 
-### = Include Headers =
+### Include Headers
 
 In addition to the usual SML headers:
 

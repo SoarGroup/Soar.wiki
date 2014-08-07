@@ -16,7 +16,7 @@ http://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/r
 
 The generated agent contains productions that initialize the game state, proposal rules that propose legal moves, and application rules that update the game state when legal moves are executed. It does not contain any other knowledge, such as which moves to choose or what kinds of heuristics to use.
 
-### = Content Descriptions =
+### Content Descriptions
 
 - translate.py    - The main Python script to run.
 - common.soar     - Productions that need to be included by all generated agents.
@@ -24,7 +24,7 @@ The generated agent contains productions that initialize the game state, proposa
 - trans/          - Directory containing Python code that does the actual work.
 
 
-### = Notes =
+### Notes
 
 The generated agent will reference the file "common.soar", so please make sure it's in the same directory or edit the first line of the generated agent file.
 

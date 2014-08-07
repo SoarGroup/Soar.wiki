@@ -51,7 +51,7 @@ displays a summary of the parameter settings.
   <tr><td>`update-log-path`</td><td>File to log information about RL rule updates</td><td>`""`, `<filename>`</td><td>`""`</td></tr>
 </table>
 
-### = Apoptosis Parameters =
+### Apoptosis Parameters
 
 <table>
   <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>

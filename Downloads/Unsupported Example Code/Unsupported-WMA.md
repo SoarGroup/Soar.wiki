@@ -6,15 +6,15 @@ This is a simple pair of scripts to help debug/visualize working-memory activati
   
 ### Documentation
 
-### = Usage: Prerequisites =
+### Usage: Prerequisites
 
 The first script is written in C++ (for speed reasons), whereas the second is in PHP. Thus, you will a Soar distribution to link the C++ program and the PHP CLI on the system to run.
 
-### = Usage: Building =
+### Usage: Building
 
 Included is a build script (build.sh) that works on Mac, assuming the SOAR_HOME environmental variable has been defined. This should also work on Linux. It has not been tested on Windows.
 
-### = Usage: Running =
+### Usage: Running
 
 The data producer (gen_wma.cpp) has hard-coded the agent file it's going to use (agent.soar). I've provided one such agent as an example, which simply counts and, using mods, has rules match WMEs on fixed patterns. It will output wma_#.txt for each decision, where # refers to that decision number. The number of decisions to run is provided as a command-line parameter.
 

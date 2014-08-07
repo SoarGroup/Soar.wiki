@@ -2,7 +2,7 @@
 This section is not about building Soar, but running the executables that
 you've built. 
 
-### = Linux =
+### Linux
 
 In Linux, the GNU linker provides an -rpath flag that hard codes
 library search paths into executables. We use this flag for all native
@@ -14,7 +14,7 @@ libraries to different relative directories, you should be able to just
 run the executables without doing anything special. If you are having
 problems, you should manually set LD_LIBRARY_PATH.
 
-### = Mac OS X =
+### Mac OS X
 
 Dynamic libraries on OS X have the concept of install_name. Basically,
 shared libraries have a full path hard-coded into them when they are
@@ -38,7 +38,7 @@ In the latter case, every program you build from then on will look for the libra
 Please consult the system man page for that command for further information.
 
 
-### = Windows =
+### Windows
 
 Windows searches the executable's directory for needed libraries by
 default, and since all Soar libraries and executables are in the same
@@ -50,7 +50,7 @@ order, see
 
 http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586%28v=vs.85%29.aspx
 
-### = If You have Trouble With The Above =
+### If You have Trouble With The Above
 
 Because the Soar libraries are not installed to standard
 locations such as /usr/lib on Linux or C:\Windows\System32 on Windows,

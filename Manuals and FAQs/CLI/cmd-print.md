@@ -18,7 +18,7 @@ Print items in working memory or production memory.
 
 ### Printing items in production memory
 
-### = What productions to print: =
+### What productions to print:
 
 <table>
   <tr><td>`-a, --all`</td><td>print the names of all productions currently loaded</td></tr>
@@ -31,7 +31,7 @@ Print items in working memory or production memory.
   <tr><td>`production_name`</td><td>print the production named `production-name`</td></tr>
 </table>
 
-### = How to print the productions: =
+### How to print the productions:
 
 <table>
   <tr><td>`-f, --full`</td><td>When printing productions, print the whole production. This is the default when printing a named production.</td></tr>

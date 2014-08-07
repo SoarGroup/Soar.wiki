@@ -19,7 +19,7 @@
 
 ### Documentation
 
-### = Component Overview =
+### Component Overview
 
 1. April
 - [- A major part of the project is the april libraries in the april.jar file. These contain all sorts of component and utility functions, including most of the simulator and 3D viewer code (Vis), and math routines and such.
@@ -31,7 +31,7 @@
 1. soarrobot
 - The soarrobot project contains three Eclipse projects: !SoarRobotServer for the main simulator components, !SoarRobotTablet for a component that runs on the Android Galaxy tablet, and !SoarRobotLibrary for shared code between the two.
 
-### = Entry Point =
+### Entry Point
 
 The Application class (edu.umich.robot.Application) in the !SoarRobotServer project serves as an entry point for the application. This program serves as a manager/container for most of the other components.
 
@@ -41,7 +41,7 @@ The headless/batch mode grabs configurations from a file (or multiple files) and
 
 The GUI uses a configuration file or prompts the user to find one. Defaults exist in config basic. 3x3.txt is a good one to start with.
 
-### = Configuration Files =
+### Configuration Files
 
 Configuration files are based on a configuration file utility in the april libraries. See april.config.Config and friends. !ConfigUtil is used to load configuration files initially. Config files are key-value pairs with syntactic sugar to make things easy to read.
             splinters = seek;
@@ -75,7 +75,7 @@ All entries should end on a semicolon. All whitespace is ignored unless "it is i
            many = ["one", "two", "three"];
 Everything is stored as a string. It is converted to a type when you read it. If you know that robot.pose is an array of floats, you'll call getDoubles(). If any fail to convert, you'll get an exception.
 
-### = Configuration Content =
+### Configuration Content
 
 Configuration files contain the following stuff:
 
@@ -103,7 +103,7 @@ Configuration files are usually started by hand but then tweaked and written out
 
 When the app writes out the config file, it does so in the flat format where everything is explitly key/value pairs with array values of strings.
 
-### = GUI Applicaiton =
+### GUI Applicaiton
 
 Most of the time, the simulator is started in the GUI/interactive mode as opposed to the data-collecting, headless, batch mode.
 
@@ -111,7 +111,7 @@ A simple swing application is started with a 3D view in to the environment and a
 
 Right click the controller's list to associate a Soar agent.
 
-### = Robot Controllers =
+### Robot Controllers
 
 Robot controllers are things that, well, control the robots. The gamepad is a simple robot controller. Another one could be the web interface that was never ported over from the old sproom code. The main robot controller is Soar.
 
@@ -119,16 +119,16 @@ Robots are initially created with no controller. If their configuration includes
 
 The only gamepad currently supported is the Logitech Wireless.
 
-### = Feedback =
+### Feedback
 
 Below the 3D scene is a feedback window with output sometimes useful for
 debugging agents. 
 
-### = Controller =
+### Controller
 
 The GUI creates the main program controller. Many of the GUI actions interact with this controller. The controller manages Soar and Soar agents, robots and their controllers, the simulator and other components.
 
-### = Event System =
+### Event System
 
 Many of the messages passed from controller to controller are though events. There are three types of event managers and events:
 
@@ -138,7 +138,7 @@ Many of the messages passed from controller to controller are though events. The
 
 The event types are switched using classes. Registering for a parent class registers you for all derived class event types. Events fire with a new instance of the event class. Event parameters are passed in to the event object. Events are (should be) immutable (actually I think some arent. Most are).
 
-### = Simulator =
+### Simulator
 
 A member of the Controller, the simulator is implemented in the april code and takes an initial configuration file to bootstrap. 
 
@@ -146,7 +146,7 @@ The simulator takes the image, image origin, and meters per pixel and uses this 
 
 ### IO link Specification
 
-### = Input Link =
+### Input Link
 
 At the top level there are the following identifiers:
 
@@ -159,7 +159,7 @@ At the top level there are the following identifiers:
 - *objects*: Information about objects detected by the simulated object sensor
 - *lidar*: Laser range finder data
 
-### = Time =
+### Time
 
 - __seconds__ (*int*) (positive seconds): Use to measure elapsed time only.
 - __microseconds__ (*int*) (microseconds 0 to 999999): Fraction of second, use to measure elapsed time only.
@@ -168,7 +168,7 @@ Use time.__seconds__ and time.__microseconds__ to measure elapsed time
 only--they are not related to any other notion of system or wall-clock
 time. Real current time is not implemented.
 
-### = Configuration =
+### Configuration
 
 - Reports all current settings of output-link.configure.
 - *limits.velocity*
@@ -192,7 +192,7 @@ Current interface configuration, configurable using the output link configure co
 
 Additionally, some non-configurable information is presented on the __configuration__ input link.
 
-### = Self =
+### Self
 
 - __name__ (*string*): Agent name.
 - __area__ (*int*): Unique identifying number for area/room.
@@ -213,7 +213,7 @@ Self contains data about the robot itself.
 __self.pose__ gives information about the robot's position and velocity. This information is an aggregate of mapping and navigational subsystems (such as odometry or external localizers) between the interface and the
 simulation or hardware. The origin can be configured using the configure command.
 
-### = Waypoints =
+### Waypoints
 
 - *waypoint*: One for each registered and enabled waypoint.
 - __id__ (*any type*): User-defined unique identifier in user-defined type.
@@ -227,7 +227,7 @@ simulation or hardware. The origin can be configured using the configure command
 
 The Soar interface allows agents to define arbitrary points in space as named waypoints. Waypoints that are defined and enabled (they are enabled by default when defined) show up under the __waypoints__ identifier. Distance to and useful angles are calculated to the waypoint.
 
-### = Received Messages =
+### Received Messages
 
 - *message*: One for each received message.
 - __id__ (*int*): Unique identifying number for message.
@@ -247,14 +247,14 @@ For example, matching on "go to waypoint alpha" from alice:
     (<w3> ^word waypoint ^next <w4>)
     (<w4> ^word alpha ^next nil)
 }}}
-### = Lidar =
+### Lidar
 
 - *range*: One per range to be measured (default is 5).
 - __id__ (*int*): `-nranges / 2 to nranges / 2`, 0 is straight ahead (so, with 5, -2, -1, 0, 1, 2).
 - __distance__ (*float*): Measured distance.
 - __relative-bearing__ (*angle-resolution type*): Relative bearing to measured distance.
 
-### = Area Description =
+### Area Description
 
 - __id__ (*int*): Unique identifying number for area/room.
 - __type__ (*string*) (door, room): Type of room.
@@ -278,7 +278,7 @@ For example, matching on "go to waypoint alpha" from alice:
 
 Area descriptions currently assume rectangular rooms with walls and gateways aligned with the x/y axes. The rooms may be comprised of multiple areas connected with virtual or "open" walls so that more complex (non-rectangular) rooms may be represented as compositions of rectangular rooms.
 
-### = Objects =
+### Objects
 
 - *object*: One for each detected object
 - __type__ (*string*) (block, brick, ball, player): Type of object.
@@ -302,7 +302,7 @@ Objects in the world are sensed with some of these application-specific properti
 - __diffuse-wire__ (*string*) (red, green, blue): Which wire diffuses it.
 - __diffused__ (*string*) (true, false): Object (diffusible only) is diffused.
 
-### = Output Link =
+### Output Link
 
 A note about status error: most commands that return with status error will have an error message attached for debugging. Example:
 
@@ -311,7 +311,7 @@ A note about status error: most commands that return with status error will have
     (<s> ^io.output-link.set-velocity <sv>)
     (<sv> ^status error ^message |set-velocity: Unable to parse linear-velocity| )
 }}}
-### = Drive Commands =
+### Drive Commands
 
 Only *one* of the drive commands can be issued at a time. If more than one command is issued, the system arbitrarily picks one unless one of them is __estop__, which overrides all other drive commands.
 
@@ -359,7 +359,7 @@ For all drive commands:
 - *estop*: Emergency/all stop.
 - __status__ (*string*) (accepted, complete)
 
-### = Effector and Robot State Commands =
+### Effector and Robot State Commands
 
 - *get-object*: Pick up an object.
 - __id__ (*int*): Target object id.
@@ -395,7 +395,7 @@ For all drive commands:
 - __code__ (*int*): Passcode.
 - __status__ (*string*) (accepted, complete, error)
 
-### = Waypoint Commands =
+### Waypoint Commands
 
 - *add-waypoint*: Enter a waypoint into the system, enabled.
 - __id__ (*any type*): User-defined identifier string, type will be replicated on input-link.
@@ -413,7 +413,7 @@ For all drive commands:
 - __id__ (*any type*)
 - __status__ (*string*) (accepted, complete, error)
 
-### = Communication Commands =
+### Communication Commands
 
 Messages sent will appear on the input link after a one-decision-cycle delay.
 
@@ -437,7 +437,7 @@ __io.input-link.self.received-messages.message.id__
 - *clear-messages*: Remove all messages from received-messages list.
 - __status__ (*string*) (accepted, complete)
 
-### = Configure Commands =
+### Configure Commands
 
 - __length-units__ (*string*) (meters, feet): Units to use for length in I/O (globally).
 - __angle-units__ (*string*) (radians, degrees): Units to use for angle measurement in I/O (globally).

@@ -15,25 +15,25 @@ Downloading and installing Java is required since most users will want to use th
 - Otherwise, you can download the [latest version of the Sun JRE or JDK here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 - **Important**: the 64-bit version of Soar require the 64-bit version Java!  Make sure to download the correct one.
 
-### = Windows =
+### Windows
 
 1. Determine if you're running 32- or 64-bit Windows.[Click here if you need help figuring out which type of Windows you are running.](http://windows.microsoft.com/en-US/windows-vista/32-bit-and-64-bit-Windows-frequently-asked-questions)
 1. Download the appropriate version of Soar
 - [9.3.4 for Windows, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-32bit.zip)
 - [9.3.4 for Windows, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Windows-64bit.zip)
 
-### = OS X =
+### OS X
 
 - [9.3.4 for Mac, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-OSX.zip)
 
-### = Linux =
+### Linux
 
 1. Determine if you're running 32- or 64-bit Linux. If the command `uname -m` yields `x86_64`, you have a 64-bit Linux OS.
 1. Download the appropriate version of Soar
 - [9.3.4 for Linux, 32-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-32bit.zip)
 - [9.3.4 for Linux, 64-bit](http://web.eecs.umich.edu/~soar/downloads/SoarSuite/SoarSuite-9.3.4-Linux-64bit.zip)
 
-### = Others =
+### Others
 
 - Follow the [[instructions|Build]] for building Soar from the platform-independent source code.
 

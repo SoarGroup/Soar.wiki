@@ -11,7 +11,7 @@ This project is a word sense disambiguation task that involves some preliminary 
 
 ### Documentation
 
-### = Data Source =
+### Data Source
 
 We are using data from the WN-LEXICAL project:
 - Project: http://sourceforge.net/projects/actr-wn-lexical/
@@ -19,7 +19,7 @@ We are using data from the WN-LEXICAL project:
 
 From the project page, download the wn-lexical-data for the version of !WordNet of interest. Once extracted, WNChunks.data is the file of interest.
 
-### = Conversion =
+### Conversion
 
 The data files in this project contain ACT-R chunks. The conversion to Soar's semantic memory declarative add is basically string replacement. We have a PHP script to perform this conversion on our [git repository](https://github.com/SoarGroup/Domains-WordNet). The script takes via standard-in a data file from WN-LEXICAL and outputs a valid semantic memory declarative add statement. For example: 
 
@@ -32,7 +32,7 @@ This conversion is very fast (~30s) and produces about 84MB of text data. Sourci
 
 This script also can create SQL statements to populate a "sqlite" or "mysql" database (swap the quoted strings for "smem" in the above command). This may be useful to search/analyze/understand the !WordNet chunks.
 
-### = !SemCor =
+### !SemCor
 
 We have done some preliminary work with !SemCor (http://www.cse.unt.edu/~rada/downloads.html), which is a set of texts semantically annotated with !WordNet senses. The scripts described here (available on github) parse the !SemCor format (cleaning as necessary), cross-reference the SQL outputs of the WN conversion above, and create !WordNet-independent Word Sense Disambiguation (WSD) test sets.
 
