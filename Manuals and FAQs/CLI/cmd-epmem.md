@@ -22,6 +22,7 @@ Control the behavior of episodic memory.
   <tr><td>`-e, --enable, --on`</td><td>Enable episodic memory.</td></tr>
   <tr><td>`-d, --disable, --off`</td><td>Disable episodic memory.</td></tr>
   <tr><td>`-i, --init`</td><td>Re-initialize episodic memory</td></tr>
+  <tr><td>`-c, --close`</td><td>Disconnect from episodic memory</td></tr>
   <tr><td>`-g, --get`</td><td>Print current parameter setting</td></tr>
   <tr><td>`-s, --set`</td><td>Set parameter value</td></tr>
   <tr><td>`-S, --stats`</td><td>Print statistic summary or specific statistic</td></tr>
