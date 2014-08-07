@@ -1,4 +1,3 @@
-
 # epmem
 
 Control the behavior of episodic memory.
@@ -45,7 +44,7 @@ Due to the large number of parameters, the `epmem` command uses the
 switches for each parameter.  Running `epmem` without any switches
 displays a summary of the parameter settings.
 
-### = Main Parameters =
+### Main Parameters
 
 <table>
   <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
@@ -61,7 +60,7 @@ displays a summary of the parameter settings.
   <tr><td>`trigger`</td><td>How episode encoding is triggered</td><td>`dc`, `output`, `none`</td><td>`output`</td></tr>
 </table>
 
-### = Performance Parameters =
+### Performance Parameters
 
 <table>
   <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
