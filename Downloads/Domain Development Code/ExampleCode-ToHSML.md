@@ -4,17 +4,17 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
 - Only one disk may be moved at a time.
 - Each move consists of taking the upper disk from one of the rods and sliding it onto another rod, on top of the other disks that may already be present on that rod.
 - No disk may be placed on top of a smaller disk.
-  
+
 {{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Towers-of-Hanoi) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Download Links
 
 - [Tower_Of_Hanoi_SML_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/Tower-Of-Hanoi-SML-Example.zip)
-    
+
 ### Documentation
 
 - None, but the code does have some comments.
-  
+
 ### Developer
 
 - Mitchell Bloch
@@ -22,7 +22,7 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - C++

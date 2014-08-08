@@ -25,5 +25,5 @@ Within the !SoarSuite download, you will find a complete copy of the Soar Tutori
 1. [Reinforcement Learning Tutorial](http://web.eecs.umich.edu/~soar/downloads/Documentation/SoarTutorial/Soar%20Tutorial%20Part%207%20-%20RL.pdf)
 1. [Semantic Memory Tutorial](http://web.eecs.umich.edu/~soar/downloads/Documentation/SoarTutorial/Soar%20Tutorial%20Part%208%20-%20SMem.pdf)
 1. [Episodic Memory Tutorial](http://web.eecs.umich.edu/~soar/downloads/Documentation/SoarTutorial/Soar%20Tutorial%20Part%209%20-%20EpMem.pdf)
-  
-  
+
+

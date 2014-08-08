@@ -50,24 +50,24 @@ uniformly without needing to know the symbol type ahead of time.
 
 Below are the definitions of the various kinds of symbols.  Note that, as far
 as I know, the actual symbol value itself (e.g., the string, integer, etc.) is
-intended to be write-once:  
+intended to be write-once:
 
         typedef struct sym_constant_struct {
           symbol_common_data common_symbol_info;
           char *name;
           struct production_struct *production;  /* NIL if no prod. has this name */
         } sym_constant;
-        
+
         typedef struct int_constant_struct {
           symbol_common_data common_symbol_info;
           long value;
         } int_constant;
-        
+
         typedef struct float_constant_struct {
           symbol_common_data common_symbol_info;
           double value;
         } float_constant;
-        
+
         typedef struct variable_struct {
           symbol_common_data common_symbol_info;
           char *name;
@@ -87,42 +87,42 @@ a "dll" is a "doubly-linked list":
           symbol_common_data common_symbol_info;
           unsigned long name_number;
           char name_letter;
-        
+
           Bool isa_goal;        /* TRUE iff this is a goal identifier */
           Bool isa_impasse;     /* TRUE iff this is an attr. impasse identifier */
-        
+
           Bool did_PE;   /* RCHONG: 10.11 */
-        
+
           unsigned short isa_operator;
-        
+
           Bool allow_bottom_up_chunks;
-        
+
           /* --- ownership, promotion, demotion, & garbage collection stuff --- */
           Bool could_be_a_link_from_below;
           goal_stack_level level;
           goal_stack_level promotion_level;
           unsigned long link_count;
           dl_cons *unknown_level;
-        
+
           struct slot_struct *slots;  /* dll of slots for this identifier */
           tc_number tc_num;           /* used for transitive closures, marking, etc. */
           union symbol_union *variablization;  /* used by the chunker */
-        
+
           /* --- fields used only on goals and impasse identifiers --- */
           struct wme_struct *impasse_wmes;
-        
+
           /* --- fields used only on goals --- */
           union symbol_union *higher_goal, *lower_goal;
           struct slot_struct *operator_slot;
           struct preference_struct *preferences_from_goal;
-        
+
           union symbol_union *reward_header;		// pointer to reward_link
           struct rl_data_struct *rl_info;			// various Soar-RL information
-        
+
           /* REW: begin 09.15.96 */
           struct gds_struct *gds;    /* Pointer to a goal's dependency set */
           /* REW: begin 09.15.96 */
-        
+
           /* REW: begin 08.20.97 */
           int saved_firing_type;     /* FIRING_TYPE that must be restored if Waterfall
          				processing returns to this level.
@@ -131,11 +131,11 @@ a "dll" is a "doubly-linked list":
           struct ms_change_struct *ms_i_assertions; /* dll of i assertions at this level */
           struct ms_change_struct *ms_retractions;  /* dll of retractions at this level */
           /* REW: end   08.2097 */
-        
+
           /* --- fields used for Soar I/O stuff --- */
           list *associated_output_links;
           struct wme_struct *input_wmes;
-        
+
           int depth; /* used to track depth of print (bug 988) RPM 4/07 */
         } identifier;
 
@@ -181,12 +181,12 @@ for each type:
 
         class Symbol {
         };
-        
+
         class IntSymbol : Symbol {
         public:
           long m_Symbol;
         }
-        
+
         ...
 
 If virtual functions are used, this can be slow and use more memory because the
@@ -213,7 +213,7 @@ The general pattern looks like this:
             // ...
           }
         };
-        
+
         struct derived : base<derived>
         {
           void implementation();

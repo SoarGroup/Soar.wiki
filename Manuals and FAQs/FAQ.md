@@ -48,7 +48,7 @@ Without any remote options we start a local kernel
 
 ## If I run the debugger for a while, it starts to slow down, stutter, and then crashes, or runs out of memory
 
-The problem here is that the trace window in the debugger is using more and more memory over time, since it doesn't get rid of old stuff until you clear the window. Especially at watch 5, there's a lot of text being stored (even if it's mostly hidden). Long before your OS runs out of memory, though, Java runs out of heap space. You can allocate more heap space to most Java implementations using the -Xmxm flag when executing Java. For example: 
+The problem here is that the trace window in the debugger is using more and more memory over time, since it doesn't get rid of old stuff until you clear the window. Especially at watch 5, there's a lot of text being stored (even if it's mostly hidden). Long before your OS runs out of memory, though, Java runs out of heap space. You can allocate more heap space to most Java implementations using the -Xmxm flag when executing Java. For example:
 
         java -Xmx512m -jar SoarJavaDebugger.jar
 

@@ -9,7 +9,7 @@ The agent uses abstract operators that it decomposes into complex combinations o
 ### Download Links
 
 - This agent is packaged with the !TankSoar environment.
-  
+
 ### External Environment
 
 - [TankSoar](Domains-TankSoar)

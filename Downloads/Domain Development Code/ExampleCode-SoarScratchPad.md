@@ -3,11 +3,11 @@ This download contains the minimal C++ code needed to launch a Soar kernel using
 ### Download Links
 
 - [Soar_Scratch_Pad_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/Soar-Scratch-Pad-Example.zip)
-    
+
 ### Documentation
 
 - None, but the code is pretty self-explanatory.
-  
+
 ### Developer
 
 - Jon Voigt <voigtjr@gmail.com>
@@ -15,7 +15,7 @@ This download contains the minimal C++ code needed to launch a Soar kernel using
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - C++

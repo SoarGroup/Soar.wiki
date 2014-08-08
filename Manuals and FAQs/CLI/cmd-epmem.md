@@ -35,7 +35,7 @@ Control the behavior of episodic memory.
 
 The `epmem` command is used to change all behaviors of the episodic
 memory module, except for watch output, which is controlled by the
-`watch --epmem` command.  
+`watch --epmem` command.
 
 ### Parameters
 
@@ -72,10 +72,10 @@ displays a summary of the parameter settings.
 The `learning` parameter turns the episodic memory module on or off.
 When `learning` is set to `off`, no new episodes are encoded and no
 commands put on the epmem link are processed.  This is the same as
-using the enable and disable commands. 
+using the enable and disable commands.
 
 The `phase` parameter determines which decision cycle phase episode encoding and retrieval
-will be performed.  
+will be performed.
 
 The `trigger` parameter controls when new episodes
 will be encoded.  When it is set to `output`, new episodes will be
@@ -99,8 +99,8 @@ Instead, it will toggle the membership of `<val>` in the `exclusions`
 list.
 
 The `path` parameter specifies the file system path the database is stored
-in.  When `path` is set to a valid file system path and database mode is set to 
-file, then the SQLite database is written to that path.  
+in.  When `path` is set to a valid file system path and database mode is set to
+file, then the SQLite database is written to that path.
 
 The append parameter will determine
 whether all existing episodes recorded in a database on disk will be erased
@@ -114,15 +114,15 @@ be cleared.
 Note that changes to database, path and append will not have
 an effect until the database is used after an initialization.  This
 happens either shortly after launch (on first use) or after a database initialization
-command is issued.  To switch databases or database storage types after 
+command is issued.  To switch databases or database storage types after
 running, set your new parameters and then perform an `epmem --init`.
 
-The `epmem --backup` command can be used to make 
+The `epmem --backup` command can be used to make
 a copy of the current state of the database, whether in memory or on
 disk. This command will commit all outstanding changes before
-initiating the copy.  
+initiating the copy.
 
-When the database is stored to disk, the 
+When the database is stored to disk, the
 `lazy-commit` and `optimization` parameters control how
 often cached database changes are written to disk.  These parameters
 trade off safety in the case of a program crash with database
@@ -216,13 +216,13 @@ Level three
 ### Visualization
 
 When debugging agents using episodic memory it is often useful to
-inspect the contents of individual episodes.  Running 
-`epmem --viz <episode id>` 
+inspect the contents of individual episodes.  Running
+`epmem --viz <episode id>`
 will output the contents of an episode in graphviz
 format.  For more information on this format and visualization tools,
-see http://www.graphviz.org. The `epmem --print` option has the same syntax, 
-but outputs text that is similar to using the `print` command to get the substructure 
-of an identifier in working memory, which is possibly more useful for interactive debugging.  
+see http://www.graphviz.org. The `epmem --print` option has the same syntax,
+but outputs text that is similar to using the `print` command to get the substructure
+of an identifier in working memory, which is possibly more useful for interactive debugging.
 
 ## See Also
 

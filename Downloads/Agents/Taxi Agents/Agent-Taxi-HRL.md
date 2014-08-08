@@ -4,11 +4,11 @@ This agent simulates an omniscient taxi driver that uses reinforcement learning 
 
 - Hierarchical task decomposition
 - Reinforcement learning
-  
+
 ### Download Links
 
 - The agent is included in the Taxi download.
-  
+
 ### External Environment
 
 - [Taxi Domain](Domains-Taxi)

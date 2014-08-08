@@ -24,7 +24,7 @@ Retrieving a low numbered episode will cause !EpMem surface match to traverse a 
 ### Download Links
 
 - [Episodic_Memory_Counting_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Episodic-Memory-Counting-Agent.zip)
-  
+
 ### External Environment
 
 - None.

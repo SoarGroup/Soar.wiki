@@ -27,7 +27,7 @@ Set the parameters for chunking.
 
 ## Description
 
-The learn command controls the parameters for chunking. 
+The learn command controls the parameters for chunking.
 With no arguments, this command prints out the current learning
 environment status. If arguments are provided, they will alter the learning
 environment as described in the options and arguments table. The
@@ -40,7 +40,7 @@ chunking is on, but Soar will not create chunks for states that have had RHS
 `dont-learn` actions executed in them. With the `--only` flag, chunking is off,
 but Soar will create chunks for only those states that have had RHS
 `force-learn` actions executed in them. With the `--off` flag, chunking is off
-all the time. 
+all the time.
 
 The `--only` flag and its companion `force-learn` RHS action allow Soar
 developers to turn learning on in a particular problem space, so that they can

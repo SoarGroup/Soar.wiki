@@ -53,7 +53,7 @@ Get more details on the mario domain [here](http://2009.rl-competition.org/mario
 ### Associated Publications
 
 - Mohan, S. and Laird, J. E. (2011). An Object-Oriented Approach to Reinforcement Learning in an Action Game. In Proceedings of the Seventh Artificial Intelligence and Interactive Digital Entertainment.
-  
+
 - Mohan, S. and Laird, J. E. (2010). Relational Reinforcement Learning in Infinite Mario (Extended Abstract). In Proceedings of the Twenty-Fourth AAAI Conference on Artificial Intelligence.
-  
+
 - Mohan, S. and Laird, J. (2009). Learning to play Mario (Unrefereed). Center for Cognitive Architecture, University of Michigan, Tech. Rep. CCA-TR-2009-03

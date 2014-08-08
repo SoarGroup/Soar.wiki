@@ -18,7 +18,7 @@ module may provide the ability to run Tcl or Python code from any Soar command
 line.
 
 The first time that you turn a module on, Soar will attempt to look for a
-dynamically-linked library based on the module-name passed to the cli command. 
+dynamically-linked library based on the module-name passed to the cli command.
 Specifically, it looks for a dll named
 
 `[dllprefix][language]SoarLib.[dllextension]`

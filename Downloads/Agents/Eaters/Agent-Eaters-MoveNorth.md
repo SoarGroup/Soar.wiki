@@ -8,7 +8,7 @@ A very simple eaters agent that moves the eater north once.
 ### Download Links
 
 - This agent is packaged with the Eaters environment.
-  
+
 ### External Environment
 
 - [Eaters](Domains-Eaters)

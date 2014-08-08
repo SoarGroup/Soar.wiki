@@ -1,6 +1,6 @@
 An agent that performs graph search using the selection-astar default rules.  This approach can be modified to use any of the different selection approaches.
 
-The basic idea behind this agent is that there is a mission to go from place to place (in the mission structure) using go-to-location for each go-to-location use an iterative form of {{{A*}}} search to find the minimal path between each place iteratively select go-to-waypoint to move through the graph               
+The basic idea behind this agent is that there is a mission to go from place to place (in the mission structure) using go-to-location for each go-to-location use an iterative form of {{{A*}}} search to find the minimal path between each place iteratively select go-to-waypoint to move through the graph
 
 Key data structures (initialized in initialize-graph-search)
 - waypoints: set of waypoints in the system that can be visited
@@ -47,7 +47,7 @@ IF you want to play around with RL, you can add the following rule that converts
 ### Download Links
 
 - [Graph_Search_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Graph-Search-Agent.zip)
-  
+
 ### External Environment
 
 - None.

@@ -55,7 +55,7 @@ The bracketed values are activation. To get the history of an individual element
          6 @ d999993 (-8)
          6 @ d999992 (-9)
          6 @ d999991 (-10)
-        
+
         considering WME for decay @ d1019615
 
 This shows the last 60 references (of 5999999 in total, where the first occurred at decision cycle 1). For each reference, it says how many references occurred in the cycle (such as 6 at decision 1000000, which was one cycle ago at the time of executing this command). Note that references during the current cycle will not be reflected in this command (or computed activation value) until the end of output phase. If `forgetting` is `on`, this command will also display the cycle during which the WME will be considered for decay. Even if the WME is not referenced until then, this is not necessarily the cycle at which the WME will be forgotten. However, it is guaranteed that the WME will not be forgotten before this cycle.
@@ -104,7 +104,7 @@ Working memory activation also has a set of internal timers that record the
 durations of certain operations.  Because fine-grained timing can
 incur runtime costs, working memory activation timers are off by default.
 Timers of different levels of detail can be turned on by issuing
-`wma --set timers <level>`, 
+`wma --set timers <level>`,
 where the levels can be `off` or `one`, `one` being
 most detailed and resulting in all timers being turned on.  Note that
 none of the working memory activation statistics nor timing information is

@@ -7,7 +7,7 @@ This agent contains a version of blocks-world that uses reinforcement learning f
 ### Download Links
 
 - [BlocksWorld_RL_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-RL-Agent.zip)
-  
+
 ### External Environment
 
 - None.

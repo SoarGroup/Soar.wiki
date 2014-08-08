@@ -7,7 +7,7 @@ A very simple eaters agent that will jump in the direction of a cell two steps a
 ### Download Links
 
 - This agent is packaged with the Eaters environment.
-  
+
 ### External Environment
 
 - [Eaters](Domains-Eaters)

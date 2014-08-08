@@ -6,7 +6,7 @@ Each primitive operator is relatively simple: without complex proposal condition
 
 The project supports the automatic generation of random 3 column addition and subtraction problems which are created in generate-problem. The project will execute N of these (set as the value of ^count in initialize-arithmetic).
 
-The project checks that all answers are computed correctly by using Soar's math functions (computed in elaborations/Verify and finish-problem) if an incorrect answer is computed, it is printed out and Soar halts 
+The project checks that all answers are computed correctly by using Soar's math functions (computed in elaborations/Verify and finish-problem) if an incorrect answer is computed, it is printed out and Soar halts
 
 The two subtraction strategies differ in what initial facts they assume. One of the subtraction strategies assumes the same knowledge as addition (the sum of two single digit numbers and the resulting carry), but involves remapping that knowledge so that it is appropriate for subtraction. For example it knows that if 7 is subtracted from 6 that the answer is 9 and there must be a borrow from the column to the left.
 
@@ -16,7 +16,7 @@ The actual trace of a strategy arises from the available operator applications a
 
 The only differences between the two strategies are the available facts and a single rule in process-column that applies the process-column operator by accessing the facts (process-column*apply*compute-result*subtraction). There are rules that only are used by the second strategy (in the compute-result substate), but there is no explicit control to invoke them and they do not have to be disabled during addition or the other subtraction strategy.
 
-Works with chunking (learn --on). 
+Works with chunking (learn --on).
 
 ### Soar capabilities
 
@@ -27,7 +27,7 @@ Works with chunking (learn --on).
 ### Download Links
 
 - [Arithmetic_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Arithmetic-Agent.zip)
-  
+
 ### External Environment
 
 - None.

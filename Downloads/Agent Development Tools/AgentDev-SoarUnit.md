@@ -7,7 +7,7 @@
 ### Documentation
 
 - Extensive documentation is available on the download page.
-  
+
 ### Developer
 
 - Dave Ray

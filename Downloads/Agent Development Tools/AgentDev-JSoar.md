@@ -17,7 +17,7 @@ There are a few benefits to a pure-Java implementation of Soar:
 - [JSoarUsersGuide](https://code.google.com/p/jsoar/wiki/JSoarUsersGuide) - Start here if you want to use JSoar in a project
 - [JSoarDevelopersGuide](https://code.google.com/p/jsoar/wiki/JSoarDevelopersGuide) - Start here if you want to check out and compile the source code
 - [Javadoc](http://darevay.com/jsoar/current/docs/jsoar-core/api/)
-  
+
 ### Developer
 
 - Dave Ray

@@ -13,18 +13,18 @@ In the missionaries and cannibals problem, three missionaries and three cannibal
 
 - There is one basic agent embedded within the environment that will automatically be sourced when you launch it.
 
-**Note**: You cannot run the many Missionary and Cannibals agents available in the *Agents* downloads section with this environment.  Those ones are not designed to be run with this external environment. 
-        
+**Note**: You cannot run the many Missionary and Cannibals agents available in the *Agents* downloads section with this environment.  Those ones are not designed to be run with this external environment.
+
 ### Documentation
 
 - While there is no explicit documentation, the [[Soar Debugger tutorial|IntroSoarDebugger]] does have a section that explains how to hook up the debugger to this type of environment.
-  
+
 ### IO link Specification
 
         (I2 ^left-bank L1 ^right-bank R4)
           (L1 ^boat 1 ^cannibals 3 ^missionaries 3 ^other-bank R4)
           (R4 ^boat 0 ^cannibals 0 ^missionaries 0 ^other-bank L1))
-        
+
         (I3 ^move-boat M1)
           (M1 ^boat 1 ^cannibals 2 ^from-bank L1)
 ### Developer

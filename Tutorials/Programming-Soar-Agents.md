@@ -13,7 +13,7 @@ A [[document|SoarDogma]] containing a collection of suggestions that may help wh
 
 ## SML Quick Start Guide
 
-A [comprehensive tutorial](SMLQuickStartGuide) describing how you can use the SML API to connect Soar agents to an external environment, such as a simulation or game. 
+A [comprehensive tutorial](SMLQuickStartGuide) describing how you can use the SML API to connect Soar agents to an external environment, such as a simulation or game.
 
 ## How to compile SML clients
 

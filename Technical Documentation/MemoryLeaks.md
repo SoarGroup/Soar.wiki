@@ -26,7 +26,7 @@ At the beginning of the main function, add this code:
 
         #ifdef _MSC_VER
         	//_crtBreakAlloc = 1828;
-        	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF ); 
+        	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF );
         #endif // _MSC_VER
 
 The #ifdef's make sure that we don't try this with any other compiler.  The
@@ -46,19 +46,19 @@ A leak report will look something like this:
         Detected memory leaks!
         Dumping objects ->
         {19907} normal block at 0x00B24688, 11 bytes long.
-        Data: <    <#d*1> > 0B 00 00 00 3C 23 64 2A 31 3E 00 
+        Data: <    <#d*1> > 0B 00 00 00 3C 23 64 2A 31 3E 00
         {19906} normal block at 0x00B60360, 104 bytes long.
-         Data: <                > 00 00 00 00 01 00 00 00 00 CD CD CD CD CD CD CD 
+         Data: <                > 00 00 00 00 01 00 00 00 00 CD CD CD CD CD CD CD
         {3840} normal block at 0x00B2B240, 12 bytes long.
-         Data: <    desired > 0C 00 00 00 64 65 73 69 72 65 64 00 
+         Data: <    desired > 0C 00 00 00 64 65 73 69 72 65 64 00
         {3839} normal block at 0x00B2B198, 104 bytes long.
-         Data: <                > 00 00 00 00 01 00 00 00 02 CD CD CD CD CD CD CD 
+         Data: <                > 00 00 00 00 01 00 00 00 02 CD CD CD CD CD CD CD
         {1828} normal block at 0x00AE4BC8, 8 bytes long.
-         Data: <H       > 48 02 AF 00 00 00 00 00 
+         Data: <H       > 48 02 AF 00 00 00 00 00
         {1699} normal block at 0x00B195C0, 56 bytes long.
-         Data: <                > 00 00 00 00 CD CD CD CD CD CD CD CD CD CD CD CD 
+         Data: <                > 00 00 00 00 CD CD CD CD CD CD CD CD CD CD CD CD
         {1698} normal block at 0x00B19550, 48 bytes long.
-         Data: <@               > 40 CD CD CD CD CD CD CD 00 00 00 00 00 00 00 00 
+         Data: <@               > 40 CD CD CD CD CD CD CD 00 00 00 00 00 00 00 00
         Object dump complete.
 
 What this means is that there were 7 leaks in this run.  The number in {} is
@@ -150,13 +150,13 @@ you need to add some special code to the DLL:
         #define _CRTDBG_MAP_ALLOC
         #include <stdlib.h>
         #include <crtdbg.h>
-        
-        bool __stdcall DllMain( void * hModule, 
-                               unsigned long  ul_reason_for_call, 
+
+        bool __stdcall DllMain( void * hModule,
+                               unsigned long  ul_reason_for_call,
                                void * lpReserved)
         {
         	//_crtBreakAlloc = 1397;
-        	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF ); 
+        	_CrtSetDbgFlag ( _CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF );
                return 1;
         }
         #endif

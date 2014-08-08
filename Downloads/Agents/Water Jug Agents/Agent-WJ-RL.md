@@ -7,7 +7,7 @@ This agent demonstrates how to solve the water jug problem using reinforcement l
 ### Download Links
 
 - [Water_Jug_Reinforcement_Learning_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water-Jug-Reinforcement-Learning-Agent.zip)
-  
+
 ### External Environment
 
 - None.

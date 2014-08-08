@@ -58,11 +58,11 @@ displays a summary of the parameter settings.
 The `learning` parameter turns the episodic memory module on or off.
 When `learning` is set to `off`, no new episodes are encoded and no
 commands put on the epmem link are processed.  This is the same as
-using the enable and disable commands. 
+using the enable and disable commands.
 
 The `path` parameter specifies the file system path the database is stored
-in.  When `path` is set to a valid file system path and database mode is set to 
-file, then the SQLite database is written to that path.  
+in.  When `path` is set to a valid file system path and database mode is set to
+file, then the SQLite database is written to that path.
 
 The append parameter will determine
 whether all existing facts stored in a database on disk will be erased
@@ -74,13 +74,13 @@ append mode is by default on.
 Note that changes to database, path and append will not have
 an effect until the database is used after an initialization.  This
 happens either shortly after launch (on first use) or after a database initialization
-command is issued.  To switch databases or database storage types while 
+command is issued.  To switch databases or database storage types while
 running, set your new parameters and then perform an `smem --init` command.
 
-The `smem --backup` command can be used to make 
+The `smem --backup` command can be used to make
 a copy of the current state of the database, whether in memory or on
 disk. This command will commit all outstanding changes before
-initiating the copy.  
+initiating the copy.
 
 For semantic memory to be reinitialized, all
 references to long-term identifiers in all of Soar's memories must be
@@ -119,7 +119,7 @@ If `activation-mode` is `base-level`, three parameters control bias values. The 
 |`page-size`|Size of each memory page used in the SQLite cache|1k, 2k, 4k, 8k, 16k, 32k, 64k|8k|
 |`timers`|Timer granularity|`off`, `one`, `two`, `three`|`off`|
 
-When the database is stored to disk, the 
+When the database is stored to disk, the
 `lazy-commit` and `optimization` parameters control how
 often cached database changes are written to disk.  These parameters
 trade off safety in the case of a program crash with database
@@ -156,7 +156,7 @@ Semantic memory also has a set of internal timers that record the
 durations of certain operations.  Because fine-grained timing can
 incur runtime costs, semantic memory timers are off by default.
 Timers of different levels of detail can be turned on by issuing
-`smem --set timers <level>`, 
+`smem --set timers <level>`,
 where the levels can be `off`, `one`, `two`, or `three`, `three` being
 most detailed and resulting in all timers being turned on.  Note that
 none of the semantic memory statistics nor timing information is
@@ -183,7 +183,7 @@ Level three
 
 ### Manual Storage
 
-Concepts can be manually added to the semantic store using the 
+Concepts can be manually added to the semantic store using the
 `smem --add <concept>`
 command.  The format for specifying the concept is similar to that of
 adding WMEs to working memory on the RHS of productions.  For example:
@@ -205,7 +205,7 @@ own concept with two constant attribute/value pairs.
 ### Visualization
 
 When debugging agents using semantic memory it is often useful to
-inspect the contents of the semantic store.  Running 
+inspect the contents of the semantic store.  Running
 `smem --viz [[<depth>](<ltid>])`
 will output the concept rooted at `<ltid>` to depth `<depth>` in
 graphviz format, including long-term identifier activation levels.  If `<ltid>` is omitted, the entire contents of the semantic store are outputted.  For more information on

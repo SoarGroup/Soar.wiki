@@ -8,7 +8,7 @@ This is an agent that can solve simple algebra problems with one variable. It pa
 ### Download Links
 
 - [Algebra_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Algebra-Agent.zip)
-  
+
 ### External Environment
 
 - [Soar Text I/O](Domains-SoarTextIO)

@@ -5,23 +5,23 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
 - Only one disk may be moved at a time.
 - Each move consists of taking the upper disk from one of the rods and sliding it onto another rod, on top of the other disks that may already be present on that rod.
 - No disk may be placed on top of a smaller disk.
-  
+
 {{{*}}}*Description of game rules derived from [its Wikipedia page](http://en.wikipedia.org/wiki/Towers-of-Hanoi) and is released under the [Creative Commons license](http://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Download Links
 
 - [Java_Tower_of_Hanoi_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Java-Tower-of-Hanoi-Example.zip)
-  
+
 ### Associated Agents
 
 - There is one basic agent embedded within the environment that will automatically be sourced when you launch it.
 
-**Note**: You cannot run the many Towers of Hanoi agents available in the *Agents* downloads section with this environment.  Those ones are not designed to be run with this external environment. 
-        
+**Note**: You cannot run the many Towers of Hanoi agents available in the *Agents* downloads section with this environment.  Those ones are not designed to be run with this external environment.
+
 ### Documentation
 
 - While there is no explicit documentation, the [[Soar Debugger tutorial|IntroSoarDebugger]] does have a section that explains how to hook up the debugger to this type of environment.
-  
+
 ### IO link Specification
 
         (I2 ^disk 1 ^disk 11 ^disk 2 ^disk 10 ^disk 3 ^disk 9 ^disk 4 ^disk 8 ^disk 5
@@ -39,7 +39,7 @@ The Towers of Hanoi is a puzzle that consists of three rods and a number of disk
           (H2 ^above 11 ^disk 10 ^on A)
           (H11 ^above 2 ^disk 1 ^on A)
           (H1 ^above none ^disk 11 ^on A)
-        
+
         (I3 ^move-disk M1)
           (M1 ^destination-peg C ^source-peg A)
 ### Developer

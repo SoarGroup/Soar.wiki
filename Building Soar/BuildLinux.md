@@ -5,7 +5,7 @@ These instructions are for [Ubuntu](http://www.ubuntu.com/), which is the only o
 
 - You can install all of the prerequisites using this command:
         sudo apt-get install build-essential swig openjdk-7-jdk python-all-dev
-  
+
 ### What the components do
 
 - **build-essential**:  Required.
@@ -27,7 +27,7 @@ These instructions are for [Ubuntu](http://www.ubuntu.com/), which is the only o
 
 ## Build Soar
 
-Go into the !SoarSuite folder and run: 
+Go into the !SoarSuite folder and run:
         python scons/scons.py all
 
 All of your resulting binaries will be in the /out folder.  You can build specific components by specifying a different target than 'all'.  There are also several settings to control how Soar is built.  For example, the '--opt' setting will create a faster, optimized build instead of the default debug build.  For more detailed information about the Scons script, see the [[SCons Script Documentation page|BuildSconsScript]]. See the [FAQ] for common solutions to errors.

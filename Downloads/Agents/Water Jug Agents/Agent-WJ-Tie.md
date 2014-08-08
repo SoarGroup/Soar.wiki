@@ -10,7 +10,7 @@ Unlike the [Water Jug Look-Ahead Agent](Agent-WJ-LookAhead), the tie agent has k
 ### Download Links
 
 - [Water_Jug_Tie_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Water-Jug-Tie-Agent.zip)
-  
+
 ### External Environment
 
 - None.

@@ -56,7 +56,7 @@ you plan on directly manipulating in other code):
 
         Symbol            * emotion_header;
         wme               * emotion_header_link;
-        
+
         Symbol            * emotion_header_appraisal;
         Symbol            * emotion_header_feeling;
 
@@ -73,9 +73,9 @@ identifier values and wmes corresponding to the desired structure:
         thisAgent->emotion_header = get_new_io_identifier (thisAgent, 'E'); // E1
         thisAgent->emotion_header_appraisal = get_new_io_identifier (thisAgent, 'A');  // A1
         thisAgent->emotion_header_feeling = get_new_io_identifier (thisAgent, 'F'); // F1
-        
+
         // (S1 ^emotion E1)
-        thisAgent->emotion_header_link = add_input_wme (thisAgent, 
+        thisAgent->emotion_header_link = add_input_wme (thisAgent,
                                                         thisAgent->top_state,
                                                         thisAgent->emotion_symbol,
                                                         thisAgent->emotion_header);
@@ -153,7 +153,7 @@ wme.
           slot* frame_slot = thisAgent->emotion_header_appraisal->id.slots;
           slot* appraisal_slot;
           wme *frame, *appraisal;
-        
+
           if ( frame_slot )
           {
             for ( ; frame_slot; frame_slot = frame_slot->next )
@@ -181,17 +181,17 @@ this case), we will loop over its slots and wmes:
                       {
                         // do stuff with the wmes; in this example, will get the F1 ^conduciveness 1.0 wme here
                       }
- 
+
 Here's the complete example:
 
         void get_appraisals(agent* thisAgent)
         {
           if(!thisAgent->emotion_header_appraisal) return;
-        
+
           slot* frame_slot = thisAgent->emotion_header_appraisal->id.slots;
           slot* appraisal_slot;
           wme *frame, *appraisal;
-        
+
           if ( frame_slot )
           {
             for ( ; frame_slot; frame_slot = frame_slot->next )
@@ -223,10 +223,10 @@ do_input_cycle (in io.cpp), in the block of code marked "if there is a top
 state, do the normal input cycle":
 
         /* --- if there is a top state, do the normal input cycle --- */
-        
+
         if (thisAgent->top_state) {
           soar_invoke_callbacks(thisAgent, INPUT_PHASE_CALLBACK, (soar_call_data) NORMAL_INPUT_CYCLE);
-        
+
           get_appraisals(thisAgent);  // added this line
         }
 
@@ -259,7 +259,7 @@ Now I can update it like this:
         {
           // clear previous feeling frame (stored on agent structure)
           if(thisAgent->feeling_frame) { remove_input_wme(thisAgent, thisAgent->feeling_frame); }
-        
+
           // generate new frame
           thisAgent->feeling_frame = add_input_wme(thisAgent, thisAgent->emotion_header_feeling, make_sym_constant(thisAgent, "frame"), make_new_identifier(thisAgent, 'F', TOP_GOAL_LEVEL));
           ...
@@ -278,7 +278,7 @@ effect, we are relinquishing control of the Symbol to the wme):
         {
           // clear previous feeling frame (stored on agent structure)
           if(thisAgent->feeling_frame) { remove_input_wme(thisAgent, thisAgent->feeling_frame); }
-        
+
           // generate new frame
           Symbol* frame_att = make_sym_constant(thisAgent, "frame");
           thisAgent->feeling_frame = add_input_wme(thisAgent, thisAgent->emotion_header_feeling, frame_att, make_new_identifier(thisAgent, 'F', TOP_GOAL_LEVEL));
@@ -292,10 +292,10 @@ the function from the same block of code as above (in do_input_phase in
 io.cpp):
 
         /* --- if there is a top state, do the normal input cycle --- */
-        
+
         if (thisAgent->top_state) {
           soar_invoke_callbacks(thisAgent, INPUT_PHASE_CALLBACK, (soar_call_data) NORMAL_INPUT_CYCLE);
-        
+
           get_appraisals(thisAgent);  // added this line above
           generate_feeling_frame(thisAgent); // added this line
         }

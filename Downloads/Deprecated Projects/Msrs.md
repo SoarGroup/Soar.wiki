@@ -45,7 +45,7 @@ Next, check out Soar project:
 
 Copy to bin folder from a running Soar installation or trunk:
 
-{{{ 
+{{{
 CSharp_sml_ClientInterface.dll ElementXML.dll Java_SMLClientInterface.dll sml.jar smlCSharp.dll SoarJavaDebugger.jar SoarKernelSML.dll swt.jar
 }}}
 

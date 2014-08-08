@@ -26,11 +26,11 @@ To create a loadable library, the library must contain the following function:
         #ifdef __cplusplus
         extern "C" {
         #endif
-        
+
             EXPORT char* sml_InitLibrary(Kernel* pKernel, int argc, char** argv) {
                 // Your code here
             }
-        
+
         #ifdef __cplusplus
         } // extern "C"
         #endif

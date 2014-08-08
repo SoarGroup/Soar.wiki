@@ -51,7 +51,7 @@ This release of Soar includes modules for reinforcement learning
 memory (introduced in 9.2), along with many new features and stability
 updates. All learning mechanisms are now disabled by default.
 
-Downloading and installing [Java](http://java.sun.com) is recommended since most users will want to use the Soar Java Debugger and other Soar components written in Java. The [latest version of the Sun JRE or JDK](http://java.sun.com/javase/downloads/index.jsp) is recommended. 
+Downloading and installing [Java](http://java.sun.com) is recommended since most users will want to use the Soar Java Debugger and other Soar components written in Java. The [latest version of the Sun JRE or JDK](http://java.sun.com/javase/downloads/index.jsp) is recommended.
 
 *Important: the 64-bit Soar downloads require 64-bit Java!*
 

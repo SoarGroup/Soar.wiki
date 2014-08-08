@@ -11,11 +11,11 @@ Statistics are collected at configurable intervals during a run and include:
 ### Download Links
 
 - [A stand-alone jar is available for download](https://github.com/downloads/voigtjr/soar-datacollector/sdc.jar) on the project home page on Github. Be sure to [read about how to use it](https://github.com/voigtjr/soar-datacollector).
-  
+
 ### Documentation
 
 - Detailed information on how to use the library is on [the project home page on Github](https://github.com/voigtjr/soar-datacollector).
-  
+
 ### Developer
 
 - Jonathan Voigt  <voigtjr@gmail.com>
@@ -24,7 +24,7 @@ Statistics are collected at configurable intervals during a run and include:
 
 - Latest version of Soar
 - A [JSoar version](https://github.com/voigtjr/jsoar-datacollector) is also available
-  
+
 ### Language
 
 - Java

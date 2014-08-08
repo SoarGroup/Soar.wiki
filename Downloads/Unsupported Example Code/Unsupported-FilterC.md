@@ -12,11 +12,11 @@ FilterC demonstrates how to write a client in C++ that intercepts commands to im
 ### Developer
 
 - Douglas Pearson
-  
+
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - C++

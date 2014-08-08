@@ -43,12 +43,12 @@ In Eaters, PACMAN-like eaters compete to consume food in a simple grid world. Th
                  ^score 0-1000
                  ^x 1-15
                  ^y 1-15
-              ^my-location	
+              ^my-location
                  ^content bonusfood/normalfood/eater/empty/wall
                  ^east
                     ^content bonusfood/normalfood/eater/empty/wall
                     ...
-                 ^north 
+                 ^north
                     ^content bonusfood/normalfood/eater/empty/wall
                     ...
                  ^south
@@ -60,11 +60,11 @@ In Eaters, PACMAN-like eaters compete to consume food in a simple grid world. Th
            ^output-link
               ^move
                  ^direction east/north/south/west
-                 ^status complete   - created by Soar as feedback 
+                 ^status complete   - created by Soar as feedback
               ^jump
-                 ^direction east/north/south/west 
-                 ^status complete   - created by Soar as feedback 
-        
+                 ^direction east/north/south/west
+                 ^status complete   - created by Soar as feedback
+
 
 ### Developer
 

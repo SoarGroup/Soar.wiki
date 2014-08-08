@@ -94,7 +94,7 @@ Default print vs tree print:
         print s1 --depth 2
         (S1 ^io I1 ^reward-link R1 ^superstate nil ^type state)
           (I1 ^input-link I2 ^output-link I3)
-        
+
         print s1 --depth 2 --tree
         (S1 ^io I1)
           (I1 ^input-link I2)

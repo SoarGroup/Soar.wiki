@@ -36,7 +36,7 @@ If `build` is issued, i.e. no targets are specified, the default targets will be
 
 ### Output Directories
 
-By default, the built libraries and executables will be placed into the "!SoarSuite/out" subdirectory, while intermediates such as .o files will be placed in the "!SoarSuite/build" subdirectory. You can change these using the {{{--out=<dir>}}} and {{{--build=<dir>}}} options. 
+By default, the built libraries and executables will be placed into the "!SoarSuite/out" subdirectory, while intermediates such as .o files will be placed in the "!SoarSuite/build" subdirectory. You can change these using the {{{--out=<dir>}}} and {{{--build=<dir>}}} options.
 
           scons all --out=/home/soar --build=build_linux
 

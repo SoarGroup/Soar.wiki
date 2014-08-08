@@ -10,7 +10,7 @@ To demonstrate its capabilities, it comes packaged with both !TclEaters and the 
 ### Documentation
 
 - While there is no explicit documentation, this example code is heavily commented.
-  
+
 ### Developer
 
 - Douglas Pearson
@@ -18,7 +18,7 @@ To demonstrate its capabilities, it comes packaged with both !TclEaters and the 
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - Tcl

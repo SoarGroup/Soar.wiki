@@ -7,7 +7,7 @@ A simple agent that computes the sum of two numbers recieved via SoarTextIO. Thi
 ### Download Links
 
 - The agent is included with the SoarTextIO system under the Agents directory.
-  
+
 ### External Environment
 
 - [SoarTextIO](Domains-SoarTextIO)

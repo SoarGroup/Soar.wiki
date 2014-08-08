@@ -7,7 +7,7 @@ A very simple move to food agent that contains a few syntax errors for people ne
 ### Download Links
 
 - This agent is packaged with the Eaters environment.
-  
+
 ### External Environment
 
 - [Eaters](Domains-Eaters)

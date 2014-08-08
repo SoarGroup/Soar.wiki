@@ -3,7 +3,7 @@ This is a simple pair of scripts to help debug/visualize working-memory activati
 ### Download Links
 
 - [Working_Memory_Activation_Tracker_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Working-Memory-Activation-Tracker-Example.zip)
-  
+
 ### Documentation
 
 ### Usage: Prerequisites
@@ -21,7 +21,7 @@ The data producer (gen_wma.cpp) has hard-coded the agent file it's going to use 
 The data consumer (aggregate_wma.php) also takes as a command-line parameter the number of decisions, looks for the corresponding set of wma_#.txt files (for i=1..#). It outputs wma.csv after the analysis (beware of clobbering data!).
 
 I've provided a run script (run.sh) that takes as a command-line parameter the number of decisions to run. It calls the producer, then consumer, then cleans up the text files. It's a bash script, and so should run fine on Mac/Linux.
-  
+
 ### Developer
 
 - Nate Derbinsky
@@ -29,7 +29,7 @@ I've provided a run script (run.sh) that takes as a command-line parameter the n
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - PHP

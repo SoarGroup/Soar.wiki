@@ -7,7 +7,7 @@ An eaters agent that implements a generalized move operator that proposes moves 
 ### Download Links
 
 - This agent is packaged with the Eaters environment.
-  
+
 ### External Environment
 
 - [Eaters](Domains-Eaters)

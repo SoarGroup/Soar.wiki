@@ -1,6 +1,6 @@
-The Obscure-bot is an advanced bot that uses mapping. This is a good bot to test your own bot against. To avoid competitors using its code or reverse engineering it, the productions have been saved in a binary form and many of the original names have been replaced by obscure symbols.  
+The Obscure-bot is an advanced bot that uses mapping. This is a good bot to test your own bot against. To avoid competitors using its code or reverse engineering it, the productions have been saved in a binary form and many of the original names have been replaced by obscure symbols.
 
-To use the Obscure-bot, load in the file obscure-bot through the tank-soar control panel. This in turn loads in the binary file obscure-bot.soarx. 
+To use the Obscure-bot, load in the file obscure-bot through the tank-soar control panel. This in turn loads in the binary file obscure-bot.soarx.
 
 Alternatively, you can create a tank using some other Soar project, {{{excise ñall}}} of the rules, and then use production load (off the file menu) to directly load  in obscure-bot.soarx.
 
@@ -11,7 +11,7 @@ Alternatively, you can create a tank using some other Soar project, {{{excise ñ
 ### Download Links
 
 - This agent is packaged with the !TankSoar environment.
-  
+
 ### External Environment
 
 - [TankSoar](Domains-TankSoar)

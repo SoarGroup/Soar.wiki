@@ -7,7 +7,7 @@ This agent simulates an omniscient taxi driver that uses reinforcement learning 
 ### Download Links
 
 - The agent is included in the Taxi download.
-  
+
 ### External Environment
 
 - [Taxi Domain](Domains-Taxi)

@@ -1,6 +1,6 @@
 
 This agent solves the problem using a recursive strategy.  It tries to always moves the biggest out of place disk into its correct position.  The general description of the task from the [Simple Tower of Hanoi Agent](Agent-ToH-Simple) still applies.
-  
+
 ### Soar capabilities
 
 - Basic PSCM functions: State Elaboration, Operator Proposal, Operator Evaluation, Internal Operator Application
@@ -9,7 +9,7 @@ This agent solves the problem using a recursive strategy.  It tries to always mo
 ### Download Links
 
 - [Tower_Of_Hanoi_Recursive_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Tower-Of-Hanoi-Recursive-Agent.zip)
-  
+
 ### External Environment
 
 - None.

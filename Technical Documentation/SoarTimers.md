@@ -36,26 +36,26 @@ There is a [timers](CommandLineInterface#timers) command to enable/disable timer
 The timers are currently implemented using the [STLSoft](http://www.stlsoft.org/) library. The STLSoft code is wrapped in another layer in `Core/shared/misc.h` which define `soar_wallclock_timer` and `soar_process_timer`. Here are the comments from that file:
 
         // Instantiate soar_wallclock_timer or soar_process_timer objects to measure
-        // "wall" (real) time or process (cpu) time. Call reset if you are unsure of 
+        // "wall" (real) time or process (cpu) time. Call reset if you are unsure of
         // the timer's state and want to make sure it is stopped. Call start and then
-        // stop to deliniate a timed period, and then call get_usec to get the value 
+        // stop to deliniate a timed period, and then call get_usec to get the value
         // of that period's length, in microseconds. It is OK to call get_usec after
         // calling start again. Resolution varies by platform, and may be in the
         // millisecond range on some.
         //
         // Use soar_timer_accumulator to rack up multiple timer periods. Instead of
-        // calling get_usec on the timer, simply pass the timer to a 
+        // calling get_usec on the timer, simply pass the timer to a
         // soar_timer_accumulator instance with it's update call. Use reset to clear
         // the accumulated time.
-        
+
         // Platform-specific inclusions and typedefs
         //
         // The STLSoft timers used in the kernel have platform-specific namespaces
         // even though they share very similar interfaces. The typedefs here
-        // simplify the classes below by removing those namespaces. 
+        // simplify the classes below by removing those namespaces.
         //
-        // We are using two different types of timers from STLSoft, 
-        // performance_counter and processtimes_counter. The performance timer is 
+        // We are using two different types of timers from STLSoft,
+        // performance_counter and processtimes_counter. The performance timer is
         // a high-performance wall-clock timer. The processtimes_counter is a cpu-
         // time timer. Keep in mind that as of 11/2010 the resolution of process-time
         // counters on windows is 16 milliseconds.
@@ -83,7 +83,7 @@ To increase resolution on Windows system, uncomment the symbol `USE_PERFORMANCE_
 
 # Old Stats Comments in Kernel
 
-        /* 
+        /*
         For Soar 7, the timing code has been completely revamped.  When the compile
         flag NO_TIMING_STUFF is not set, statistics will be now be collected on the
         total cpu time, total kernel time, time spent in the individual phases of a
@@ -93,7 +93,7 @@ To increase resolution on Windows system, uncomment the symbol `USE_PERFORMANCE_
         chunking computations according to the phase in which they occur. (Notice
         that DETAILED_TIMING_STATS can only be collected when NO_TIMING_STUFF is not
         true.)
-        
+
         The total_cpu_time is turned on when one of the run_<x> functions is
         initiated.  This timer is not turned off while the do_one_top_level_phase()
         function is executing.  The total_kernel_time timer is turned on just after
@@ -102,14 +102,14 @@ To increase resolution on Windows system, uncomment the symbol `USE_PERFORMANCE_
         turn on and off the kernel timer -- is a part of the total cpu time.  The
         total_kernel_time is also turned off whenever a callback is initiated or when
         the input and output functions are executing.
-        
+
         The decision_cycle_phase_timers measure the kernel time for each phase of the
         decision cycle (ie, INPUT_PHASE, PREFERENCE_PHASE, WM_PHASE, OUTPUT_PHASE,
         and DECISION_PHASE).  Each is turned on at the beginning of its corresponding
         phase in do_one_top_level_phase and turned off at the end of that phase.
         These timers are also turned off for callbacks and during the execution of
         the input and output functions.
-        
+
         The monitors_cpu_time timers are also indexed by the current phase.  Whenever
         a callback is initiated, both the total_kernel_time and
         decision_cycle_phase_timer for the current phase are turned off and the
@@ -121,7 +121,7 @@ To increase resolution on Windows system, uncomment the symbol `USE_PERFORMANCE_
         decision_cycle_phase_timers on and off is included as part of the kernel time
         and helps ensure that the total_kernel_time is always greater than the sum of
         the decision_cycle_timers.
-        
+
         The input_function_cpu_time and output_function_cpu_time timers measure the
         time it takes to execute the input and output functions respectively.  Both
         the total_kernel_time and decision_cycle_phase_timers are turned off when
@@ -138,13 +138,13 @@ To increase resolution on Windows system, uncomment the symbol `USE_PERFORMANCE_
         a hack and may introduce problems when add-wme and remove-wme are used at the
         command line or someplace in the decision cycle other than input (probably
         rare but possible).
-        
+
         The DETAILED_TIMING_STATS flag enables collection of statistics on match,
         ownership and chunking calculations performed in each part of the decision
         cycle.  An 'other' value is reported which is simply the difference between
         the sum of the deailed timers and the kernel timer for some pahse.  The other
         value should always be greater than or equal to zero.
-        
+
         The "stats" command (in soarCommandUtils) has been updated to report these
         new timing values.  The output is provided in a spreadsheet-style format to
         display the information in a succinct form.  There are also some derived
@@ -160,7 +160,7 @@ To increase resolution on Windows system, uncomment the symbol `USE_PERFORMANCE_
         right-hand corner is the sum of the derived totals above it in that right
         column (and should always be equal to the numbers to the left of it in that
         row).
-        
+
         Also reported with the stats command are the values of total_cpu_time and
         total_kernel_time.  If the ordering discussed above is strictly enforced,
         total_kernel_time should always be slightly greater than the derived total

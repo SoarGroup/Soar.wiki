@@ -257,7 +257,7 @@ Specify format of the name to use for new chunks.
 
 ## Description
 
-The short format for naming newly-created chunks is: 
+The short format for naming newly-created chunks is:
 
         <prefix><chunknum>
 
@@ -1110,7 +1110,7 @@ chunking is on, but Soar will not create chunks for states that have had RHS
 `dont-learn` actions executed in them. With the `--only` flag, chunking is off,
 but Soar will create chunks for only those states that have had RHS
 `force-learn` actions executed in them. With the `--off` flag, chunking is off
-all the time. 
+all the time.
 
 The `--only` flag and its companion `force-learn` RHS action allow Soar
 developers to turn learning on in a particular problem space, so that they can
@@ -1189,11 +1189,11 @@ To create a loadable library, the library must contain the following function:
         #ifdef __cplusplus
         extern "C" {
         #endif
-        
+
             EXPORT char* sml_InitLibrary(Kernel* pKernel, int argc, char** argv) {
                 // Your code here
             }
-        
+
         #ifdef __cplusplus
         } // extern "C"
         #endif
@@ -1391,7 +1391,7 @@ Set a wall-clock time limit such that the agent will be interrupted when a singl
 
 ## Description
 
-After output phase, the elapsed decision cycle time is checked to see if it 
+After output phase, the elapsed decision cycle time is checked to see if it
 is greater than the old maximum, and the maximum dc time stat is updated (see [stats](CommandLineInterface#stats)). At this time, this threshold is also checked. If met or exceeded,
 Soar stops at the end of the current output phase with an interrupted state.
 
@@ -1822,7 +1822,7 @@ names which created the preferences:
            From waterjug*propose*fill
          O3 (fill) +
            From waterjug*propose*fill
-        
+
         unary indifferents:
          O2 (fill) =
            From waterjug*propose*fill
@@ -1836,9 +1836,9 @@ If the current state is `S1`, then the above syntax is equivalent to:
 This example shows the support for the WMEs with the ^jug attribute:
 
         soar> preferences s1 jug
-        
+
         Preferences for S1 ^jug:
-        
+
         acceptables:
           (S1 ^jug I4)  :O
           (S1 ^jug J1)  :O
@@ -1847,11 +1847,11 @@ This example shows the support for the WMEs with value `J1`, and the
 productions that generated them:
 
         soar> pref J1 -1
-        
+
          Support for (31: O3 ^jug J1)
            (O3 ^jug J1)
              From water-jug*propose*fill
-        
+
          Support for (11: S1 ^jug J1)
            (S1 ^jug J1)  :O
              From water-jug*apply*initialize-water-jug-look-ahead
@@ -1859,7 +1859,7 @@ productions that generated them:
 This example shows the support for all WMEs that make up the object `S1`:
 
         soar> pref -o s1
-        
+
         Support for S1 ^problem-space:
           (S1 ^problem-space P1)
         Support for S1 ^name:
@@ -1987,7 +1987,7 @@ Default print vs tree print:
         print s1 --depth 2
         (S1 ^io I1 ^reward-link R1 ^superstate nil ^type state)
           (I1 ^input-link I2 ^output-link I3)
-        
+
         print s1 --depth 2 --tree
         (S1 ^io I1)
           (I1 ^input-link I2)
@@ -2805,20 +2805,20 @@ colon instead of a dash -- this is a Soar parser convention.
 
         :o-support      specifies that all the RHS actions are to be given
                         o-support when the production fires
-        
+
         :no-support     specifies that all the RHS actions are only to be given
                         i-support when the production fires
-        
+
         :default        specifies that this production is a default production
                         (this matters for excise -task and watch task)
-        
+
         :chunk          specifies that this production is a chunk
                         (this matters for learn trace)
-        
+
         :interrupt      specifies that Soar should stop running when this
                         production matches but before it fires
                         (this is a useful debugging tool)
-        
+
         :template       specifies that this production should be used to generate
                         new reinforcement learning rules by filling in those
                         variables that match constants in working memory

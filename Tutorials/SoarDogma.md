@@ -72,7 +72,7 @@ example.
         -->
            (<s> ^in-danger yes)
         }
-        
+
         sp {propose*recharge*health
            (state <s> ^name tanksoar
                       ^in-danger yes
@@ -220,7 +220,7 @@ rules.
 
 **Example**:
 
-{{{ 
+{{{
 sp {my-rule
    (state <s> ^name mystate)
 # etc...

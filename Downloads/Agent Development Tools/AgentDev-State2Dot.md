@@ -4,7 +4,7 @@ A command-line python script to convert printed states (e.g. the output of "prin
 ### Download Links
 
 - [State2Dot.zip](http://web.eecs.umich.edu/~soar/downloads/AgentDevelopmentTools/State2Dot.zip)
-  
+
 ### Documentation
 
 - None

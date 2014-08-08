@@ -70,7 +70,7 @@ Cons:
         <s> ^io.output-link <ol>
         <ol> ^move <c>            # Command name "move"
         <c> ^direction north      # Parameter "direction"
-        
+
         # Not "Command" format
         <s> ^io.output-link <ol>
         <ol> ^move north
@@ -95,7 +95,7 @@ Cons:
         <s> ^io.output-link <ol>
         <ol> ^move <c>            # Command name "move"
         <c> ^direction north      # Parameter "direction"
-        
+
         # ... generates these two separate changes:
         (I3 ^move M1)
         (M1 ^direction north)
@@ -111,7 +111,7 @@ Pros:
 - Other update events do not need to be registered (such as `smlEVENT_AFTER_ALL_OUTPUT_PHASES`)
 - Event handling model, can be very clear.
 
-Cons: 
+Cons:
 
 - Full command set needs to be known before hand (only get events when identifiers with registered attributes are added to the output link).
 - Do not save identifiers and return control back to Soar--they could be deleted.

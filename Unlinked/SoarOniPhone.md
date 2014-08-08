@@ -52,7 +52,7 @@ XCode needs one more, which must go before the others:
 ### Soar Versions
 
 - Soar 9
-  
+
 ### Language
 
 - C++

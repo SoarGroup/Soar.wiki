@@ -7,7 +7,7 @@ A very simple agent (2 productions) that prints out "Hello World" and halts.  Th
 ### Download Links
 
 - [Hello_World_Operator_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Hello-World-Operator-Agent.zip)
-  
+
 ### External Environment
 
 - None.

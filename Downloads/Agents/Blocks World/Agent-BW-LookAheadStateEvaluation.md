@@ -9,7 +9,7 @@ This agent contains a version of blocks-world that involves one level of problem
 ### Download Links
 
 - [BlocksWorld_Hierarchical_State_Evaluation_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Hierarchical-State-Evaluation-Agent.zip)
-  
+
 ### External Environment
 
 - None.

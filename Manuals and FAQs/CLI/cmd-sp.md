@@ -55,20 +55,20 @@ colon instead of a dash -- this is a Soar parser convention.
 
         :o-support      specifies that all the RHS actions are to be given
                         o-support when the production fires
-        
+
         :no-support     specifies that all the RHS actions are only to be given
                         i-support when the production fires
-        
+
         :default        specifies that this production is a default production
                         (this matters for excise -task and watch task)
-        
+
         :chunk          specifies that this production is a chunk
                         (this matters for learn trace)
-        
+
         :interrupt      specifies that Soar should stop running when this
                         production matches but before it fires
                         (this is a useful debugging tool)
-        
+
         :template       specifies that this production should be used to generate
                         new reinforcement learning rules by filling in those
                         variables that match constants in working memory

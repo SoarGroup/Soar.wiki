@@ -38,7 +38,7 @@ These commands' parse methods are defined in cli_Commands.h and
 registered with the parser with the CLI is first created. The parser is
 also aware of aliases, which are initially defined in the `Aliases`
 constructor executed when the parser is first created. Aliases can
-change down the road when commands access the parser's aliases member. 
+change down the road when commands access the parser's aliases member.
 
 The purpose of the parse function is to process the command's options
 (if any) and report syntax errors as necessary. Some input checking is
@@ -123,7 +123,7 @@ they are, copied from the tokenizer header (Core/shared/tokenizer.h):
         and newlines are command separators unless quoted as described below.  Close
         brackets are command terminators during command substitution (see below)
         unless quoted. [Square brackets have no special meaning in this parser.]
-        
+
         [2] A command is evaluated in two steps. First, the Tcl interpreter breaks
         the command into words and performs substitutions as described below.  These
         substitutions are performed in the same way for all commands. [The first
@@ -132,10 +132,10 @@ they are, copied from the tokenizer header (Core/shared/tokenizer.h):
         interface]. The command procedure is free to interpret each of its words in
         any way it likes, such as an integer, variable name, list, or Tcl script.
         Different commands interpret their words differently.
-        
+
         [3] Words of a command are separated by white space (except for newlines,
         which are command separators).
-        
+
         [4] If the first character of a word is double-quote (") then the word is
         terminated by the next double-quote character. If semi-colons, close
         brackets, or white space characters (including newlines) appear between the
@@ -143,7 +143,7 @@ they are, copied from the tokenizer header (Core/shared/tokenizer.h):
         word. Backslash substitution [but not command substitution or variable
         substitution] is performed on the characters between the quotes as described
         below. The double-quotes are not retained as part of the word.
-        
+
         [5] If the first character of a word is an open brace ({) then the word is
         terminated by the matching close brace (}). Braces nest within the word: for
         each additional open brace there must be an additional close brace (however,
@@ -154,12 +154,12 @@ they are, copied from the tokenizer header (Core/shared/tokenizer.h):
         newlines, close brackets, or white space receive any special interpretation.
         The word will consist of exactly the characters between the outer braces,
         not including the braces themselves.
-        
+
         [6] [Square brackets are not special in this parser. No command
         substitution.]
-        
+
         [7] [Dollar signs are not special in this parser. No variable substitution.]
-        
+
         [8] If a backslash (\) appears within a word then backslash substitution
         occurs. In all cases but those described below the backslash is dropped and
         the following character is treated as an ordinary character and included in
@@ -168,7 +168,7 @@ they are, copied from the tokenizer header (Core/shared/tokenizer.h):
         included in words without triggering special processing. The following table
         lists the backslash sequences that are handled specially, along with the
         value that replaces each sequence.
-        
+
         \a Audible alert (bell) (0x7).
         \b Backspace (0x8).
         \f Form feed (0xc).
@@ -187,19 +187,19 @@ they are, copied from the tokenizer header (Core/shared/tokenizer.h):
         octal value of the character.]
         [Not implemented: \xhh The hexadecimal digits hh give the hexadecimal value
         of the character. Any number of digits may be present.]
-        
+
         Backslash substitution is not performed on words enclosed in braces, except
         for backslash-newline as described above.
-        
+
         [9] If a hash character (#) appears at a point where Tcl is expecting the
         first character of the first word of a command, then the hash character and
         the characters that follow it, up through the next newline, are treated as a
         comment and ignored. The comment character only has significance when it
         appears at the beginning of a command.
-        
+
         [10] [Talks about details regarding substitution and generally does not
         apply to this parser.]
-        
+
         [11] [Talks about details regarding substitution and generally does not
         apply to this parser.]
 
@@ -221,11 +221,11 @@ interpreted as one or more short options.
 - `-for`: Options `f` `o` `r`
 
 Two dashes are followed by one long option
-  
+
 - `--foo`: Option `foo`
 
 All options have a short form and a long form.
-  
+
 - `--level` and `-l` both represent the "level" option in the `watch` command.
 
 Options can have arguments associated with them. The argument, if it
@@ -251,39 +251,39 @@ obtained with `GetNonOptionArguments()` and the actual options starting
 with the length of the token vector.
 
         cli::Options opt; // Option parsing utility instance
-        
+
         // ... define options, parse options
-        
+
         int remain = opt.GetNonOptionArguments(); // Number of non-option arguments remaining
-        
+
         // ... assuming remain > 0
-        
+
         int i = argv.size() - remain; // Index of first non-option argument
         argv[i];
 
 Processing options and their arguments has a lot of boiler plate code,
-something that could totally be improved. Write tests first.  
+something that could totally be improved. Write tests first.
 
         cli::Options opt; // Option parsing utility instance
-        
+
         OptionsData optionsData[] =
         {
             // Options definitions
-            {'f', "fullwmes",    OPTARG_NONE} 
+            {'f', "fullwmes",    OPTARG_NONE}
             {'f', "full-wmes",   OPTARG_NONE},     // multiple long options OK
             {'b', "backtracing", OPTARG_OPTIONAL},
             {'l', "level",       OPTARG_REQUIRED},
             {0, 0, OPTARG_NONE}                    // terminate with this, sorry
         };
-        
+
         for (;;) // most compilers won't complain about this kind of forever
         {
             // this returns false only on major error
             if (!opt.ProcessOptions(argv, optionsData)) return false;
-        
+
             // this will be -1 if option parsing is complete
             if (opt.GetOption() == -1) break;
-        
+
             switch (opt.GetOption())
             {
                 case 'f':
@@ -300,8 +300,8 @@ something that could totally be improved. Write tests first.
                     break;
             }
         }
-        
-        if (opt.GetNonOptionArguments()) 
+
+        if (opt.GetNonOptionArguments())
             int i = argv.size() - opt.GetNonOptionArguments(); // index to argument
 
 Non-options are often tested for existance, count, there's a utility
@@ -309,7 +309,7 @@ function for that:
 
         // returns true if there is one or no non-option argument
         opt.CheckNumNonOptArgs(0, 1); // min, max
-        
+
         // returns true if there are three non-option arguments
         opt.CheckNumNonOptArgs(3, 3);
 
@@ -319,7 +319,7 @@ Once a command and its options are parsed, a function is called to `Do`
 the work. Looking at the excise command definition (cli_Cli.h):
 
         // parsing distills the command line options down to this list
-        enum eExciseOptions 
+        enum eExciseOptions
         {
             EXCISE_ALL,
             EXCISE_CHUNKS,
@@ -330,10 +330,10 @@ the work. Looking at the excise command definition (cli_Cli.h):
             EXCISE_USER,
             EXCISE_NUM_OPTIONS, // must be last
         };
-        
+
         // and stores them in this type
         typedef std::bitset<EXCISE_NUM_OPTIONS> ExciseBitset;
-        
+
         /**
          * @brief excise command
          * @param options The various options set on the command line
@@ -360,7 +360,7 @@ Return false. `SetError()` always returns false so you can just return
 that.
 
         // during parsing, you should have a reference to cli
-        if (argv.size() > 2) 
+        if (argv.size() > 2)
             return cli.SetError("Only one argument (a directory) is allowed. Paths with spaces should be enclosed in quotes.");
 
         // during execution, you are the cli
@@ -378,31 +378,31 @@ that.
         {
         public:
             TheCommand(cli::Cli& cli) : cli(cli), ParserCommand() {}
-        
+
             // always virtual destructor
             virtual ~TheCommand() {}
-        
+
             // the token that chooses this command
             virtual const char* GetString() const { return "the"; }
-        
+
             // help string look at other commands for examples
-            virtual const char* GetSyntax() const 
-            { 
+            virtual const char* GetSyntax() const
+            {
                 return "Syntax: the [syntax]";
             }
-        
+
             // the meat
             virtual bool Parse(std::vector< std::string >&argv)
             {
                 // possibly do something with argv
-        
+
                 // call the function declared in Cli
                 return cli.DoThe();
             }
-        
+
         private:
             cli::Cli& cli;
-        
+
             // no copy
             TheCommand& operator=(const TheCommand&);
         };
@@ -412,44 +412,44 @@ that.
         {
         public:
             TheCommand(cli::Cli& cli) : cli(cli), ParserCommand() {}
-        
+
             // always virtual destructor
             virtual ~TheCommand() {}
-        
+
             // the token that chooses this command
             virtual const char* GetString() const { return "the"; }
-        
+
             // help string look at other commands for examples
-            virtual const char* GetSyntax() const 
-            { 
+            virtual const char* GetSyntax() const
+            {
                 return "Syntax: the [syntax]";
             }
-        
+
             // the meat
             virtual bool Parse(std::vector< std::string >&argv)
             {
                 cli::Options opt;
-        
+
                 // define options
-                OptionsData optionsData[] = 
+                OptionsData optionsData[] =
                 {
                     //{'a', "alpha", OPTARG_NONE},
                     //{'b', "bravo", OPTARG_OPTIONAL},
                     //{'c', "charlie", OPTARG_REQUIRED},
                     {0, 0, OPTARG_NONE}
                 };
-        
+
                 // declare state here to save during parsing
-        
+
                 // loop through args
                 for (;;)
                 {
                     if (!opt.ProcessOptions(argv, optionsData))
                         return cli.SetError(opt.GetError());
-        
+
                     if (opt.GetOption() == -1) break;
-        
-                    switch (opt.GetOption()) 
+
+                    switch (opt.GetOption())
                     {
                         case 'a':
                             break;
@@ -462,14 +462,14 @@ that.
                             break;
                     }
                 }
-        
+
                 // call the function declared in Cli
                 return cli.DoThe();
             }
-        
+
         private:
             cli::Cli& cli;
-        
+
             // no copy
             TheCommand& operator=(const TheCommand&);
         };

@@ -37,11 +37,11 @@ To contact the Soar group, you may join and post to one of our mailing
 lists:
 
 For general Soar-related discussion and announcements:
-        
+
         soar-group@lists.sourceforge.net
 
 For more technical developer discussion:
-         
+
         soar-sml-list@lists.sourceforge.net
 
 Also, please do not hesitate to file bugs on our issue tracker:
@@ -53,8 +53,8 @@ To avoid redundant entries, please search for duplicate issues first.
 Important Changes for 9.3.4
 ### =====================
 
--------- 
-Chunking 
+--------
+Chunking
 --------
 
 (1) Soar can now include search control knowledge in chunks.
@@ -69,7 +69,7 @@ off by default but can be enabled by 'learn --desirability-prefs' or
 that would previously produce over-general chunks. See the Soar Manual
 for more information.
 
----------------------------- 
+----------------------------
 Episodic and Semantic Memory
 ----------------------------
 
@@ -97,8 +97,8 @@ via init-soar.
 
     - With append-mode on, init-soar will have no effect on memories.
 
-    - Due to certain technical reasons, episodic memory cannot append to an 
-    in-memory database, only semantic memory can.  If you want to record 
+    - Due to certain technical reasons, episodic memory cannot append to an
+    in-memory database, only semantic memory can.  If you want to record
     episodes across multiple agent runs, you must use an on-disk database.
 
     - Soar will now warn users that initializing Soar can clear their
@@ -110,11 +110,11 @@ via init-soar.
 (6) For both episodic and semantic memory, users may change
 path/database/append settings arbitrarily until they get what
 they'd like.  Soar will now no longer automatically switch to database mode the
-first time that you set the path.  Soar will not effect any changes until the 
-database is used after an initialization. This happens either shortly after 
-launch (on 
-1st use) or after a database initialization command is issued. To 
-switch databases or storage settings after an agent has been running, set your 
+first time that you set the path.  Soar will not effect any changes until the
+database is used after an initialization. This happens either shortly after
+launch (on
+1st use) or after a database initialization command is issued. To
+switch databases or storage settings after an agent has been running, set your
 new parameters and then perform an --init command.
 
 (7) SMem and epmem now have options for --on, --off, -e, -d, --enable,
@@ -124,8 +124,8 @@ other systems.
 (8) Soar now has an 'epmem --init' command.  This will close and
 re-initialize the database like 'smem --init'.
 
--------------- 
-User Interface 
+--------------
+User Interface
 --------------
 
 (1) TclSoarLib
@@ -138,8 +138,8 @@ User Interface
 
     - This mode is enabled via a new Soar command 'cli'.  For example,
     to load the new Tcl module, users can enter a 'cli tcl on' command,
-    and Soar will look for a DLL in the same directory called 
-    TclSoarLib and load it if found.  Similarly, using an argument of Python 
+    and Soar will look for a DLL in the same directory called
+    TclSoarLib and load it if found.  Similarly, using an argument of Python
     will try to load PythonSoarLib, if it exists.  (which doesn't)
 
     - The full release notes for TclSoarLib are at the end of this document.
@@ -153,8 +153,8 @@ errors instead of just always saying "invalid attribute".
 (4) Commands now display their settings using a consistent display theme
 that should be much clearer.
 
----------------------- 
-Reinforcement Learning 
+----------------------
+Reinforcement Learning
 ----------------------
 
 (1) Reinforcement learning now has a new trace mechanism to help users
@@ -185,8 +185,8 @@ recording a log to the file rl_log.txt
 for operators based on the current selection method. Soar previously
 always assumed softmax.
 
---------- 
-Bug Fixes 
+---------
+Bug Fixes
 ---------
 
 (1) Fixed [issue 105](https://github.com/bluechill/Soar/issues#issue/105) in which a rule with an empty RHS caused a crash in
@@ -214,8 +214,8 @@ crash.
 (7) Fixed bug in epmem retrieval that could result in failed queries.
 
 (8) Fixed bug in smem that caused Soar to crash when attempting to print,
-visualize, get stats on the semantic or episodic memory databases after the 
-settings pointing it to the correct database were configured but before it was 
+visualize, get stats on the semantic or episodic memory databases after the
+settings pointing it to the correct database were configured but before it was
 first used.  It will now connect to the database before attempting any of
 those commands.
 
@@ -245,7 +245,7 @@ memory to grow unnecessarily large.
 (17) Fixed a bug in which very large messages could not be passed via an
 SML filter callback.
 
-------------------------- 
+-------------------------
 Building From Source Code
 -------------------------
 
@@ -269,11 +269,11 @@ again.
 (8) Now has LSB support, which can facilitate compilation on certain
 *nix system.
 
-Other Changes in 9.3.4 
+Other Changes in 9.3.4
 ### ================
 
--------------- 
-User Interface 
+--------------
+User Interface
 --------------
 
 (1) Soar has a new C-based command line interface for Soar that supports
@@ -286,7 +286,7 @@ multiple agents (called mcli).
     mode, in which the CLI will print the output of all agents
     simulataneously, with each of their trace messages prefixed with the
     agent's color-coded name.
-    
+
     - Caveats:  Currently color does not show up on windows machines. On
       linux and macs, colors are configured to look best on a dark
       background color.
@@ -306,8 +306,8 @@ rhs function.
 (5) The cli now prints the port used and what type of kernel it's
 creating.
 
---------------- 
-Episodic Memory 
+---------------
+Episodic Memory
 ---------------
 
 (1) Soar now only prints out new king episode for an epmem search if a
@@ -321,8 +321,8 @@ been made
 
 (4) Statistics for previous epmem queries once again available.
 
--------- 
-Chunking 
+--------
+Chunking
 --------
 
 (1) The settings 'enable-through-local-negations' and
@@ -333,8 +333,8 @@ and consistent with other settings.  They are now 'local-negations' and
 (2) After changing chunking settings, Soar will give feedback of all
 current settings.
 
---------- 
-Bug Fixes 
+---------
+Bug Fixes
 ---------
 
 (1) Fixed bug that occurred when epmem is queried with an LTI, which was
@@ -398,7 +398,7 @@ linefeeds.
 
 (15) Fixed compile error in GDS debug code.
 
-------------------------- 
+-------------------------
 Building From Source Code
 -------------------------
 
@@ -425,11 +425,11 @@ generation
 takes a path to the python executable. Scons will then use it to
 determine the appropriate python libraries for building the SML client.
 
------------- 
-Code Changes 
------------- 
+------------
+Code Changes
+------------
 (This section is really only really relevant to people who modify or
-interface 
+interface
 to the source code.)
 
 (1) Significant refactoring and reorganization of epmem/smem code for
@@ -495,7 +495,7 @@ Soar 9.3.3 Release Notes, June 2014
 ### =============================
 
 This release is identical to Soar 9.3.4, but had a few issues related to
-episodic and semantic memory database initialization that were resolved in 
+episodic and semantic memory database initialization that were resolved in
 9.3.4.
 
 </pre>
@@ -533,14 +533,14 @@ Please do not hesitate to contact the Soar group by sending mail to:
 
         For general Soar-related discussion and announcements:
                 soar-group@lists.sourceforge.net
-        
+
         For more technical developer discussion:
                 soar-sml-list@lists.sourceforge.net
 
 Please do not hesitate to file bugs on our issue tracker (search for
 duplicates first):
 
-        http://code.google.com/p/soar/issues/list       
+        http://code.google.com/p/soar/issues/list
 
 [[Changes for 9.3.2|Important]]
 
@@ -572,15 +572,15 @@ Specifically:
   - The following functions have been removed:
       sml::Kernel::GetDefaultLibraryName
       sml::Kernel::GetLibraryLocation
-      
+
   - The library location argument has been removed from the signatures
 of the
 following functions:
       sml::Agent::SpawnDebugger (see below)
       sml::Kernel::CreateKernelInCurrentThread
-      
+
       sml::Kernel::CreateKernelInNewThread
-      
+
       sml::Kernel::CreateEmbeddedConnection
 
 3. The sml::Agent::SpawnDebugger function no longer uses the KernelSML
@@ -597,7 +597,7 @@ points
 to the directory that contains SoarJavaDebugger.jar, then that jar is
 used.
      3. Otherwise the search fails and the function returns false.
-     
+
 4. Due to the reduction in the number of files, we have merged the lib
 directory
 into the bin directory. The Soar library and the SWIG wrapper libraries
@@ -679,7 +679,7 @@ distribution. Scons can generate those files to make it easier for
 Windows users
 to debug the kernel. Scons is now also included in all source
 distributions to
-simplify building Soar. 
+simplify building Soar.
 
 Ant is no longer needed to build the Java debugger.
 
@@ -719,7 +719,7 @@ self-contained copies of the Soar kernel and the debugger and can be run
 from
 any directory.
 
-A large variety of agents are now available for individual download. 
+A large variety of agents are now available for individual download.
 They
 each have their own wiki page with a complete description.
 
@@ -805,14 +805,14 @@ Please do not hesitate to contact the Soar group by sending mail to:
 
         For general Soar-related discussion and announcements:
                 soar-group@lists.sourceforge.net
-        
+
         For more technical developer discussion:
                 soar-sml-list@lists.sourceforge.net
 
 Please do not hesitate to file bugs on our issue tracker (search for
 duplicates first):
 
-        http://code.google.com/p/soar/issues/list       
+        http://code.google.com/p/soar/issues/list
 
 [[Changes for 9.3.1|Important]]
 
@@ -841,7 +841,7 @@ The command line interface has been updated to behave much more like it
 behaved before 8.6.0. The parsing is simplified and follows most of the
 rules of the Tcl language and its behavior is now much easier to
 validate (and many tests have been added). This should be mostly
-transparent to the end user. 
+transparent to the end user.
 
 The help command now displays command documentation text directly
 in the terminal again, similar to the pre-9.0 behavior. The help
@@ -874,7 +874,7 @@ try binaries or compile from source:
 
 Due to path length limits on some versions of Windows, you may need to
 extract Soar to C:\ -- watch for errors during the extraction process.
-        
+
 [[Java]]
 
 Java is required to use the Java applications distributed with Soar,
@@ -1103,14 +1103,14 @@ Please do not hesitate to contact the Soar group by sending mail to:
 
 	For general Soar-related discussion and announcements:
 		soar-group@lists.sourceforge.net
-	
+
 	For more technical developer discussion:
 		soar-sml-list@lists.sourceforge.net
 
 Please do not hesitate to file bugs on our issue tracker (search for
 duplicates first):
 
-	http://code.google.com/p/soar/issues/list	
+	http://code.google.com/p/soar/issues/list
 
 [[Changes|Important]]
 
@@ -1177,7 +1177,7 @@ binaries or attempt to compile from source:
 
 Due to path length limits on some versions of Windows, you may need to
 extract Soar to C:\ -- watch for errors during the extraction process.
-	
+
 [[Java]]
 
 Java is required to use the Java applications distributed with Soar,
@@ -1313,7 +1313,7 @@ operators may be selected.
 
 This release of Soar continues the 9.x series of releases during which
 we
-expect to introduce several new mechanisms. 
+expect to introduce several new mechanisms.
 
 Soar can be downloaded from the Soar homepage at:
 
@@ -1398,7 +1398,7 @@ recording and querying of semantic chunks as a Soar agent executes.
 Installation Requirements
 ### ===================
 
-These releases are generated for Windows, Linux, and OSX systems. 
+These releases are generated for Windows, Linux, and OSX systems.
 Windows XP
 and Vista are supported, as well as 32- and 64-bit architectures.
 
@@ -1432,9 +1432,9 @@ recommended
 Suite
   directory structure are deep, so users wishing to put Soar in a deep
 location
-  on their machines (such as 
+  on their machines (such as
   C:\Documents and Settings\username\My Documents\Visual Studio
-Projects) may 
+Projects) may
   run into issues.
 
 ** Tcl version 8.4 is required for the Tcl SML interface. Threaded Tcl
@@ -1450,7 +1450,7 @@ support
   requires a rebuild of the ClientSMLPython project. Your installed
 Python
   architecture must be the same (32 or 64 bit) as the Soar binaries for
-the 
+the
   Python SML interface to load correctly.
 
 Build Requirements
@@ -1461,7 +1461,7 @@ required.  For
 those on other platforms or developers:
 
 ** Compilers: Windows: Visual Studio 2005 SP1 or 2008, Linux/OS X: GCC
-3.3 
+3.3
   or later
 
 ** SWIG 1.3.31 or later is required to build with cross-language support
@@ -1479,12 +1479,12 @@ those on other platforms or developers:
 New in 9.0.1, 9.1.1, 9.2.0
 ### ====================
 
-** Native 64-bit platform support for Windows, Linux, OSX (bugs 1139, 
+** Native 64-bit platform support for Windows, Linux, OSX (bugs 1139,
   1064, 1036, 531) resulting in different, usually better performance
   on these platforms, and definite ease of compilation and integration
   with tools such as Java and Python.
 
-** Visual Studio 2008 is now supported and its use is recommended. 
+** Visual Studio 2008 is now supported and its use is recommended.
   Visual Studio 2005 support will likely be dropped with the next
   release.
 
@@ -1499,7 +1499,7 @@ New in 9.0.1, 9.1.1, 9.2.0
 Detailed fixes:
 
 ** Bug 873: Match-time interrupt with :interrupt production tag re-
-enabled. 
+enabled.
 
 ** Bug 234: Preference semantics changed regarding operator conflicts.
 
@@ -1573,7 +1573,7 @@ functions
 
 ** Bug 1106: New print --exact flag added to avoid printing unnecessary
 copies
-  of objects with multi-valued attributes. 
+  of objects with multi-valued attributes.
 
 ** Bug 927: Command line interface made more reentrant to avoid weird
 "true"
@@ -1645,7 +1645,7 @@ soar-group@lists.sourceforge.net
 
 This release of Soar continues the 9.x series of releases during which
 we
-expect to introduce several new mechanisms. 
+expect to introduce several new mechanisms.
 
 Soar can be downloaded from the Soar homepage at:
 
@@ -1730,7 +1730,7 @@ recording and querying of semantic chunks as a Soar agent executes.
 Installation Requirements
 ### ===================
 
-These releases are generated for Windows, Linux, and OSX systems. 
+These releases are generated for Windows, Linux, and OSX systems.
 Windows XP
 and Vista are supported, as well as 32- and 64-bit architectures.
 
@@ -1764,9 +1764,9 @@ recommended
 Suite
   directory structure are deep, so users wishing to put Soar in a deep
 location
-  on their machines (such as 
+  on their machines (such as
   C:\Documents and Settings\username\My Documents\Visual Studio
-Projects) may 
+Projects) may
   run into issues.
 
 ** Tcl version 8.4 is required for the Tcl SML interface. Threaded Tcl
@@ -1782,7 +1782,7 @@ support
   requires a rebuild of the ClientSMLPython project. Your installed
 Python
   architecture must be the same (32 or 64 bit) as the Soar binaries for
-the 
+the
   Python SML interface to load correctly.
 
 Build Requirements
@@ -1793,7 +1793,7 @@ required.  For
 those on other platforms or developers:
 
 ** Compilers: Windows: Visual Studio 2005 SP1 or 2008, Linux/OS X: GCC
-3.3 
+3.3
   or later
 
 ** SWIG 1.3.31 or later is required to build with cross-language support
@@ -1811,12 +1811,12 @@ those on other platforms or developers:
 New in 9.0.1, 9.1.1, 9.2.0
 ### ====================
 
-** Native 64-bit platform support for Windows, Linux, OSX (bugs 1139, 
+** Native 64-bit platform support for Windows, Linux, OSX (bugs 1139,
   1064, 1036, 531) resulting in different, usually better performance
   on these platforms, and definite ease of compilation and integration
   with tools such as Java and Python.
 
-** Visual Studio 2008 is now supported and its use is recommended. 
+** Visual Studio 2008 is now supported and its use is recommended.
   Visual Studio 2005 support will likely be dropped with the next
   release.
 
@@ -1831,7 +1831,7 @@ New in 9.0.1, 9.1.1, 9.2.0
 Detailed fixes:
 
 ** Bug 873: Match-time interrupt with :interrupt production tag re-
-enabled. 
+enabled.
 
 ** Bug 234: Preference semantics changed regarding operator conflicts.
 
@@ -1905,7 +1905,7 @@ functions
 
 ** Bug 1106: New print --exact flag added to avoid printing unnecessary
 copies
-  of objects with multi-valued attributes. 
+  of objects with multi-valued attributes.
 
 ** Bug 927: Command line interface made more reentrant to avoid weird
 "true"
@@ -1976,22 +1976,22 @@ soar-group@lists.sourceforge.net
 ### =======================
 
 This release of Soar continues the 9.x series of releases during which
-we 
+we
 expect to introduce several new mechanisms. 9.0.0 included reinforcement
 learning code (Soar-RL), which was first released alongside the 8.6.4
-beta. 9.0.0 was also the first release to include the SML interface 
+beta. 9.0.0 was also the first release to include the SML interface
 without gSKI.  9.1.0-beta includes episodic memory (Soar-EpMem) and
 Working
 Memory Activation (WMA).
 
 Soar-EpMem is a task-independent, architectural integration of an
-artificial 
+artificial
 episodic memory (EpMem) with Soar.  The EpMem mechanism will
-automatically 
+automatically
 record episodes as a Soar agent executes.  These episodes can later be
-queried 
+queried
 and retrieved in order to improve performance on future tasks.  See the
-EpMem 
+EpMem
 manual in Documentation.
 
 This release of Soar-EpMem does not include a tutorial.  To see examples
@@ -2000,17 +2000,17 @@ directory.  This agent will run a series of EpMem "unit tests,"
 exploring
 all forms of the Soar-EpMem agent API.
 
-Soar 9.1.0-beta includes all source code, many demo programs, and a 
-number of applications that serve as examples of how to interface 
-Soar to an external Environment.  There is support for integrating 
+Soar 9.1.0-beta includes all source code, many demo programs, and a
+number of applications that serve as examples of how to interface
+Soar to an external Environment.  There is support for integrating
 Soar with C++, Java, Tcl, Python and C# applications.  Many Tools
 that aid in development of Soar programs are also included.
 
-These Release Notes describe the primary changes in this 
-latest release.  More detailed information can be obtained at 
+These Release Notes describe the primary changes in this
+latest release.  More detailed information can be obtained at
 http://winter.eecs.umich.edu/soarwiki
 
-This release was generated for Windows, Linux, and OSX systems.  
+This release was generated for Windows, Linux, and OSX systems.
 Windows XP and Vista are supported.
 
 Soar 9.1.0-beta can be downloaded from the Soar homepage at:
@@ -2020,15 +2020,15 @@ Soar 9.1.0-beta can be downloaded from the Soar homepage at:
 Installation Requirements
 ### ===================
 
-** On Windows, the 19MB download file expands to ~45MB when extracted.  
+** On Windows, the 19MB download file expands to ~45MB when extracted.
   Linux and OSX disk requirements are similar. Note that Windows has
-  a 255 character path length limit; some parts of the directory 
+  a 255 character path length limit; some parts of the directory
   structure are deep, so users wishing to put Soar in a deep location
   on their machines may run into issues.
 
 ** Java 1.5.0 or newer is required to use the Java applications,
-  including the debugger (Java must be available in the path). Get it 
-  at http://java.sun.com/. Most operating systems probably already have 
+  including the debugger (Java must be available in the path). Get it
+  at http://java.sun.com/. Most operating systems probably already have
   Java installed. NOTE: Java 1.4.2 is no longer supported.
 
 ** If you want to run Tcl applications on Linux, Tcl 8.4.x or later is
@@ -2045,7 +2045,7 @@ Build Requirements
 Binaries are released for Windows/Linux/OS X, so building is not
 required.
 For those on other platforms or developers:
-** On all platforms, SWIG 1.3.31 or later is required to build with 
+** On all platforms, SWIG 1.3.31 or later is required to build with
   cross-language support (e.g. to use the Java debugger).
 ** On Windows, Visual Studio 2005 SP1 is required.
 ** On Linux/Unix/OS X, Python, SCons, gcc 3.3 or later required.
@@ -2054,43 +2054,43 @@ Soar-EpMem & SQLite
 ### =============
 
 Soar-EpMem requires both statically and dynamically linked SQLite
-components. 
+components.
 The former is provided in source. The latter, at this time, is a manual
-process 
+process
 (SQLite uses make scripts for their compile). EpMem includes pre-built
-binaries 
+binaries
 for Windows, Linux (tested on Ubuntu) and OS X Leopard. If your install
-works with 
+works with
 these components, you can skip this section. Otherwise, the following
-process 
+process
 documents how to build the required components.
 
 First, download the source tarball from the SQLite homepage
-(http://www.sqlite.org/download.html). 
-To be clear, you want the non-amalgamated source code tarball 
+(http://www.sqlite.org/download.html).
+To be clear, you want the non-amalgamated source code tarball
 (probably named sqlite-A.B.C.tar.gz, for version A.B.C).  Next, extract
-the contents, 
+the contents,
 change to the directory, and run ./configure followed by make at the
-command line. 
+command line.
 These commands will create the required libraries for your system.  The
-final step 
+final step
 is to copy the required components from the SQLite directory to your
-EpMem 
-directory. The only file of interest is named libsqliteA.B.C.D.ext 
+EpMem
+directory. The only file of interest is named libsqliteA.B.C.D.ext
 (ext is dylib on Mac, so for Linux; A.B.C.D will vary on the version)
-and is 
+and is
 located in the .libs folder of your SQLite directory. You will want to
-copy this 
+copy this
 file out of .libs and into the SoarLibrary/lib folder of your EpMem
-install. 
+install.
 Furthermore, SQLite requires that this file exist under two additional
-names: 
+names:
 libqsliteA.ext and libsqliteA.B.ext. To accommodate, you can either
-create a symbolic 
+create a symbolic
 link under these two names or duplicate the file (it makes no
-difference, except 
+difference, except
 for added/saved disk space).  Once you have these components in the
-appropriate directory, 
+appropriate directory,
 your EpMem build (and subsequent runs) should work fine.
 
 Components of Soar 9.1.0-beta
@@ -2098,7 +2098,7 @@ Components of Soar 9.1.0-beta
 
 ** Pre-built libraries and executables (SoarLibrary/bin)
 ** all source code, config files, and OS tools for automated Soar builds
-** SoarJavaDebugger 
+** SoarJavaDebugger
 ** VisualSoar
 ** JavaEaters, JavaTankSoar, TclEaters
 ** Test and Demo programs
@@ -2122,7 +2122,7 @@ Known issues:
 
 ** No EpMem tutorial
 ** EpMem "provenance" parameter is unimplemented
-** ^status complete appears on the ^output-link immediately instead 
+** ^status complete appears on the ^output-link immediately instead
   of during the next input phase.
 ** The Soar 7 mode implementation currently relies on an ugly hack. If
   you experience problems in this mode, please let us know.
@@ -2142,7 +2142,7 @@ soar-group@lists.sourceforge.net
 
 This release of Soar continues the 9.x series of releases during which
 we
-expect to introduce several new mechanisms. 
+expect to introduce several new mechanisms.
 
 Soar can be downloaded from the Soar homepage at:
 
@@ -2227,7 +2227,7 @@ recording and querying of semantic chunks as a Soar agent executes.
 Installation Requirements
 ### ===================
 
-These releases are generated for Windows, Linux, and OSX systems. 
+These releases are generated for Windows, Linux, and OSX systems.
 Windows XP
 and Vista are supported, as well as 32- and 64-bit architectures.
 
@@ -2261,9 +2261,9 @@ recommended
 Suite
   directory structure are deep, so users wishing to put Soar in a deep
 location
-  on their machines (such as 
+  on their machines (such as
   C:\Documents and Settings\username\My Documents\Visual Studio
-Projects) may 
+Projects) may
   run into issues.
 
 ** Tcl version 8.4 is required for the Tcl SML interface. Threaded Tcl
@@ -2279,7 +2279,7 @@ support
   requires a rebuild of the ClientSMLPython project. Your installed
 Python
   architecture must be the same (32 or 64 bit) as the Soar binaries for
-the 
+the
   Python SML interface to load correctly.
 
 Build Requirements
@@ -2290,7 +2290,7 @@ required.  For
 those on other platforms or developers:
 
 ** Compilers: Windows: Visual Studio 2005 SP1 or 2008, Linux/OS X: GCC
-3.3 
+3.3
   or later
 
 ** SWIG 1.3.31 or later is required to build with cross-language support
@@ -2308,12 +2308,12 @@ those on other platforms or developers:
 New in 9.0.1, 9.1.1, 9.2.0
 ### ====================
 
-** Native 64-bit platform support for Windows, Linux, OSX (bugs 1139, 
+** Native 64-bit platform support for Windows, Linux, OSX (bugs 1139,
   1064, 1036, 531) resulting in different, usually better performance
   on these platforms, and definite ease of compilation and integration
   with tools such as Java and Python.
 
-** Visual Studio 2008 is now supported and its use is recommended. 
+** Visual Studio 2008 is now supported and its use is recommended.
   Visual Studio 2005 support will likely be dropped with the next
   release.
 
@@ -2328,7 +2328,7 @@ New in 9.0.1, 9.1.1, 9.2.0
 Detailed fixes:
 
 ** Bug 873: Match-time interrupt with :interrupt production tag re-
-enabled. 
+enabled.
 
 ** Bug 234: Preference semantics changed regarding operator conflicts.
 
@@ -2402,7 +2402,7 @@ functions
 
 ** Bug 1106: New print --exact flag added to avoid printing unnecessary
 copies
-  of objects with multi-valued attributes. 
+  of objects with multi-valued attributes.
 
 ** Bug 927: Command line interface made more reentrant to avoid weird
 "true"
@@ -2472,10 +2472,10 @@ soar-group@lists.sourceforge.net
 <pre>Soar 9.0.0 Release Notes
 ### ==================
 
-This release of Soar begins the 9.x series of releases during which we 
+This release of Soar begins the 9.x series of releases during which we
 expect to introduce several new mechanisms. 9.0.0 includes reinforcement
 learning code (Soar-RL), which was first released alongside the 8.6.4
-beta. 9.0.0 is also the first release to include the SML interface 
+beta. 9.0.0 is also the first release to include the SML interface
 without gSKI.
 
 Soar-RL is the architectural integration of reinforcement learning (RL)
@@ -2498,20 +2498,20 @@ times
 to see it reach optimal behavior. (Note: the agent may occasionally
 perform
 non-optimal behavior even after it has converged because of its
-exploration 
+exploration
 policy. See the RL manual and tutorial for details).
 
-Soar-9.0.0 includes all source code, many demo programs, and a 
-number of applications that serve as examples of how to interface 
-Soar to an external Environment.  There is support for integrating 
+Soar-9.0.0 includes all source code, many demo programs, and a
+number of applications that serve as examples of how to interface
+Soar to an external Environment.  There is support for integrating
 Soar with C++, Java, Tcl, Python and C# applications.  Many Tools
 that aid in development of Soar programs are also included.
 
-These Release Notes describe the primary changes in this 
-latest release.  More detailed information can be obtained at 
+These Release Notes describe the primary changes in this
+latest release.  More detailed information can be obtained at
 http://winter.eecs.umich.edu/soarwiki
 
-This release was generated for Windows, Linux, and OSX systems.  
+This release was generated for Windows, Linux, and OSX systems.
 Windows XP and Vista are supported.
 
 Soar 9.0.0 can be downloaded from the Soar homepage at:
@@ -2521,15 +2521,15 @@ Soar 9.0.0 can be downloaded from the Soar homepage at:
 Installation Requirements
 ### ===================
 
-** On Windows, the 19MB download file expands to ~45MB when extracted.  
+** On Windows, the 19MB download file expands to ~45MB when extracted.
   Linux and OSX disk requirements are similar. Note that Windows has
-  a 255 character path length limit; some parts of the directory 
+  a 255 character path length limit; some parts of the directory
   structure are deep, so users wishing to put Soar in a deep location
   on their machines may run into issues.
 
 ** Java 1.5.0 or newer is required to use the Java applications,
-  including the debugger (Java must be available in the path). Get it 
-  at http://java.sun.com/. Most operating systems probably already have 
+  including the debugger (Java must be available in the path). Get it
+  at http://java.sun.com/. Most operating systems probably already have
   Java installed. NOTE: Java 1.4.2 is no longer supported.
 
 ** If you want to run Tcl applications on Linux, Tcl 8.4.x or later is
@@ -2546,7 +2546,7 @@ Build Requirements
 Binaries are released for Windows/Linux/OS X, so building is not
 required.
 For those on other platforms or developers:
-** On all platforms, SWIG 1.3.31 or later is required to build with 
+** On all platforms, SWIG 1.3.31 or later is required to build with
   cross-language support (e.g. to use the Java debugger).
 ** On Windows, Visual Studio 2005 SP1 is required.
 ** On Linux/Unix/OS X, Python, SCons, gcc 3.3 or later required.
@@ -2556,7 +2556,7 @@ Components of Soar 9.0.0
 
 ** Pre-built libraries and executables for Windows (SoarLibrary/bin)
 ** all source code, config files, and OS tools for automated Soar builds
-** SoarJavaDebugger 
+** SoarJavaDebugger
 ** VisualSoar
 ** JavaEaters, JavaTankSoar, TclEaters
 ** Test and Demo programs
@@ -2589,10 +2589,10 @@ a chunk
      was not created because of local negations, and what those
 negations were.
   -- Updated selection space to remove local negations (for
-compatibility with 
-     new --disable-through-local-negations chunking mode). 
+compatibility with
+     new --disable-through-local-negations chunking mode).
   -- In a tie impasse, an item-count WME containing the number of tied
-operators 
+operators
      is now architecturally generated.
   -- Depth at which productions are firing is reported at watch 5.
   -- Multiple rules can be loaded via the Java debugger's Edit
@@ -2627,7 +2627,7 @@ build time).
 Known issues:
 ### =======
 
-** ^status complete appears on the ^output-link immediately instead 
+** ^status complete appears on the ^output-link immediately instead
   of during the next input phase.
 ** The Soar 7 mode implementation currently relies on an ugly hack. If
   you experience problems in this mode, please let us know.
@@ -2777,14 +2777,14 @@ soar-group@lists.sourceforge.netv
 <pre>Soar 8.6.3 Release Notes
 ### ==================
 
-Soar-8.6.3 includes all source code, many demo programs, and a 
-number of applications that serve as examples of how to interface 
-Soar to an external Environment.  There is support for integrating 
+Soar-8.6.3 includes all source code, many demo programs, and a
+number of applications that serve as examples of how to interface
+Soar to an external Environment.  There is support for integrating
 Soar with C++, Java, Tcl, Python and C# applications.  Many Tools
 that aid in development of Soar programs are also included.
 
-These Release Notes describe the primary changes in this 
-latest release.  More detailed information can be obtained at 
+These Release Notes describe the primary changes in this
+latest release.  More detailed information can be obtained at
 http://winter.eecs.umich.edu/soarwiki
 
 This release was generated for Windows and Linux systems.
@@ -2798,11 +2798,11 @@ Soar 8.6.3 can be downloaded from the Soar homepage at:
 Installation Requirements
 ### ===================
 
-** On Windows, the 19MB download file expands to ~46MB when installed.  
+** On Windows, the 19MB download file expands to ~46MB when installed.
   Linux disk requirements are similar.
 
 ** Java 1.4.2 or newer is required to use the SoarJavaDebugger, which is
-  required for most of the demos and applications.  (java must be 
+  required for most of the demos and applications.  (java must be
   available in the path). Get it at http://java.sun.com/. Most operating
   systems probably already have Java installed.
 
@@ -2820,7 +2820,7 @@ Components of Soar 8.6.3
 
 ** pre-built libraries and executables for Windows (SoarLibrary/bin)
 ** all source code, config files, and OS tools for automated Soar builds
-** SoarJavaDebugger 
+** SoarJavaDebugger
 ** VisualSoar
 ** JavaEaters, JavaTankSoar, TclEaters
 ** Test and Demo programs
@@ -2847,7 +2847,7 @@ New in 8.6.3
         "preferences" and "preferences --object" to be selected
   -- added TestSMLPerformance project
   -- Added ^status error support to TankSoar
-  
+
   -- TankSoar can now be configured to stop after a specified number of
      updates
   -- Reset in TankSoar/Eaters now returns agents to starting locations
@@ -2858,7 +2858,7 @@ New in 8.6.3
   -- Fixed command-to-file command
   -- Fixed alias command for adding flags to aliases; previously the
      flags were sometimes interpreted as flags for the alias command
-     itself rather than the command for which an alias was being 
+     itself rather than the command for which an alias was being
      created.  "alias" no longer takes any flags.  use "unalias" to
      remove defined aliases.
   -- An empty string can now be returned by a client message handler
@@ -2888,7 +2888,7 @@ Known issues:
 ** TankSoar and Eaters have some redraw issues (forcing a redraw, e.g. by
   moving the window, fixes this).
 ** Remote connections on Linux can be slow.
-** ^status complete appears on the ^output-link immediately instead 
+** ^status complete appears on the ^output-link immediately instead
   of during the next input phase.
 ** The Soar 7 mode implementation currently relies on an ugly hack. If
   you experience problems in this mode, please let us know.
@@ -2908,14 +2908,14 @@ soar-group@lists.sourceforge.net
 <pre>Soar 8.6.2 Release Notes
 ### ==================
 
-Soar-8.6.2 includes all source code, many demo programs, and a 
-number of applications that serve as examples of how to interface 
-Soar to an external Environment.  There is support for integrating 
-Soar with C++, Java, Tcl and C# applications.  Many Tools that aid 
+Soar-8.6.2 includes all source code, many demo programs, and a
+number of applications that serve as examples of how to interface
+Soar to an external Environment.  There is support for integrating
+Soar with C++, Java, Tcl and C# applications.  Many Tools that aid
 in development of Soar programs are also included.
 
-These Release Notes describe the primary changes in this 
-latest release.  More detailed information can be obtained at 
+These Release Notes describe the primary changes in this
+latest release.  More detailed information can be obtained at
 http://winter.eecs.umich.edu/soarwiki
 
 This release was generated for Windows and Linux systems (OS X
@@ -2929,11 +2929,11 @@ Soar 8.6.2 can be downloaded from the Soar homepage at:
 Installation Requirements
 ### ===================
 
-** On Windows, the 19MB download file expands to ~46MB when installed.  
+** On Windows, the 19MB download file expands to ~46MB when installed.
   Linux disk requirements are similar.
 
 ** Java 1.4.2 or newer is required to use the SoarJavaDebugger, which is
-  required for most of the demos and applications.  (java must be 
+  required for most of the demos and applications.  (java must be
   available in the path). Get it at http://java.sun.com/. Most operating
   systems probably already have Java installed.
 
@@ -2948,7 +2948,7 @@ Components of Soar 8.6.2
 
 ** pre-built libraries and executables for Windows (SoarLibrary/bin)
 ** all source code, config files, and OS tools for automated Soar builds
-** SoarJavaDebugger 
+** SoarJavaDebugger
 ** VisualSoar
 ** JavaEaters, JavaTankSoar, TclEaters
 ** Test and Demo programs
@@ -2960,37 +2960,37 @@ New in 8.6.2
 
 ** Components and Capabilities added:
   -- C# added to list of supported languages (now C++, Java, Tcl, C#).
-  -- Java versions of Eaters and TankSoar  
-  -- Support for arbitrary communication from one client to 
+  -- Java versions of Eaters and TankSoar
+  -- Support for arbitrary communication from one client to
      another (not just to/from the kernel)
-  -- Tcl commands can now be used from the SoarJavaDebugger by running 
-     a separate Tcl filter alongside the debugger 
+  -- Tcl commands can now be used from the SoarJavaDebugger by running
+     a separate Tcl filter alongside the debugger
      (this is a preliminary version in this release).
   -- Support for filtering of command line input in any supported
-language 
-     Filtering can be chained.  
+language
+     Filtering can be chained.
   -- Support for logging output in SoarJavaDebugger on a
 window-by-window basis
   -- Support for arbitrary logging of Soar execution through custom
-logging 
+logging
      applications.  Sample programs included in Tools directory.
   -- Added new SML tutorial for developers (in Environments/JavaTOH)
   -- Ability to unregister an event during its callback execution
-  -- Support for setting a "stop-point" before any phase in Soar's 
-     execution cycle. Upon interrupt, or when stepping, agents will 
-     stop at this location.  By default Soar will stop after the 
+  -- Support for setting a "stop-point" before any phase in Soar's
+     execution cycle. Upon interrupt, or when stepping, agents will
+     stop at this location.  By default Soar will stop after the
      decision phase so users can examine the match set.
-  -- "run 0" (zero) will move agents to the stop-point location, 
+  -- "run 0" (zero) will move agents to the stop-point location,
      unless already there.  (mechanism for synching agents easily)
-  -- Applications can interleave the execution of multiple agents by 
+  -- Applications can interleave the execution of multiple agents by
      any increment supported in SoarKernel: elaboration, phase, decision
-     or output-generation.  
-  -- Phase-specific event generation  (e.g. BEFORE_PROPOSE_PHAE & 
+     or output-generation.
+  -- Phase-specific event generation  (e.g. BEFORE_PROPOSE_PHAE &
      AFTER_PROPOSE_PHASE etc)
   -- Input wmes are now automatically committed by default removing the
 need
      to manually call commit().
- 
+
 ** Performance improvements:
   -- Windows performance improved (> 30% faster in Towers of Hanoi SML).
   -- Vastly improved Linux performance (~20x in some cases).
@@ -2998,13 +2998,13 @@ need
      their Tcl equivalents.
 
 ** Updates and code fixes
-  -- New algorithm in SoarKernel supports more efficient garbage 
+  -- New algorithm in SoarKernel supports more efficient garbage
      collection, won't blow callstack when lots of work done in subgoal,
 
-     and  supports undefining DO_TOP_LEVEL_REF_CTS which inherently 
+     and  supports undefining DO_TOP_LEVEL_REF_CTS which inherently
      leaks memory at the top state
   -- Fixed logic for checking quiescence in Propose phase.  For some
-     applications using I/O, could result in fewer SNCs in substates  
+     applications using I/O, could result in fewer SNCs in substates
   -- Reorganized directory structure to be more intuitive.
   -- Static libraries required for building SML applications are now
      distributed in SoarLibrary/lib.
@@ -3025,7 +3025,7 @@ agents.
   -- Improved portability and removed legacy files from SoarKernel.
   -- Lots of documentation updates.
   -- Many, many other changes (see bugzilla for details).
-  -- more details posted at 
+  -- more details posted at
      http://winter.eecs.umich.edu/soarwiki/Items_for_Consortium_Review
 
 
@@ -3035,7 +3035,7 @@ Known issues:
 ** TankSoar and Eaters have some redraw issues (forcing a redraw, e.g. by
   moving the window, fixes this).
 ** Remote connections on Linux can be slow.
-** ^status complete appears on the ^output-link immediately instead 
+** ^status complete appears on the ^output-link immediately instead
   of during the next input phase.
 ** The Soar 7 mode implementation currently relies on an ugly hack. If
 you
@@ -3058,7 +3058,7 @@ soar-group@lists.sourceforge.net
 ### ================
 
 This announcement describes the primary changes in this latest release.
-It also 
+It also
 includes the 8.6.0 announcement for reference (read that first if you
 didn't
 download 8.6.0).
@@ -3070,8 +3070,8 @@ http://sitemaker.umich.edu/soar
 Requirements
 ### ======
 
-** Java 1.4.2 or later required to use the Java debugger (java should be 
-  available in the path). Get it at http://java.sun.com/. Most machines 
+** Java 1.4.2 or later required to use the Java debugger (java should be
+  available in the path). Get it at http://java.sun.com/. Most machines
   probably already have this installed.
 
 ** Tcl 8.4.x or later required to run Eaters on linux and OS X 10.3 (wish
@@ -3086,7 +3086,7 @@ New in this release
   -- Linux and Mac support
   -- Soar 7 mode now works.  Some Soar7 demos are included as well.
   -- Tcl Eaters is included.  Tcl Eaters uses the familiar Eaters
-Control Panel, 
+Control Panel,
      but the default Agent window is the new SoarJavaDebugger.  The TSI
 is only
      partially converted to the new SML interface to Soar, and the
@@ -3104,7 +3104,7 @@ for
 ready
   -- sml.jar now included in soar-library for Java developers.
   -- TestSMLEvents application added: provides a rudimentary command
-line interface 
+line interface
      so the users can test the events and view examples of each.
 
 ** Performance further improved:
@@ -3119,7 +3119,7 @@ applications
 
 ** Updates and fixes
   -- Running by phases and elaborations now works properly: Propose and
-Apply run 
+Apply run
      to full quiescence when running by Phase; when running by
 Elaboration, Soar
      will always run one round of production firings, which might
@@ -3137,9 +3137,9 @@ Clarification regarding the "tcl" RHS function:
 
 While we are no longer providing a built-in "tcl" RHS function, there is nothing
 to prevent someone from registering the old "tcl" RHS function which does the
-same thing. Those needing to support legacy code should do this.  Those 
+same thing. Those needing to support legacy code should do this.  Those
 applications will then require that Tcl is always part of the build.
-For new applications,  "exec" provides the same functionality in a 
+For new applications,  "exec" provides the same functionality in a
 language-independent way.
 
 Known issues:
@@ -3164,9 +3164,9 @@ port/ip.
 ** When running Eaters on Linux with a debugger connected, the debugger
 seems to "steal" the focus while Soar is running.
 ** For Soar7 mode, the commands attribute-preferences-mode and
-input-period  are not yet implemented.  
+input-period  are not yet implemented.
 ** Also in Soar 7 mode, a potential crash from tentative-retractions of
-  justifications, that has existed since 8.5.2 and possibly earlier, 
+  justifications, that has existed since 8.5.2 and possibly earlier,
   is avoided with an ugly hack;  please contact us if you suspect you are
   running into problems related to this issue.
 
@@ -3333,7 +3333,7 @@ RHS function changes:
 
 ** "tcl" is no longer supported.  It has been replaced by "exec" (for
 user-provided
-functions) and "cmd" to execute standard command-line commands. 
+functions) and "cmd" to execute standard command-line commands.
 User-provided
 functions must be registered with the Soar kernel via a call to
 Kernel::AddRhsFunction.
@@ -3361,27 +3361,27 @@ interface please see the documentation included with the release.
 # 8.5.2
 
 <pre>We are pleased to announce that Soar Suite 8.5.2 is ready for the
-Windows and 
+Windows and
 Linux platforms! Download it here:
 
 --> http://sitemaker.umich.edu/soar/soar_software_downloads
 
 We expect this to be the last 8.5.x release. Soar Suite 8.6.0, expected
-fall 
+fall
 2004, will be the next release and will include gSKI/TgD.
 
 *** Components included in this release: Soar Kernel 8.5.2, VisualSoar
-4.5.3, 
-Eaters 3.0.8, TankSoar 3.0.8, DMGen 1.0.0, SoarDoc 0.9.3, SGIO 1.1.2, 
+4.5.3,
+Eaters 3.0.8, TankSoar 3.0.8, DMGen 1.0.0, SoarDoc 0.9.3, SGIO 1.1.2,
 Documentation (including Soar manual and tutorial).
 
-*** Almost every component has been updated for this release, some 
+*** Almost every component has been updated for this release, some
 significantly. Please check out the release notes (available with the
-installer 
+installer
 and on the web page).
 
 *** All necessary Tcl/Tk files are included with the Windows version.
-Linux 
+Linux
 users will have to install Tcl/Tk, see installation notes for details.
 
 *** Mac OSX is currently not available but will be soon.
@@ -3390,7 +3390,7 @@ users will have to install Tcl/Tk, see installation notes for details.
 --> http://sitemaker.umich.edu/soar/
 
 *** Report all Soar suite bugs using the Soar Bugzilla bug tracking
-system. 
+system.
 Please do not use the trackers on SourceForge.net.
 --> http://winter.eecs.umich.edu/soar-bugzilla/
 
@@ -3564,7 +3564,7 @@ Enhancements
 new challenge bot (obscure-bot) and mapping bot provided
 
 Known Issues
-------------  
+------------
 399  can't use reset tank command in tank control panel tanks menu
 
 Documentation
@@ -3573,8 +3573,8 @@ Documentation
 Bug Fixes
 ---------
 349  tutorial images need to be updated
-375  typo in tutorial part 1: move-north  
-386  typos in tutorial part 1 (search control)  
+375  typo in tutorial part 1: move-north
+386  typos in tutorial part 1 (search control)
 
 Enhancements
 ------------
@@ -3583,7 +3583,7 @@ Added information to tutorial about substates.
 Known Issues
 ------------
 380  typo in section 5.6.3
-381  o-support-mode command missing newest support modes 
+381  o-support-mode command missing newest support modes
 
 VisualSoar 4.5.3
 ### ==========
@@ -3704,7 +3704,7 @@ New Interrupt Command:
 runtime. Matchtime interrupts were introduced in Soar 8.5.0 (see
 immediately
 below for details). The syntax for the interrupt command is:
-	
+
 	interrupt [[production name](-on|-off])
 
 	If the -on or -off switch is used without a production name, then the
@@ -3737,7 +3737,7 @@ Note that supporting this feature adds a small amount of computational
 overhead
 to the match phase.  If you desire a maximally streamlined version of
 Soar,
-recompile /without/ the MATCHTIME_INTERRUPT flag in soarBuildOptions.h 
+recompile /without/ the MATCHTIME_INTERRUPT flag in soarBuildOptions.h
 
 ### =============
 
@@ -3860,11 +3860,11 @@ Bug Fixes
 196  TankSoar sets TSI version number
 
 Known Issues
-------------  
+------------
 188  Selecting Map->Random Map causes error message when agent present
 on
-	current map  
-151  Can't use run <n> command in TankSoar  
+	current map
+151  Can't use run <n> command in TankSoar
 
 Documentation
 ### =======
@@ -3906,7 +3906,7 @@ pane
 255  IO Error message fails to specify filename that caused the error
 263  Syntax error should not popup dialog when checking productions
 265  Find productions that use a particular datamap WME
-333  Should be able to generate datamap for just one file 
+333  Should be able to generate datamap for just one file
 
 Bug Fixes
 ---------
@@ -3949,7 +3949,7 @@ Links to the old site should redirect to the new site.
 http://sitemaker.umich.edu/soar/
 - VisualSoar has been updated for this release with many bug fixes and
 is available for the Win32 platform (VisualSoar support for Linux and
-Mac OSX is forthcoming). 
+Mac OSX is forthcoming).
 - The Soar manual has been updated and is included in the installer.
 - Per a renewed commitment to bug fixing in Soar, the Soar project now
 uses Bugzilla for bug tracking and feature requests. All bug tracking
@@ -3997,10 +3997,10 @@ makes it possible to examine Soar's state before the production fires,
 and even makes it possible to excise the production that matches before
 its effects are realized. To use the matchtime interrupt feature,
 productions must add the `:interrupt` directive as in the following
-example production: 
-<pre>sp { interrupt*on*application 
-:interrupt 
-    (state <s> ^operator.name stop) 
+example production:
+<pre>sp { interrupt*on*application
+:interrupt
+    (state <s> ^operator.name stop)
 -->
     (write (crlf) |I've already Halted|)
 }
@@ -4045,7 +4045,7 @@ I-Support to elaborations of the operator. At certain times, these
 elaborations were not detected as such, and received O-Support. Soar
 8.5's O Support Mode 4 can overcome these problems by detecting more
 operator elaborations. However, it also makes the following change from
-O-Support Mode 3: 
+O-Support Mode 3:
 
 mixed productions (i.e. operator applications + operator elaborations)
 now receive i-support instead of o-support. Running with 'warnings -on'
@@ -4071,17 +4071,17 @@ evenly among the candidates (assuming the indifferent-selection mode was
 programmer to skew this distribution such that certain operators are
 chosen more or less frequently. Preferences are specified simply by
 adding an integer or float value following an operator's '=' preference.
-As in the example below: 
+As in the example below:
 
-<pre>sp { example 
-    (state <s> ^superstate nil -^initialized true) 
---> 
-    (<s> ^operator <o> + = 30) 
+<pre>sp { example
+    (state <s> ^superstate nil -^initialized true)
+-->
+    (<s> ^operator <o> + = 30)
     (&lt;o&gt; ^name initialize-a)
 }
 </pre>
 
-Two algorithms are available via a run-time switch: 
+Two algorithms are available via a run-time switch:
 <pre>numeric-indifferent-mode -avg
 </pre>
 
@@ -4100,7 +4100,7 @@ numeric-indifferent selection will be most intuitive. Note however, that
 this scheme doesn't make a lot of sense for preferences are less than
 zero. If an operator's average value is ever below zero, Soar will print
 a warning indicating this situation. As an initial recommendation, we
-suggest using values between 0.0 and 100.0 for your operators. 
+suggest using values between 0.0 and 100.0 for your operators.
 
 <pre>numeric-indifferent-mode -sum
 </pre>
@@ -4128,7 +4128,7 @@ experimental purposes.
 
 ## Timer Warnings
 
-Timer warnings are not displayed unless the following are true: 
+Timer warnings are not displayed unless the following are true:
 
 - Soar was compiled with the WARN_IF_TIMERS_REPORT_ZERO flag
 - at runtime, the 'warnings' sysparam is set to TRUE (as with the

@@ -9,7 +9,7 @@ putting down the passenger, and refueling. An attempt to move North, South, East
 ### Environment Properties
 
 - Single-agent
-  
+
 ### Download Links
 
 - [Taxi (all platforms)](http://web.eecs.umich.edu/~soar/downloads/Domains/zeni-taxicab.zip)
@@ -26,7 +26,7 @@ putting down the passenger, and refueling. An attempt to move North, South, East
 ### Associated Publications
 
 - Bloch, M.K. *[Hierarchical Reinforcement Learning in the Taxicab Domain.](http://www.eecs.umich.edu/~soar/sitemaker/docs/pubs/bazald---tr1.pdf)* (Report No. CCA-TR-2009-02). Ann Arbor, MI: Center for Cognitive Architecture, University of Michigan. (2009)
-  
+
 ### IO link Specification
 
         ^input-link
@@ -58,10 +58,10 @@ putting down the passenger, and refueling. An attempt to move North, South, East
                     ^passenger [true false]
             ^cell current cell agent is at
                 ^type [normal red blue green yellow fuel]
-                ^passenger [true false] passenger is hailing cab        
-                        
+                ^passenger [true false] passenger is hailing cab
+
         # Error status only happens when there's an architectural error.
-        # Do not use "status" to determine if your command was successful or not.               
+        # Do not use "status" to determine if your command was successful or not.
         ^output-link
                 ^move
                         ^direction [north south east west]

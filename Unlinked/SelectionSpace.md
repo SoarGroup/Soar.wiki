@@ -25,6 +25,6 @@ The selection space rules themselves are task independent and therefore don't kn
 
 # WME Structures
 
-The behavior of the selection space rules is controlled by creating certain WME structures on the state. 
+The behavior of the selection space rules is controlled by creating certain WME structures on the state.
 
 to be continued ...

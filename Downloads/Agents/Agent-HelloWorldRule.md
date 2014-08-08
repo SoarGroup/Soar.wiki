@@ -9,7 +9,7 @@ A very simple agent (1 production) that prints out "Hello World" and halts.
 ### Download Links
 
 - [Hello_World_Rule_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Hello-World-Rule-Agent.zip)
-  
+
 ### External Environment
 
 - None.

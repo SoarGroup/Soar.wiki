@@ -1,4 +1,4 @@
-Agents that can count in nine different ways.  
+Agents that can count in nine different ways.
 
 The real purpose of this agent is to provide various test of Soar's execution:
 1. Long runs
@@ -16,7 +16,7 @@ The real purpose of this agent is to provide various test of Soar's execution:
 ### Download Links
 
 - [Counting_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Counting-Agent.zip)
-  
+
 ### External Environment
 
 - None.

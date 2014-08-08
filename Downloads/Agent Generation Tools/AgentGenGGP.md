@@ -1,11 +1,11 @@
-This tool will dynamically generate an agent based on the [Game Description Language](http://en.wikipedia.org/wiki/Game-Description-Language) used by the [General Game Playing project](http://games.stanford.edu/).  
+This tool will dynamically generate an agent based on the [Game Description Language](http://en.wikipedia.org/wiki/Game-Description-Language) used by the [General Game Playing project](http://games.stanford.edu/).
 
-It contains a Python program that translates Game Description Language definitions (usually stored in files with .kif extension) into self-contained Soar agents that simulate the mechanic of the game in working memory and productions. 
+It contains a Python program that translates Game Description Language definitions (usually stored in files with .kif extension) into self-contained Soar agents that simulate the mechanic of the game in working memory and productions.
 
 ### Download Links
 
 - [GGP.zip](http://web.eecs.umich.edu/~soar/downloads/GeneratingTools/GGP.zip)
-  
+
 ### Documentation
 
 Run the translator as follows:
@@ -39,7 +39,7 @@ Most of the kif files on games.stanford.edu were written for backward-chaining s
 1. Use the multi-attributes command to tell Soar about relations that still have a large number of instances so that the RETE delays matching on them until other constraints are in place.
 
 We've included an example of how to modify the mummy maze game to run tractably in the kifs/ directory.
-  
+
 ### Developer
 
 - Joseph Xu
@@ -47,7 +47,7 @@ We've included an example of how to modify the mummy maze game to run tractably 
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - Python

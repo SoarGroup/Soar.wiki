@@ -17,7 +17,7 @@ The error messages compilers produce for mismatched instruction sets tend to be 
 
 # C++
 
-To use the SML API in a C++ program, you must include the header file "sml_Client.h" and link to the Soar shared library. 
+To use the SML API in a C++ program, you must include the header file "sml_Client.h" and link to the Soar shared library.
 If you are using the pre-built release package, the Soar shared library will be in `SoarSuite/bin`, named `libSoar.so` (Linux), `libSoar.dylib` (OSX), or `Soar.dll` (Windows).
 The header will be in `SoarSuite/bin/include`.
 If you are building Soar from source, by default the build script will put the shared library in `SoarSuite/out`, and the headers in `SoarSuite/out/include`.
@@ -29,15 +29,15 @@ For convenience, here's a Hello World program that you can use to test your comp
 
         #include <iostream>
         #include "sml_Client.h"
-        
+
         using namespace std;
         using namespace sml;
-        
+
         int main(int argc, char *argv[]) {
         	Kernel *k = Kernel::CreateKernelInNewThread();
         	Agent *a = k->CreateAgent("soar");
         	cout << a->ExecuteCommandLine("echo Hello World") << endl;
-        	
+
         	string dummy;
         	cin >> dummy;
         	return 0;
@@ -98,7 +98,7 @@ In the following, I assume you're compiling a source file `HelloWorld.java` with
 
         import sml.Kernel;
         import sml.Agent;
-        
+
         public class HelloWorld {
         	public static void main(String[] args) {
         		Kernel k = Kernel.CreateKernelInNewThread();
@@ -152,7 +152,7 @@ Many Java programmers use the [Eclipse IDE](http://eclipse.org). Here are the st
 1. In the same window, select the "Environment" tab, click "New..." to add a new environment variable. For the Name field in the pop-up, enter `LD_LIBRARY_PATH` if you're in Linux, `DYLD_LIBRARY_PATH` if in OSX, or `PATH` if in Windows. For the Value, enter the full path to your `SoarSuite/bin` directory. This will help the JVM find the JNI shared library when you run your project.
 1. Click OK, then OK again to close the configuration properties window.
 
-Now you should be able to run your project by choosing Run / Run in the main menu bar. 
+Now you should be able to run your project by choosing Run / Run in the main menu bar.
 
 # Python
 
@@ -174,7 +174,7 @@ Here is the Hello World program in Python, using the second method:
         import sys
         sys.path.append('/home/user/SoarSuite/bin')
         import Python_sml_ClientInterface as sml
-        
+
         k = sml.Kernel.CreateKernelInNewThread()
         a = k.CreateAgent('soar')
         print a.ExecuteCommandLine('echo hello world')
@@ -182,5 +182,5 @@ Here is the Hello World program in Python, using the second method:
 If you use the first method to modify the search path, the first two lines of the script are not needed.
 In any case, you should be able to run the script like a normal Python program:
 
-        $ python helloworld.py 
+        $ python helloworld.py
         hello world

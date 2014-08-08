@@ -60,7 +60,7 @@ names which created the preferences:
            From waterjug*propose*fill
          O3 (fill) +
            From waterjug*propose*fill
-        
+
         unary indifferents:
          O2 (fill) =
            From waterjug*propose*fill
@@ -74,9 +74,9 @@ If the current state is `S1`, then the above syntax is equivalent to:
 This example shows the support for the WMEs with the ^jug attribute:
 
         soar> preferences s1 jug
-        
+
         Preferences for S1 ^jug:
-        
+
         acceptables:
           (S1 ^jug I4)  :O
           (S1 ^jug J1)  :O
@@ -85,11 +85,11 @@ This example shows the support for the WMEs with value `J1`, and the
 productions that generated them:
 
         soar> pref J1 -1
-        
+
          Support for (31: O3 ^jug J1)
            (O3 ^jug J1)
              From water-jug*propose*fill
-        
+
          Support for (11: S1 ^jug J1)
            (S1 ^jug J1)  :O
              From water-jug*apply*initialize-water-jug-look-ahead
@@ -97,7 +97,7 @@ productions that generated them:
 This example shows the support for all WMEs that make up the object `S1`:
 
         soar> pref -o s1
-        
+
         Support for S1 ^problem-space:
           (S1 ^problem-space P1)
         Support for S1 ^name:

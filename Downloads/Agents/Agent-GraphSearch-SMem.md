@@ -14,7 +14,7 @@ Has two different uses of semantic memory:
 ### Download Links
 
 - [Graph_Search_SMem_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Graph-Search-SMem-Agent.zip)
-  
+
 ### External Environment
 
 - None.

@@ -7,11 +7,11 @@ The idea is that you could take this simple app and modify it to log what you ne
 ### Download Links
 
 - [LoggerJava_Example.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/LoggerJava-Example.zip)
-  
+
 ### Documentation
 
 - None, but the code does have a good deal of comments.
-  
+
 ### Developer
 
 - Douglas Pearson
@@ -19,7 +19,7 @@ The idea is that you could take this simple app and modify it to log what you ne
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - C++

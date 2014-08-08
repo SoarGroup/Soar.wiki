@@ -11,7 +11,7 @@ Simple state representation where the state has two objects: one for each bank o
 ### Download Links
 
 - [Missionaries_And_Cannibals_Planning_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Missionaries-And-Cannibals-Planning-Agent.zip)
-  
+
 ### External Environment
 
 - None.

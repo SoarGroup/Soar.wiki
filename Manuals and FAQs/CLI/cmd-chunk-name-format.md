@@ -16,7 +16,7 @@ Specify format of the name to use for new chunks.
 
 ## Description
 
-The short format for naming newly-created chunks is: 
+The short format for naming newly-created chunks is:
 
         <prefix><chunknum>
 
@@ -37,4 +37,4 @@ where:
 - `short-impassetype` is one of `tie`, `con`, `cfi`, `snc`, `onc`,
 - `dcChunknum` is the number of the chunk within that specific decision cycle.
 
-Note that when using the rule-based naming format, a chunk based on another chunk will have a name that beings with `prefix` followed by `-multi`, for example *`chunk-multi*apply-rule*42-2`*. 
+Note that when using the rule-based naming format, a chunk based on another chunk will have a name that beings with `prefix` followed by `-multi`, for example *`chunk-multi*apply-rule*42-2`*.

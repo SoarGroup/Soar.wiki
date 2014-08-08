@@ -4,11 +4,11 @@ This agent incorporates both operator subgoaling/means ends analysis with reinfo
 
 - Subgoaling with means-ends analysis
 - Reinforcement learning
-  
+
 ### Download Links
 
 - [BlocksWorld_Subgoaling_RL_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/BlocksWorld-Subgoaling-RL-Agent.zip)
-  
+
 ### External Environment
 
 - None.

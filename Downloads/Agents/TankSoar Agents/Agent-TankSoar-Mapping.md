@@ -8,7 +8,7 @@ This agent extends the capabilities of both the !TankSoar simple agent (describe
 ### Download Links
 
 - This agent is packaged with the !TankSoar environment.
-  
+
 ### External Environment
 
 - [TankSoar](Domains-TankSoar)

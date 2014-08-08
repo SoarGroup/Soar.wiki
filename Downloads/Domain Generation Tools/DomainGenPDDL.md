@@ -3,7 +3,7 @@ This tool will dynamically generate a domain based on the [Planning Domain Defin
 ### Download Links
 
 - [PDDL.zip](http://web.eecs.umich.edu/~soar/downloads/GeneratingTools/PDDL.zip)
-  
+
 ### Documentation
 
 PDDL domains are usually described in two files - one that defines the domain dynamics, and one that defines the initial conditions of a specific problem within that domain. You must translate both of these files into Python SML code in order to run the environment.
@@ -24,7 +24,7 @@ In addition to these files, there are also several Python scripts that need to b
 To run an agent in a generated environment, you must create an instance of the problem class (NOT the domain class), then create an instance
 of !SmlCommandHandler using the problem object and an SML agent. This will register callback functions with the Soar agent to initialize the
 environment state on the input link and change it in response to commands sent to the output link. See example.py for details on how to do this.
-  
+
 ### Developer
 
 - Joseph Xu
@@ -32,7 +32,7 @@ environment state on the input link and change it in response to commands sent t
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - Java, Python

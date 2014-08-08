@@ -7,7 +7,7 @@ An eaters agent that both moves and jumps to squares based on the number of poin
 ### Download Links
 
 - This agent is packaged with the Eaters environment.
-  
+
 ### External Environment
 
 - [Eaters](Domains-Eaters)

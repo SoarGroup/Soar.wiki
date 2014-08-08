@@ -7,7 +7,7 @@ A very simple agent that shows how structures are stored in semantic memory and 
 ### Download Links
 
 - [Semantic_Memory_Tutorial_Agent.zip](http://web.eecs.umich.edu/~soar/downloads/Agents/Semantic-Memory-Tutorial-Agent.zip)
-  
+
 ### External Environment
 
 - None.

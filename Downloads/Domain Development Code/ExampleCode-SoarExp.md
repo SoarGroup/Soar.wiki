@@ -1,13 +1,13 @@
-A Python library that contains wrappers for SML library calls that can be used for running Python domains and experiments.  
+A Python library that contains wrappers for SML library calls that can be used for running Python domains and experiments.
 
 ### Download Links
 
 - [Python_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/Python-Interface-Example.zip)
-    
+
 ### Documentation
 
 - None.
-  
+
 ### Developer
 
 - Justin Li
@@ -15,7 +15,7 @@ A Python library that contains wrappers for SML library calls that can be used f
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - Python

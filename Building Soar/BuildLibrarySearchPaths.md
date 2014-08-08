@@ -1,6 +1,6 @@
 
 This section is not about building Soar, but running the executables that
-you've built. 
+you've built.
 
 ### Linux
 
@@ -55,7 +55,7 @@ http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586%28v=vs.85%29.as
 Because the Soar libraries are not installed to standard
 locations such as /usr/lib on Linux or C:\Windows\System32 on Windows,
 the operating system may not know where to look for them, depending on
-what you're trying to run.  This is probably the biggest and most frequently 
+what you're trying to run.  This is probably the biggest and most frequently
 encountered problem when getting Soar up and running.
 
 The most straightforward way to solve this problem is to tell the OS where

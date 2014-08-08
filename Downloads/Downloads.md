@@ -9,7 +9,7 @@ This release of Soar continues the 9.3 line which includes modules for reinforce
 
 ### Prerequisites
 
-Downloading and installing Java is required since most users will want to use the Soar Java Debugger and other Soar components written in Java. 
+Downloading and installing Java is required since most users will want to use the Soar Java Debugger and other Soar components written in Java.
 
 - If you are running Ubuntu Linux or OSX, you probably already have Java installed.
 - Otherwise, you can download the [latest version of the Sun JRE or JDK here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).

@@ -31,7 +31,7 @@ selection between operator proposals that are mutually indifferent in
 preference memory.
 
 The primary option is the exploration policy (each is covered below). When Soar
-starts, *softmax* is the default policy. 
+starts, *softmax* is the default policy.
 
 **Note**:  As of version 9.3.2, the architecture no longer automatically changes the policy to *epsilon-greedy* the first time Soar-RL is enabled.
 

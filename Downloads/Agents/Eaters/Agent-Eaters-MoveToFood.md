@@ -8,7 +8,7 @@ A very simple eaters agent that proposes the move-to-food operator in any direct
 ### Download Links
 
 - This agent is packaged with the Eaters environment.
-  
+
 ### External Environment
 
 - [Eaters](Domains-Eaters)

@@ -3,7 +3,7 @@ This project contains an example PHP project that interfaces with Soar. It inclu
 ### Download Links
 
 - [PHP_Interface_Example.zip](http://web.eecs.umich.edu/~soar/downloads/ExampleDomainDevelopmentCode/PHP-Interface-Example.zip)
-    
+
 ### Documentation
 
 For the PHP bindings to build correctly, SWIG Version 1.3.40 is required.
@@ -22,7 +22,7 @@ For Soar to work with Apache via PHP, there are another couple steps:
 
 2. The SML shared library (i.e. libSoarKernelSML) needs to be accessible to Apache.
    Easiest way: copy the library to system library path (like /usr/local/lib).
-  
+
 ### Developer
 
 - Nate Derbinsky
@@ -30,7 +30,7 @@ For Soar to work with Apache via PHP, there are another couple steps:
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - PHP

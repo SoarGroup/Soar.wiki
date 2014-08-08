@@ -32,11 +32,11 @@ Why is this useful? Imagine you have written a Soar agent that solves algebra pr
         			^value <word-one>
         			^next
         				^value <word-two>
-        				^next 
+        				^next
         					^value <word-three>
         					^next
         						^value nil
-        
+
         ^output-link
         	^text
         		^text-input-number 1 # Optional
@@ -46,7 +46,7 @@ Why is this useful? Imagine you have written a Soar agent that solves algebra pr
         			^value <word-one>
         			^next
         				^value <word-two>
-        				^next 
+        				^next
         					^value <word-three>
         					^next
         						^value nil

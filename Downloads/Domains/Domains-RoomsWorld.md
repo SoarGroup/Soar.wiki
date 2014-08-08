@@ -45,7 +45,7 @@ The GUI uses a configuration file or prompts the user to find one. Defaults exis
 
 Configuration files are based on a configuration file utility in the april libraries. See april.config.Config and friends. !ConfigUtil is used to load configuration files initially. Config files are key-value pairs with syntactic sugar to make things easy to read.
             splinters = seek;
-            seek 
+            seek
             {
                 position = [2, -2];
                 productions = "agents/robot3/clean-house-new.soar";
@@ -122,7 +122,7 @@ The only gamepad currently supported is the Logitech Wireless.
 ### Feedback
 
 Below the 3D scene is a feedback window with output sometimes useful for
-debugging agents. 
+debugging agents.
 
 ### Controller
 
@@ -140,7 +140,7 @@ The event types are switched using classes. Registering for a parent class regis
 
 ### Simulator
 
-A member of the Controller, the simulator is implemented in the april code and takes an initial configuration file to bootstrap. 
+A member of the Controller, the simulator is implemented in the april code and takes an initial configuration file to bootstrap.
 
 The simulator takes the image, image origin, and meters per pixel and uses this data to generate simulated laser data and motion collision for the robots.
 
@@ -236,10 +236,10 @@ The Soar interface allows agents to define arbitrary points in space as named wa
 - __word__ (*string*): The word data.
 - *next* (*identifier* __or__ *string* "nil" to end): Under this identifier are more __word__ and __next__ WMEs, terminated when __next__ is "nil".
 
-The messaging system places messages to and from the agent under the __received-messages__ identifier. Each message has a unique id number (used with the messaging commands) and a __from__ field and a linked list of space-delimited words ended when __next__ is set to a string instead of being an identifier pointing to the next __word__. 
+The messaging system places messages to and from the agent under the __received-messages__ identifier. Each message has a unique id number (used with the messaging commands) and a __from__ field and a linked list of space-delimited words ended when __next__ is set to a string instead of being an identifier pointing to the next __word__.
 
 For example, matching on "go to waypoint alpha" from alice:
-{{{    
+{{{
     (<s> ^io.input-link.received-messages.message <m>)
     (<m> ^id 1 ^from alice ^first <w1>)
     (<w1> ^word go ^next <w2>)
@@ -307,7 +307,7 @@ Objects in the world are sensed with some of these application-specific properti
 A note about status error: most commands that return with status error will have an error message attached for debugging. Example:
 
 - Parsing failure for set-velocity
-{{{    
+{{{
     (<s> ^io.output-link.set-velocity <sv>)
     (<sv> ^status error ^message |set-velocity: Unable to parse linear-velocity| )
 }}}
@@ -318,11 +318,11 @@ Only *one* of the drive commands can be issued at a time. If more than one comma
 All parameters for the command must be on the same identifier of the command.
 
 For example, all parameters for the command must be on the same identifier:
-{{{    
+{{{
     (<s>  ^io.output-link <ol>)
     (<ol> ^set-velocity <sv>)
     (<sv> ^linear-velocity 1. ^angular velocity 1.) # Good
-    
+
     (<ol>  ^set-velocity <sv1> ^set-velocity <sv2>)  # BAD: two separate commands
     (<sv1> ^linear-velocity 1.)    # BAD: missing angular velocity argument
     (<sv2> ^angular velocity 1.)   # BAD: missing linear velocity argument

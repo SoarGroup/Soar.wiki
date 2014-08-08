@@ -31,19 +31,19 @@ Configuration keys have an optional hierarchy separated by dots or braces. These
 
         path.to.key = ''value'';
         path.to.another = ''value'';
-        
+
         path
         {
-           to 
+           to
            {
               key = ''value'';
               another = ''value'';
            }
         }
-        
+
         path
         {
-           to 
+           to
            {
               key = ''value'';
            }
@@ -65,7 +65,7 @@ Most whitespace is stripped out of the configuration file. These lines are all e
         path . to.key = databanks;      # Value is "databanks"
         path.t o.key = d a t a banks;   # Value is "databanks"
         pa th. to. k ey = "databanks";  # Value is "databanks"
-        pa th. to. k ey 
+        pa th. to. k ey
         = "databanks";                  # Value is "databanks"
 
 Preserve spaces using quotes:
@@ -76,14 +76,14 @@ Preserve spaces using quotes:
 Don't split keys or values across lines:
 
         crazy.                 # Syntax error
-        spacing = "databanks"; # 
+        spacing = "databanks"; #
         crazy.spacing = "data  # Value truncated
         banks";                # Syntax error
 
 OK to split other things along lines (or not). These are all legal entires:
 
         key1 = value1;
-        key2 = 
+        key2 =
                value2;
         key3 = [ value3.1, value3.2, value3.3 ];
         key4

@@ -3,11 +3,11 @@ This is a python script that does simple find and replaces to quickly (but weakl
 ### Download Links
 
 - [Soar_Obfuscator.zip](http://web.eecs.umich.edu/~soar/downloads/Unsupported/Soar-Obfuscator.zip)
-    
+
 ### Documentation
 
 - None.
-  
+
 ### Developer
 
 - Jon Voigt <voigtjr@gmail.com>
@@ -15,7 +15,7 @@ This is a python script that does simple find and replaces to quickly (but weakl
 ### Soar Versions
 
 - Soar 8, 9
-  
+
 ### Language
 
 - Python
