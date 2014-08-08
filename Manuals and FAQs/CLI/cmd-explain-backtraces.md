@@ -7,6 +7,8 @@ Print information about chunk and justification backtraces.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`eb`|`explain-backtraces`|
 
 ## Options

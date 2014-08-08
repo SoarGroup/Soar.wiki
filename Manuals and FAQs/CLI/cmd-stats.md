@@ -7,6 +7,8 @@ Print information on Soar's runtime statistics.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`st`|`stats`|
 
 ## Options

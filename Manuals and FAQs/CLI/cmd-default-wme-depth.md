@@ -7,6 +7,8 @@ Set the level of detail used to print WMEs.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`set-default-depth`|`default-wme-depth`|
 
 ## Options

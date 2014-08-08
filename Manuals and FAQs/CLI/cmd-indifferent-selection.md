@@ -13,6 +13,8 @@ Controls indifferent preference arbitration.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`inds`|`indifferent-selection`|
 
 ## Options

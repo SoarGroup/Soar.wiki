@@ -7,6 +7,8 @@ List the contents of the current working directory.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`dir`|`ls`|
 
 ## Description

@@ -8,6 +8,8 @@ Print the number of times each production has fired.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`fc`|`firing-counts`|
 
 ## Options

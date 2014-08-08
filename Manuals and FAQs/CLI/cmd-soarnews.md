@@ -7,5 +7,7 @@ Prints information about the current release.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`sn`|`soarnews`|
 

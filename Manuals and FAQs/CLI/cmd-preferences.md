@@ -8,6 +8,8 @@ and *attribute*.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`pref`|`preferences`|
 
 ## Options

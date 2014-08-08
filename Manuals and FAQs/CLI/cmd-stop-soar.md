@@ -7,6 +7,8 @@ Pause Soar.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`interrupt`|`stop-soar`|
 |`ss`|`stop-soar`|
 |`stop`|`stop-soar`|

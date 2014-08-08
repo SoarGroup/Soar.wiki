@@ -7,8 +7,9 @@ Undefine an existing alias
 
 ### Default Aliases
 
-* un
-* [unalias](cmd-unalias)
+|Alias|Equivalent Command|
+|-----|-----|
+|`un`|`[unalias](cmd-unalias)`|
 
 ## Description
 

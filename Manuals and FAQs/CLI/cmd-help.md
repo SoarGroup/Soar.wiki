@@ -7,6 +7,8 @@ Provide formatted usage information about Soar commands.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`?`|`help`|
 |`h`|`help`|
 |`man`|`help`|

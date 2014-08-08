@@ -8,8 +8,9 @@ Control the run-time tracing of Soar.
 
 ### Default Aliases
 
-* w
-* watch
+|Alias|Equivalent Command|
+|-----|-----|
+|`w`|`watch`|
 
 ## Options
 

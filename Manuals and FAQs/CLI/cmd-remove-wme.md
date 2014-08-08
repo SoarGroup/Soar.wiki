@@ -7,6 +7,8 @@ Manually remove an element from working memory.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`rw`|`remove-wme`|
 
 ## Options

@@ -7,6 +7,8 @@ Save the current Rete net, or restore a previous one.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`rn`|`rete-net`|
 
 ## Options

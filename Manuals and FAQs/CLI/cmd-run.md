@@ -7,6 +7,8 @@ Begin Soar's execution cycle.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`d`|`run -d 1`|
 |`e`|`run -e 1`|
 |`step`|`run 1`|

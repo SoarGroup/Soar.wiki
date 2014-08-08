@@ -7,8 +7,9 @@ Define a new alias, or command, using existing commands and arguments.
 
 ### Default Aliases
 
-* a
-* alias
+|Alias|Equivalent Command|
+|-----|-----|
+|`a`|`alias`|
 
 ## Description
 

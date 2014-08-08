@@ -8,6 +8,8 @@ Delete Soar productions from production memory.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`ex`|`excise`|
 
 ## Options

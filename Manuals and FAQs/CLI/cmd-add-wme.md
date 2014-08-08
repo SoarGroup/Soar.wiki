@@ -7,6 +7,8 @@ Manually add an element to working memory.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`aw`|`add-wme`|
 
 ## Options

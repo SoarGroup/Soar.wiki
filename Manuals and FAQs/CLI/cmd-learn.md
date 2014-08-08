@@ -9,6 +9,8 @@ Set the parameters for chunking.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`l`|`learn`|
 
 ## Options

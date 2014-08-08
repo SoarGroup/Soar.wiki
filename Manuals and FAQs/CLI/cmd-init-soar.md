@@ -7,6 +7,8 @@ Empties working memory and resets run-time statistics.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`init`|`init-soar`|
 |`is`|`init-soar`|
 

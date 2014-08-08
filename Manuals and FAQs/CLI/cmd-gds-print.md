@@ -7,6 +7,8 @@ Print the WMEs in the goal dependency set for each goal.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`gds_print`|`gds-print`|
 
 ## Description

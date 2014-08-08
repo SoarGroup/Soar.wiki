@@ -7,6 +7,8 @@ Change directory.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`chdir`|`cd`|
 
 ## Options

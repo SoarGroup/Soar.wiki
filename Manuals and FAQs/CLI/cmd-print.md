@@ -8,6 +8,8 @@ Print items in working memory or production memory.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`p`|`print`|
 |`pc`|`print --chunks`|
 |`wmes`|`print --internal`|

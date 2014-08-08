@@ -7,6 +7,8 @@ Print the current working directory.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`topd`|`pwd`|
 
 ## Description

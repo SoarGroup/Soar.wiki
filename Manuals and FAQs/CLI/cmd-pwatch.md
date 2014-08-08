@@ -7,6 +7,8 @@ Trace firings and retractions of specific productions.
 
 ### Default Aliases
 
+|Alias|Equivalent Command|
+|-----|-----|
 |`pw`|`pwatch`|
 
 ## Options
