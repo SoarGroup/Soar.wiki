@@ -5,14 +5,13 @@ Symbols are the basic elements used in the kernel.  For example, a WME has 3
 Symbols: identifier, attribute, and value.  The name of a productions is also a
 Symbol.  And so on.  The kernel defines 5 kinds of Symbols:
 
-<table>
-  <tr><td>**Type**</td><td>**Description**</td></tr>
-  <tr><td>identifier</td><td>A capital letter and a number</td></tr>
-  <tr><td>sym_constant</td><td>A string constant</td></tr>
-  <tr><td>int_constant</td><td>An integer constant</td></tr>
-  <tr><td>float_constant</td><td>A floating-point constant</td></tr>
-  <tr><td>variable</td><td>Used to represent variables in conditions and actions</td></tr>
-</table>
+|Type|Description|
+|-----|-----|
+|identifier|A capital letter and a number|
+|sym_constant|A string constant|
+|int_constant|An integer constant|
+|float_constant|A floating-point constant|
+|variable|Used to represent variables in conditions and actions|
 
 # Kernel Implementation
 
@@ -150,13 +149,11 @@ Ideally, we would improve the maintainability while keep all or nearly all of
 the performance.  Some implementation options include: unions, class hierarchy,
 static polymorphism, and boost::variant.
 
-<table>
-  <tr><td>Implementation Style</td><td>Speed</td><td>Maintainability</td></tr>
-  <tr><td>union</td><td>fast</td><td>type unsafe</td></tr>
-  <tr><td>class hierarchy</td><td>slow</td><td>runtime type safety</td></tr>
-  <tr><td>static polymorphism</td><td>fast</td><td>compile-time type safety?, requires templates</td></tr>
-  <tr><td>boost::variant</td><td>fast</td><td>compile-time type safety?, requires templates</td></tr>
-</table>
+|Implementation Style|Speed|Maintainability|
+|union|fast|type unsafe|
+|class hierarchy|slow|runtime type safety|
+|static polymorphism|fast|compile-time type safety?, requires templates|
+|boost::variant|fast|compile-time type safety?, requires templates|
 
 Below are some brief thoughts/descriptions of various approaches.  Ideally,
 each of these could be expanded into a full example that supports the basic

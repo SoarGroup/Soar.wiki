@@ -131,50 +131,46 @@ Clients are encoded in a clients block using their names for their sub block. Ad
 
 Note that there is a default, hidden client named "java-debugger". Don't use this name or put it in the active_clients list.
 
-<table>
-  <tr><td>**Path**</td><td>**Type**</td><td>**Values**</td><td>**Default**</td><td>**Comment**</td></tr>
-  <tr><td>clients.active_clients</td><td>string array</td><td></td><td></td><td>Each active client. Clients not listed in this array but defined in this block are ignored.</td></tr>
-  <tr><td>clients.''name''.command</td><td>string</td><td></td><td></td><td>Command to run from cwd</td></tr>
-  <tr><td>clients.''name''.timeout</td><td>int</td><td></td><td>0</td><td>Seconds to wait for client to report in</td></tr>
-  <tr><td>clients.''name''.after</td><td>boolean</td><td></td><td>true</td><td>true: spawn after all agents are created, false: spawn before all agents are created</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|clients.active_clients|string array|||Each active client. Clients not listed in this array but defined in this block are ignored.|
+|clients.''name''.command|string|||Command to run from cwd|
+|clients.''name''.timeout|int||0|Seconds to wait for client to report in|
+|clients.''name''.after|boolean||true|true: spawn after all agents are created, false: spawn before all agents are created|
 
 ## eaters
 
-<table>
-  <tr><td>**Path**</td><td>**Type**</td><td>**Values**</td><td>**Default**</td><td>**Comment**</td></tr>
-  <tr><td>eaters.vision</td><td>int</td><td>number of cells</td><td>2</td><td>How far can the eater see?</td></tr>
-  <tr><td>eaters.wall_penalty</td><td>int</td><td>points (negative)</td><td>-5</td><td>Penalty for running in to walls</td></tr>
-  <tr><td>eaters.jump_penalty</td><td>int</td><td>points (negative)</td><td>-5</td><td>Penalty for executing a jump</td></tr>
-  <tr><td>eaters.low_probability</td><td>double</td><td>probability</td><td>0.25</td><td>Used during random map generation</td></tr>
-  <tr><td>eaters.high_probability</td><td>double</td><td>probability</td><td>0.75</td><td>Used during random map generation</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|eaters.vision|int|number of cells|2|How far can the eater see?|
+|eaters.wall_penalty|int|points (negative)|-5|Penalty for running in to walls|
+|eaters.jump_penalty|int|points (negative)|-5|Penalty for executing a jump|
+|eaters.low_probability|double|probability|0.25|Used during random map generation|
+|eaters.high_probability|double|probability|0.75|Used during random map generation|
 
 ## general
 
-<table>
-  <tr><td>Path</td><td>Type</td><td>Values</td><td>Default</td><td>Comment</td></tr>
-  <tr><td>general.cycle_time_slice</td><td>double</td><td></td><td>50</td><td>How much simulation time passes per tick (ms)</td></tr>
-  <tr><td>general.default_points</td><td>int</td><td></td><td>0</td><td>Starting points</td></tr>
-  <tr><td>general.game</td><td>string</td><td>tanksoar, eaters, room, kitchen, taxi</td><td></td><td>What game</td></tr>
-  <tr><td>general.map</td><td>string</td><td>path</td><td></td><td>Path to map file</td></tr>
-  <tr><td>general.headless</td><td>boolean</td><td></td><td>false</td><td>Run headless</td></tr>
-  <tr><td>general.preferences_file</td><td>string</td><td></td><td>"preferences"</td><td>Path to preferences file (used for common settings to preserve across runs such as last productions, window location).</td></tr>
-  <tr><td>general.runs</td><td>int</td><td></td><td>1</td><td>How many back-to-back runs to execute</td></tr>
-  <tr><td>general.seed</td><td>int</td><td></td><td>null (random default)</td><td>Seed Java and SML</td></tr>
-  <tr><td>general.force_human</td><td>boolean</td><td></td><td>false</td><td>Force human input, overrides agent input. Great for debugging input link.</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|general.cycle_time_slice|double||50|How much simulation time passes per tick (ms)|
+|general.default_points|int||0|Starting points|
+|general.game|string|tanksoar, eaters, room, kitchen, taxi||What game|
+|general.map|string|path||Path to map file|
+|general.headless|boolean||false|Run headless|
+|general.preferences_file|string||"preferences"|Path to preferences file (used for common settings to preserve across runs such as last productions, window location).|
+|general.runs|int||1|How many back-to-back runs to execute|
+|general.seed|int||null (random default)|Seed Java and SML|
+|general.force_human|boolean||false|Force human input, overrides agent input. Great for debugging input link.|
 
 ## soar
 
-<table>
-  <tr><td>**Path**</td><td>**Type**</td><td>**Values**</td><td>**Default**</td><td>**Comment**</td></tr>
-  <tr><td>soar.max_memory_usage</td><td>int</td><td>bytes</td><td>kernel default</td><td>Call command max-memory-usage</td></tr>
-  <tr><td>soar.port</td><td>int</td><td>valid TCP ports</td><td>12121</td><td>Connect/listen on this port</td></tr>
-  <tr><td>soar.remote</td><td>string</td><td>IP address</td><td>null</td><td>Connect to a remote kernel at this IP</td></tr>
-  <tr><td>soar.spawn_debuggers</td><td>boolean</td><td></td><td>true</td><td>Spawn debuggers on agent creation</td></tr>
-  <tr><td>soar.soar_print</td><td>boolean</td><td></td><td>false</td><td>Log print events to file</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|soar.max_memory_usage|int|bytes|kernel default|Call command max-memory-usage|
+|soar.port|int|valid TCP ports|12121|Connect/listen on this port|
+|soar.remote|string|IP address|null|Connect to a remote kernel at this IP|
+|soar.spawn_debuggers|boolean||true|Spawn debuggers on agent creation|
+|soar.soar_print|boolean||false|Log print events to file|
 
 ## players
 
@@ -200,20 +196,19 @@ Players are encoded in a players block using arbitrary identifiers for their sub
 
 * Do not id players with the prefix "gui" or "clone", the players created at runtime use those.
 
-<table>
-  <tr><td>**Path**</td><td>**Type**</td><td>**Values**</td><td>**Default**</td><td>**Comment**</td></tr>
-  <tr><td>players.''id''.name</td><td>string</td><td></td><td>color</td><td>Agent name</td></tr>
-  <tr><td>players.''id''.productions</td><td>string</td><td></td><td>null (human)</td><td>Productions</td></tr>
-  <tr><td>players.''id''.script</td><td>string</td><td></td><td>null (human)</td><td>Do not use (yet), for testing</td></tr>
-  <tr><td>players.''id''.color</td><td>string</td><td>red, blue, yellow, purple, orange, green, black</td><td>random</td><td>desired color</td></tr>
-  <tr><td>players.''id''.pos</td><td>int array</td><td></td><td>random</td><td>Starting x,y coordinate (int array, length 2)</td></tr>
-  <tr><td>players.''id''.facing</td><td>string</td><td>north, south, east, west</td><td>random</td><td>Starting facing direction, cardinal</td></tr>
-  <tr><td>players.''id''.points</td><td>int</td><td></td><td>0</td><td>Starting points</td></tr>
-  <tr><td>players.''id''.energy</td><td>int</td><td></td><td>game default</td><td>Starting energy (tanksoar)</td></tr>
-  <tr><td>players.''id''.health</td><td>int</td><td></td><td>game default</td><td>Starting health (tanksoar)</td></tr>
-  <tr><td>players.''id''.missiles</td><td>int</td><td></td><td>game default</td><td>Starting missiles (tanksoar)</td></tr>
-  <tr><td>players.''id''.shutdown_commands</td><td>string array</td><td>valid Soar commands</td><td>null</td><td>Commands to run before destroying agent</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|players.''id''.name|string||color|Agent name|
+|players.''id''.productions|string||null (human)|Productions|
+|players.''id''.script|string||null (human)|Do not use (yet), for testing|
+|players.''id''.color|string|red, blue, yellow, purple, orange, green, black|random|desired color|
+|players.''id''.pos|int array||random|Starting x,y coordinate (int array, length 2)|
+|players.''id''.facing|string|north, south, east, west|random|Starting facing direction, cardinal|
+|players.''id''.points|int||0|Starting points|
+|players.''id''.energy|int||game default|Starting energy (tanksoar)|
+|players.''id''.health|int||game default|Starting health (tanksoar)|
+|players.''id''.missiles|int||game default|Starting missiles (tanksoar)|
+|players.''id''.shutdown_commands|string array|valid Soar commands|null|Commands to run before destroying agent|
 
 ## room
 
@@ -221,47 +216,44 @@ There are currently no configuration options for the Room environment.
 
 ## taxi
 
-<table>
-  <tr><td>**Path**</td><td>**Type**</td><td>**Values**</td><td>**Default**</td><td>**Comment**</td></tr>
-  <tr><td>taxi.disable_fuel</td><td>boolean</td><td></td><td>false</td><td>If disabled, ignore effects of fuel</td></tr>
-  <tr><td>taxi.fuel_starting_minimum</td><td>int</td><td></td><td>5</td><td>Fuel starts between this and maximum</td></tr>
-  <tr><td>taxi.fuel_starting_maximum</td><td>int</td><td></td><td>12</td><td>Fuel starts between this and minimum</td></tr>
-  <tr><td>taxi.fuel_maximum</td><td>int</td><td></td><td>14</td><td>Fuel goes to here when refueled</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|taxi.disable_fuel|boolean||false|If disabled, ignore effects of fuel|
+|taxi.fuel_starting_minimum|int||5|Fuel starts between this and maximum|
+|taxi.fuel_starting_maximum|int||12|Fuel starts between this and minimum|
+|taxi.fuel_maximum|int||14|Fuel goes to here when refueled|
 
 ## tanksoar
 
-<table>
-  <tr><td>**Path**</td><td>**Type**</td><td>**Values**</td><td>**Default**</td><td>**Comment**</td></tr>
-  <tr><td>tanksoar.max_missiles</td><td></td><td></td><td>15</td><td>Maximum missile count</td></tr>
-  <tr><td>tanksoar.max_energy</td><td></td><td></td><td>1000</td><td>Maximum energy count</td></tr>
-  <tr><td>tanksoar.max_health</td><td></td><td></td><td>1000</td><td>Maximum health count</td></tr>
-  <tr><td>tanksoar.collision_penalty</td><td></td><td></td><td>-100</td><td>Penalty for colliding with another tank or wall</td></tr>
-  <tr><td>tanksoar.max_missile_packs</td><td></td><td></td><td>3</td><td>Maximum number of missile packs to spawn at a time</td></tr>
-  <tr><td>tanksoar.missile_pack_respawn_chance</td><td></td><td></td><td>5</td><td>Chance per turn that a missile pack spawns when below max</td></tr>
-  <tr><td>tanksoar.shield_energy_usage</td><td></td><td></td><td>-20</td><td>Energy usage per turn that shields are on</td></tr>
-  <tr><td>tanksoar.missile_hit_award</td><td></td><td></td><td>2</td><td>Points awarded when your missile connects with a tank</td></tr>
-  <tr><td>tanksoar.missile_hit_penalty</td><td></td><td></td><td>-1</td><td>Points lost when hit by a missile</td></tr>
-  <tr><td>tanksoar.frag_award</td><td></td><td></td><td>3</td><td>Points awarded when your missile frags a tank</td></tr>
-  <tr><td>tanksoar.frag_penalty</td><td></td><td></td><td>-2</td><td>Points lost when fragged by a missile</td></tr>
-  <tr><td>tanksoar.max_sound_distance</td><td></td><td></td><td>7</td><td>Maximum distance for the sound sensor</td></tr>
-  <tr><td>tanksoar.missile_reset_threshold</td><td></td><td></td><td>100</td><td>Max amount of updates that can pass without a missile firing before resetting the map</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|tanksoar.max_missiles|||15|Maximum missile count|
+|tanksoar.max_energy|||1000|Maximum energy count|
+|tanksoar.max_health|||1000|Maximum health count|
+|tanksoar.collision_penalty|||-100|Penalty for colliding with another tank or wall|
+|tanksoar.max_missile_packs|||3|Maximum number of missile packs to spawn at a time|
+|tanksoar.missile_pack_respawn_chance|||5|Chance per turn that a missile pack spawns when below max|
+|tanksoar.shield_energy_usage|||-20|Energy usage per turn that shields are on|
+|tanksoar.missile_hit_award|||2|Points awarded when your missile connects with a tank|
+|tanksoar.missile_hit_penalty|||-1|Points lost when hit by a missile|
+|tanksoar.frag_award|||3|Points awarded when your missile frags a tank|
+|tanksoar.frag_penalty|||-2|Points lost when fragged by a missile|
+|tanksoar.max_sound_distance|||7|Maximum distance for the sound sensor|
+|tanksoar.missile_reset_threshold|||100|Max amount of updates that can pass without a missile firing before resetting the map|
 
 ## terminals
 
-<table>
-  <tr><td>**Path**</td><td>**Type**</td><td>**Values**</td><td>**Default**</td><td>**Comment**</td></tr>
-  <tr><td>terminals.max_updates</td><td>int</td><td></td><td>0</td><td>World cycle count limit</td></tr>
-  <tr><td>terminals.agent_command</td><td>boolean</td><td></td><td>false</td><td>Agent issues stop command (input-link, not stop-soar)</td></tr>
-  <tr><td>terminals.points_remaining</td><td>boolean</td><td></td><td>false</td><td>No more points available on map</td></tr>
-  <tr><td>terminals.winning_score</td><td>int</td><td></td><td>0</td><td>At least one agent has at least this many points</td></tr>
-  <tr><td>terminals.food_remaining</td><td>boolean</td><td></td><td>false</td><td>There is no more food on the map (eaters)</td></tr>
-  <tr><td>terminals.unopened_boxes</td><td>boolean</td><td></td><td>false</td><td>There are no unopened boxes on the map (eaters)</td></tr>
-  <tr><td>terminals.fuel_remaining</td><td>boolean</td><td></td><td>false</td><td>Run out of fuel (taxi)</td></tr>
-  <tr><td>terminals.passenger_delivered</td><td>boolean</td><td></td><td>false</td><td>Passenger successfully delivered (taxi)</td></tr>
-  <tr><td>terminals.passenger_pick_up</td><td>boolean</td><td></td><td>false</td><td>Passenger removed from map (taxi)</td></tr>
-</table>
+|Path|Type|Values|Default|Comment|
+|-----|-----|-----|-----|-----|
+|terminals.max_updates|int||0|World cycle count limit|
+|terminals.agent_command|boolean||false|Agent issues stop command (input-link, not stop-soar)|
+|terminals.points_remaining|boolean||false|No more points available on map|
+|terminals.winning_score|int||0|At least one agent has at least this many points|
+|terminals.food_remaining|boolean||false|There is no more food on the map (eaters)|
+|terminals.unopened_boxes|boolean||false|There are no unopened boxes on the map (eaters)|
+|terminals.fuel_remaining|boolean||false|Run out of fuel (taxi)|
+|terminals.passenger_delivered|boolean||false|Passenger successfully delivered (taxi)|
+|terminals.passenger_pick_up|boolean||false|Passenger removed from map (taxi)|
 
 # Logging
 

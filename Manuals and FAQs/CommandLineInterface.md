@@ -19,19 +19,15 @@ Manually add an element to working memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`aw`</td><td>`add-wme`</td></tr>
-</table>
+|`aw`|`add-wme`|
 
 ## Options
 
-<table>
-  <tr><td>`id`</td><td>Must be an existing identifier.</td></tr>
-  <tr><td>`^`</td><td>Leading `^` on attribute is optional.</td></tr>
-  <tr><td>`attribute`</td><td>Attribute can be any Soar symbol. Use `**` to have Soar create a new identifier.</td></tr>
-  <tr><td>`value`</td><td>Value can be any soar symbol. Use `**` to have Soar create a new identifier.</td></tr>
-  <tr><td>`+`</td><td>If the optional preference is specified, its value must be `+` (acceptable).</td></tr>
-</table>
+|`id`|Must be an existing identifier.|
+|`^`|Leading `^` on attribute is optional.|
+|`attribute`|Attribute can be any Soar symbol. Use `**` to have Soar create a new identifier.|
+|`value`|Value can be any soar symbol. Use `**` to have Soar create a new identifier.|
+|`+`|If the optional preference is specified, its value must be `+` (acceptable).|
 
 ## Description
 
@@ -88,9 +84,7 @@ Define a new alias, or command, using existing commands and arguments.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`a`</td><td>`alias`</td></tr>
-</table>
+|`a`|`alias`|
 
 ## Description
 
@@ -171,13 +165,11 @@ Store the input wmes in a file for reloading later.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>Open filename and begin recording input.</td></tr>
-  <tr><td>`-o, --open`</td><td>Writes captured input to file overwriting any existing data.</td></tr>
-  <tr><td>`-f, --flush`</td><td>Writes input to file as soon as it is encountered instead of storing it in RAM and writing when capturing is turned off.</td></tr>
-  <tr><td>`-q, --query`</td><td>Returns open if input capturing is active or closed if capturing is not active.</td></tr>
-  <tr><td>`-c, --close`</td><td>Stop capturing input and close the file, writing captured input unless the flush option is given.</td></tr>
-</table>
+|`filename`|Open filename and begin recording input.|
+|`-o, --open`|Writes captured input to file overwriting any existing data.|
+|`-f, --flush`|Writes input to file as soon as it is encountered instead of storing it in RAM and writing when capturing is turned off.|
+|`-q, --query`|Returns open if input capturing is active or closed if capturing is not active.|
+|`-c, --close`|Stop capturing input and close the file, writing captured input unless the flush option is given.|
 
 ## Description
 
@@ -206,15 +198,11 @@ Change directory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`chdir`</td><td>`cd`</td></tr>
-</table>
+|`chdir`|`cd`|
 
 ## Options
 
-<table>
-  <tr><td>`directory`</td><td>The directory to change to, can be relative or full path.</td></tr>
-</table>
+|`directory`|The directory to change to, can be relative or full path.|
 
 ## Description
 
@@ -248,12 +236,10 @@ Specify format of the name to use for new chunks.
 
 ## Options
 
-<table>
-  <tr><td>`-s, --short`</td><td>Use the short format for naming chunks</td></tr>
-  <tr><td>`-l, --long`</td><td>Use the long format for naming chunks (default)</td></tr>
-  <tr><td>`-p, --prefix [given, use `p` as the prefix for naming chunks. Otherwise, return the current prefix. (defaults to _chunk_)</td></tr>
-  <tr><td>`-c, --count [c](p]`</td><td>If)`</td><td>If given, set the chunk counter for naming chunks to `c`. Otherwise, return the current value of the chunk counter.</td></tr>
-</table>
+|`-s, --short`|Use the short format for naming chunks|
+|`-l, --long`|Use the long format for naming chunks (default)|
+|`-p, --prefix [given, use `p` as the prefix for naming chunks. Otherwise, return the current prefix. (defaults to _chunk_)|
+|`-c, --count [c](p]`|If)`|If given, set the chunk counter for naming chunks to `c`. Otherwise, return the current value of the chunk counter.|
 
 ## Description
 
@@ -285,13 +271,11 @@ Record all user-interface input and output to a file.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>Open filename and begin logging.</td></tr>
-  <tr><td>`-c, --close, -o, --off, -d, --disable`</td><td>Stop logging, close the file.</td></tr>
-  <tr><td>`-a, --add string`</td><td>Add the given string to the open log file.</td></tr>
-  <tr><td>`-q, --query`</td><td>Returns open if logging is active or closed if logging is not active.</td></tr>
-  <tr><td>`-A, --append, -e, --existing`</td><td>Opens existing log file named `filename` and logging is added at the end of the file.</td></tr>
-</table>
+|`filename`|Open filename and begin logging.|
+|`-c, --close, -o, --off, -d, --disable`|Stop logging, close the file.|
+|`-a, --add string`|Add the given string to the open log file.|
+|`-q, --query`|Returns open if logging is active or closed if logging is not active.|
+|`-A, --append, -e, --existing`|Opens existing log file named `filename` and logging is added at the end of the file.|
 
 ## Description
 
@@ -337,12 +321,10 @@ Dump the printed output and results of a command to a file.
 
 ## Options
 
-<table>
-  <tr><td>`-a, --append`</td><td>Append if file exists.</td></tr>
-  <tr><td>`filename`</td><td>The file to log the results of the command to</td></tr>
-  <tr><td>`command`</td><td>The command to log</td></tr>
-  <tr><td>`args`</td><td>Arguments for command</td></tr>
-</table>
+|`-a, --append`|Append if file exists.|
+|`filename`|The file to log the results of the command to|
+|`command`|The command to log|
+|`args`|Arguments for command|
 
 ## Description
 
@@ -371,15 +353,11 @@ Set the level of detail used to print WMEs.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`set-default-depth`</td><td>`default-wme-depth`</td></tr>
-</table>
+|`set-default-depth`|`default-wme-depth`|
 
 ## Options
 
-<table>
-  <tr><td>`depth`</td><td>A non-negative integer.</td></tr>
-</table>
+|`depth`|A non-negative integer.|
 
 ## Description
 
@@ -454,10 +432,8 @@ Print a string to the current output device.
 
 ## Options
 
-<table>
-  <tr><td>`string`</td><td>The string to print.</td></tr>
-  <tr><td>`-n, --nonewline`</td><td>Supress printing of the newline character</td></tr>
-</table>
+|`string`|The string to print.|
+|`-n, --nonewline`|Supress printing of the newline character|
 
 ## Description
 
@@ -488,10 +464,8 @@ Set whether or not commands are echoed to other connected debuggers.
 
 ## Options
 
-<table>
-  <tr><td>`-n, --no`</td><td>Do not echo commands.</td></tr>
-  <tr><td>`-y, --yes`</td><td>Do echo commands.</td></tr>
-</table>
+|`-n, --no`|Do not echo commands.|
+|`-y, --yes`|Do echo commands.|
 
 ## Description
 
@@ -510,9 +484,7 @@ Move focus in an editor to this production.
 
 ## Options
 
-<table>
-  <tr><td>`production_name`</td><td>The name of the production to edit.</td></tr>
-</table>
+|`production_name`|The name of the production to edit.|
 
 ## Description
 
@@ -544,22 +516,18 @@ Delete Soar productions from production memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`ex`</td><td>`excise`</td></tr>
-</table>
+|`ex`|`excise`|
 
 ## Options
 
-<table>
-  <tr><td>`-a, --all`</td><td>Remove all productions from memory **and** perform an [init-soar](CommandLineInterface#init-soar) command</td></tr>
-  <tr><td>`-c, --chunks`</td><td>Remove all chunks (learned productions) and justifications from memory</td></tr>
-  <tr><td>`-d, --default`</td><td>Remove all default productions (`:default`) from memory</td></tr>
-  <tr><td>`-r, --rl`</td><td>Excise Soar-RL rules</td></tr>
-  <tr><td>`-t, --task`</td><td>Remove chunks, justifications, and user productions from memory</td></tr>
-  <tr><td>`-T, --templates`</td><td>Excise Soar-RL templates</td></tr>
-  <tr><td>`-u, --user`</td><td>Remove all user productions (but not chunks or default rules) from memory</td></tr>
-  <tr><td>`production_name`</td><td>Remove the specific production with this name.</td></tr>
-</table>
+|`-a, --all`|Remove all productions from memory **and** perform an [init-soar](CommandLineInterface#init-soar) command|
+|`-c, --chunks`|Remove all chunks (learned productions) and justifications from memory|
+|`-d, --default`|Remove all default productions (`:default`) from memory|
+|`-r, --rl`|Excise Soar-RL rules|
+|`-t, --task`|Remove chunks, justifications, and user productions from memory|
+|`-T, --templates`|Excise Soar-RL templates|
+|`-u, --user`|Remove all user productions (but not chunks or default rules) from memory|
+|`production_name`|Remove the specific production with this name.|
 
 ## Description
 
@@ -593,17 +561,13 @@ Print information about chunk and justification backtraces.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`eb`</td><td>`explain-backtraces`</td></tr>
-</table>
+|`eb`|`explain-backtraces`|
 
 ## Options
 
-<table>
-  <tr><td>`prod_name`</td><td>List all conditions and grounds for the chunk or justification.</td></tr>
-  <tr><td>`-c, --condition`</td><td>Explain why condition number `n` is in the chunk or justification.</td></tr>
-  <tr><td>`-f, --full`</td><td>Print the full backtrace for the named production</td></tr>
-</table>
+|`prod_name`|List all conditions and grounds for the chunk or justification.|
+|`-c, --condition`|Explain why condition number `n` is in the chunk or justification.|
+|`-f, --full`|Print the full backtrace for the named production|
 
 ## Description
 
@@ -699,9 +663,7 @@ Print the number of times each production has fired.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`fc`</td><td>`firing-counts`</td></tr>
-</table>
+|`fc`|`firing-counts`|
 
 ## Options
 
@@ -752,9 +714,7 @@ Print the WMEs in the goal dependency set for each goal.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`gds_print`</td><td>`gds-print`</td></tr>
-</table>
+|`gds_print`|`gds-print`|
 
 ## Description
 
@@ -865,9 +825,7 @@ Set the upper-limit to the number of productions generated by the gp command.
 
 ## Options
 
-<table>
-  <tr><td>value</td><td>Maximum number of productions to produce</td></tr>
-</table>
+|value|Maximum number of productions to produce|
 
 ## Description
 
@@ -898,11 +856,9 @@ Provide formatted usage information about Soar commands.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`?`</td><td>`help`</td></tr>
-  <tr><td>`h`</td><td>`help`</td></tr>
-  <tr><td>`man`</td><td>`help`</td></tr>
-</table>
+|`?`|`help`|
+|`h`|`help`|
+|`man`|`help`|
 
 ## Description
 
@@ -926,20 +882,16 @@ Controls indifferent preference arbitration.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`inds`</td><td>`indifferent-selection`</td></tr>
-</table>
+|`inds`|`indifferent-selection`|
 
 ## Options
 
-<table>
-  <tr><td>`-s, --stats`</td><td>Summary of settings</td></tr>
-  <tr><td>`policy`</td><td>Set exploration policy</td></tr>
-  <tr><td>`parameter [exploration policy parameters (if value not given, returns the current value)</td></tr>
-  <tr><td>`parameter [reduction_policy](value]`</td><td>Get/Set)`</td><td>Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)</td></tr>
-  <tr><td>`parameter reduction_policy [exploration policy parameter reduction rate for a policy (if rate not give, returns the current)</td></tr>
-  <tr><td>`-a, --auto-reduce [on,off](reduction-rate]`</td><td>Get/Set)`</td><td>Get/Set auto-reduction setting (if setting not provided, returns the current)</td></tr>
-</table>
+|`-s, --stats`|Summary of settings|
+|`policy`|Set exploration policy|
+|`parameter [exploration policy parameters (if value not given, returns the current value)|
+|`parameter [reduction_policy](value]`|Get/Set)`|Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)|
+|`parameter reduction_policy [exploration policy parameter reduction rate for a policy (if rate not give, returns the current)|
+|`-a, --auto-reduce [on,off](reduction-rate]`|Get/Set)`|Get/Set auto-reduction setting (if setting not provided, returns the current)|
 
 ## Description
 
@@ -961,29 +913,23 @@ incurs a small performance cost.
 
 ## Exploration Policies
 
-<table>
-  <tr><td>`-b, --boltzmann`</td><td>Tempered softmax (uses temperature)</td></tr>
-  <tr><td>`-g, --epsilon-greedy`</td><td>Tempered greedy (uses epsilon)</td></tr>
-  <tr><td>`-x, --softmax`</td><td>Random, biased by numeric indifferent values (if a non-positive value is encountered, resorts to a uniform random selection)</td></tr>
-  <tr><td>`-f, --first`</td><td>Deterministic, first indifferent preference is selected</td></tr>
-  <tr><td>`-l, --last`</td><td>Deterministic, last indifferent preference is selected</td></tr>
-</table>
+|`-b, --boltzmann`|Tempered softmax (uses temperature)|
+|`-g, --epsilon-greedy`|Tempered greedy (uses epsilon)|
+|`-x, --softmax`|Random, biased by numeric indifferent values (if a non-positive value is encountered, resorts to a uniform random selection)|
+|`-f, --first`|Deterministic, first indifferent preference is selected|
+|`-l, --last`|Deterministic, last indifferent preference is selected|
 
 ## Exploration Policy Parameters
 
-<table>
-  <tr><td>**Parameter Name**</td><td>**Acceptable Values**</td><td>**Default Value**</td></tr>
-  <tr><td>`-e, --epsilon`</td><td>`[1](0,)`</td><td>`0.1`</td></tr>
-  <tr><td>`-t, --temperature`</td><td>`(0, inf)`</td><td>`25`</td></tr>
-</table>
+|**Parameter Name**|**Acceptable Values**|**Default Value**|
+|`-e, --epsilon`|`[1](0,)`|`0.1`|
+|`-t, --temperature`|`(0, inf)`|`25`|
 
 ## Exploration Policy Parameter Auto-Reduction Policies
 
-<table>
-  <tr><td>**Policy Name**</td><td>**Valid Rates**</td><td>**Default Rate**</td></tr>
-  <tr><td>`exponential default`</td><td>`[1](0,)`</td><td>`1`</td></tr>
-  <tr><td>`linear`</td><td>`[inf](0,)`</td><td>`0`</td></tr>
-</table>
+|**Policy Name**|**Valid Rates**|**Default Rate**|
+|`exponential default`|`[1](0,)`|`1`|
+|`linear`|`[inf](0,)`|`0`|
 
 
 ## See Also
@@ -1002,10 +948,8 @@ Empties working memory and resets run-time statistics.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`init`</td><td>`init-soar`</td></tr>
-  <tr><td>`is`</td><td>`init-soar`</td></tr>
-</table>
+|`init`|`init-soar`|
+|`is`|`init-soar`|
 
 ## Description
 
@@ -1077,23 +1021,19 @@ Set the parameters for chunking, Soar's learning mechanism.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`l`</td><td>`learn`</td></tr>
-</table>
+|`l`|`learn`|
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Turn chunking on. Can be modified by `-a` or `-b`.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Turn all chunking off. (default)</td></tr>
-  <tr><td>`-E, --except`</td><td>Learning is on, except as specified by RHS `dont-learn` actions.</td></tr>
-  <tr><td>`-o, --only`</td><td>Chunking is on only as specified by RHS `force-learn` actions.</td></tr>
-  <tr><td>`-l, --list`</td><td>Prints listings of `dont-learn` and `force-learn` states.</td></tr>
-  <tr><td>`-a, --all-levels`</td><td>Build chunks whenever a subgoal returns a result. Learning must be enabled.</td></tr>
-  <tr><td>`-b, --bottom-up`</td><td>Build chunks only for subgoals that have not yet had any subgoals with chunks built. Learning must be enabled.</td></tr>
-  <tr><td>`-n, --enable-through-local-negations`</td><td>Build chunks when local negation encountered in backtrace. (default)</td></tr>
-  <tr><td>`-N, --disable-through-local-negations`</td><td>Do not build chunks when local negation encountered in backtrace.</td></tr>
-</table>
+|`-e, --enable, --on`|Turn chunking on. Can be modified by `-a` or `-b`.|
+|`-d, --disable, --off`|Turn all chunking off. (default)|
+|`-E, --except`|Learning is on, except as specified by RHS `dont-learn` actions.|
+|`-o, --only`|Chunking is on only as specified by RHS `force-learn` actions.|
+|`-l, --list`|Prints listings of `dont-learn` and `force-learn` states.|
+|`-a, --all-levels`|Build chunks whenever a subgoal returns a result. Learning must be enabled.|
+|`-b, --bottom-up`|Build chunks only for subgoals that have not yet had any subgoals with chunks built. Learning must be enabled.|
+|`-n, --enable-through-local-negations`|Build chunks when local negation encountered in backtrace. (default)|
+|`-N, --disable-through-local-negations`|Do not build chunks when local negation encountered in backtrace.|
 
 ## Description
 
@@ -1169,10 +1109,8 @@ providing custom event handling).
 
 ## Options
 
-<table>
-  <tr><td>library_name</td><td>The root name of the library (without the .dll or .so extension; this is added for you depending on your platform).</td></tr>
-  <tr><td>arguments</td><td>Whatever arguments the library's initialization function is expecting, if any.</td></tr>
-</table>
+|library_name|The root name of the library (without the .dll or .so extension; this is added for you depending on your platform).|
+|arguments|Whatever arguments the library's initialization function is expecting, if any.|
 
 ## Description
 
@@ -1239,9 +1177,7 @@ List the contents of the current working directory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`dir`</td><td>`ls`</td></tr>
-</table>
+|`dir`|`ls`|
 
 ## Description
 
@@ -1266,14 +1202,12 @@ Prints information about partial matches and the match set.
 
 ## Options
 
-<table>
-  <tr><td>`production_name`</td><td>Print partial match information for the named production.</td></tr>
-  <tr><td>`-n, --names, -c, --count`</td><td>For the match set, print only the names of the productions that are about to fire or retract (the default). If printing partial matches for a production, just list the partial match counts.</td></tr>
-  <tr><td>`-t, --timetags`</td><td>Also print the timetags of the wmes at the first failing condition</td></tr>
-  <tr><td>`-w, --wmes`</td><td>Also print the full wmes, not just the timetags, at the first failing condition.</td></tr>
-  <tr><td>`-a, --assertions`</td><td>List only productions about to fire.</td></tr>
-  <tr><td>`-r, --retractions`</td><td>List only productions about to retract.</td></tr>
-</table>
+|`production_name`|Print partial match information for the named production.|
+|`-n, --names, -c, --count`|For the match set, print only the names of the productions that are about to fire or retract (the default). If printing partial matches for a production, just list the partial match counts.|
+|`-t, --timetags`|Also print the timetags of the wmes at the first failing condition|
+|`-w, --wmes`|Also print the full wmes, not just the timetags, at the first failing condition.|
+|`-a, --assertions`|List only productions about to fire.|
+|`-r, --retractions`|List only productions about to retract.|
 
 ## Description
 
@@ -1346,9 +1280,7 @@ Limit the number of chunks created during a decision cycle.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum number of chunks allowed during a decision cycle.</td></tr>
-</table>
+|`n`|Maximum number of chunks allowed during a decision cycle.|
 
 ## Description
 
@@ -1383,11 +1315,9 @@ Set a wall-clock time limit such that the agent will be interrupted when a singl
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum decision cycle time in **microseconds**</td></tr>
-  <tr><td>`-d`, `--disable`</td><td>Disable this interrupt.</td></tr>
-  <tr><td>`-s`, `--seconds`</td><td>Interpret n as seconds (floating point OK)</td></tr>
-</table>
+|`n`|Maximum decision cycle time in **microseconds**|
+|`-d`, `--disable`|Disable this interrupt.|
+|`-s`, `--seconds`|Interpret n as seconds (floating point OK)|
 
 ## Description
 
@@ -1412,9 +1342,7 @@ warning message if the limit is reached during a run.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum allowed elaboration cycles, must be a positive integer.</td></tr>
-</table>
+|`n`|Maximum allowed elaboration cycles, must be a positive integer.|
 
 ## Description
 
@@ -1465,9 +1393,7 @@ usage exceeded event.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Size of limit in bytes.</td></tr>
-</table>
+|`n`|Size of limit in bytes.|
 
 ## Description
 
@@ -1492,9 +1418,7 @@ output when run is invoked with run-til-output args.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum number of consecutive output cycles allowed without producing output. Must be a positive integer.</td></tr>
-</table>
+|`n`|Maximum number of consecutive output cycles allowed without producing output. Must be a positive integer.|
 
 ## Description
 
@@ -1536,15 +1460,13 @@ Print memory usage for partial matches.
 
 ## Options
 
-<table>
-  <tr><td>`-c, --chunks`</td><td>Print memory usage of chunks.</td></tr>
-  <tr><td>`-d, --default`</td><td>Print memory usage of default productions.</td></tr>
-  <tr><td>`-j, --justifications`</td><td>Print memory usage of justifications.</td></tr>
-  <tr><td>`-u, --user`</td><td>Print memory usage of user-defined productions.</td></tr>
-  <tr><td>`production_name`</td><td>Print memory usage for a specific production.</td></tr>
-  <tr><td>`number`</td><td>Number of productions to print, sorted by those that use the most memory.</td></tr>
-  <tr><td>`-T, --template`</td><td>Print memory usage of Soar-RL templates.</td></tr>
-</table>
+|`-c, --chunks`|Print memory usage of chunks.|
+|`-d, --default`|Print memory usage of default productions.|
+|`-j, --justifications`|Print memory usage of justifications.|
+|`-u, --user`|Print memory usage of user-defined productions.|
+|`production_name`|Print memory usage for a specific production.|
+|`number`|Number of productions to print, sorted by those that use the most memory.|
+|`-T, --template`|Print memory usage of Soar-RL templates.|
 
 ## Description
 
@@ -1593,10 +1515,8 @@ Declare a symbol to be multi-attributed.
 
 ## Options
 
-<table>
-  <tr><td>`symbol`</td><td>Any Soar attribute.</td></tr>
-  <tr><td>`n`</td><td>Integer greater than 1, estimate of degree of simultaneous values for attribute.</td></tr>
-</table>
+|`symbol`|Any Soar attribute.|
+|`n`|Integer greater than 1, estimate of degree of simultaneous values for attribute.|
 
 ## Description
 
@@ -1633,10 +1553,8 @@ Select method for combining numeric preferences.
 
 ## Options
 
-<table>
-  <tr><td>`-a, --avg, --average`</td><td>Use average mode (default).</td></tr>
-  <tr><td>`-s, --sum`</td><td>Use sum mode.</td></tr>
-</table>
+|`-a, --avg, --average`|Use average mode (default).|
+|`-s, --sum`|Use sum mode.|
 
 ## Description
 
@@ -1675,10 +1593,8 @@ Choose experimental variations of o-support.
 
 ## Options
 
-<table>
-  <tr><td>`3`</td><td>Mode 3 is the same as mode 2 except that operator elaborations (adding attributes to operators) now get i-support even though you have to test the operator to elaborate an operator. In cases where the rule mixes support types, support defaults to o-support (and a warning is printed).</td></tr>
-  <tr><td>`4`</td><td>Mode 4 is the default. It is the same as mode 3 except where a rule mixes support types, support defaults to i-support (and a warning is still printed).</td></tr>
-</table>
+|`3`|Mode 3 is the same as mode 2 except that operator elaborations (adding attributes to operators) now get i-support even though you have to test the operator to elaborate an operator. In cases where the rule mixes support types, support defaults to o-support (and a warning is printed).|
+|`4`|Mode 4 is the default. It is the same as mode 3 except where a rule mixes support types, support defaults to i-support (and a warning is still printed).|
 
 ## Description
 
@@ -1766,21 +1682,17 @@ and *attribute*.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`pref`</td><td>`preferences`</td></tr>
-</table>
+|`pref`|`preferences`|
 
 ## Options
 
-<table>
-  <tr><td>`-0, -n, --none`</td><td>Print just the preferences themselves</td></tr>
-  <tr><td>`-1, -N, --names`</td><td>Print the preferences and the names of the productions that generated them</td></tr>
-  <tr><td>`-2, -t, --timetags`</td><td>Print the information for the `--names` option above plus the timetags of the wmes matched by the LHS of the indicated productions</td></tr>
-  <tr><td>`-3, -w, --wmes`</td><td>Print the information for the `--timetags` option above plus the entire WME matched on the LHS.</td></tr>
-  <tr><td>`-o, --object`</td><td>Print the support for all the WMEs that comprise the object (the specified *identifier*).</td></tr>
-  <tr><td>`identifier`</td><td>Must be an existing Soar object *identifier*.</td></tr>
-  <tr><td>`attribute`</td><td>Must be an existing *attribute* of the specified *identifier*.</td></tr>
-</table>
+|`-0, -n, --none`|Print just the preferences themselves|
+|`-1, -N, --names`|Print the preferences and the names of the productions that generated them|
+|`-2, -t, --timetags`|Print the information for the `--names` option above plus the timetags of the wmes matched by the LHS of the indicated productions|
+|`-3, -w, --wmes`|Print the information for the `--timetags` option above plus the entire WME matched on the LHS.|
+|`-o, --object`|Print the support for all the WMEs that comprise the object (the specified *identifier*).|
+|`identifier`|Must be an existing Soar object *identifier*.|
+|`attribute`|Must be an existing *attribute* of the specified *identifier*.|
 
 ## Description
 
@@ -1893,11 +1805,9 @@ Print items in working memory or production memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`p`</td><td>`print`</td></tr>
-  <tr><td>`pc`</td><td>`print --chunks`</td></tr>
-  <tr><td>`wmes`</td><td>`print --internal`</td></tr>
-</table>
+|`p`|`print`|
+|`pc`|`print --chunks`|
+|`wmes`|`print --internal`|
 
 ## Options
 
@@ -1905,46 +1815,38 @@ Print items in working memory or production memory.
 
 ### = What productions to print: =
 
-<table>
-  <tr><td>`-a, --all`</td><td>print the names of all productions currently loaded</td></tr>
-  <tr><td>`-c, --chunks`</td><td>print the names of all chunks currently loaded</td></tr>
-  <tr><td>`-D, --defaults`</td><td>print the names of all default productions currently loaded</td></tr>
-  <tr><td>`-j, --justifications`</td><td>print the names of all justifications currently loaded.</td></tr>
-  <tr><td>`-r, --rl`</td><td>Print Soar-RL rules</td></tr>
-  <tr><td>`-T, --template`</td><td>Print Soar-RL templates</td></tr>
-  <tr><td>`-u, --user`</td><td>print the names of all user productions currently loaded</td></tr>
-  <tr><td>`production_name`</td><td>print the production named `production-name`</td></tr>
-</table>
+|`-a, --all`|print the names of all productions currently loaded|
+|`-c, --chunks`|print the names of all chunks currently loaded|
+|`-D, --defaults`|print the names of all default productions currently loaded|
+|`-j, --justifications`|print the names of all justifications currently loaded.|
+|`-r, --rl`|Print Soar-RL rules|
+|`-T, --template`|Print Soar-RL templates|
+|`-u, --user`|print the names of all user productions currently loaded|
+|`production_name`|print the production named `production-name`|
 
 ### = How to print the productions: =
 
-<table>
-  <tr><td>`-f, --full`</td><td>When printing productions, print the whole production. This is the default when printing a named production.</td></tr>
-  <tr><td>`-F, --filename`</td><td>also prints the name of the file that contains the production.</td></tr>
-  <tr><td>`-i, --internal`</td><td>items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form.</td></tr>
-  <tr><td>`-n, --name`</td><td>When printing productions, print only the name and not the whole production. This is the default when printing any category of productions, as opposed to a named production.</td></tr>
-</table>
+|`-f, --full`|When printing productions, print the whole production. This is the default when printing a named production.|
+|`-F, --filename`|also prints the name of the file that contains the production.|
+|`-i, --internal`|items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form.|
+|`-n, --name`|When printing productions, print only the name and not the whole production. This is the default when printing any category of productions, as opposed to a named production.|
 
 ### Printing items in working memory
 
-<table>
-  <tr><td>`-d, --depth n`</td><td>This option overrides the default printing depth (see the [default-wme-depth](CommandLineInterface#default-wme-depth) command for more detail).</td></tr>
-  <tr><td>`-e, --exact`</td><td>Print only the wmes that match the pattern</td></tr>
-  <tr><td>`-i, --internal`</td><td>items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags, rather than the objects.</td></tr>
-  <tr><td>`-t, --tree`</td><td>wmes should be printed in in a tree form (one wme per line).</td></tr>
-  <tr><td>`-v, --varprint`</td><td>Print identifiers enclosed in angle brackets.</td></tr>
-  <tr><td>`identifier`</td><td>print the object `identifier`. `identifier` must be a valid Soar symbol such as *S1*</td></tr>
-  <tr><td>`pattern`</td><td>print the object whose working memory elements matching the given `pattern`. See Description for more information on printing objects matching a specific `pattern`.</td></tr>
-  <tr><td>`timetag`</td><td>print the object in working memory with the given `timetag`</td></tr>
-</table>
+|`-d, --depth n`|This option overrides the default printing depth (see the [default-wme-depth](CommandLineInterface#default-wme-depth) command for more detail).|
+|`-e, --exact`|Print only the wmes that match the pattern|
+|`-i, --internal`|items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags, rather than the objects.|
+|`-t, --tree`|wmes should be printed in in a tree form (one wme per line).|
+|`-v, --varprint`|Print identifiers enclosed in angle brackets.|
+|`identifier`|print the object `identifier`. `identifier` must be a valid Soar symbol such as *S1*|
+|`pattern`|print the object whose working memory elements matching the given `pattern`. See Description for more information on printing objects matching a specific `pattern`.|
+|`timetag`|print the object in working memory with the given `timetag`|
 
 ### Printing the current subgoal stack
 
-<table>
-  <tr><td>`-s, --stack`</td><td>Specifies that the Soar goal stack should be printed. By default this includes both states and operators.</td></tr>
-  <tr><td>`-o, --operators`</td><td>When printing the stack, print only *operators*.</td></tr>
-  <tr><td>`-S, --states`</td><td>When printing the stack, print only *states*.</td></tr>
-</table>
+|`-s, --stack`|Specifies that the Soar goal stack should be printed. By default this includes both states and operators.|
+|`-o, --operators`|When printing the stack, print only *operators*.|
+|`-S, --states`|When printing the stack, print only *states*.|
 
 ## Description
 
@@ -2012,14 +1914,12 @@ Find productions by condition or action patterns.
 
 ## Options
 
-<table>
-  <tr><td>`-c, --chunks`</td><td>Look *only* for chunks that match the pattern.</td></tr>
-  <tr><td>`-l, --lhs`</td><td>Match pattern only against the conditions (left-hand side) of productions (default).</td></tr>
-  <tr><td>`-n, --nochunks`</td><td>*Disregard* chunks when looking for the pattern.</td></tr>
-  <tr><td>`-r, --rhs`</td><td>Match pattern against the actions (right-hand side) of productions.</td></tr>
-  <tr><td>`-s, --show-bindings`</td><td>Show the bindings associated with a wildcard pattern.</td></tr>
-  <tr><td>`pattern`</td><td>Any pattern that can appear in productions.</td></tr>
-</table>
+|`-c, --chunks`|Look *only* for chunks that match the pattern.|
+|`-l, --lhs`|Match pattern only against the conditions (left-hand side) of productions (default).|
+|`-n, --nochunks`|*Disregard* chunks when looking for the pattern.|
+|`-r, --rhs`|Match pattern against the actions (right-hand side) of productions.|
+|`-s, --show-bindings`|Show the bindings associated with a wildcard pattern.|
+|`pattern`|Any pattern that can appear in productions.|
 
 ## Description
 
@@ -2102,17 +2002,13 @@ Trace firings and retractions of specific productions.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`pw`</td><td>`pwatch`</td></tr>
-</table>
+|`pw`|`pwatch`|
 
 ## Options
 
-<table>
-  <tr><td>`-d, --disable, --off`</td><td>Turn production watching off for the specified production. If no production is specified, turn production watching off for all productions.</td></tr>
-  <tr><td>`-e, --enable, --on`</td><td>Turn production watching on for the specified production. The use of this flag is optional, so this is pwatch's default behavior. If no production is specified, all productions currently being watched are listed.</td></tr>
-  <tr><td>`production name`</td><td>The name of the production to watch.</td></tr>
-</table>
+|`-d, --disable, --off`|Turn production watching off for the specified production. If no production is specified, turn production watching off for all productions.|
+|`-e, --enable, --on`|Turn production watching on for the specified production. The use of this flag is optional, so this is pwatch's default behavior. If no production is specified, all productions currently being watched are listed.|
+|`production name`|The name of the production to watch.|
 
 ## Description
 
@@ -2148,9 +2044,7 @@ Print the current working directory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`topd`</td><td>`pwd`</td></tr>
-</table>
+|`topd`|`pwd`|
 
 ## Description
 
@@ -2167,9 +2061,7 @@ Close log file, terminate Soar, and return user to the operating system.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`exit`</td><td>`quit`</td></tr>
-</table>
+|`exit`|`quit`|
 
 ## Description
 
@@ -2189,9 +2081,7 @@ Generate a random number.
 
 ## Options
 
-<table>
-  <tr><td>`-i, --integer`</td><td>Return an integer, optional argument is upper-bound (inclusive)</td></tr>
-</table>
+|`-i, --integer`|Return an integer, optional argument is upper-bound (inclusive)|
 
 ## Description
 
@@ -2212,15 +2102,11 @@ Manually remove an element from working memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`rw`</td><td>`remove-wme`</td></tr>
-</table>
+|`rw`|`remove-wme`|
 
 ## Options
 
-<table>
-  <tr><td>`timetag`</td><td>A positive integer matching the timetag of an existing working memory element.</td></tr>
-</table>
+|`timetag`|A positive integer matching the timetag of an existing working memory element.|
 
 ## Description
 
@@ -2260,12 +2146,10 @@ Load input wmes for each decision cycle from a file.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>Open filename and load input and random seed.</td></tr>
-  <tr><td>`-o, --open`</td><td>Reads captured input from file in to memory and seeds the random number generator.</td></tr>
-  <tr><td>`-q, --query`</td><td>Returns open if input replay is active or closed if not active.</td></tr>
-  <tr><td>`-c, --close`</td><td>Stop replaying input.</td></tr>
-</table>
+|`filename`|Open filename and load input and random seed.|
+|`-o, --open`|Reads captured input from file in to memory and seeds the random number generator.|
+|`-q, --query`|Returns open if input replay is active or closed if not active.|
+|`-c, --close`|Stop replaying input.|
 
 ## Description
 
@@ -2287,17 +2171,13 @@ Save the current Rete net, or restore a previous one.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`rn`</td><td>`rete-net`</td></tr>
-</table>
+|`rn`|`rete-net`|
 
 ## Options
 
-<table>
-  <tr><td>`-s, --save`</td><td>Save the Rete net in the named file. Cannot be saved when there are justifications present. Use `excise -j`</td></tr>
-  <tr><td>`-l, -r, --load, --restore`</td><td>Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](CommandLineInterface#excise)</td></tr>
-  <tr><td>`filename`</td><td>The name of the file to save or load.</td></tr>
-</table>
+|`-s, --save`|Save the Rete net in the named file. Cannot be saved when there are justifications present. Use `excise -j`|
+|`-l, -r, --load, --restore`|Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](CommandLineInterface#excise)|
+|`filename`|The name of the file to save or load.|
 
 ## Description
 
@@ -2334,11 +2214,9 @@ Get/Set Soar-RL parameters and statistics.
 
 ## Options
 
-<table>
-  <tr><td>`-g, --get`</td><td>Retrieve a Soar-RL parameter value</td></tr>
-  <tr><td>`-s, --set`</td><td>Set a Soar-RL parameter value</td></tr>
-  <tr><td>`-S, --stats`</td><td>Access Soar-RL statistics</td></tr>
-</table>
+|`-g, --get`|Retrieve a Soar-RL parameter value|
+|`-s, --set`|Set a Soar-RL parameter value|
+|`-S, --stats`|Access Soar-RL statistics|
 
 ## Description
 
@@ -2350,20 +2228,18 @@ is in the Soar-RL manual.
 
 Without any options: summary table of parameter settings.
 
-<table>
-  <tr><td>**Parameter Name**</td><td>**Acceptable Values**</td><td>**Default**</td></tr>
-  <tr><td>`learning`</td><td>`on, off`</td><td>`off`</td></tr>
-  <tr><td>`temporal-extension`</td><td>`on, off`</td><td>`on`</td></tr>
-  <tr><td></td><td></td><td></td></tr>
-  <tr><td>`discount-rate`</td><td>`[1](0,)`</td><td>`0.9`</td></tr>
-  <tr><td></td><td></td><td></td></tr>
-  <tr><td>`learning-rate`</td><td>`[1](0,)`</td><td>`0.3`</td></tr>
-  <tr><td>`learning-policy`</td><td>`sarsa, q-learning`</td><td>`sarsa`</td></tr>
-  <tr><td>`hrl-discount`</td><td>`on, off`</td><td>`on`</td></tr>
-  <tr><td></td><td></td><td></td></tr>
-  <tr><td>`eligibility-trace-decay-rate`</td><td>`[1](0,)`</td><td>`0`</td></tr>
-  <tr><td>`eligibility-trace-tolerance`</td><td>`(0, inf)`</td><td>`0.001`</td></tr>
-</table>
+|**Parameter Name**|**Acceptable Values**|**Default**|
+|`learning`|`on, off`|`off`|
+|`temporal-extension`|`on, off`|`on`|
+||||
+|`discount-rate`|`[1](0,)`|`0.9`|
+||||
+|`learning-rate`|`[1](0,)`|`0.3`|
+|`learning-policy`|`sarsa, q-learning`|`sarsa`|
+|`hrl-discount`|`on, off`|`on`|
+||||
+|`eligibility-trace-decay-rate`|`[1](0,)`|`0`|
+|`eligibility-trace-tolerance`|`(0, inf)`|`0.001`|
 
 ## Examples
 
@@ -2388,36 +2264,30 @@ Begin Soar's execution cycle.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`d`</td><td>`run -d 1`</td></tr>
-  <tr><td>`e`</td><td>`run -e 1`</td></tr>
-  <tr><td>`step`</td><td>`run 1`</td></tr>
-</table>
+|`d`|`run -d 1`|
+|`e`|`run -e 1`|
+|`step`|`run 1`|
 
 ## Options
 
-<table>
-  <tr><td>`-d, --decision`</td><td>Run Soar for count decision cycles.</td></tr>
-  <tr><td>`-e, --elaboration`</td><td>Run Soar for count elaboration cycles.</td></tr>
-  <tr><td>`-o, --output`</td><td>Run Soar until the nth time output is generated by the agent. Limited by the value of [max-nil-output-cycles](CommandLineInterface#max-nil-output-cycles).</td></tr>
-  <tr><td>`-p, --phase`</td><td>Run Soar by phases. A phase is either an input phase, proposal phase, decision phase, apply phase, or output phase.</td></tr>
-  <tr><td>`-s, --self`</td><td>If other agents exist within the kernel, do not run them at this time.</td></tr>
-  <tr><td>`-u, --update`</td><td>Sets a flag in the update event callback requesting that an environment updates. This is the default if `--self` is not specified.</td></tr>
-  <tr><td>`-n, --noupdate`</td><td>Sets a flag in the update event callback requesting that an environment does not update. This is the default if `--self` is specified.</td></tr>
-  <tr><td>`-f, forever`</td><td>Run until halted by problem-solving completion or until stopped by an interrupt.</td></tr>
-  <tr><td>`count`</td><td>A single integer which specifies the number of cycles to run Soar.</td></tr>
-  <tr><td>`-i, --interleave`</td><td>Support round robin execution across agents at a finer grain than the run-size parameter. `e` = elaboration, `p` = phase, `d` = decision, `o` = output</td></tr>
-  <tr><td>`-g, --goal`</td><td>Run agent until a goal retracts</td></tr>
-</table>
+|`-d, --decision`|Run Soar for count decision cycles.|
+|`-e, --elaboration`|Run Soar for count elaboration cycles.|
+|`-o, --output`|Run Soar until the nth time output is generated by the agent. Limited by the value of [max-nil-output-cycles](CommandLineInterface#max-nil-output-cycles).|
+|`-p, --phase`|Run Soar by phases. A phase is either an input phase, proposal phase, decision phase, apply phase, or output phase.|
+|`-s, --self`|If other agents exist within the kernel, do not run them at this time.|
+|`-u, --update`|Sets a flag in the update event callback requesting that an environment updates. This is the default if `--self` is not specified.|
+|`-n, --noupdate`|Sets a flag in the update event callback requesting that an environment does not update. This is the default if `--self` is specified.|
+|`-f, forever`|Run until halted by problem-solving completion or until stopped by an interrupt.|
+|`count`|A single integer which specifies the number of cycles to run Soar.|
+|`-i, --interleave`|Support round robin execution across agents at a finer grain than the run-size parameter. `e` = elaboration, `p` = phase, `d` = decision, `o` = output|
+|`-g, --goal`|Run agent until a goal retracts|
 
 ### Deprecated Options
 
 These may be reimplemented in the future.
 
-<table>
-  <tr><td>`--operator`</td><td>Run Soar until the nth time an operator is selected.</td></tr>
-  <tr><td>`--state`</td><td>Run Soar until the nth time a state is selected.</td></tr>
-</table>
+|`--operator`|Run Soar until the nth time an operator is selected.|
+|`--state`|Run Soar until the nth time a state is selected.|
 
 ## Description
 
@@ -2457,12 +2327,10 @@ is up to the environment to check for these flags and honor them.
 
 Some use cases include:
 
-<table>
-  <tr><td>`run --self`</td><td>runs one agent but not the environment</td></tr>
-  <tr><td>`run --self --update`</td><td>runs one agent and the environment</td></tr>
-  <tr><td>`run`</td><td>runs all agents and the environment</td></tr>
-  <tr><td>`run --noupdate`</td><td>runs all agents but not the environment</td></tr>
-</table>
+|`run --self`|runs one agent but not the environment|
+|`run --self --update`|runs one agent and the environment|
+|`run`|runs all agents and the environment|
+|`run --noupdate`|runs all agents but not the environment|
 
 ## Setting an interleave size
 
@@ -2496,10 +2364,8 @@ Save trace information to explain chunks and justifications.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Turn explain sysparam on.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Turn explain sysparam off.</td></tr>
-</table>
+|`-e, --enable, --on`|Turn explain sysparam on.|
+|`-d, --disable, --off`|Turn explain sysparam off.|
 
 ## Description
 
@@ -2531,9 +2397,7 @@ Force the next selected operator
 If no "id" is supplied, currently "select"ed operator (if applicable) is
 displayed
 
-<table>
-  <tr><td>`id`</td><td>case-insensitive operator id of the operator to be selected in the next decision phase</td></tr>
-</table>
+|`id`|case-insensitive operator id of the operator to be selected in the next decision phase|
 
 ## Description
 
@@ -2572,9 +2436,7 @@ Set the top level directory containing demos/help/etc.
 
 ## Options
 
-<table>
-  <tr><td>`directory`</td><td>The new desired library location.</td></tr>
-</table>
+|`directory`|The new desired library location.|
 
 ## Description
 
@@ -2604,15 +2466,13 @@ Only one of `-a`, `-d`, `-i`, `-o`, `-p` must be selected.
 
 With no options, reports the current stop phase.
 
-<table>
-  <tr><td>`-A, --after`</td><td>Stop after specified phase.</td></tr>
-  <tr><td>`-B, --before`</td><td>Stop before specified phase (the default).</td></tr>
-  <tr><td>`-a, --apply`</td><td>Select the apply phase.</td></tr>
-  <tr><td>`-d, --decision`</td><td>Select the decision phase.</td></tr>
-  <tr><td>`-i, --input`</td><td>Select the input phase.</td></tr>
-  <tr><td>`-o, --output`</td><td>Select the output phase.</td></tr>
-  <tr><td>`-p, --proposal`</td><td>Select the proposal phase.</td></tr>
-</table>
+|`-A, --after`|Stop after specified phase.|
+|`-B, --before`|Stop before specified phase (the default).|
+|`-a, --apply`|Select the apply phase.|
+|`-d, --decision`|Select the decision phase.|
+|`-i, --input`|Select the input phase.|
+|`-o, --output`|Select the output phase.|
+|`-p, --proposal`|Select the proposal phase.|
 
 ## Description
 
@@ -2649,9 +2509,7 @@ Prints information about the current release.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`sn`</td><td>`soarnews`</td></tr>
-</table>
+|`sn`|`soarnews`|
 
 ----
 # source
@@ -2664,12 +2522,10 @@ Load and evaluate the contents of a file.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>The file of Soar productions and commands to load.</td></tr>
-  <tr><td>`-a, --all`</td><td>Enable a summary for each file sourced</td></tr>
-  <tr><td>`-d, --disable`</td><td>Disable all summaries</td></tr>
-  <tr><td>`-v, --verbose`</td><td>Print excised production names</td></tr>
-</table>
+|`filename`|The file of Soar productions and commands to load.|
+|`-a, --all`|Enable a summary for each file sourced|
+|`-d, --disable`|Disable all summaries|
+|`-v, --verbose`|Print excised production names|
 
 ## Description
 
@@ -2755,9 +2611,7 @@ Define a Soar production.
 
 ## Options
 
-<table>
-  <tr><td>`production_body`</td><td>A Soar production.</td></tr>
-</table>
+|`production_body`|A Soar production.|
 
 ## Description
 
@@ -2857,9 +2711,7 @@ Seed the random number generator.
 
 ## Options
 
-<table>
-  <tr><td>`seed`</td><td>Random number generator seed.</td></tr>
-</table>
+|`seed`|Random number generator seed.|
 
 ## Description
 
@@ -2882,36 +2734,30 @@ Print information on Soar's runtime statistics.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`st`</td><td>`stats`</td></tr>
-</table>
+|`st`|`stats`|
 
 ## Options
 
-<table>
-  <tr><td>`-m, --memory`</td><td>report usage for Soar's memory pools</td></tr>
-  <tr><td>`-r, --rete`</td><td>report statistics about the rete structure</td></tr>
-  <tr><td>`-s, --system`</td><td>report the system (agent) statistics (default)</td></tr>
-  <tr><td>`-M, --max`</td><td>report the per-cycle maximum statistics (decision cycle time, WM changes, production fires)</td></tr>
-  <tr><td>`-R, --reset`</td><td>zero out the per-cycle maximum statistics reported by `--max` command</td></tr>
-  <tr><td>`-t, --track`</td><td>begin tracking the per-cycle maximum statistics reported by `--max` for each cycle (instead of only the max value)</td></tr>
-  <tr><td>`-T, --stop-track`</td><td>stop and clear tracking of the per-cycle maximum statistics</td></tr>
-  <tr><td>`-c, --cycle`</td><td>print out collected per-cycle maximum statistics saved by `--track` in human-readable form</td></tr>
-  <tr><td>`-C, --cycle-csv`</td><td>print out collected per-cycle maximum statistics saved by `--track` in comma-separated form</td></tr>
-  <tr><td>`-S, --sort N`</td><td>sort the tracked cycle stats by column number `N`, see table below</td></tr>
-</table>
+|`-m, --memory`|report usage for Soar's memory pools|
+|`-r, --rete`|report statistics about the rete structure|
+|`-s, --system`|report the system (agent) statistics (default)|
+|`-M, --max`|report the per-cycle maximum statistics (decision cycle time, WM changes, production fires)|
+|`-R, --reset`|zero out the per-cycle maximum statistics reported by `--max` command|
+|`-t, --track`|begin tracking the per-cycle maximum statistics reported by `--max` for each cycle (instead of only the max value)|
+|`-T, --stop-track`|stop and clear tracking of the per-cycle maximum statistics|
+|`-c, --cycle`|print out collected per-cycle maximum statistics saved by `--track` in human-readable form|
+|`-C, --cycle-csv`|print out collected per-cycle maximum statistics saved by `--track` in comma-separated form|
+|`-S, --sort N`|sort the tracked cycle stats by column number `N`, see table below|
 
 ### Tracked Cycle Stats Columns
 
 For use with `--sort` option. **Negative values sorts descending.**
 
-<table>
-  <tr><td>`0`</td><td>Use default sort</td></tr>
-  <tr><td>`1, -1`</td><td>Sort by decision cycle (use negative for descending)</td></tr>
-  <tr><td>`2, -2`</td><td>Sort by DC time (use negative for descending)</td></tr>
-  <tr><td>`3, -3`</td><td>Sort by WM changes (use negative for descending)</td></tr>
-  <tr><td>`4, -4`</td><td>Sort by production firings (use negative for descending)</td></tr>
-</table>
+|`0`|Use default sort|
+|`1, -1`|Sort by decision cycle (use negative for descending)|
+|`2, -2`|Sort by DC time (use negative for descending)|
+|`3, -3`|Sort by WM changes (use negative for descending)|
+|`4, -4`|Sort by production firings (use negative for descending)|
 
 ## Description
 
@@ -3024,18 +2870,14 @@ Pause Soar.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`interrupt`</td><td>`stop-soar`</td></tr>
-  <tr><td>`ss`</td><td>`stop-soar`</td></tr>
-  <tr><td>`stop`</td><td>`stop-soar`</td></tr>
-</table>
+|`interrupt`|`stop-soar`|
+|`ss`|`stop-soar`|
+|`stop`|`stop-soar`|
 
 ## Options
 
-<table>
-  <tr><td>`-s, --self`</td><td>Stop only the soar agent where the command is issued. All other agents continue running as previously specified.</td></tr>
-  <tr><td>`reason_string`</td><td>An optional string which will be printed when Soar is stopped, to indicate why it was stopped. If left blank, no message will be printed when Soar is stopped.</td></tr>
-</table>
+|`-s, --self`|Stop only the soar agent where the command is issued. All other agents continue running as previously specified.|
+|`reason_string`|An optional string which will be printed when Soar is stopped, to indicate why it was stopped. If left blank, no message will be printed when Soar is stopped.|
 
 ## Description
 
@@ -3067,10 +2909,8 @@ executing a command.
 
 ## Options
 
-<table>
-  <tr><td>`command`</td><td>The command to execute.</td></tr>
-  <tr><td>`arguments`</td><td>Optional command arguments.</td></tr>
-</table>
+|`command`|The command to execute.|
+|`arguments`|Optional command arguments.|
 
 ----
 # timers
@@ -3083,10 +2923,8 @@ Toggle on or off the internal timers used to profile Soar.
 
 ## Options
 
-<table>
-  <tr><td>`-d, --disable, --off`</td><td>Disable all timers.</td></tr>
-  <tr><td>`-e, --enable, --on`</td><td>Enable timers as compiled.</td></tr>
-</table>
+|`-d, --disable, --off`|Disable all timers.|
+|`-e, --enable, --on`|Enable timers as compiled.|
 
 ## Description
 
@@ -3112,9 +2950,7 @@ Undefine an existing alias
 
 ### Default Aliases
 
-<table>
-  <tr><td>`un`</td><td>`unalias`</td></tr>
-</table>
+|`un`|`unalias`|
 
 ## Description
 
@@ -3142,10 +2978,8 @@ Control detailed information printed as Soar runs.
 
 ## Options
 
-<table>
-  <tr><td>`-d, --disable, --off`</td><td>Turn verbosity off. (default)</td></tr>
-  <tr><td>`-e, --enable, --on`</td><td>Turn verbosity on.</td></tr>
-</table>
+|`-d, --disable, --off`|Turn verbosity off. (default)|
+|`-e, --enable, --on`|Turn verbosity on.|
 
 ## Description
 
@@ -3184,10 +3018,8 @@ Generate a wait state rather than a state-no-change impasse.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Turns a state-no-change into a `wait` state.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Default. A state-no-change generates an impasse.</td></tr>
-</table>
+|`-e, --enable, --on`|Turns a state-no-change into a `wait` state.|
+|`-d, --disable, --off`|Default. A state-no-change generates an impasse.|
 
 ## Description
 
@@ -3212,10 +3044,8 @@ Enable or disable the printing of warning messages from the Soar kernel.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Default. Print all warning messages from the kernel.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Disable all, except most critical, warning messages.</td></tr>
-</table>
+|`-e, --enable, --on`|Default. Print all warning messages from the kernel.|
+|`-d, --disable, --off`|Disable all, except most critical, warning messages.|
 
 ## Description
 
@@ -3247,9 +3077,7 @@ Control the run-time tracing of Soar.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`w`</td><td>`watch`</td></tr>
-</table>
+|`w`|`watch`|
 
 ## Options
 
@@ -3259,30 +3087,26 @@ mix of formats is acceptable, even in the same command line.
 
 ### Basic Watch Settings
 
-<table>
-  <tr><td>**Option Flag**</td><td>**Argument to Option**</td><td>**Description**</td></tr>
-  <tr><td>`-l, --level`</td><td>`0` to `5` (see *Watch Levels* below)</td><td>This flag is optional but recommended. Set a specific watch level using an integer `0` to `5`, this is an inclusive operation</td></tr>
-  <tr><td>`-N, --none`</td><td>No argument</td><td>Turns off all printing about Soar's internals, equivalent to `--level 0`</td></tr>
-  <tr><td>`-d, --decisions`</td><td>`remove` (optional)</td><td>Controls whether state and operator decisions are printed as they are made</td></tr>
-  <tr><td>`-p, --phases`</td><td>`remove` (optional)</td><td>Controls whether decisions cycle phase names are printed as Soar executes</td></tr>
-  <tr><td>`-g, --gds`</td><td>`remove` (optional)</td><td>Controls printing of warnings about wme changes to GDS</td></tr>
-  <tr><td>`-P, --productions`</td><td>`remove` (optional)</td><td>Controls whether the names of productions are printed as they fire and retract, equivalent to `-Dujc`</td></tr>
-  <tr><td>`-w, --wmes`</td><td>`remove` (optional)</td><td>Controls the printing of working memory elements that are added and deleted as productions are fired and retracted.</td></tr>
-  <tr><td>`-r, --preferences`</td><td>`remove` (optional)</td><td>Controls whether the preferences generated by the traced productions are printed when those productions fire or retract</td></tr>
-</table>
+|**Option Flag**|**Argument to Option**|**Description**|
+|`-l, --level`|`0` to `5` (see *Watch Levels* below)|This flag is optional but recommended. Set a specific watch level using an integer `0` to `5`, this is an inclusive operation|
+|`-N, --none`|No argument|Turns off all printing about Soar's internals, equivalent to `--level 0`|
+|`-d, --decisions`|`remove` (optional)|Controls whether state and operator decisions are printed as they are made|
+|`-p, --phases`|`remove` (optional)|Controls whether decisions cycle phase names are printed as Soar executes|
+|`-g, --gds`|`remove` (optional)|Controls printing of warnings about wme changes to GDS|
+|`-P, --productions`|`remove` (optional)|Controls whether the names of productions are printed as they fire and retract, equivalent to `-Dujc`|
+|`-w, --wmes`|`remove` (optional)|Controls the printing of working memory elements that are added and deleted as productions are fired and retracted.|
+|`-r, --preferences`|`remove` (optional)|Controls whether the preferences generated by the traced productions are printed when those productions fire or retract|
 
 ### = Watch Levels =
 
 Use of the `--level` (`-l`) flag is optional but recommended.
 
-<table>
-  <tr><td>`0`</td><td>watch nothing; equivalent to `-N`</td></tr>
-  <tr><td>`1`</td><td>watch decisions; equivalent to `-d`</td></tr>
-  <tr><td>`2`</td><td>watch phases, gds, and decisions; equivalent to `-dpg`</td></tr>
-  <tr><td>`3`</td><td>watch productions, phases, and decisions; equivalent to `-dpgP`</td></tr>
-  <tr><td>`4`</td><td>watch wmes, productions, phases, and decisions; equivalent to `-dpgPw`</td></tr>
-  <tr><td>`5`</td><td>watch preferences, wmes, productions, phases, and decisions; equivalent to `-dpgPwr`</td></tr>
-</table>
+|`0`|watch nothing; equivalent to `-N`|
+|`1`|watch decisions; equivalent to `-d`|
+|`2`|watch phases, gds, and decisions; equivalent to `-dpg`|
+|`3`|watch productions, phases, and decisions; equivalent to `-dpgP`|
+|`4`|watch wmes, productions, phases, and decisions; equivalent to `-dpgPw`|
+|`5`|watch preferences, wmes, productions, phases, and decisions; equivalent to `-dpgPwr`|
 
 It is important to note that watch level `0` turns off ALL watch options,
 including backtracing, indifferent selection and learning. However, the other
@@ -3298,14 +3122,12 @@ to watch only a specific *type* of production.  The tracing of firings and
 retractions of productions can be limited to only certain types by the use of
 the following flags:
 
-<table>
-  <tr><td>**Option Flag**</td><td>**Argument to Option**</td><td>**Description**</td></tr>
-  <tr><td>`-D, --default`</td><td>`remove` (optional)</td><td>Control only default-productions as they fire and retract</td></tr>
-  <tr><td>`-u, --user`</td><td>`remove` (optional)</td><td>Control only user-productions as they fire and retract</td></tr>
-  <tr><td>`-c, --chunks`</td><td>`remove` (optional)</td><td>Control only chunks as they fire and retract</td></tr>
-  <tr><td>`-j, --justifications`</td><td>`remove` (optional)</td><td>Control only justifications as they fire and retract</td></tr>
-  <tr><td>`-T, --template`</td><td>`remote` (optional)</td><td>Soar-RL template firing trace</td></tr>
-</table>
+|**Option Flag**|**Argument to Option**|**Description**|
+|`-D, --default`|`remove` (optional)|Control only default-productions as they fire and retract|
+|`-u, --user`|`remove` (optional)|Control only user-productions as they fire and retract|
+|`-c, --chunks`|`remove` (optional)|Control only chunks as they fire and retract|
+|`-j, --justifications`|`remove` (optional)|Control only justifications as they fire and retract|
+|`-T, --template`|`remote` (optional)|Soar-RL template firing trace|
 
 **Note:** The [pwatch](CommandLineInterface#pwatch) command is used to watch
 individual productions specified by name rather than watch a type of
@@ -3316,40 +3138,32 @@ be displayed for WMEs that are added or retracted as productions fire and
 retract. Note that detailed information about WMEs will be printed only for
 productions that are being watched.
 
-<table>
-  <tr><td>`Option Flag`</td><td>`Description`</td></tr>
-  <tr><td>`-n, --nowmes`</td><td>When watching productions, do not print any information about matching wmes</td></tr>
-  <tr><td>`-t, --timetags`</td><td>When watching productions, print only the timetags for matching wmes</td></tr>
-  <tr><td>`-f, --fullwmes`</td><td>When watching productions, print the full matching wmes</td></tr>
-</table>
+|`Option Flag`|`Description`|
+|`-n, --nowmes`|When watching productions, do not print any information about matching wmes|
+|`-t, --timetags`|When watching productions, print only the timetags for matching wmes|
+|`-f, --fullwmes`|When watching productions, print the full matching wmes|
 
 ### Watching Learning
 
-<table>
-  <tr><td>**Option Flag**</td><td>**Argument to Option**</td><td>**Description**</td></tr>
-  <tr><td>`-L, --learning`</td><td>`noprint`, `print`, or `fullprint` (see table below)</td><td>Controls the printing of chunks/justifications as they are created</td></tr>
-</table>
+|**Option Flag**|**Argument to Option**|**Description**|
+|`-L, --learning`|`noprint`, `print`, or `fullprint` (see table below)|Controls the printing of chunks/justifications as they are created|
 
 As Soar is running, it may create justifications and chunks which are added to
 production memory. The watch command allows users to monitor when chunks and
 justifications are created by specifying one of the following arguments to the
 `--learning` command:
 
-<table>
-  <tr><td>**Argument**</td><td>**Alias**</td><td>**Effect**</td></tr>
-  <tr><td>`noprint`</td><td>`0`</td><td>Print nothing about new chunks or justifications (default)</td></tr>
-  <tr><td>`print`</td><td>`1`</td><td>Print the names of new chunks and justifications when created</td></tr>
-  <tr><td>`fullprint`</td><td>`2`</td><td>Print entire chunks and justifications when created</td></tr>
-</table>
+|**Argument**|**Alias**|**Effect**|
+|`noprint`|`0`|Print nothing about new chunks or justifications (default)|
+|`print`|`1`|Print the names of new chunks and justifications when created|
+|`fullprint`|`2`|Print entire chunks and justifications when created|
 
 ### Watching other Functions
 
-<table>
-  <tr><td>**Option Flag**</td><td>**Argument to Option**</td><td>**Description**</td></tr>
-  <tr><td>`-b, --backtracing`</td><td>`remove` (optional)</td><td>Controls the printing of backtracing information when a chunk or justification is created</td></tr>
-  <tr><td>`-i, --indifferent-selection`</td><td>`remove` (optional)</td><td>Controls the printing of the scores for tied operators in random indifferent selection mode</td></tr>
-  <tr><td>`-R, --rl`</td><td>`remove` (optional)</td><td>Soar-RL debugging trace</td></tr>
-</table>
+|**Option Flag**|**Argument to Option**|**Description**|
+|`-b, --backtracing`|`remove` (optional)|Controls the printing of backtracing information when a chunk or justification is created|
+|`-i, --indifferent-selection`|`remove` (optional)|Controls the printing of the scores for tied operators in random indifferent selection mode|
+|`-R, --rl`|`remove` (optional)|Soar-RL debugging trace|
 
 ## Description
 
@@ -3462,13 +3276,11 @@ removed.
 
 ## Options
 
-<table>
-  <tr><td>`-a, --add-filter`</td><td>Add a filter to print wmes that meet the type and pattern criteria.</td></tr>
-  <tr><td>`-r, --remove-filter`</td><td>Delete filters for printing wmes that match the type and pattern criteria.</td></tr>
-  <tr><td>`-l, --list-filter`</td><td>List the filters of this type currently in use. Does not use the pattern argument.</td></tr>
-  <tr><td>`-R, --reset-filter`</td><td>Delete all filters of this type. Does not use pattern arg.</td></tr>
-  <tr><td>`-t, --type`</td><td>Follow with a type of wme filter, see below.</td></tr>
-</table>
+|`-a, --add-filter`|Add a filter to print wmes that meet the type and pattern criteria.|
+|`-r, --remove-filter`|Delete filters for printing wmes that match the type and pattern criteria.|
+|`-l, --list-filter`|List the filters of this type currently in use. Does not use the pattern argument.|
+|`-R, --reset-filter`|Delete all filters of this type. Does not use pattern arg.|
+|`-t, --type`|Follow with a type of wme filter, see below.|
 
 ### Pattern
 
@@ -3483,11 +3295,9 @@ that maches any string. Note that braces are not used anymore.
 
 When using the -t flag, it must be followed by one of the following:
 
-<table>
-  <tr><td>`adds`</td><td>Print info when a wme is `added`.</td></tr>
-  <tr><td>`removes`</td><td>Print info when a wme is `retracted`.</td></tr>
-  <tr><td>`both`</td><td>Print info when a wme is added `or` retracted.</td></tr>
-</table>
+|`adds`|Print info when a wme is `added`.|
+|`removes`|Print info when a wme is `retracted`.|
+|`both`|Print info when a wme is added `or` retracted.|
 
 When issuing a `-R` or `-l`, the `-t` flag is optional. Its absence is
 equivalent to `-t both`.

@@ -15,12 +15,12 @@ This package allows you to edit your Soar files in vim more easily by providing 
 
 Download the archive and expand it into $HOME/.vim (C:\Documents and Settings\user\vimfiles in Windows). You should have the following files:
 
-<table>
-  <tr><td>ftplugin/soar.vim</td><td>main configuration file</td></tr>
-  <tr><td>ftdetect/soar.vim</td><td>makes vim recognize .soar files as filetype "soar"</td></tr>
-  <tr><td>indent/soar.vim</td><td>auto-indentation configuration</td></tr>
-  <tr><td>syntax/soar.vim</td><td>syntax highlighting configuration</td></tr>
-</table>
+|File|Description|
+|-----|-----|
+|ftplugin/soar.vim|main configuration file|
+|ftdetect/soar.vim|makes vim recognize .soar files as filetype "soar"|
+|indent/soar.vim|auto-indentation configuration|
+|syntax/soar.vim|syntax highlighting configuration|
 
 
 Next, add the following lines to your .vimrc ( {{{_}}}vimrc in Windows):
@@ -42,12 +42,12 @@ Now any file you open with the .soar extension should be highlighted and auto-in
 
 In normal mode
 
-<table>
-  <tr><td>Alt-k</td><td>Move to the previous production</td></tr>
-  <tr><td>Alt-j</td><td>Move to the next production</td></tr>
-  <tr><td>Alt-c</td><td>Toggle commenting out the production</td></tr>
-  <tr><td>Alt-a</td><td>Create an application rule for the proposal rule the cursor is in</td></tr>
-</table>
+|Keyboard Mapping|Description|
+|-----|-----|
+|Alt-k|Move to the previous production|
+|Alt-j|Move to the next production|
+|Alt-c|Toggle commenting out the production|
+|Alt-a|Create an application rule for the proposal rule the cursor is in|
 
 In insert mode, right after you finish typing a condition or action that ends with a variable, you can "chain" the variable into the next condition by pressing Alt-e. For example, if your cursor is at the location of the {{{X}}} here:
 

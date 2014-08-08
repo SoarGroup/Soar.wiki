@@ -12,20 +12,19 @@ Compiling out timer code can result in much faster runs. Timers are compiled-in 
 
 Some more information regarding the [stats](CommandLineInterface#stats) command.
 
-<table>
-  <tr><td>**stats** Output</td><td>**agent struct**</td><td>**Detailed**</td><td>**Description**</td></tr>
-  <tr><td>Total CPU Time</td><td>timers_total_cpu_time</td><td>No</td><td>Most encompassing, includes some scheduling code and all callbacks.</td></tr>
-  <tr><td>Kernel CPU Time</td><td>timers_total_kernel_time</td><td>No</td><td>Total CPU minus callbacks and a few other smaller things.</td></tr>
-  <tr><td>Kernel / Phase (table)</td><td>`timers_decision_cycle_phase[spent in each phase but not in callbacks.</td></tr>
-  <tr><td>Callbcks / Phase (table)</td><td>`timers_monitors_cpu_time[NUM_PHASE_TYPES](NUM-PHASE-TYPES]`</td><td>No</td><td>Time)`</td><td>No</td><td>Time spent in callbacks for each phase, but not `INPUT_PHASE_CALLBACK` or output functions.</td></tr>
-  <tr><td>Input fn (table)</td><td>`timers_input_function_cpu_time`</td><td>No</td><td>Time spent in `INPUT_PHASE_CALLBACK`.</td></tr>
-  <tr><td>Outpt fn  (table)</td><td>`timers_output_function_cpu_time`</td><td>No</td><td>Time spent in output functions.</td></tr>
-  <tr><td>`stats --max`</td><td>`timers_decision_cycle`, `max_dc_time_msec`</td><td>No</td><td>Used to collect max per-cycle statistics. Essentially a sum of `timers_decision_cycle_phase`</td></tr>
-  <tr><td>`sml_Names::kParamStatsOwnershipTime...` (XML only)</td><td>timers_ownership_cpu_time</td><td>Yes</td><td>Time spent in `do_buffered_link_changes`. Included in the decision cycle phase timers.</td></tr>
-  <tr><td>`sml_Names::kParamStatsChunkingTime...` (XML only)</td><td>timers_chunking_cpu_time</td><td>Yes</td><td>Time spent chunking. Included in decision cycle phase timers.</td></tr>
-  <tr><td>`sml_Names::kParamStatsMatchTime...` (XML only)</td><td>timers_match_cpu_time</td><td>Yes</td><td>Time spent adding/removing WMEs to/from rete. Included in decision cycle phase timers.</td></tr>
-  <tr><td>`sml_Names::kParamStatsGDSTime...` (XML only)</td><td>timers_gds_cpu_time</td><td>Yes</td><td>Time spent in the GDS code. Included in the decision cycle phase timers.</td></tr>
-</table>
+|stats Output|agent struct|Detailed|Description|
+|-----|-----|-----|-----|
+|Total CPU Time|timers_total_cpu_time|No|Most encompassing, includes some scheduling code and all callbacks.|
+|Kernel CPU Time|timers_total_kernel_time|No|Total CPU minus callbacks and a few other smaller things.|
+|Kernel / Phase (table)|`timers_decision_cycle_phase[spent in each phase but not in callbacks.|
+|Callbcks / Phase (table)|`timers_monitors_cpu_time[NUM_PHASE_TYPES](NUM-PHASE-TYPES]`|No|Time)`|No|Time spent in callbacks for each phase, but not `INPUT_PHASE_CALLBACK` or output functions.|
+|Input fn (table)|`timers_input_function_cpu_time`|No|Time spent in `INPUT_PHASE_CALLBACK`.|
+|Outpt fn  (table)|`timers_output_function_cpu_time`|No|Time spent in output functions.|
+|`stats --max`|`timers_decision_cycle`, `max_dc_time_msec`|No|Used to collect max per-cycle statistics. Essentially a sum of `timers_decision_cycle_phase`|
+|`sml_Names::kParamStatsOwnershipTime...` (XML only)|timers_ownership_cpu_time|Yes|Time spent in `do_buffered_link_changes`. Included in the decision cycle phase timers.|
+|`sml_Names::kParamStatsChunkingTime...` (XML only)|timers_chunking_cpu_time|Yes|Time spent chunking. Included in decision cycle phase timers.|
+|`sml_Names::kParamStatsMatchTime...` (XML only)|timers_match_cpu_time|Yes|Time spent adding/removing WMEs to/from rete. Included in decision cycle phase timers.|
+|`sml_Names::kParamStatsGDSTime...` (XML only)|timers_gds_cpu_time|Yes|Time spent in the GDS code. Included in the decision cycle phase timers.|
 
 # Timers Command
 

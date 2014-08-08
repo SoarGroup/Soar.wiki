@@ -207,12 +207,11 @@ Method is to maximize each window then use “time {run x}” in TSI or “time 
 
 These are the timing results:
 
-<table>
-  <tr><td></td><td>TSI (8.5.2)</td><td>Java Debugger (Tree View)</td><td>Java Debugger (Text View)</td></tr>
-  <tr><td>Watch 0 (run to completion</td><td>15.51s</td><td>7.828s</td><td>8.047s</td></tr>
-  <tr><td>Watch 1 (run 100 dc)</td><td>1.25s</td><td>0.75s</td><td>0.734s</td></tr>
-  <tr><td>Watch 5 (run 100 dc)</td><td>59.68s</td><td>1.51s (0.579 with full filtering)</td><td>2.141s</td></tr>
-</table>
+|Command|TSI (8.5.2)|Java Debugger (Tree View)|Java Debugger (Text View)|
+|-----|-----|-----|-----|
+|Watch 0 (run to completion|15.51s|7.828s|8.047s|
+|Watch 1 (run 100 dc)|1.25s|0.75s|0.734s|
+|Watch 5 (run 100 dc)|59.68s|1.51s (0.579 with full filtering)|2.141s|
 
 Watch 0 of TOH still generates output (write commands in productions).
 

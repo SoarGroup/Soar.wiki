@@ -35,13 +35,12 @@ the client responsive without a lot of work by the application developer.
 
 This gives us a picture of the overall set of threads:
 
-<table>
-  <tr><td>Runs</td><td>in</td><td>Description</td></tr>
-  <tr><td>`KernelThread`</td><td>Kernel</td><td>Keeps the kernel responsive to external commands (i.e. ones coming in over a socket connection).</td></tr>
-  <tr><td>`EventThread`</td><td>Client SML</td><td>Used to service incoming events sent by the kernel if Soar is not running (i.e. productions are not firing). This thread is optional but is created by default.</td></tr>
-  <tr><td>`RunThread`</td><td>Client</td><td>Point that run commands are executed. This thread is created by the client, either explicitly with a new thread or implicitly by calling run from the client's main thread.</td></tr>
-  <tr><td>Client Threads</td><td>Client</td><td>Other threads that the client application may have for its own use.  Typical examples are window manager threads in GUI apps.</td></tr>
-</table>
+|Runs|in|Description|
+|-----|-----|-----|
+|`KernelThread`|Kernel|Keeps the kernel responsive to external commands (i.e. ones coming in over a socket connection).|
+|`EventThread`|Client SML|Used to service incoming events sent by the kernel if Soar is not running (i.e. productions are not firing). This thread is optional but is created by default.|
+|`RunThread`|Client|Point that run commands are executed. This thread is created by the client, either explicitly with a new thread or implicitly by calling run from the client's main thread.|
+|Client Threads|Client|Other threads that the client application may have for its own use.  Typical examples are window manager threads in GUI apps.|
 
 ## Why Have Multiple Threads At All?
 
@@ -235,12 +234,11 @@ commands, rather than having multiple simultaneous threads of execution.
 From the constraints of the threading model we have arrived at these "best
 practices" which will help clients behave well:
 
-<table>
-  <tr><td></td><td>Description</td></tr>
-  <tr><td>Call `RunAllAgentsForever` in a new thread</td><td>If you don't want your application to block waiting for the run call to complete, you should make that call in a new thread.</td></tr>
-  <tr><td>Call stop from an event handler</td><td>In order to interrupt a run you need to be on the same thread as the original run call (if your client issues the run).  This can be ensured by issuing the stop from an event handler's callback. This is also good advice for any other SML call that you wish to make while the kernel is running (e.g. printing out current state information in the middle of a run).</td></tr>
-  <tr><td>Don't make assumptions about the thread an event handler is called on</td><td>The event handler may be called from the `RunThread` or from the `EventThread` depending on the situation.</td></tr>
-</table>
+|Use Case|Description|
+|-----|-----|
+|Call `RunAllAgentsForever` in a new thread|If you don't want your application to block waiting for the run call to complete, you should make that call in a new thread.|
+|Call stop from an event handler|In order to interrupt a run you need to be on the same thread as the original run call (if your client issues the run).  This can be ensured by issuing the stop from an event handler's callback. This is also good advice for any other SML call that you wish to make while the kernel is running (e.g. printing out current state information in the middle of a run).|
+|Don't make assumptions about the thread an event handler is called on|The event handler may be called from the `RunThread` or from the `EventThread` depending on the situation.|
 
 If you have any concerns about how to follow these guidelines please take a
 look at the sample environments that we include with the distributions.  E.g.
