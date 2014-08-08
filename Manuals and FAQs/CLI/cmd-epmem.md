@@ -19,19 +19,17 @@ Control the behavior of episodic memory.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Enable episodic memory.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Disable episodic memory.</td></tr>
-  <tr><td>`-i, --init`</td><td>Re-initialize episodic memory</td></tr>
-  <tr><td>`-c, --close`</td><td>Disconnect from episodic memory</td></tr>
-  <tr><td>`-g, --get`</td><td>Print current parameter setting</td></tr>
-  <tr><td>`-s, --set`</td><td>Set parameter value</td></tr>
-  <tr><td>`-S, --stats`</td><td>Print statistic summary or specific statistic</td></tr>
-  <tr><td>`-t, --timers`</td><td>Print timer summary or specific statistic</td></tr>
-  <tr><td>`-v, --viz`</td><td>Print episode in graphviz format</td></tr>
-  <tr><td>`-p, --print`</td><td>Print episode in user-readable format</td></tr>
-  <tr><td>`-b, --backup`</td><td>Creates a backup of the episodic database on disk</td></tr>
-</table>
+|`-e, --enable, --on`|Enable episodic memory.|
+|`-d, --disable, --off`|Disable episodic memory.|
+|`-i, --init`|Re-initialize episodic memory|
+|`-c, --close`|Disconnect from episodic memory|
+|`-g, --get`|Print current parameter setting|
+|`-s, --set`|Set parameter value|
+|`-S, --stats`|Print statistic summary or specific statistic|
+|`-t, --timers`|Print timer summary or specific statistic|
+|`-v, --viz`|Print episode in graphviz format|
+|`-p, --print`|Print episode in user-readable format|
+|`-b, --backup`|Creates a backup of the episodic database on disk|
 
 ## Description
 
@@ -48,32 +46,28 @@ displays a summary of the parameter settings.
 
 ### Main Parameters
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`append`</td><td>Controls whether database is overwritten or appended when opening or re-initializing</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`balance`</td><td>Linear weight of match cardinality (1) vs. working memory activation (0) used in calculating match score</td><td>`[1`](`0,)`</td><td>1</td></tr>
-  <tr><td>`database`</td><td>Database storage method</td><td>`file`, `memory`</td><td>`memory`</td></tr>
-  <tr><td>`exclusions`</td><td>Toggle the exclusion of an attribute string constant</td><td>*any string*</td><td>`epmem, smem`</td></tr>
-  <tr><td>`force`</td><td>Forces episode encoding/ignoring in the next storage phase</td><td>`ignore`, `remember`, `off`</td><td>`off`</td></tr>
-  <tr><td>`learning`</td><td>Episodic memory enabled</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`merge`</td><td>Controls how retrievals interact with long-term identifiers in working memory</td><td>`none`, `add`</td><td>`none`</td></tr>
-  <tr><td>`path`</td><td>Location of database file</td><td>*empty*, *some path*</td><td>*empty*</td></tr>
-  <tr><td>`phase`</td><td>Decision cycle phase to encode new episodes and process epmem link commands</td><td>`output`, `selection`</td><td>`output`</td></tr>
-  <tr><td>`trigger`</td><td>How episode encoding is triggered</td><td>`dc`, `output`, `none`</td><td>`output`</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`append`|Controls whether database is overwritten or appended when opening or re-initializing|`on`, `off`|`off`|
+|`balance`|Linear weight of match cardinality (1) vs. working memory activation (0) used in calculating match score|`[1`](`0,)`|1|
+|`database`|Database storage method|`file`, `memory`|`memory`|
+|`exclusions`|Toggle the exclusion of an attribute string constant|*any string*|`epmem, smem`|
+|`force`|Forces episode encoding/ignoring in the next storage phase|`ignore`, `remember`, `off`|`off`|
+|`learning`|Episodic memory enabled|`on`, `off`|`off`|
+|`merge`|Controls how retrievals interact with long-term identifiers in working memory|`none`, `add`|`none`|
+|`path`|Location of database file|*empty*, *some path*|*empty*|
+|`phase`|Decision cycle phase to encode new episodes and process epmem link commands|`output`, `selection`|`output`|
+|`trigger`|How episode encoding is triggered|`dc`, `output`, `none`|`output`|
 
 ### Performance Parameters
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`cache-size`</td><td>Number of memory pages used in the SQLite cache</td><td>1, 2, ...</td><td>10000</td></tr>
-  <tr><td>`graph-match`</td><td>Graph matching enabled</td><td>`on`, `off`</td><td>`on`</td></tr>
-  <tr><td>`graph-match-ordering`</td><td>Ordering of identifiers during graph match</td><td>`undefined`, `dfs`, `mcv`</td><td>`undefined`</td></tr>
-  <tr><td>`lazy-commit`</td><td>Delay writing semantic store changes to file until agent exits</td><td>`on`, `off`</td><td>`on`</td></tr>
-  <tr><td>`optimization`</td><td>Policy for committing data to disk</td><td>`safety`, `performance`</td><td>`performance`</td></tr>
-  <tr><td>`page-size`</td><td>Size of each memory page used in the SQLite cache</td><td>1k, 2k, 4k, 8k, 16k, 32k, 64k</td><td>8k</td></tr>
-  <tr><td>`timers`</td><td>Timer granularity</td><td>`off`, `one`, `two`, `three`</td><td>`off`</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`cache-size`|Number of memory pages used in the SQLite cache|1, 2, ...|10000|
+|`graph-match`|Graph matching enabled|`on`, `off`|`on`|
+|`graph-match-ordering`|Ordering of identifiers during graph match|`undefined`, `dfs`, `mcv`|`undefined`|
+|`lazy-commit`|Delay writing semantic store changes to file until agent exits|`on`, `off`|`on`|
+|`optimization`|Policy for committing data to disk|`safety`, `performance`|`performance`|
+|`page-size`|Size of each memory page used in the SQLite cache|1k, 2k, 4k, 8k, 16k, 32k, 64k|8k|
+|`timers`|Timer granularity|`off`, `one`, `two`, `three`|`off`|
 
 The `learning` parameter turns the episodic memory module on or off.
 When `learning` is set to `off`, no new episodes are encoded and no
@@ -153,22 +147,20 @@ These can be accessed using `epmem --stats <statistic>`.  Running
 statistics.  Unlike timers, statistics will always be updated.
 Available statistics are:
 
-<table>
-  <tr><td>**Name**</td><td>**Label**</td><td>**Description**</td></tr>
-  <tr><td>`time`</td><td>Time</td><td>Current episode ID</td></tr>
-  <tr><td>`db-lib-version`</td><td>SQLite Version</td><td>SQLite library version</td></tr>
-  <tr><td>`mem-usage`</td><td>Memory Usage</td><td>Current SQLite memory usage in bytes</td></tr>
-  <tr><td>`mem-high`</td><td>Memory Highwater</td><td>High SQLite memory usage watermark in bytes</td></tr>
-  <tr><td>`queries`</td><td>Queries</td><td>Number of times the **query** command has been processed</td></tr>
-  <tr><td>`nexts`</td><td>Nexts</td><td>Number of times the **next** command has been processed</td></tr>
-  <tr><td>`prevs`</td><td>Prevs</td><td>Number of times the **previous** command has been processed</td></tr>
-  <tr><td>`ncb-wmes`</td><td>Last Retrieval WMEs</td><td>Number of WMEs added to working memory in last reconstruction</td></tr>
-  <tr><td>`qry-pos`</td><td>Last Query Positive</td><td>Number of leaf WMEs in the **query** cue of last cue-based retrieval</td></tr>
-  <tr><td>`qry-neg`</td><td>Last Query Negative</td><td>Number of leaf WMEs in the **neg-query** cue of the last cue-based retrieval</td></tr>
-  <tr><td>`qry-ret`</td><td>Last Query Retrieved</td><td>Episode ID of last retrieval</td></tr>
-  <tr><td>`qry-card`</td><td>Last Query Cardinality</td><td>Match cardinality of last cue-based retrieval</td></tr>
-  <tr><td>`qry-lits`</td><td>Last Query Literals</td><td>Number of literals in the DNF graph of last cue-based retrieval</td></tr>
-</table>
+|**Name**|**Label**|**Description**|
+|`time`|Time|Current episode ID|
+|`db-lib-version`|SQLite Version|SQLite library version|
+|`mem-usage`|Memory Usage|Current SQLite memory usage in bytes|
+|`mem-high`|Memory Highwater|High SQLite memory usage watermark in bytes|
+|`queries`|Queries|Number of times the **query** command has been processed|
+|`nexts`|Nexts|Number of times the **next** command has been processed|
+|`prevs`|Prevs|Number of times the **previous** command has been processed|
+|`ncb-wmes`|Last Retrieval WMEs|Number of WMEs added to working memory in last reconstruction|
+|`qry-pos`|Last Query Positive|Number of leaf WMEs in the **query** cue of last cue-based retrieval|
+|`qry-neg`|Last Query Negative|Number of leaf WMEs in the **neg-query** cue of the last cue-based retrieval|
+|`qry-ret`|Last Query Retrieved|Episode ID of last retrieval|
+|`qry-card`|Last Query Cardinality|Match cardinality of last cue-based retrieval|
+|`qry-lits`|Last Query Literals|Number of literals in the DNF graph of last cue-based retrieval|
 
 ### Timers
 
@@ -185,47 +177,41 @@ All timer values are reported in seconds.
 
 Level one
 
-<table>
-  <tr><td>`_total`</td><td>Total epmem operations</td></tr>
-</table>
+|`_total`|Total epmem operations|
 
 Level two
 
-<table>
-  <tr><td>`epmem_api`</td><td>Agent command validation</td></tr>
-  <tr><td>`epmem_hash`</td><td>Hashing symbols</td></tr>
-  <tr><td>`epmem_init`</td><td>Episodic store initialization</td></tr>
-  <tr><td>`epmem_ncb_retrieval`</td><td>Episode reconstruction</td></tr>
-  <tr><td>`epmem_next`</td><td>Determining next episode</td></tr>
-  <tr><td>`epmem_prev`</td><td>Determining previous episode</td></tr>
-  <tr><td>`epmem_query`</td><td>Cue-based query</td></tr>
-  <tr><td>`epmem_storage`</td><td>Encoding new episodes</td></tr>
-  <tr><td>`epmem_trigger`</td><td>Deciding whether new episodes should be encoded</td></tr>
-  <tr><td>`epmem_wm_phase`</td><td>Converting preference assertions to working memory changes</td></tr>
-</table>
+|`epmem_api`|Agent command validation|
+|`epmem_hash`|Hashing symbols|
+|`epmem_init`|Episodic store initialization|
+|`epmem_ncb_retrieval`|Episode reconstruction|
+|`epmem_next`|Determining next episode|
+|`epmem_prev`|Determining previous episode|
+|`epmem_query`|Cue-based query|
+|`epmem_storage`|Encoding new episodes|
+|`epmem_trigger`|Deciding whether new episodes should be encoded|
+|`epmem_wm_phase`|Converting preference assertions to working memory changes|
 
 Level three
 
-<table>
-  <tr><td>`ncb_edge`</td><td>Collecting edges during reconstruction</td></tr>
-  <tr><td>`ncb_edge_rit`</td><td>Collecting edges from relational interval tree</td></tr>
-  <tr><td>`ncb_node`</td><td>Collecting nodes during reconstruction</td></tr>
-  <tr><td>`ncb_node_rit`</td><td>Collecting nodes from relational interval tree</td></tr>
-  <tr><td>`query_cleanup`</td><td>Deleting dynamic data structures</td></tr>
-  <tr><td>`query_dnf`</td><td>Building the first level of the DNF</td></tr>
-  <tr><td>`query_graph_match`</td><td>Graph match</td></tr>
-  <tr><td>`query_result`</td><td>Putting the episode in working memory</td></tr>
-  <tr><td>`query_sql_edge`</td><td>SQL query for an edge</td></tr>
-  <tr><td>`query_sql_end_ep`</td><td>SQL query for the end of the range of an edge</td></tr>
-  <tr><td>`query_sql_end_now`</td><td>SQL query for the end of the now of an edge</td></tr>
-  <tr><td>`query_sql_end_point`</td><td>SQL query for the end of the point of an edge</td></tr>
-  <tr><td>`query_sql_start_ep`</td><td>SQL query for the start of the range of an edge</td></tr>
-  <tr><td>`query_sql_start_now`</td><td>SQL query for the start of the now of an edge</td></tr>
-  <tr><td>`query_sql_start_point`</td><td>SQL query for the start of the point of an edge</td></tr>
-  <tr><td>`query_walk`</td><td>Walking the intervals</td></tr>
-  <tr><td>`query_walk_edge`</td><td>Expanding edges while walking the intervals</td></tr>
-  <tr><td>`query_walk_interval`</td><td>Updating satisfaction while walking the intervals</td></tr>
-</table>
+|`ncb_edge`|Collecting edges during reconstruction|
+|`ncb_edge_rit`|Collecting edges from relational interval tree|
+|`ncb_node`|Collecting nodes during reconstruction|
+|`ncb_node_rit`|Collecting nodes from relational interval tree|
+|`query_cleanup`|Deleting dynamic data structures|
+|`query_dnf`|Building the first level of the DNF|
+|`query_graph_match`|Graph match|
+|`query_result`|Putting the episode in working memory|
+|`query_sql_edge`|SQL query for an edge|
+|`query_sql_end_ep`|SQL query for the end of the range of an edge|
+|`query_sql_end_now`|SQL query for the end of the now of an edge|
+|`query_sql_end_point`|SQL query for the end of the point of an edge|
+|`query_sql_start_ep`|SQL query for the start of the range of an edge|
+|`query_sql_start_now`|SQL query for the start of the now of an edge|
+|`query_sql_start_point`|SQL query for the start of the point of an edge|
+|`query_walk`|Walking the intervals|
+|`query_walk_edge`|Expanding edges while walking the intervals|
+|`query_walk_interval`|Updating satisfaction while walking the intervals|
 
 ### Visualization
 

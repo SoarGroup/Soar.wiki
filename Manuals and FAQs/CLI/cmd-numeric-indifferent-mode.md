@@ -7,10 +7,8 @@ Select method for combining numeric preferences.
 
 ## Options
 
-<table>
-  <tr><td>`-a, --avg, --average`</td><td>Use average mode</td></tr>
-  <tr><td>`-s, --sum`</td><td>Use sum mode (default)</td></tr>
-</table>
+|`-a, --avg, --average`|Use average mode|
+|`-s, --sum`|Use sum mode (default)|
 
 ## Description
 

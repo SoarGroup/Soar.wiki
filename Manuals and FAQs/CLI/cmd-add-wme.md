@@ -7,19 +7,15 @@ Manually add an element to working memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`aw`</td><td>`add-wme`</td></tr>
-</table>
+|`aw`|`add-wme`|
 
 ## Options
 
-<table>
-  <tr><td>`id`</td><td>Must be an existing identifier.</td></tr>
-  <tr><td>`^`</td><td>Leading `^` on attribute is optional.</td></tr>
-  <tr><td>`attribute`</td><td>Attribute can be any Soar symbol. Use `**` to have Soar create a new identifier.</td></tr>
-  <tr><td>`value`</td><td>Value can be any soar symbol. Use `**` to have Soar create a new identifier.</td></tr>
-  <tr><td>`+`</td><td>If the optional preference is specified, its value must be `+` (acceptable).</td></tr>
-</table>
+|`id`|Must be an existing identifier.|
+|`^`|Leading `^` on attribute is optional.|
+|`attribute`|Attribute can be any Soar symbol. Use `**` to have Soar create a new identifier.|
+|`value`|Value can be any soar symbol. Use `**` to have Soar create a new identifier.|
+|`+`|If the optional preference is specified, its value must be `+` (acceptable).|
 
 ## Description
 

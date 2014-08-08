@@ -8,9 +8,7 @@ Print the number of times each production has fired.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`fc`</td><td>`firing-counts`</td></tr>
-</table>
+|`fc`|`firing-counts`|
 
 ## Options
 

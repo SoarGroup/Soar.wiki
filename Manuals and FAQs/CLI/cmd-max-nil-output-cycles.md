@@ -8,9 +8,7 @@ output when run is invoked with run-til-output args.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum number of consecutive output cycles allowed without producing output. Must be a positive integer.</td></tr>
-</table>
+|`n`|Maximum number of consecutive output cycles allowed without producing output. Must be a positive integer.|
 
 ## Description
 

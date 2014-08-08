@@ -8,13 +8,11 @@ Specify format of the name to use for new chunks.
 
 ## Options
 
-<table>
-  <tr><td>`-n, --numbered`</td><td>Name chunks based on the order in which they were created</td></tr>
-  <tr><td>`-r, --rule`</td><td>Name chunks based on the rule that created the result (default)</td></tr>
-  <tr><td>`-l, --long`</td><td>Name chunks based on the impasse type that created the substate</td></tr>
-  <tr><td>`-p, --prefix [p]`</td><td> If given, use `p` as the prefix for naming chunks. Otherwise, return the current prefix. (defaults to _chunk_)</td></tr>
-  <tr><td>`-c, --count [c]`</td><td>If given, set the chunk counter for naming chunks to `c`. Otherwise, return the current value of the chunk counter.</td></tr>
-</table>
+|`-n, --numbered`|Name chunks based on the order in which they were created|
+|`-r, --rule`|Name chunks based on the rule that created the result (default)|
+|`-l, --long`|Name chunks based on the impasse type that created the substate|
+|`-p, --prefix [p]`| If given, use `p` as the prefix for naming chunks. Otherwise, return the current prefix. (defaults to _chunk_)|
+|`-c, --count [c]`|If given, set the chunk counter for naming chunks to `c`. Otherwise, return the current value of the chunk counter.|
 
 ## Description
 

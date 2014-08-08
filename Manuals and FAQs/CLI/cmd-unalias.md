@@ -7,9 +7,7 @@ Undefine an existing alias
 
 ### Default Aliases
 
-<table>
-  <tr><td>`un`</td><td>`[unalias](cmd-unalias)`</td></tr>
-</table>
+|`un`|`[unalias](cmd-unalias)`|
 
 ## Description
 

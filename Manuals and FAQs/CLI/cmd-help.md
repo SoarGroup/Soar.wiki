@@ -7,11 +7,9 @@ Provide formatted usage information about Soar commands.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`?`</td><td>`help`</td></tr>
-  <tr><td>`h`</td><td>`help`</td></tr>
-  <tr><td>`man`</td><td>`help`</td></tr>
-</table>
+|`?`|`help`|
+|`h`|`help`|
+|`man`|`help`|
 
 ## Description
 

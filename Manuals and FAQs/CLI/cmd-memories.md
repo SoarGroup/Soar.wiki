@@ -8,15 +8,13 @@ Print memory usage for partial matches.
 
 ## Options
 
-<table>
-  <tr><td>`-c, --chunks`</td><td>Print memory usage of chunks.</td></tr>
-  <tr><td>`-d, --default`</td><td>Print memory usage of default productions.</td></tr>
-  <tr><td>`-j, --justifications`</td><td>Print memory usage of justifications.</td></tr>
-  <tr><td>`-u, --user`</td><td>Print memory usage of user-defined productions.</td></tr>
-  <tr><td>`production_name`</td><td>Print memory usage for a specific production.</td></tr>
-  <tr><td>`number`</td><td>Number of productions to print, sorted by those that use the most memory.</td></tr>
-  <tr><td>`-T, --template`</td><td>Print memory usage of Soar-RL templates.</td></tr>
-</table>
+|`-c, --chunks`|Print memory usage of chunks.|
+|`-d, --default`|Print memory usage of default productions.|
+|`-j, --justifications`|Print memory usage of justifications.|
+|`-u, --user`|Print memory usage of user-defined productions.|
+|`production_name`|Print memory usage for a specific production.|
+|`number`|Number of productions to print, sorted by those that use the most memory.|
+|`-T, --template`|Print memory usage of Soar-RL templates.|
 
 ## Description
 

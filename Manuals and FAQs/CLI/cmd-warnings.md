@@ -7,10 +7,8 @@ Enable or disable the printing of warning messages from the Soar kernel.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Default. Print all warning messages from the kernel.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Disable all, except most critical, warning messages.</td></tr>
-</table>
+|`-e, --enable, --on`|Default. Print all warning messages from the kernel.|
+|`-d, --disable, --off`|Disable all, except most critical, warning messages.|
 
 ## Description
 

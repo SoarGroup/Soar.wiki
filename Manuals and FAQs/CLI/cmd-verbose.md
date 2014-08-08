@@ -7,10 +7,8 @@ Control detailed information printed as Soar runs.
 
 ## Options
 
-<table>
-  <tr><td>`-d, --disable, --off`</td><td>Turn verbosity off. (default)</td></tr>
-  <tr><td>`-e, --enable, --on`</td><td>Turn verbosity on.</td></tr>
-</table>
+|`-d, --disable, --off`|Turn verbosity off. (default)|
+|`-e, --enable, --on`|Turn verbosity on.|
 
 ## Description
 

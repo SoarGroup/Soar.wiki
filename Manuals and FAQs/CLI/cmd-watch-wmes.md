@@ -9,13 +9,11 @@ removed.
 
 ## Options
 
-<table>
-  <tr><td>`-a, --add-filter`</td><td>Add a filter to print wmes that meet the type and pattern criteria.</td></tr>
-  <tr><td>`-r, --remove-filter`</td><td>Delete filters for printing wmes that match the type and pattern criteria.</td></tr>
-  <tr><td>`-l, --list-filter`</td><td>List the filters of this type currently in use. Does not use the pattern argument.</td></tr>
-  <tr><td>`-R, --reset-filter`</td><td>Delete all filters of this type. Does not use pattern arg.</td></tr>
-  <tr><td>`-t, --type`</td><td>Follow with a type of wme filter, see below.</td></tr>
-</table>
+|`-a, --add-filter`|Add a filter to print wmes that meet the type and pattern criteria.|
+|`-r, --remove-filter`|Delete filters for printing wmes that match the type and pattern criteria.|
+|`-l, --list-filter`|List the filters of this type currently in use. Does not use the pattern argument.|
+|`-R, --reset-filter`|Delete all filters of this type. Does not use pattern arg.|
+|`-t, --type`|Follow with a type of wme filter, see below.|
 
 ### Pattern
 
@@ -30,11 +28,9 @@ that maches any string. Note that braces are not used anymore.
 
 When using the -t flag, it must be followed by one of the following:
 
-<table>
-  <tr><td>`adds`</td><td>Print info when a wme is `added`.</td></tr>
-  <tr><td>`removes`</td><td>Print info when a wme is `retracted`.</td></tr>
-  <tr><td>`both`</td><td>Print info when a wme is added `or` retracted.</td></tr>
-</table>
+|`adds`|Print info when a wme is `added`.|
+|`removes`|Print info when a wme is `retracted`.|
+|`both`|Print info when a wme is added `or` retracted.|
 
 When issuing a `-R` or `-l`, the `-t` flag is optional. Its absence is
 equivalent to `-t both`.

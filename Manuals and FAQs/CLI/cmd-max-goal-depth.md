@@ -7,9 +7,7 @@ Limit the sub-state stack depth.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum depth of sub-states allowed.</td></tr>
-</table>
+|`n`|Maximum depth of sub-states allowed.|
 
 ## Description
 

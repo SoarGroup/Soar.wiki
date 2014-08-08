@@ -8,10 +8,8 @@ providing custom event handling).
 
 ## Options
 
-<table>
-  <tr><td>library_name</td><td>The root name of the library (without the .dll or .so extension; this is added for you depending on your platform).</td></tr>
-  <tr><td>arguments</td><td>Whatever arguments the library's initialization function is expecting, if any.</td></tr>
-</table>
+|library_name|The root name of the library (without the .dll or .so extension; this is added for you depending on your platform).|
+|arguments|Whatever arguments the library's initialization function is expecting, if any.|
 
 ## Description
 

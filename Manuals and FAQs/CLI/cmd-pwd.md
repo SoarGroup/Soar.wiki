@@ -7,9 +7,7 @@ Print the current working directory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`topd`</td><td>`pwd`</td></tr>
-</table>
+|`topd`|`pwd`|
 
 ## Description
 

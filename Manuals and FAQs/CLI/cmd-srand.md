@@ -7,9 +7,7 @@ Seed the random number generator.
 
 ## Options
 
-<table>
-  <tr><td>`seed`</td><td>Random number generator seed.</td></tr>
-</table>
+|`seed`|Random number generator seed.|
 
 ## Description
 

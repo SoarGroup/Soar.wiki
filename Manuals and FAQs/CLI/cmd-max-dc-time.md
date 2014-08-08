@@ -8,11 +8,9 @@ Set a wall-clock time limit such that the agent will be interrupted when a singl
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum decision cycle time in **microseconds**</td></tr>
-  <tr><td>`-d`, `--disable`</td><td>Disable this interrupt.</td></tr>
-  <tr><td>`-s`, `--seconds`</td><td>Interpret n as seconds (floating point OK)</td></tr>
-</table>
+|`n`|Maximum decision cycle time in **microseconds**|
+|`-d`, `--disable`|Disable this interrupt.|
+|`-s`, `--seconds`|Interpret n as seconds (floating point OK)|
 
 ## Description
 

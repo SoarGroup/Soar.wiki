@@ -10,9 +10,7 @@ Generate a random number.
 
 ## Options
 
-<table>
-  <tr><td>`-i, --integer`</td><td>Return an integer, optional argument is upper-bound (inclusive)</td></tr>
-</table>
+|`-i, --integer`|Return an integer, optional argument is upper-bound (inclusive)|
 
 ## Description
 

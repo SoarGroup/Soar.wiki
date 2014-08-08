@@ -14,15 +14,13 @@ Only one of `-a`, `-d`, `-i`, `-o`, `-p` must be selected.
 
 With no options, reports the current stop phase.
 
-<table>
-  <tr><td>`-A, --after`</td><td>Stop after specified phase.</td></tr>
-  <tr><td>`-B, --before`</td><td>Stop before specified phase (the default).</td></tr>
-  <tr><td>`-a, --apply`</td><td>Select the apply phase.</td></tr>
-  <tr><td>`-d, --decision`</td><td>Select the decision phase.</td></tr>
-  <tr><td>`-i, --input`</td><td>Select the input phase.</td></tr>
-  <tr><td>`-o, --output`</td><td>Select the output phase.</td></tr>
-  <tr><td>`-p, --proposal`</td><td>Select the proposal phase.</td></tr>
-</table>
+|`-A, --after`|Stop after specified phase.|
+|`-B, --before`|Stop before specified phase (the default).|
+|`-a, --apply`|Select the apply phase.|
+|`-d, --decision`|Select the decision phase.|
+|`-i, --input`|Select the input phase.|
+|`-o, --output`|Select the output phase.|
+|`-p, --proposal`|Select the proposal phase.|
 
 ## Description
 

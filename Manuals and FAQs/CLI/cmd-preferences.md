@@ -8,21 +8,17 @@ and *attribute*.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`pref`</td><td>`preferences`</td></tr>
-</table>
+|`pref`|`preferences`|
 
 ## Options
 
-<table>
-  <tr><td>`-0, -n, --none`</td><td>Print just the preferences themselves</td></tr>
-  <tr><td>`-1, -N, --names`</td><td>Print the preferences and the names of the productions that generated them</td></tr>
-  <tr><td>`-2, -t, --timetags`</td><td>Print the information for the `--names` option above plus the timetags of the wmes matched by the LHS of the indicated productions</td></tr>
-  <tr><td>`-3, -w, --wmes`</td><td>Print the information for the `--timetags` option above plus the entire WME matched on the LHS.</td></tr>
-  <tr><td>`-o, --object`</td><td>Print the support for all the WMEs that comprise the object (the specified *identifier*).</td></tr>
-  <tr><td>`identifier`</td><td>Must be an existing Soar object *identifier*.</td></tr>
-  <tr><td>`attribute`</td><td>Must be an existing *attribute* of the specified *identifier*.</td></tr>
-</table>
+|`-0, -n, --none`|Print just the preferences themselves|
+|`-1, -N, --names`|Print the preferences and the names of the productions that generated them|
+|`-2, -t, --timetags`|Print the information for the `--names` option above plus the timetags of the wmes matched by the LHS of the indicated productions|
+|`-3, -w, --wmes`|Print the information for the `--timetags` option above plus the entire WME matched on the LHS.|
+|`-o, --object`|Print the support for all the WMEs that comprise the object (the specified *identifier*).|
+|`identifier`|Must be an existing Soar object *identifier*.|
+|`attribute`|Must be an existing *attribute* of the specified *identifier*.|
 
 ## Description
 

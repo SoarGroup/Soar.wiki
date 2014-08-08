@@ -8,14 +8,12 @@ Prints information about partial matches and the match set.
 
 ## Options
 
-<table>
-  <tr><td>`production_name`</td><td>Print partial match information for the named production.</td></tr>
-  <tr><td>`-n, --names, -c, --count`</td><td>For the match set, print only the names of the productions that are about to fire or retract (the default). If printing partial matches for a production, just list the partial match counts.</td></tr>
-  <tr><td>`-t, --timetags`</td><td>Also print the timetags of the wmes at the first failing condition</td></tr>
-  <tr><td>`-w, --wmes`</td><td>Also print the full wmes, not just the timetags, at the first failing condition.</td></tr>
-  <tr><td>`-a, --assertions`</td><td>List only productions about to fire.</td></tr>
-  <tr><td>`-r, --retractions`</td><td>List only productions about to retract.</td></tr>
-</table>
+|`production_name`|Print partial match information for the named production.|
+|`-n, --names, -c, --count`|For the match set, print only the names of the productions that are about to fire or retract (the default). If printing partial matches for a production, just list the partial match counts.|
+|`-t, --timetags`|Also print the timetags of the wmes at the first failing condition|
+|`-w, --wmes`|Also print the full wmes, not just the timetags, at the first failing condition.|
+|`-a, --assertions`|List only productions about to fire.|
+|`-r, --retractions`|List only productions about to retract.|
 
 ## Description
 

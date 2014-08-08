@@ -7,10 +7,8 @@ Empties working memory and resets run-time statistics.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`init`</td><td>`init-soar`</td></tr>
-  <tr><td>`is`</td><td>`init-soar`</td></tr>
-</table>
+|`init`|`init-soar`|
+|`is`|`init-soar`|
 
 ## Description
 

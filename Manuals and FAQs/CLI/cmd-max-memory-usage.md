@@ -8,9 +8,7 @@ usage exceeded event.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Size of limit in bytes.</td></tr>
-</table>
+|`n`|Size of limit in bytes.|
 
 ## Description
 

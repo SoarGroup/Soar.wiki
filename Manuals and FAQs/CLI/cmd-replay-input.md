@@ -9,12 +9,10 @@ Load input wmes for each decision cycle from a file.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>Open filename and load input and random seed.</td></tr>
-  <tr><td>`-o, --open`</td><td>Reads captured input from file in to memory and seeds the random number generator.</td></tr>
-  <tr><td>`-q, --query`</td><td>Returns open if input replay is active or closed if not active.</td></tr>
-  <tr><td>`-c, --close`</td><td>Stop replaying input.</td></tr>
-</table>
+|`filename`|Open filename and load input and random seed.|
+|`-o, --open`|Reads captured input from file in to memory and seeds the random number generator.|
+|`-q, --query`|Returns open if input replay is active or closed if not active.|
+|`-c, --close`|Stop replaying input.|
 
 ## Description
 

@@ -8,7 +8,6 @@ executing a command.
 
 ## Options
 
-<table>
-  <tr><td>`command`</td><td>The command to execute.</td></tr>
-  <tr><td>`arguments`</td><td>Optional command arguments.</td></tr>
-</table>
+|`command`|The command to execute.|
+|`arguments`|Optional command arguments.|
+

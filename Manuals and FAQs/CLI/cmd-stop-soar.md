@@ -7,18 +7,14 @@ Pause Soar.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`interrupt`</td><td>`stop-soar`</td></tr>
-  <tr><td>`ss`</td><td>`stop-soar`</td></tr>
-  <tr><td>`stop`</td><td>`stop-soar`</td></tr>
-</table>
+|`interrupt`|`stop-soar`|
+|`ss`|`stop-soar`|
+|`stop`|`stop-soar`|
 
 ## Options
 
-<table>
-  <tr><td>`-s, --self`</td><td>Stop only the soar agent where the command is issued. All other agents continue running as previously specified.</td></tr>
-  <tr><td>`reason_string`</td><td>An optional string which will be printed when Soar is stopped, to indicate why it was stopped. If left blank, no message will be printed when Soar is stopped.</td></tr>
-</table>
+|`-s, --self`|Stop only the soar agent where the command is issued. All other agents continue running as previously specified.|
+|`reason_string`|An optional string which will be printed when Soar is stopped, to indicate why it was stopped. If left blank, no message will be printed when Soar is stopped.|
 
 ## Description
 

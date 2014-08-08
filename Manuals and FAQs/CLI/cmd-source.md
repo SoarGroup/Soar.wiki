@@ -7,12 +7,10 @@ Load and evaluate the contents of a file.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>The file of Soar productions and commands to load.</td></tr>
-  <tr><td>`-a, --all`</td><td>Enable a summary for each file sourced</td></tr>
-  <tr><td>`-d, --disable`</td><td>Disable all summaries</td></tr>
-  <tr><td>`-v, --verbose`</td><td>Print excised production names</td></tr>
-</table>
+|`filename`|The file of Soar productions and commands to load.|
+|`-a, --all`|Enable a summary for each file sourced|
+|`-d, --disable`|Disable all summaries|
+|`-v, --verbose`|Print excised production names|
 
 ## Description
 

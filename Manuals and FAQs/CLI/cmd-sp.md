@@ -7,9 +7,7 @@ Define a Soar production.
 
 ## Options
 
-<table>
-  <tr><td>`production_body`</td><td>A Soar production.</td></tr>
-</table>
+|`production_body`|A Soar production.|
 
 ## Description
 

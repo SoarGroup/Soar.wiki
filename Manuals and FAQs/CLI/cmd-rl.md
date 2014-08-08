@@ -13,12 +13,10 @@ updated via reinforcement learning.
 
 ## Options
 
-<table>
-  <tr><td>`-g, --get`</td><td>Print current parameter setting</td></tr>
-  <tr><td>`-s, --set`</td><td>Set parameter value</td></tr>
-  <tr><td>`-t, --trace`</td><td>Print, clear, or init traces</td></tr>
-  <tr><td>`-S, --stats`</td><td>Print statistic summary or specific statistic</td></tr>
-</table>
+|`-g, --get`|Print current parameter setting|
+|`-s, --set`|Set parameter value|
+|`-t, --trace`|Print, clear, or init traces|
+|`-S, --stats`|Print statistic summary or specific statistic|
 
 ## Description
 
@@ -33,32 +31,28 @@ Due to the large number of parameters, the `rl` command uses the
 switches for each parameter.  Running `rl` without any switches
 displays a summary of the parameter settings.
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`chunk-stop`</td><td>If enabled, chunking does not create duplicate RL rules that differ only in numeric-indifferent preference value</td><td>`on`, `off`</td><td>`on`</td></tr>
-  <tr><td>`decay-mode`</td><td>How the learning rate changes over time</td><td>`normal`, `exponential`, `logarithmic`, `delta-bar-delta`</td><td>`normal`</td></tr>
-  <tr><td>`discount-rate`</td><td>Temporal discount (gamma)</td><td>`[1`](`0,)`</td><td>0.9</td></tr>
-  <tr><td>`eligibility-trace-decay-rate`</td><td>Eligibility trace decay factor (lambda)</td><td>`[1`](`0,)`</td><td>0</td></tr>
-  <tr><td>`eligibility-trace-tolerance`</td><td>Smallest eligibility trace value not considered 0</td><td>(0, inf)</td><td>0.001</td></tr>
-  <tr><td>`hrl-discount`</td><td>Discounting of RL updates over time in impassed states</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`learning`</td><td>Reinforcement learning enabled</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`learning-rate`</td><td>Learning rate (alpha)</td><td>`[1`](`0,)`</td><td>0.3</td></tr>
-  <tr><td>`learning-policy`</td><td>Value update policy</td><td>`sarsa`, `q-learning`</td><td>`sarsa`</td></tr>
-  <tr><td>`meta`</td><td>Store rule metadata in header string</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`temporal-discount`</td><td>Discount RL updates over gaps</td><td>`on`, `off`</td><td>`on`</td></tr>
-  <tr><td>`temporal-extension`</td><td>Propagation of RL updates over gaps</td><td>`on`, `off`</td><td>`on`</td></tr>
-  <tr><td>`trace`</td><td>Update the trace</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`update-log-path`</td><td>File to log information about RL rule updates</td><td>`""`, `<filename>`</td><td>`""`</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`chunk-stop`|If enabled, chunking does not create duplicate RL rules that differ only in numeric-indifferent preference value|`on`, `off`|`on`|
+|`decay-mode`|How the learning rate changes over time|`normal`, `exponential`, `logarithmic`, `delta-bar-delta`|`normal`|
+|`discount-rate`|Temporal discount (gamma)|`[1`](`0,)`|0.9|
+|`eligibility-trace-decay-rate`|Eligibility trace decay factor (lambda)|`[1`](`0,)`|0|
+|`eligibility-trace-tolerance`|Smallest eligibility trace value not considered 0|(0, inf)|0.001|
+|`hrl-discount`|Discounting of RL updates over time in impassed states|`on`, `off`|`off`|
+|`learning`|Reinforcement learning enabled|`on`, `off`|`off`|
+|`learning-rate`|Learning rate (alpha)|`[1`](`0,)`|0.3|
+|`learning-policy`|Value update policy|`sarsa`, `q-learning`|`sarsa`|
+|`meta`|Store rule metadata in header string|`on`, `off`|`off`|
+|`temporal-discount`|Discount RL updates over gaps|`on`, `off`|`on`|
+|`temporal-extension`|Propagation of RL updates over gaps|`on`, `off`|`on`|
+|`trace`|Update the trace|`on`, `off`|`off`|
+|`update-log-path`|File to log information about RL rule updates|`""`, `<filename>`|`""`|
 
 ### Apoptosis Parameters
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`apoptosis`</td><td>Automatic excising of productions via base-level decay</td><td>`none`, `chunks`, `rl-chunks`</td><td>`none`</td></tr>
-  <tr><td>`apoptosis-decay`</td><td>Base-level decay parameter</td><td>`[1`](`0,)`</td><td>0.5</td></tr>
-  <tr><td>`apoptosis-thresh`</td><td>Base-level threshold parameter (negates supplied value)</td><td>(0, inf)</td><td>2</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`apoptosis`|Automatic excising of productions via base-level decay|`none`, `chunks`, `rl-chunks`|`none`|
+|`apoptosis-decay`|Base-level decay parameter|`[1`](`0,)`|0.5|
+|`apoptosis-thresh`|Base-level threshold parameter (negates supplied value)|(0, inf)|2|
 
 Apoptosis is a process to automatically excise chunks via the base-level decay model (where rule firings are the activation events).
 A value of `chunks` has this apply to any chunk, whereas `rl-chunks` means only chunks that are also RL rules can be forgotten.
@@ -69,11 +63,9 @@ Soar tracks some RL statistics over the lifetime of the agent.  These
 can be accessed using `rl --stats <statistic>`.  Running `rl --stats`
 without a statistic will list the values of all statistics.
 
-<table>
-  <tr><td>`update-error`</td><td>Difference between target and current values in last RL update</td></tr>
-  <tr><td>`total-reward`</td><td>Total accumulated reward in the last update</td></tr>
-  <tr><td>`global-reward`</td><td>Total accumulated reward since agent initialization</td></tr>
-</table>
+|`update-error`|Difference between target and current values in last RL update|
+|`total-reward`|Total accumulated reward in the last update|
+|`global-reward`|Total accumulated reward since agent initialization|
 
 ### Delta-Bar-Delta
 
@@ -95,11 +87,9 @@ If "rl --set trace on" has been called, then proposed operators will be recorded
 
 Legal arguments following "rl -t" or "rl --trace" are as follows:
 
-<table>
-  <tr><td>`print`</td><td>Print the trace for the top state.</td></tr>
-  <tr><td>`clear`</td><td>Erase the traces for all goal levels.</td></tr>
-  <tr><td>`init`</td><td>Restart recording from the beginning of the traces for all goal levels.</td></tr>
-</table>
+|`print`|Print the trace for the top state.|
+|`clear`|Erase the traces for all goal levels.|
+|`init`|Restart recording from the beginning of the traces for all goal levels.|
 
 These may be followed by an optional numeric argument specifying a specific goal level to print, clear, or init. "rl -t init" is called automatically whenever Soar is reinitialized. However, "rl -t clear" is never called automatically.
 
@@ -107,10 +97,8 @@ The format in which the trace is printed is designed to be used by the program d
 
 Here are some sample dot invocations for the top state:
 
-<table>
-  <tr><td>`dot -Tps rl.dot -o rl.ps`</td><td>`ps2pdf rl.ps`</td><td>Generate a .ps file and convert it to .pdf.</td></tr>
-  <tr><td>`dot -Tsvg rl.dot -o rl.svg`</td><td>`inkscape -f rl.svg -A rl.pdf`</td><td>Generate a .svg file and convert it to .pdf.</td></tr>
-</table>
+|`dot -Tps rl.dot -o rl.ps`|`ps2pdf rl.ps`|Generate a .ps file and convert it to .pdf.|
+|`dot -Tsvg rl.dot -o rl.svg`|`inkscape -f rl.svg -A rl.pdf`|Generate a .svg file and convert it to .pdf.|
 
 The .svg format works better for large traces.
 

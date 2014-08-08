@@ -7,9 +7,7 @@ Define a new alias, or command, using existing commands and arguments.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`a`</td><td>`alias`</td></tr>
-</table>
+|`a`|`alias`|
 
 ## Description
 

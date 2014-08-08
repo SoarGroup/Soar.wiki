@@ -7,9 +7,7 @@ Move focus in an editor to this production.
 
 ## Options
 
-<table>
-  <tr><td>`production_name`</td><td>The name of the production to edit.</td></tr>
-</table>
+|`production_name`|The name of the production to edit.|
 
 ## Description
 

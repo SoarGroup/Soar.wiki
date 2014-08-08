@@ -7,17 +7,13 @@ Trace firings and retractions of specific productions.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`pw`</td><td>`pwatch`</td></tr>
-</table>
+|`pw`|`pwatch`|
 
 ## Options
 
-<table>
-  <tr><td>`-d, --disable, --off`</td><td>Turn production watching off for the specified production. If no production is specified, turn production watching off for all productions.</td></tr>
-  <tr><td>`-e, --enable, --on`</td><td>Turn production watching on for the specified production. The use of this flag is optional, so this is pwatch's default behavior. If no production is specified, all productions currently being watched are listed.</td></tr>
-  <tr><td>`production name`</td><td>The name of the production to watch.</td></tr>
-</table>
+|`-d, --disable, --off`|Turn production watching off for the specified production. If no production is specified, turn production watching off for all productions.|
+|`-e, --enable, --on`|Turn production watching on for the specified production. The use of this flag is optional, so this is pwatch's default behavior. If no production is specified, all productions currently being watched are listed.|
+|`production name`|The name of the production to watch.|
 
 ## Description
 

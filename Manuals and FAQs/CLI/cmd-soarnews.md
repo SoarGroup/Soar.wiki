@@ -7,6 +7,5 @@ Prints information about the current release.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`sn`</td><td>`soarnews`</td></tr>
-</table>
+|`sn`|`soarnews`|
+

@@ -7,12 +7,10 @@ Dump the printed output and results of a command to a file.
 
 ## Options
 
-<table>
-  <tr><td>`-a, --append`</td><td>Append if file exists.</td></tr>
-  <tr><td>`filename`</td><td>The file to log the results of the command to</td></tr>
-  <tr><td>`command`</td><td>The command to log</td></tr>
-  <tr><td>`args`</td><td>Arguments for command</td></tr>
-</table>
+|`-a, --append`|Append if file exists.|
+|`filename`|The file to log the results of the command to|
+|`command`|The command to log|
+|`args`|Arguments for command|
 
 ## Description
 

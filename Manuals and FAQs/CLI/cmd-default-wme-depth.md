@@ -7,15 +7,11 @@ Set the level of detail used to print WMEs.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`set-default-depth`</td><td>`default-wme-depth`</td></tr>
-</table>
+|`set-default-depth`|`default-wme-depth`|
 
 ## Options
 
-<table>
-  <tr><td>`depth`</td><td>A non-negative integer.</td></tr>
-</table>
+|`depth`|A non-negative integer.|
 
 ## Description
 

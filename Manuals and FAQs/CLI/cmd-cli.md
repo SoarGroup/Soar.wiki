@@ -7,10 +7,8 @@ Manipulate external command line interface modules.
 
 ## Options
 
-<table>
-  <tr><td>`on`</td><td>Turn a command-line module on.</td></tr>
-  <tr><td>`off`</td><td>Turn a command-line module on</td></tr>
-</table>
+|`on`|Turn a command-line module on.|
+|`off`|Turn a command-line module on|
 
 ## Description
 

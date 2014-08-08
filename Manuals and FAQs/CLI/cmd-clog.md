@@ -9,13 +9,11 @@ Record all user-interface input and output to a file.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>Open filename and begin logging.</td></tr>
-  <tr><td>`-c, --close, -o, --off, -d, --disable`</td><td>Stop logging, close the file.</td></tr>
-  <tr><td>`-a, --add string`</td><td>Add the given string to the open log file.</td></tr>
-  <tr><td>`-q, --query`</td><td>Returns open if logging is active or closed if logging is not active.</td></tr>
-  <tr><td>`-A, --append, -e, --existing`</td><td>Opens existing log file named `filename` and logging is added at the end of the file.</td></tr>
-</table>
+|`filename`|Open filename and begin logging.|
+|`-c, --close, -o, --off, -d, --disable`|Stop logging, close the file.|
+|`-a, --add string`|Add the given string to the open log file.|
+|`-q, --query`|Returns open if logging is active or closed if logging is not active.|
+|`-A, --append, -e, --existing`|Opens existing log file named `filename` and logging is added at the end of the file.|
 
 ## Description
 

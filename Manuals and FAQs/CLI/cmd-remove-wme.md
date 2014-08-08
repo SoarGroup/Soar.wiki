@@ -7,15 +7,11 @@ Manually remove an element from working memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`rw`</td><td>`remove-wme`</td></tr>
-</table>
+|`rw`|`remove-wme`|
 
 ## Options
 
-<table>
-  <tr><td>`timetag`</td><td>A positive integer matching the timetag of an existing working memory element.</td></tr>
-</table>
+|`timetag`|A positive integer matching the timetag of an existing working memory element.|
 
 ## Description
 

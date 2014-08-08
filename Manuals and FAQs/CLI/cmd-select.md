@@ -10,9 +10,7 @@ Force the next selected operator
 If no "id" is supplied, currently "select"ed operator (if applicable) is
 displayed
 
-<table>
-  <tr><td>`id`</td><td>case-insensitive operator id of the operator to be selected in the next decision phase</td></tr>
-</table>
+|`id`|case-insensitive operator id of the operator to be selected in the next decision phase|
 
 ## Description
 

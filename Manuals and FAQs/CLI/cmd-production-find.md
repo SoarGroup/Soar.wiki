@@ -7,14 +7,12 @@ Find productions by condition or action patterns.
 
 ## Options
 
-<table>
-  <tr><td>`-c, --chunks`</td><td>Look *only* for chunks that match the pattern.</td></tr>
-  <tr><td>`-l, --lhs`</td><td>Match pattern only against the conditions (left-hand side) of productions (default).</td></tr>
-  <tr><td>`-n, --nochunks`</td><td>*Disregard* chunks when looking for the pattern.</td></tr>
-  <tr><td>`-r, --rhs`</td><td>Match pattern against the actions (right-hand side) of productions.</td></tr>
-  <tr><td>`-s, --show-bindings`</td><td>Show the bindings associated with a wildcard pattern.</td></tr>
-  <tr><td>`pattern`</td><td>Any pattern that can appear in productions.</td></tr>
-</table>
+|`-c, --chunks`|Look *only* for chunks that match the pattern.|
+|`-l, --lhs`|Match pattern only against the conditions (left-hand side) of productions (default).|
+|`-n, --nochunks`|*Disregard* chunks when looking for the pattern.|
+|`-r, --rhs`|Match pattern against the actions (right-hand side) of productions.|
+|`-s, --show-bindings`|Show the bindings associated with a wildcard pattern.|
+|`pattern`|Any pattern that can appear in productions.|
 
 ## Description
 

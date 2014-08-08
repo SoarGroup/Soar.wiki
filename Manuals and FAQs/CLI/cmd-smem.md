@@ -20,19 +20,17 @@ Control the behavior of semantic memory.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Enable semantic memory.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Disable semantic memory.</td></tr>
-  <tr><td>`-g, --get`</td><td>Print current parameter setting</td></tr>
-  <tr><td>`-s, --set`</td><td>Set parameter value</td></tr>
-  <tr><td>`-i, --init`</td><td>Reinitialize ALL memories</td></tr>
-  <tr><td>`-S, --stats`</td><td>Print statistic summary or specific statistic</td></tr>
-  <tr><td>`-t, --timers`</td><td>Print timer summary or specific statistic</td></tr>
-  <tr><td>`-a, --add`</td><td>Add concepts to semantic memory</td></tr>
-  <tr><td>`-p, --print`</td><td>Print semantic store in user-readable format</td></tr>
-  <tr><td>`-v, --viz`</td><td>Print semantic store in graphviz format</td></tr>
-  <tr><td>`-b, --backup`</td><td>Creates a backup of the semantic database on disk</td></tr>
-</table>
+|`-e, --enable, --on`|Enable semantic memory.|
+|`-d, --disable, --off`|Disable semantic memory.|
+|`-g, --get`|Print current parameter setting|
+|`-s, --set`|Set parameter value|
+|`-i, --init`|Reinitialize ALL memories|
+|`-S, --stats`|Print statistic summary or specific statistic|
+|`-t, --timers`|Print timer summary or specific statistic|
+|`-a, --add`|Add concepts to semantic memory|
+|`-p, --print`|Print semantic store in user-readable format|
+|`-v, --viz`|Print semantic store in graphviz format|
+|`-b, --backup`|Creates a backup of the semantic database on disk|
 
 ## Description
 
@@ -49,15 +47,13 @@ displays a summary of the parameter settings.
 
 ### Main Parameters
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`append`</td><td>Controls whether database is overwritten or appended when opening or re-initializing</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`database`</td><td>Database storage method</td><td>`file`, `memory`</td><td>`memory`</td></tr>
-  <tr><td>`learning`</td><td>Semantic memory enabled</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`merge`</td><td>Controls how retrievals interact with long-term identifiers in working memory</td><td>`none`, `add`</td><td>`add`</td></tr>
-  <tr><td>`mirroring`</td><td>Controls automatic encoding of working-memory changes</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`path`</td><td>Location of database file</td><td>*empty*, *some path*</td><td>*empty*</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`append`|Controls whether database is overwritten or appended when opening or re-initializing|`on`, `off`|`off`|
+|`database`|Database storage method|`file`, `memory`|`memory`|
+|`learning`|Semantic memory enabled|`on`, `off`|`off`|
+|`merge`|Controls how retrievals interact with long-term identifiers in working memory|`none`, `add`|`add`|
+|`mirroring`|Controls automatic encoding of working-memory changes|`on`, `off`|`off`|
+|`path`|Location of database file|*empty*, *some path*|*empty*|
 
 The `learning` parameter turns the episodic memory module on or off.
 When `learning` is set to `off`, no new episodes are encoded and no
@@ -104,28 +100,24 @@ The `mirroring` parameter controls a useful form of automatic encoding. If enabl
 
 ### Activation Parameters
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`activation-mode`</td><td>Sets the ordering bias for retrievals that match more than one memory</td><td>`recency`, `frequency`, `base-level`</td><td>`recency`</td></tr>
-  <tr><td>`activate-on-query`</td><td>Determines if the results of queries should be activated</td><td>`on`, `off`</td><td>`on`</td></tr>
-  <tr><td>`base-decay`</td><td>Sets the decay parameter for base-level activation computation</td><td>`>` 0</td><td>0.5</td></tr>
-  <tr><td>`base-update-policy`</td><td>Sets the policy for re-computing base-level activation</td><td>`stable`, `naive`, `incremental`</td><td>`stable`</td></tr>
-  <tr><td>`base-incremental-threshes`</td><td>Sets time deltas after which base-level activation is re-computed for old memories</td><td>1, 2, 3, ...</td><td>10</td></tr>
-  <tr><td>`thresh`</td><td>Threshold for activation locality</td><td>0, 1, ...</td><td>100</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`activation-mode`|Sets the ordering bias for retrievals that match more than one memory|`recency`, `frequency`, `base-level`|`recency`|
+|`activate-on-query`|Determines if the results of queries should be activated|`on`, `off`|`on`|
+|`base-decay`|Sets the decay parameter for base-level activation computation|`>` 0|0.5|
+|`base-update-policy`|Sets the policy for re-computing base-level activation|`stable`, `naive`, `incremental`|`stable`|
+|`base-incremental-threshes`|Sets time deltas after which base-level activation is re-computed for old memories|1, 2, 3, ...|10|
+|`thresh`|Threshold for activation locality|0, 1, ...|100|
 
 If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set.
 
 ### Performance Parameters
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`cache-size`</td><td>Number of memory pages used in the SQLite cache</td><td>1, 2, ...</td><td>10000</td></tr>
-  <tr><td>`lazy-commit`</td><td>Delay writing semantic store changes to file until agent exits</td><td>`on`, `off`</td><td>`on`</td></tr>
-  <tr><td>`optimization`</td><td>Policy for committing data to disk</td><td>`safety`, `performance`</td><td>`performance`</td></tr>
-  <tr><td>`page-size`</td><td>Size of each memory page used in the SQLite cache</td><td>1k, 2k, 4k, 8k, 16k, 32k, 64k</td><td>8k</td></tr>
-  <tr><td>`timers`</td><td>Timer granularity</td><td>`off`, `one`, `two`, `three`</td><td>`off`</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`cache-size`|Number of memory pages used in the SQLite cache|1, 2, ...|10000|
+|`lazy-commit`|Delay writing semantic store changes to file until agent exits|`on`, `off`|`on`|
+|`optimization`|Policy for committing data to disk|`safety`, `performance`|`performance`|
+|`page-size`|Size of each memory page used in the SQLite cache|1k, 2k, 4k, 8k, 16k, 32k, 64k|8k|
+|`timers`|Timer granularity|`off`, `one`, `two`, `three`|`off`|
 
 When the database is stored to disk, the 
 `lazy-commit` and `optimization` parameters control how
@@ -146,19 +138,17 @@ These can be accessed using `smem --stats <statistic>`.  Running
 statistics.  Unlike timers, statistics will always be updated.
 Available statistics are:
 
-<table>
-  <tr><td>**Name**</td><td>**Label**</td><td>**Description**</td></tr>
-  <tr><td>`act_updates`</td><td>Activation Updates</td><td>Number of times memory activation has been calculated</td></tr>
-  <tr><td>`db-lib-version`</td><td>SQLite Version</td><td>SQLite library version</td></tr>
-  <tr><td>`edges`</td><td>Edges</td><td>Number of edges in the semantic store</td></tr>
-  <tr><td>`mem-usage`</td><td>Memory Usage</td><td>Current SQLite memory usage in bytes</td></tr>
-  <tr><td>`mem-high`</td><td>Memory Highwater</td><td>High SQLite memory usage watermark in bytes</td></tr>
-  <tr><td>`mirrors`</td><td>Mirrors</td><td>Number of LTIs that have been automatically encoded via `mirroring`</td></tr>
-  <tr><td>`nodes`</td><td>Nodes</td><td>Number of nodes in the semantic store</td></tr>
-  <tr><td>`queries`</td><td>Queries</td><td>Number of times the **query** command has been issued</td></tr>
-  <tr><td>`retrieves`</td><td>Retrieves</td><td>Number of times the **retrieve** command has been issued</td></tr>
-  <tr><td>`stores`</td><td>Stores</td><td>Number of times the **store** command has been issued</td></tr>
-</table>
+|**Name**|**Label**|**Description**|
+|`act_updates`|Activation Updates|Number of times memory activation has been calculated|
+|`db-lib-version`|SQLite Version|SQLite library version|
+|`edges`|Edges|Number of edges in the semantic store|
+|`mem-usage`|Memory Usage|Current SQLite memory usage in bytes|
+|`mem-high`|Memory Highwater|High SQLite memory usage watermark in bytes|
+|`mirrors`|Mirrors|Number of LTIs that have been automatically encoded via `mirroring`|
+|`nodes`|Nodes|Number of nodes in the semantic store|
+|`queries`|Queries|Number of times the **query** command has been issued|
+|`retrieves`|Retrieves|Number of times the **retrieve** command has been issued|
+|`stores`|Stores|Number of times the **store** command has been issued|
 
 ### Timers
 
@@ -176,26 +166,20 @@ All timer values are reported in seconds.
 
 Level one
 
-<table>
-  <tr><td>`_total`</td><td>Total smem operations</td></tr>
-</table>
+|`_total`|Total smem operations|
 
 Level two
 
-<table>
-  <tr><td>`smem_api`</td><td>Agent command validation</td></tr>
-  <tr><td>`smem_hash`</td><td>Hashing symbols</td></tr>
-  <tr><td>`smem_init`</td><td>Semantic store initialization</td></tr>
-  <tr><td>`smem_ncb_retrieval`</td><td>Adding concepts (and children) to working memory</td></tr>
-  <tr><td>`smem_query`</td><td>Cue-based queries</td></tr>
-  <tr><td>`smem_storage`</td><td>Concept storage</td></tr>
-</table>
+|`smem_api`|Agent command validation|
+|`smem_hash`|Hashing symbols|
+|`smem_init`|Semantic store initialization|
+|`smem_ncb_retrieval`|Adding concepts (and children) to working memory|
+|`smem_query`|Cue-based queries|
+|`smem_storage`|Concept storage|
 
 Level three
 
-<table>
-  <tr><td>three_activation</td><td>Recency information maintenance</td></tr>
-</table>
+|three_activation|Recency information maintenance|
 
 ### Manual Storage
 

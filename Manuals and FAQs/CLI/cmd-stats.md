@@ -7,36 +7,30 @@ Print information on Soar's runtime statistics.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`st`</td><td>`stats`</td></tr>
-</table>
+|`st`|`stats`|
 
 ## Options
 
-<table>
-  <tr><td>`-m, --memory`</td><td>report usage for Soar's memory pools</td></tr>
-  <tr><td>`-r, --rete`</td><td>report statistics about the rete structure</td></tr>
-  <tr><td>`-s, --system`</td><td>report the system (agent) statistics (default)</td></tr>
-  <tr><td>`-M, --max`</td><td>report the per-cycle maximum statistics (decision cycle time, WM changes, production fires)</td></tr>
-  <tr><td>`-R, --reset`</td><td>zero out the per-cycle maximum statistics reported by `--max` command</td></tr>
-  <tr><td>`-t, --track`</td><td>begin tracking the per-cycle maximum statistics reported by `--max` for each cycle (instead of only the max value)</td></tr>
-  <tr><td>`-T, --stop-track`</td><td>stop and clear tracking of the per-cycle maximum statistics</td></tr>
-  <tr><td>`-c, --cycle`</td><td>print out collected per-cycle maximum statistics saved by `--track` in human-readable form</td></tr>
-  <tr><td>`-C, --cycle-csv`</td><td>print out collected per-cycle maximum statistics saved by `--track` in comma-separated form</td></tr>
-  <tr><td>`-S, --sort N`</td><td>sort the tracked cycle stats by column number `N`, see table below</td></tr>
-</table>
+|`-m, --memory`|report usage for Soar's memory pools|
+|`-r, --rete`|report statistics about the rete structure|
+|`-s, --system`|report the system (agent) statistics (default)|
+|`-M, --max`|report the per-cycle maximum statistics (decision cycle time, WM changes, production fires)|
+|`-R, --reset`|zero out the per-cycle maximum statistics reported by `--max` command|
+|`-t, --track`|begin tracking the per-cycle maximum statistics reported by `--max` for each cycle (instead of only the max value)|
+|`-T, --stop-track`|stop and clear tracking of the per-cycle maximum statistics|
+|`-c, --cycle`|print out collected per-cycle maximum statistics saved by `--track` in human-readable form|
+|`-C, --cycle-csv`|print out collected per-cycle maximum statistics saved by `--track` in comma-separated form|
+|`-S, --sort N`|sort the tracked cycle stats by column number `N`, see table below|
 
 ### Tracked Cycle Stats Columns
 
 For use with `--sort` option. **Negative values sorts descending.**
 
-<table>
-  <tr><td>`0`</td><td>Use default sort</td></tr>
-  <tr><td>`1, -1`</td><td>Sort by decision cycle (use negative for descending)</td></tr>
-  <tr><td>`2, -2`</td><td>Sort by DC time (use negative for descending)</td></tr>
-  <tr><td>`3, -3`</td><td>Sort by WM changes (use negative for descending)</td></tr>
-  <tr><td>`4, -4`</td><td>Sort by production firings (use negative for descending)</td></tr>
-</table>
+|`0`|Use default sort|
+|`1, -1`|Sort by decision cycle (use negative for descending)|
+|`2, -2`|Sort by DC time (use negative for descending)|
+|`3, -3`|Sort by WM changes (use negative for descending)|
+|`4, -4`|Sort by production firings (use negative for descending)|
 
 ## Description
 

@@ -7,10 +7,8 @@ Print a string to the current output device.
 
 ## Options
 
-<table>
-  <tr><td>`string`</td><td>The string to print.</td></tr>
-  <tr><td>`-n, --nonewline`</td><td>Supress printing of the newline character</td></tr>
-</table>
+|`string`|The string to print.|
+|`-n, --nonewline`|Supress printing of the newline character|
 
 ## Description
 

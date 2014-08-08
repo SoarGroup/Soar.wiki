@@ -7,10 +7,8 @@ Generate a wait state rather than a state-no-change impasse.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Turns a state-no-change into a `wait` state.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Default. A state-no-change generates an impasse.</td></tr>
-</table>
+|`-e, --enable, --on`|Turns a state-no-change into a `wait` state.|
+|`-d, --disable, --off`|Default. A state-no-change generates an impasse.|
 
 ## Description
 

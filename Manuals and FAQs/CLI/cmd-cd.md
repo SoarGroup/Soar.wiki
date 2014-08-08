@@ -7,15 +7,11 @@ Change directory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`chdir`</td><td>`cd`</td></tr>
-</table>
+|`chdir`|`cd`|
 
 ## Options
 
-<table>
-  <tr><td>`directory`</td><td>The directory to change to, can be relative or full path.</td></tr>
-</table>
+|`directory`|The directory to change to, can be relative or full path.|
 
 ## Description
 

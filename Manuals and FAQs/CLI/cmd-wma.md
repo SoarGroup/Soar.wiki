@@ -14,13 +14,11 @@ Control the behavior of working memory activation.
 
 ## Options
 
-<table>
-  <tr><td>`-g, --get`</td><td>Print current parameter setting</td></tr>
-  <tr><td>`-s, --set`</td><td>Set parameter value</td></tr>
-  <tr><td>`-S, --stats`</td><td>Print statistic summary or specific statistic</td></tr>
-  <tr><td>`-t, --timers`</td><td>Print timer summary or specific timer</td></tr>
-  <tr><td>`-h, --history`</td><td>Print reference history of a WME</td></tr>
-</table>
+|`-g, --get`|Print current parameter setting|
+|`-s, --set`|Set parameter value|
+|`-S, --stats`|Print statistic summary or specific statistic|
+|`-t, --timers`|Print timer summary or specific timer|
+|`-h, --history`|Print reference history of a WME|
 
 ## Description
 
@@ -67,17 +65,15 @@ This shows the last 60 references (of 5999999 in total, where the first occurred
 The `wma` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.
 Running `wma` without any switches displays a summary of the parameter settings.
 
-<table>
-  <tr><td>**Parameter**</td><td>**Description**</td><td>**Possible values**</td><td>**Default**</td></tr>
-  <tr><td>`activation`</td><td>Enable working memory activation</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`decay-rate`</td><td>WME decay factor</td><td>`[1`](`0,)`</td><td>0.5</td></tr>
-  <tr><td>`decay-thresh`</td><td>Forgetting threshold</td><td>`(`0, inf`)`</td><td>2.0</td></tr>
-  <tr><td>`forgetting`</td><td>Enable removal of WMEs with low activation values</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`forget-wme`</td><td>If `lti` only remove WMEs with a long-term id</td><td>`all`, `lti`</td><td>`all`</td></tr>
-  <tr><td>`max-pow-cache`</td><td>Maximum size, in MB, for the internal `pow` cache</td><td>1, 2, ...</td><td>10</td></tr>
-  <tr><td>`petrov-approx`</td><td>Enables the (Petrov 2006) long-tail approximation</td><td>`on`, `off`</td><td>`off`</td></tr>
-  <tr><td>`timers`</td><td>Timer granularity</td><td>`off`, `one`</td><td>`off`</td></tr>
-</table>
+|**Parameter**|**Description**|**Possible values**|**Default**|
+|`activation`|Enable working memory activation|`on`, `off`|`off`|
+|`decay-rate`|WME decay factor|`[1`](`0,)`|0.5|
+|`decay-thresh`|Forgetting threshold|`(`0, inf`)`|2.0|
+|`forgetting`|Enable removal of WMEs with low activation values|`on`, `off`|`off`|
+|`forget-wme`|If `lti` only remove WMEs with a long-term id|`all`, `lti`|`all`|
+|`max-pow-cache`|Maximum size, in MB, for the internal `pow` cache|1, 2, ...|10|
+|`petrov-approx`|Enables the (Petrov 2006) long-tail approximation|`on`, `off`|`off`|
+|`timers`|Timer granularity|`off`, `one`|`off`|
 
 The `decay-rate` and `decay-thresh` parameters are entered as positive decimals, but are internally converted to, and printed out as, negative.
 
@@ -99,10 +95,8 @@ These can be accessed using `wma --stats <statistic>`.  Running
 statistics.  Unlike timers, statistics will always be updated.
 Available statistics are:
 
-<table>
-  <tr><td>**Name**</td><td>**Label**</td><td>**Description**</td></tr>
-  <tr><td>`forgotten-wmes`</td><td>Forgotten WMEs</td><td>Number of WMEs removed from working memory due to forgetting</td></tr>
-</table>
+|**Name**|**Label**|**Description**|
+|`forgotten-wmes`|Forgotten WMEs|Number of WMEs removed from working memory due to forgetting|
 
 ### Timers
 
@@ -120,10 +114,8 @@ All timer values are reported in seconds.
 
 Level one
 
-<table>
-  <tr><td>`wma_forgetting`</td><td>Time to process forgetting operations each cycle</td></tr>
-  <tr><td>`wma_history`</td><td>Time to consolidate reference histories each cycle</td></tr>
-</table>
+|`wma_forgetting`|Time to process forgetting operations each cycle|
+|`wma_history`|Time to consolidate reference histories each cycle|
 
 ## See Also
 

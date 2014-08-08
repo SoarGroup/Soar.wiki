@@ -7,9 +7,7 @@ List the contents of the current working directory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`dir`</td><td>`ls`</td></tr>
-</table>
+|`dir`|`ls`|
 
 ## Description
 

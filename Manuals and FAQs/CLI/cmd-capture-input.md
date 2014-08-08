@@ -9,13 +9,11 @@ Store the input wmes in a file for reloading later.
 
 ## Options
 
-<table>
-  <tr><td>`filename`</td><td>Open filename and begin recording input.</td></tr>
-  <tr><td>`-o, --open`</td><td>Writes captured input to file overwriting any existing data.</td></tr>
-  <tr><td>`-f, --flush`</td><td>Writes input to file as soon as it is encountered instead of storing it in RAM and writing when capturing is turned off.</td></tr>
-  <tr><td>`-q, --query`</td><td>Returns open if input capturing is active or closed if capturing is not active.</td></tr>
-  <tr><td>`-c, --close`</td><td>Stop capturing input and close the file, writing captured input unless the flush option is given.</td></tr>
-</table>
+|`filename`|Open filename and begin recording input.|
+|`-o, --open`|Writes captured input to file overwriting any existing data.|
+|`-f, --flush`|Writes input to file as soon as it is encountered instead of storing it in RAM and writing when capturing is turned off.|
+|`-q, --query`|Returns open if input capturing is active or closed if capturing is not active.|
+|`-c, --close`|Stop capturing input and close the file, writing captured input unless the flush option is given.|
 
 ## Description
 

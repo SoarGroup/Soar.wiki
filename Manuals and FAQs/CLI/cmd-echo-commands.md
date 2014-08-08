@@ -7,10 +7,8 @@ Set whether or not commands are echoed to other connected debuggers.
 
 ## Options
 
-<table>
-  <tr><td>`-n, --no`</td><td>Do not echo commands.</td></tr>
-  <tr><td>`-y, --yes`</td><td>Do echo commands.</td></tr>
-</table>
+|`-n, --no`|Do not echo commands.|
+|`-y, --yes`|Do echo commands.|
 
 ## Description
 

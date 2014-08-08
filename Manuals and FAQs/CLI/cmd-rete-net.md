@@ -7,17 +7,13 @@ Save the current Rete net, or restore a previous one.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`rn`</td><td>`rete-net`</td></tr>
-</table>
+|`rn`|`rete-net`|
 
 ## Options
 
-<table>
-  <tr><td>`-s, --save`</td><td>Save the Rete net in the named file. Cannot be saved when there are justifications present. Use `excise -j`</td></tr>
-  <tr><td>`-l, -r, --load, --restore`</td><td>Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](cmd-excise)</td></tr>
-  <tr><td>`filename`</td><td>The name of the file to save or load.</td></tr>
-</table>
+|`-s, --save`|Save the Rete net in the named file. Cannot be saved when there are justifications present. Use `excise -j`|
+|`-l, -r, --load, --restore`|Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](cmd-excise)|
+|`filename`|The name of the file to save or load.|
 
 ## Description
 

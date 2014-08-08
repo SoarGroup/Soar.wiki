@@ -8,11 +8,9 @@ Print items in working memory or production memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`p`</td><td>`print`</td></tr>
-  <tr><td>`pc`</td><td>`print --chunks`</td></tr>
-  <tr><td>`wmes`</td><td>`print --internal`</td></tr>
-</table>
+|`p`|`print`|
+|`pc`|`print --chunks`|
+|`wmes`|`print --internal`|
 
 ## Options
 
@@ -20,46 +18,38 @@ Print items in working memory or production memory.
 
 ### What productions to print:
 
-<table>
-  <tr><td>`-a, --all`</td><td>print the names of all productions currently loaded</td></tr>
-  <tr><td>`-c, --chunks`</td><td>print the names of all chunks currently loaded</td></tr>
-  <tr><td>`-D, --defaults`</td><td>print the names of all default productions currently loaded</td></tr>
-  <tr><td>`-j, --justifications`</td><td>print the names of all justifications currently loaded.</td></tr>
-  <tr><td>`-r, --rl`</td><td>Print Soar-RL rules</td></tr>
-  <tr><td>`-T, --template`</td><td>Print Soar-RL templates</td></tr>
-  <tr><td>`-u, --user`</td><td>print the names of all user productions currently loaded</td></tr>
-  <tr><td>`production_name`</td><td>print the production named `production-name`</td></tr>
-</table>
+|`-a, --all`|print the names of all productions currently loaded|
+|`-c, --chunks`|print the names of all chunks currently loaded|
+|`-D, --defaults`|print the names of all default productions currently loaded|
+|`-j, --justifications`|print the names of all justifications currently loaded.|
+|`-r, --rl`|Print Soar-RL rules|
+|`-T, --template`|Print Soar-RL templates|
+|`-u, --user`|print the names of all user productions currently loaded|
+|`production_name`|print the production named `production-name`|
 
 ### How to print the productions:
 
-<table>
-  <tr><td>`-f, --full`</td><td>When printing productions, print the whole production. This is the default when printing a named production.</td></tr>
-  <tr><td>`-F, --filename`</td><td>also prints the name of the file that contains the production.</td></tr>
-  <tr><td>`-i, --internal`</td><td>items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form.</td></tr>
-  <tr><td>`-n, --name`</td><td>When printing productions, print only the name and not the whole production. This is the default when printing any category of productions, as opposed to a named production.</td></tr>
-</table>
+|`-f, --full`|When printing productions, print the whole production. This is the default when printing a named production.|
+|`-F, --filename`|also prints the name of the file that contains the production.|
+|`-i, --internal`|items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form.|
+|`-n, --name`|When printing productions, print only the name and not the whole production. This is the default when printing any category of productions, as opposed to a named production.|
 
 ### Printing items in working memory
 
-<table>
-  <tr><td>`-d, --depth n`</td><td>This option overrides the default printing depth (see the [default-wme-depth](cmd-default-wme-depth) command for more detail).</td></tr>
-  <tr><td>`-e, --exact`</td><td>Print only the wmes that match the pattern</td></tr>
-  <tr><td>`-i, --internal`</td><td>items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags and activation, rather than the objects.</td></tr>
-  <tr><td>`-t, --tree`</td><td>wmes should be printed in in a tree form (one wme per line).</td></tr>
-  <tr><td>`-v, --varprint`</td><td>Print identifiers enclosed in angle brackets.</td></tr>
-  <tr><td>`identifier`</td><td>print the object `identifier`. `identifier` must be a valid Soar symbol such as *S1*</td></tr>
-  <tr><td>`pattern`</td><td>print the object whose working memory elements matching the given `pattern`. See Description for more information on printing objects matching a specific `pattern`.</td></tr>
-  <tr><td>`timetag`</td><td>print the object in working memory with the given `timetag`</td></tr>
-</table>
+|`-d, --depth n`|This option overrides the default printing depth (see the [default-wme-depth](cmd-default-wme-depth) command for more detail).|
+|`-e, --exact`|Print only the wmes that match the pattern|
+|`-i, --internal`|items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags and activation, rather than the objects.|
+|`-t, --tree`|wmes should be printed in in a tree form (one wme per line).|
+|`-v, --varprint`|Print identifiers enclosed in angle brackets.|
+|`identifier`|print the object `identifier`. `identifier` must be a valid Soar symbol such as *S1*|
+|`pattern`|print the object whose working memory elements matching the given `pattern`. See Description for more information on printing objects matching a specific `pattern`.|
+|`timetag`|print the object in working memory with the given `timetag`|
 
 ### Printing the current subgoal stack
 
-<table>
-  <tr><td>`-s, --stack`</td><td>Specifies that the Soar goal stack should be printed. By default this includes both states and operators.</td></tr>
-  <tr><td>`-o, --operators`</td><td>When printing the stack, print only *operators*.</td></tr>
-  <tr><td>`-S, --states`</td><td>When printing the stack, print only *states*.</td></tr>
-</table>
+|`-s, --stack`|Specifies that the Soar goal stack should be printed. By default this includes both states and operators.|
+|`-o, --operators`|When printing the stack, print only *operators*.|
+|`-S, --states`|When printing the stack, print only *states*.|
 
 ## Description
 

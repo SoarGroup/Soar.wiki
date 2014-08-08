@@ -13,20 +13,16 @@ Controls indifferent preference arbitration.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`inds`</td><td>`indifferent-selection`</td></tr>
-</table>
+|`inds`|`indifferent-selection`|
 
 ## Options
 
-<table>
-  <tr><td>`-s, --stats`</td><td>Summary of settings</td></tr>
-  <tr><td>`policy`</td><td>Set exploration policy</td></tr>
-  <tr><td>`parameter [exploration policy parameters (if value not given, returns the current value)</td></tr>
-  <tr><td>`parameter [reduction_policy](value]`</td><td>Get/Set)`</td><td>Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)</td></tr>
-  <tr><td>`parameter reduction_policy [exploration policy parameter reduction rate for a policy (if rate not give, returns the current)</td></tr>
-  <tr><td>`-a, --auto-reduce [on,off](reduction-rate]`</td><td>Get/Set)`</td><td>Get/Set auto-reduction setting (if setting not provided, returns the current)</td></tr>
-</table>
+|`-s, --stats`|Summary of settings|
+|`policy`|Set exploration policy|
+|`parameter [exploration policy parameters (if value not given, returns the current value)|
+|`parameter [reduction_policy](value]`|Get/Set)`|Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)|
+|`parameter reduction_policy [exploration policy parameter reduction rate for a policy (if rate not give, returns the current)|
+|`-a, --auto-reduce [on,off](reduction-rate]`|Get/Set)`|Get/Set auto-reduction setting (if setting not provided, returns the current)|
 
 ## Description
 
@@ -48,29 +44,23 @@ incurs a small performance cost.
 
 ## Exploration Policies
 
-<table>
-  <tr><td>`-b, --boltzmann`</td><td>Tempered softmax (uses temperature)</td></tr>
-  <tr><td>`-g, --epsilon-greedy`</td><td>Tempered greedy (uses epsilon)</td></tr>
-  <tr><td>`-x, --softmax`</td><td>Random, biased by numeric indifferent values (if a non-positive value is encountered, resorts to a uniform random selection)</td></tr>
-  <tr><td>`-f, --first`</td><td>Deterministic, first indifferent preference is selected</td></tr>
-  <tr><td>`-l, --last`</td><td>Deterministic, last indifferent preference is selected</td></tr>
-</table>
+|`-b, --boltzmann`|Tempered softmax (uses temperature)|
+|`-g, --epsilon-greedy`|Tempered greedy (uses epsilon)|
+|`-x, --softmax`|Random, biased by numeric indifferent values (if a non-positive value is encountered, resorts to a uniform random selection)|
+|`-f, --first`|Deterministic, first indifferent preference is selected|
+|`-l, --last`|Deterministic, last indifferent preference is selected|
 
 ## Exploration Policy Parameters
 
-<table>
-  <tr><td>**Parameter Name**</td><td>**Acceptable Values**</td><td>**Default Value**</td></tr>
-  <tr><td>`-e, --epsilon`</td><td>`[1](0,)`</td><td>`0.1`</td></tr>
-  <tr><td>`-t, --temperature`</td><td>`(0, inf)`</td><td>`25`</td></tr>
-</table>
+|**Parameter Name**|**Acceptable Values**|**Default Value**|
+|`-e, --epsilon`|`[1](0,)`|`0.1`|
+|`-t, --temperature`|`(0, inf)`|`25`|
 
 ## Exploration Policy Parameter Auto-Reduction Policies
 
-<table>
-  <tr><td>**Policy Name**</td><td>**Valid Rates**</td><td>**Default Rate**</td></tr>
-  <tr><td>`exponential default`</td><td>`[1](0,)`</td><td>`1`</td></tr>
-  <tr><td>`linear`</td><td>`[inf](0,)`</td><td>`0`</td></tr>
-</table>
+|**Policy Name**|**Valid Rates**|**Default Rate**|
+|`exponential default`|`[1](0,)`|`1`|
+|`linear`|`[inf](0,)`|`0`|
 
 
 ## See Also

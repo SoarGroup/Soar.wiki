@@ -7,10 +7,8 @@ Declare a symbol to be multi-attributed.
 
 ## Options
 
-<table>
-  <tr><td>`symbol`</td><td>Any Soar attribute.</td></tr>
-  <tr><td>`n`</td><td>Integer greater than 1, estimate of degree of simultaneous values for attribute.</td></tr>
-</table>
+|`symbol`|Any Soar attribute.|
+|`n`|Integer greater than 1, estimate of degree of simultaneous values for attribute.|
 
 ## Description
 

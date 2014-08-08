@@ -8,9 +8,7 @@ warning message if the limit is reached during a run.
 
 ## Options
 
-<table>
-  <tr><td>`n`</td><td>Maximum allowed elaboration cycles, must be a positive integer.</td></tr>
-</table>
+|`n`|Maximum allowed elaboration cycles, must be a positive integer.|
 
 ## Description
 

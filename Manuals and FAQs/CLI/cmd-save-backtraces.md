@@ -7,10 +7,8 @@ Save trace information to explain chunks and justifications.
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Turn explain sysparam on.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Turn explain sysparam off.</td></tr>
-</table>
+|`-e, --enable, --on`|Turn explain sysparam on.|
+|`-d, --disable, --off`|Turn explain sysparam off.|
 
 ## Description
 

@@ -7,17 +7,13 @@ Print information about chunk and justification backtraces.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`eb`</td><td>`explain-backtraces`</td></tr>
-</table>
+|`eb`|`explain-backtraces`|
 
 ## Options
 
-<table>
-  <tr><td>`prod_name`</td><td>List all conditions and grounds for the chunk or justification.</td></tr>
-  <tr><td>`-c, --condition`</td><td>Explain why condition number `n` is in the chunk or justification.</td></tr>
-  <tr><td>`-f, --full`</td><td>Print the full backtrace for the named production</td></tr>
-</table>
+|`prod_name`|List all conditions and grounds for the chunk or justification.|
+|`-c, --condition`|Explain why condition number `n` is in the chunk or justification.|
+|`-f, --full`|Print the full backtrace for the named production|
 
 ## Description
 

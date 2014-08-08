@@ -9,25 +9,21 @@ Set the parameters for chunking.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`l`</td><td>`learn`</td></tr>
-</table>
+|`l`|`learn`|
 
 ## Options
 
-<table>
-  <tr><td>`-e, --enable, --on`</td><td>Turn chunking on. Can be modified by `-a` or `-b`.</td></tr>
-  <tr><td>`-d, --disable, --off`</td><td>Turn all chunking off. (default)</td></tr>
-  <tr><td>`-E, --except`</td><td>Learning is on, except as specified by RHS `dont-learn` actions.</td></tr>
-  <tr><td>`-o, --only`</td><td>Chunking is on only as specified by RHS `force-learn` actions.</td></tr>
-  <tr><td>`-l, --list`</td><td>Prints listings of `dont-learn` and `force-learn` states.</td></tr>
-  <tr><td>`-a, --all-levels`</td><td>Build chunks whenever a subgoal returns a result. Learning must be enabled.</td></tr>
-  <tr><td>`-b, --bottom-up`</td><td>Build chunks only for subgoals that have not yet had any subgoals with chunks built. Learning must be enabled.</td></tr>
-  <tr><td>`-n, --local-negations`</td><td>Build chunks when local negation encountered in backtraces. (default)</td></tr>
-  <tr><td>`-N, --no-local-negations`</td><td>Do not build chunks when local negation encountered in backtraces.</td></tr>
-  <tr><td>`-p, --desirability-prefs`</td><td>Add relevant desirability preferences to backtraces.</td></tr>
-  <tr><td>`-P, --no-desirability-prefs`</td><td>Do not add any desirability preferences to backtraces. (default)</td></tr>
-</table>
+|`-e, --enable, --on`|Turn chunking on. Can be modified by `-a` or `-b`.|
+|`-d, --disable, --off`|Turn all chunking off. (default)|
+|`-E, --except`|Learning is on, except as specified by RHS `dont-learn` actions.|
+|`-o, --only`|Chunking is on only as specified by RHS `force-learn` actions.|
+|`-l, --list`|Prints listings of `dont-learn` and `force-learn` states.|
+|`-a, --all-levels`|Build chunks whenever a subgoal returns a result. Learning must be enabled.|
+|`-b, --bottom-up`|Build chunks only for subgoals that have not yet had any subgoals with chunks built. Learning must be enabled.|
+|`-n, --local-negations`|Build chunks when local negation encountered in backtraces. (default)|
+|`-N, --no-local-negations`|Do not build chunks when local negation encountered in backtraces.|
+|`-p, --desirability-prefs`|Add relevant desirability preferences to backtraces.|
+|`-P, --no-desirability-prefs`|Do not add any desirability preferences to backtraces. (default)|
 
 ## Description
 

@@ -8,22 +8,18 @@ Delete Soar productions from production memory.
 
 ### Default Aliases
 
-<table>
-  <tr><td>`ex`</td><td>`excise`</td></tr>
-</table>
+|`ex`|`excise`|
 
 ## Options
 
-<table>
-  <tr><td>`-a, --all`</td><td>Remove all productions from memory **and** perform an [init-soar](cmd-init-soar) command</td></tr>
-  <tr><td>`-c, --chunks`</td><td>Remove all chunks (learned productions) and justifications from memory</td></tr>
-  <tr><td>`-d, --default`</td><td>Remove all default productions (`:default`) from memory</td></tr>
-  <tr><td>`-r, --rl`</td><td>Excise Soar-RL rules</td></tr>
-  <tr><td>`-t, --task`</td><td>Remove chunks, justifications, and user productions from memory</td></tr>
-  <tr><td>`-T, --templates`</td><td>Excise Soar-RL templates</td></tr>
-  <tr><td>`-u, --user`</td><td>Remove all user productions (but not chunks or default rules) from memory</td></tr>
-  <tr><td>`production_name`</td><td>Remove the specific production with this name.</td></tr>
-</table>
+|`-a, --all`|Remove all productions from memory **and** perform an [init-soar](cmd-init-soar) command|
+|`-c, --chunks`|Remove all chunks (learned productions) and justifications from memory|
+|`-d, --default`|Remove all default productions (`:default`) from memory|
+|`-r, --rl`|Excise Soar-RL rules|
+|`-t, --task`|Remove chunks, justifications, and user productions from memory|
+|`-T, --templates`|Excise Soar-RL templates|
+|`-u, --user`|Remove all user productions (but not chunks or default rules) from memory|
+|`production_name`|Remove the specific production with this name.|
 
 ## Description
 
