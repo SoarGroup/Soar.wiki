@@ -23,10 +23,10 @@ Controls indifferent preference arbitration.
 |-----|-----|
 |`-s, --stats`|Summary of settings|
 |`policy`|Set exploration policy|
-|`parameter [exploration policy parameters] (if value not given, returns the current value)|
-|`parameter [reduction_policy](value]`|Get/Set)`|Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)|
-|`parameter reduction_policy [exploration policy parameter] reduction rate for a policy (if rate not give, returns the current)|
-|`-a, --auto-reduce [on,off](reduction-rate]`|Get/Set)`|Get/Set auto-reduction setting (if setting not provided, returns the current)|
+|`parameter [exploration policy parameters]`|Get/Set exploration policy parameters (if value not given, returns the current value)|
+|`parameter [reduction_policy](value]`|Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)|
+|`parameter reduction_policy [exploration policy parameter]`|Get/Set exploration policy parameter reduction rate for a policy (if rate not give, returns the current)|
+|`-a, --auto-reduce [on,off](reduction-rate]`|Get/Set auto-reduction setting (if setting not provided, returns the current)|
 
 ## Description
 
