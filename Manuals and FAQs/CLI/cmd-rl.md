@@ -13,6 +13,8 @@ updated via reinforcement learning.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-g, --get`|Print current parameter setting|
 |`-s, --set`|Set parameter value|
 |`-t, --trace`|Print, clear, or init traces|
@@ -31,7 +33,8 @@ Due to the large number of parameters, the `rl` command uses the
 switches for each parameter.  Running `rl` without any switches
 displays a summary of the parameter settings.
 
-|**Parameter**|**Description**|**Possible values**|**Default**|
+|Parameter|Description|Possible values|Default|
+|-----|-----|-----|-----|
 |`chunk-stop`|If enabled, chunking does not create duplicate RL rules that differ only in numeric-indifferent preference value|`on`, `off`|`on`|
 |`decay-mode`|How the learning rate changes over time|`normal`, `exponential`, `logarithmic`, `delta-bar-delta`|`normal`|
 |`discount-rate`|Temporal discount (gamma)|`[1`](`0,)`|0.9|
@@ -63,6 +66,8 @@ Soar tracks some RL statistics over the lifetime of the agent.  These
 can be accessed using `rl --stats <statistic>`.  Running `rl --stats`
 without a statistic will list the values of all statistics.
 
+|Statistic|Description|
+|-----|-----|
 |`update-error`|Difference between target and current values in last RL update|
 |`total-reward`|Total accumulated reward in the last update|
 |`global-reward`|Total accumulated reward since agent initialization|
@@ -87,6 +92,8 @@ If "rl --set trace on" has been called, then proposed operators will be recorded
 
 Legal arguments following "rl -t" or "rl --trace" are as follows:
 
+|Command|Description|
+|-----|-----|
 |`print`|Print the trace for the top state.|
 |`clear`|Erase the traces for all goal levels.|
 |`init`|Restart recording from the beginning of the traces for all goal levels.|
@@ -97,6 +104,8 @@ The format in which the trace is printed is designed to be used by the program d
 
 Here are some sample dot invocations for the top state:
 
+|DOT invocation|Post-processing|Description|
+|-----|-----|-----|
 |`dot -Tps rl.dot -o rl.ps`|`ps2pdf rl.ps`|Generate a .ps file and convert it to .pdf.|
 |`dot -Tsvg rl.dot -o rl.svg`|`inkscape -f rl.svg -A rl.pdf`|Generate a .svg file and convert it to .pdf.|
 

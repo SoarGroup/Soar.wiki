@@ -8,6 +8,8 @@ executing a command.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`command`|The command to execute.|
 |`arguments`|Optional command arguments.|
 

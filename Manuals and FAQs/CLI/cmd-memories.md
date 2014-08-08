@@ -8,6 +8,8 @@ Print memory usage for partial matches.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-c, --chunks`|Print memory usage of chunks.|
 |`-d, --default`|Print memory usage of default productions.|
 |`-j, --justifications`|Print memory usage of justifications.|

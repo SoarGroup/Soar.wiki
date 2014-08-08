@@ -8,6 +8,8 @@ output when run is invoked with run-til-output args.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`n`|Maximum number of consecutive output cycles allowed without producing output. Must be a positive integer.|
 
 ## Description

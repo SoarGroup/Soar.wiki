@@ -8,6 +8,8 @@ warning message if the limit is reached during a run.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`n`|Maximum allowed elaboration cycles, must be a positive integer.|
 
 ## Description

@@ -7,6 +7,8 @@ Manipulate external command line interface modules.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`on`|Turn a command-line module on.|
 |`off`|Turn a command-line module on|
 

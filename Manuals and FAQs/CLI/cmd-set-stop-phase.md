@@ -14,6 +14,8 @@ Only one of `-a`, `-d`, `-i`, `-o`, `-p` must be selected.
 
 With no options, reports the current stop phase.
 
+|Option|Description|
+|-----|-----|
 |`-A, --after`|Stop after specified phase.|
 |`-B, --before`|Stop before specified phase (the default).|
 |`-a, --apply`|Select the apply phase.|

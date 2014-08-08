@@ -17,11 +17,13 @@ Controls indifferent preference arbitration.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-s, --stats`|Summary of settings|
 |`policy`|Set exploration policy|
-|`parameter [exploration policy parameters (if value not given, returns the current value)|
+|`parameter [exploration policy parameters] (if value not given, returns the current value)|
 |`parameter [reduction_policy](value]`|Get/Set)`|Get/Set exploration policy parameter reduction policy (if policy not given, returns the current)|
-|`parameter reduction_policy [exploration policy parameter reduction rate for a policy (if rate not give, returns the current)|
+|`parameter reduction_policy [exploration policy parameter] reduction rate for a policy (if rate not give, returns the current)|
 |`-a, --auto-reduce [on,off](reduction-rate]`|Get/Set)`|Get/Set auto-reduction setting (if setting not provided, returns the current)|
 
 ## Description
@@ -44,6 +46,8 @@ incurs a small performance cost.
 
 ## Exploration Policies
 
+|Option|Description|
+|-----|-----|
 |`-b, --boltzmann`|Tempered softmax (uses temperature)|
 |`-g, --epsilon-greedy`|Tempered greedy (uses epsilon)|
 |`-x, --softmax`|Random, biased by numeric indifferent values (if a non-positive value is encountered, resorts to a uniform random selection)|
@@ -52,13 +56,15 @@ incurs a small performance cost.
 
 ## Exploration Policy Parameters
 
-|**Parameter Name**|**Acceptable Values**|**Default Value**|
+|Parameter Name|Acceptable Values|Default Value|
+|-----|-----|-----|
 |`-e, --epsilon`|`[1](0,)`|`0.1`|
 |`-t, --temperature`|`(0, inf)`|`25`|
 
 ## Exploration Policy Parameter Auto-Reduction Policies
 
-|**Policy Name**|**Valid Rates**|**Default Rate**|
+|Policy Name|Valid Rates|Default Rate|
+|-----|-----|-----|
 |`exponential default`|`[1](0,)`|`1`|
 |`linear`|`[inf](0,)`|`0`|
 

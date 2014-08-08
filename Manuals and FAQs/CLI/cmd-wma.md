@@ -14,6 +14,8 @@ Control the behavior of working memory activation.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-g, --get`|Print current parameter setting|
 |`-s, --set`|Set parameter value|
 |`-S, --stats`|Print statistic summary or specific statistic|
@@ -65,7 +67,8 @@ This shows the last 60 references (of 5999999 in total, where the first occurred
 The `wma` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.
 Running `wma` without any switches displays a summary of the parameter settings.
 
-|**Parameter**|**Description**|**Possible values**|**Default**|
+|Parameter|Description|Possible values|Default|
+|-----|-----|-----|-----|
 |`activation`|Enable working memory activation|`on`, `off`|`off`|
 |`decay-rate`|WME decay factor|`[1`](`0,)`|0.5|
 |`decay-thresh`|Forgetting threshold|`(`0, inf`)`|2.0|
@@ -95,7 +98,8 @@ These can be accessed using `wma --stats <statistic>`.  Running
 statistics.  Unlike timers, statistics will always be updated.
 Available statistics are:
 
-|**Name**|**Label**|**Description**|
+|Name|Label|Description|
+|-----|-----|-----|
 |`forgotten-wmes`|Forgotten WMEs|Number of WMEs removed from working memory due to forgetting|
 
 ### Timers
@@ -114,6 +118,8 @@ All timer values are reported in seconds.
 
 Level one
 
+|Timer|Description|
+|-----|-----|
 |`wma_forgetting`|Time to process forgetting operations each cycle|
 |`wma_history`|Time to consolidate reference histories each cycle|
 

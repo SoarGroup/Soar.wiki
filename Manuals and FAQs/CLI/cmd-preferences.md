@@ -12,6 +12,8 @@ and *attribute*.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-0, -n, --none`|Print just the preferences themselves|
 |`-1, -N, --names`|Print the preferences and the names of the productions that generated them|
 |`-2, -t, --timetags`|Print the information for the `--names` option above plus the timetags of the wmes matched by the LHS of the indicated productions|

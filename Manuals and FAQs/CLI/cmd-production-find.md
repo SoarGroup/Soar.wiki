@@ -7,6 +7,8 @@ Find productions by condition or action patterns.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-c, --chunks`|Look *only* for chunks that match the pattern.|
 |`-l, --lhs`|Match pattern only against the conditions (left-hand side) of productions (default).|
 |`-n, --nochunks`|*Disregard* chunks when looking for the pattern.|

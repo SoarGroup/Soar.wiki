@@ -7,6 +7,8 @@ Load and evaluate the contents of a file.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`filename`|The file of Soar productions and commands to load.|
 |`-a, --all`|Enable a summary for each file sourced|
 |`-d, --disable`|Disable all summaries|

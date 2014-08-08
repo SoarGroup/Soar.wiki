@@ -7,6 +7,8 @@ Limit the number of chunks created during a decision cycle.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`n`|Maximum number of chunks allowed during a decision cycle.|
 
 ## Description

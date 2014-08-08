@@ -8,6 +8,8 @@ providing custom event handling).
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |library_name|The root name of the library (without the .dll or .so extension; this is added for you depending on your platform).|
 |arguments|Whatever arguments the library's initialization function is expecting, if any.|
 

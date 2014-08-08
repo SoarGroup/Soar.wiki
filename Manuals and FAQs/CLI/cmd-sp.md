@@ -7,6 +7,8 @@ Define a Soar production.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`production_body`|A Soar production.|
 
 ## Description

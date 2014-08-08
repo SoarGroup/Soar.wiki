@@ -7,6 +7,8 @@ Save trace information to explain chunks and justifications.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-e, --enable, --on`|Turn explain sysparam on.|
 |`-d, --disable, --off`|Turn explain sysparam off.|
 

@@ -7,6 +7,8 @@ Select method for combining numeric preferences.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-a, --avg, --average`|Use average mode|
 |`-s, --sum`|Use sum mode (default)|
 

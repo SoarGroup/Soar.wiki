@@ -8,6 +8,8 @@ Specify format of the name to use for new chunks.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-n, --numbered`|Name chunks based on the order in which they were created|
 |`-r, --rule`|Name chunks based on the rule that created the result (default)|
 |`-l, --long`|Name chunks based on the impasse type that created the substate|

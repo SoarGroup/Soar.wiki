@@ -18,6 +18,8 @@ Print items in working memory or production memory.
 
 ### What productions to print:
 
+|Option|Description|
+|-----|-----|
 |`-a, --all`|print the names of all productions currently loaded|
 |`-c, --chunks`|print the names of all chunks currently loaded|
 |`-D, --defaults`|print the names of all default productions currently loaded|
@@ -29,6 +31,8 @@ Print items in working memory or production memory.
 
 ### How to print the productions:
 
+|Option|Description|
+|-----|-----|
 |`-f, --full`|When printing productions, print the whole production. This is the default when printing a named production.|
 |`-F, --filename`|also prints the name of the file that contains the production.|
 |`-i, --internal`|items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form.|
@@ -36,6 +40,8 @@ Print items in working memory or production memory.
 
 ### Printing items in working memory
 
+|Option|Description|
+|-----|-----|
 |`-d, --depth n`|This option overrides the default printing depth (see the [default-wme-depth](cmd-default-wme-depth) command for more detail).|
 |`-e, --exact`|Print only the wmes that match the pattern|
 |`-i, --internal`|items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags and activation, rather than the objects.|
@@ -47,6 +53,8 @@ Print items in working memory or production memory.
 
 ### Printing the current subgoal stack
 
+|Option|Description|
+|-----|-----|
 |`-s, --stack`|Specifies that the Soar goal stack should be printed. By default this includes both states and operators.|
 |`-o, --operators`|When printing the stack, print only *operators*.|
 |`-S, --states`|When printing the stack, print only *states*.|

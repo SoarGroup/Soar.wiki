@@ -7,6 +7,8 @@ Toggle on or off the internal timers used to profile Soar.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-d, --disable, --off`|Disable all timers.|
 |`-e, --enable, --on`|Enable timers as compiled.|
 

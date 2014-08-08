@@ -9,6 +9,8 @@ Record all user-interface input and output to a file.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`filename`|Open filename and begin logging.|
 |`-c, --close, -o, --off, -d, --disable`|Stop logging, close the file.|
 |`-a, --add string`|Add the given string to the open log file.|

@@ -10,6 +10,8 @@ Generate a random number.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-i, --integer`|Return an integer, optional argument is upper-bound (inclusive)|
 
 ## Description

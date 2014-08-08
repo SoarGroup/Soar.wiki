@@ -11,6 +11,8 @@ Set the level of detail used to print WMEs.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`depth`|A non-negative integer.|
 
 ## Description

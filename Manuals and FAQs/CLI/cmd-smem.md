@@ -20,6 +20,8 @@ Control the behavior of semantic memory.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-e, --enable, --on`|Enable semantic memory.|
 |`-d, --disable, --off`|Disable semantic memory.|
 |`-g, --get`|Print current parameter setting|
@@ -47,7 +49,8 @@ displays a summary of the parameter settings.
 
 ### Main Parameters
 
-|**Parameter**|**Description**|**Possible values**|**Default**|
+|Parameter|Description|Possible values|Default|
+|-----|-----|-----|-----|
 |`append`|Controls whether database is overwritten or appended when opening or re-initializing|`on`, `off`|`off`|
 |`database`|Database storage method|`file`, `memory`|`memory`|
 |`learning`|Semantic memory enabled|`on`, `off`|`off`|
@@ -100,7 +103,8 @@ The `mirroring` parameter controls a useful form of automatic encoding. If enabl
 
 ### Activation Parameters
 
-|**Parameter**|**Description**|**Possible values**|**Default**|
+|Parameter|Description|Possible values|Default|
+|-----|-----|-----|-----|
 |`activation-mode`|Sets the ordering bias for retrievals that match more than one memory|`recency`, `frequency`, `base-level`|`recency`|
 |`activate-on-query`|Determines if the results of queries should be activated|`on`, `off`|`on`|
 |`base-decay`|Sets the decay parameter for base-level activation computation|`>` 0|0.5|
@@ -112,7 +116,8 @@ If `activation-mode` is `base-level`, three parameters control bias values. The 
 
 ### Performance Parameters
 
-|**Parameter**|**Description**|**Possible values**|**Default**|
+|Parameter|Description|Possible values|Default|
+|-----|-----|-----|-----|
 |`cache-size`|Number of memory pages used in the SQLite cache|1, 2, ...|10000|
 |`lazy-commit`|Delay writing semantic store changes to file until agent exits|`on`, `off`|`on`|
 |`optimization`|Policy for committing data to disk|`safety`, `performance`|`performance`|
@@ -138,7 +143,8 @@ These can be accessed using `smem --stats <statistic>`.  Running
 statistics.  Unlike timers, statistics will always be updated.
 Available statistics are:
 
-|**Name**|**Label**|**Description**|
+|Name|Label|Description|
+|-----|-----|-----|
 |`act_updates`|Activation Updates|Number of times memory activation has been calculated|
 |`db-lib-version`|SQLite Version|SQLite library version|
 |`edges`|Edges|Number of edges in the semantic store|
@@ -166,10 +172,14 @@ All timer values are reported in seconds.
 
 Level one
 
+|Timer|Description|
+|-----|-----|
 |`_total`|Total smem operations|
 
 Level two
 
+|Timer|Description|
+|-----|-----|
 |`smem_api`|Agent command validation|
 |`smem_hash`|Hashing symbols|
 |`smem_init`|Semantic store initialization|
@@ -179,6 +189,8 @@ Level two
 
 Level three
 
+|Timer|Description|
+|-----|-----|
 |three_activation|Recency information maintenance|
 
 ### Manual Storage

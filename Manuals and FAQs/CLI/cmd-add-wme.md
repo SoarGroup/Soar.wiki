@@ -11,6 +11,8 @@ Manually add an element to working memory.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`id`|Must be an existing identifier.|
 |`^`|Leading `^` on attribute is optional.|
 |`attribute`|Attribute can be any Soar symbol. Use `**` to have Soar create a new identifier.|

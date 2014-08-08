@@ -7,6 +7,8 @@ Set whether or not commands are echoed to other connected debuggers.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-n, --no`|Do not echo commands.|
 |`-y, --yes`|Do echo commands.|
 

@@ -48,7 +48,8 @@ displays a summary of the parameter settings.
 
 ### Main Parameters
 
-|**Parameter**|**Description**|**Possible values**|**Default**|
+|Parameter|Description|Possible values|Default|
+|-----|-----|-----|-----|
 |`append`|Controls whether database is overwritten or appended when opening or re-initializing|`on`, `off`|`off`|
 |`balance`|Linear weight of match cardinality (1) vs. working memory activation (0) used in calculating match score|`[1`](`0,)`|1|
 |`database`|Database storage method|`file`, `memory`|`memory`|
@@ -62,7 +63,8 @@ displays a summary of the parameter settings.
 
 ### Performance Parameters
 
-|**Parameter**|**Description**|**Possible values**|**Default**|
+|Parameter|Description|Possible values|Default|
+|-----|-----|-----|-----|
 |`cache-size`|Number of memory pages used in the SQLite cache|1, 2, ...|10000|
 |`graph-match`|Graph matching enabled|`on`, `off`|`on`|
 |`graph-match-ordering`|Ordering of identifiers during graph match|`undefined`, `dfs`, `mcv`|`undefined`|
@@ -149,7 +151,8 @@ These can be accessed using `epmem --stats <statistic>`.  Running
 statistics.  Unlike timers, statistics will always be updated.
 Available statistics are:
 
-|**Name**|**Label**|**Description**|
+|Name|Label|Description|
+|-----|-----|-----|
 |`time`|Time|Current episode ID|
 |`db-lib-version`|SQLite Version|SQLite library version|
 |`mem-usage`|Memory Usage|Current SQLite memory usage in bytes|
@@ -179,10 +182,14 @@ All timer values are reported in seconds.
 
 Level one
 
+|Timer|Description|
+|-----|-----|
 |`_total`|Total epmem operations|
 
 Level two
 
+|Timer|Description|
+|-----|-----|
 |`epmem_api`|Agent command validation|
 |`epmem_hash`|Hashing symbols|
 |`epmem_init`|Episodic store initialization|
@@ -196,6 +203,8 @@ Level two
 
 Level three
 
+|Timer|Description|
+|-----|-----|
 |`ncb_edge`|Collecting edges during reconstruction|
 |`ncb_edge_rit`|Collecting edges from relational interval tree|
 |`ncb_node`|Collecting nodes during reconstruction|

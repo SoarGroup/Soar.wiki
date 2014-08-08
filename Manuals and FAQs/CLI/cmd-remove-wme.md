@@ -11,6 +11,8 @@ Manually remove an element from working memory.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`timetag`|A positive integer matching the timetag of an existing working memory element.|
 
 ## Description

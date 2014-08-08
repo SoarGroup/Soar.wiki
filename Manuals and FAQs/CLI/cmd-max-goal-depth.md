@@ -7,6 +7,8 @@ Limit the sub-state stack depth.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`n`|Maximum depth of sub-states allowed.|
 
 ## Description

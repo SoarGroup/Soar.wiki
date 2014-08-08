@@ -9,6 +9,8 @@ removed.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-a, --add-filter`|Add a filter to print wmes that meet the type and pattern criteria.|
 |`-r, --remove-filter`|Delete filters for printing wmes that match the type and pattern criteria.|
 |`-l, --list-filter`|List the filters of this type currently in use. Does not use the pattern argument.|
@@ -28,6 +30,8 @@ that maches any string. Note that braces are not used anymore.
 
 When using the -t flag, it must be followed by one of the following:
 
+|Argument|Description|
+|-----|-----|
 |`adds`|Print info when a wme is `added`.|
 |`removes`|Print info when a wme is `retracted`.|
 |`both`|Print info when a wme is added `or` retracted.|

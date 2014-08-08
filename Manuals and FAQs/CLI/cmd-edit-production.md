@@ -7,6 +7,8 @@ Move focus in an editor to this production.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`production_name`|The name of the production to edit.|
 
 ## Description

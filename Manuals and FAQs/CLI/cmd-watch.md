@@ -8,7 +8,8 @@ Control the run-time tracing of Soar.
 
 ### Default Aliases
 
-|`w`|`watch`|
+* w
+* watch
 
 ## Options
 
@@ -18,7 +19,8 @@ mix of formats is acceptable, even in the same command line.
 
 ### Basic Watch Settings
 
-|**Option Flag**|**Argument to Option**|**Description**|
+|Option Flag|Argument to Option|Description|
+|-----|-----|-----|
 |`-l, --level`|`0` to `5` (see *Watch Levels* below)|This flag is optional but recommended. Set a specific watch level using an integer `0` to `5`, this is an inclusive operation|
 |`-N, --none`|No argument|Turns off all printing about Soar's internals, equivalent to `--level 0`|
 |`-d, --decisions`|`remove` (optional)|Controls whether state and operator decisions are printed as they are made|
@@ -32,6 +34,8 @@ mix of formats is acceptable, even in the same command line.
 
 Use of the `--level` (`-l`) flag is optional but recommended.
 
+|Level|Description|
+|-----|-----|
 |`0`|watch nothing; equivalent to `-N`|
 |`1`|watch decisions; equivalent to `-d`|
 |`2`|watch phases, gds, and decisions; equivalent to `-dpg`|
@@ -53,7 +57,8 @@ to watch only a specific *type* of production.  The tracing of firings and
 retractions of productions can be limited to only certain types by the use of
 the following flags:
 
-|**Option Flag**|**Argument to Option**|**Description**|
+|Option Flag|Argument to Option|Description|
+|-----|-----|-----|
 |`-D, --default`|`remove` (optional)|Control only default-productions as they fire and retract|
 |`-u, --user`|`remove` (optional)|Control only user-productions as they fire and retract|
 |`-c, --chunks`|`remove` (optional)|Control only chunks as they fire and retract|
@@ -69,14 +74,16 @@ be displayed for WMEs that are added or retracted as productions fire and
 retract. Note that detailed information about WMEs will be printed only for
 productions that are being watched.
 
-|`Option Flag`|`Description`|
+|Option Flag|Description|
+|-----|-----|
 |`-n, --nowmes`|When watching productions, do not print any information about matching wmes|
 |`-t, --timetags`|When watching productions, print only the timetags for matching wmes|
 |`-f, --fullwmes`|When watching productions, print the full matching wmes|
 
 ### Watching Learning
 
-|**Option Flag**|**Argument to Option**|**Description**|
+|Option Flag|Argument to Option|Description|
+|-----|-----|-----|
 |`-L, --learning`|`noprint`, `print`, or `fullprint` (see table below)|Controls the printing of chunks/justifications as they are created|
 
 As Soar is running, it may create justifications and chunks which are added to
@@ -84,14 +91,16 @@ production memory. The watch command allows users to monitor when chunks and
 justifications are created by specifying one of the following arguments to the
 `--learning` command:
 
-|**Argument**|**Alias**|**Effect**|
+|Argument|Alias|Effect|
+|-----|-----|-----|
 |`noprint`|`0`|Print nothing about new chunks or justifications (default)|
 |`print`|`1`|Print the names of new chunks and justifications when created|
 |`fullprint`|`2`|Print entire chunks and justifications when created|
 
 ### Watching other Functions
 
-|**Option Flag**|**Argument to Option**|**Description**|
+|Option Flag|Argument to Option|Description|
+|-----|-----|-----|
 |`-a, --wma`|`remove` (optional)|Print log of working memory activation events|
 |`-b, --backtracing`|`remove` (optional)|Print backtracing information when a chunk or justification is created|
 |`-e, --epmem`|`remove` (optional)|Print episodic retrieval traces and IDs of newly encoded episodes|

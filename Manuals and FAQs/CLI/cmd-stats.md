@@ -11,6 +11,8 @@ Print information on Soar's runtime statistics.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-m, --memory`|report usage for Soar's memory pools|
 |`-r, --rete`|report statistics about the rete structure|
 |`-s, --system`|report the system (agent) statistics (default)|
@@ -26,6 +28,8 @@ Print information on Soar's runtime statistics.
 
 For use with `--sort` option. **Negative values sorts descending.**
 
+|Option|Description|
+|-----|-----|
 |`0`|Use default sort|
 |`1, -1`|Sort by decision cycle (use negative for descending)|
 |`2, -2`|Sort by DC time (use negative for descending)|

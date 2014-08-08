@@ -7,6 +7,8 @@ Print a string to the current output device.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`string`|The string to print.|
 |`-n, --nonewline`|Supress printing of the newline character|
 

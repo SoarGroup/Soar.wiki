@@ -11,6 +11,8 @@ Print information about chunk and justification backtraces.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`prod_name`|List all conditions and grounds for the chunk or justification.|
 |`-c, --condition`|Explain why condition number `n` is in the chunk or justification.|
 |`-f, --full`|Print the full backtrace for the named production|

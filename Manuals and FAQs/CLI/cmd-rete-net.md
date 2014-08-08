@@ -11,6 +11,8 @@ Save the current Rete net, or restore a previous one.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-s, --save`|Save the Rete net in the named file. Cannot be saved when there are justifications present. Use `excise -j`|
 |`-l, -r, --load, --restore`|Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](cmd-excise)|
 |`filename`|The name of the file to save or load.|

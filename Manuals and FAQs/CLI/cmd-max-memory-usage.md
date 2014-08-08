@@ -8,6 +8,8 @@ usage exceeded event.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`n`|Size of limit in bytes.|
 
 ## Description

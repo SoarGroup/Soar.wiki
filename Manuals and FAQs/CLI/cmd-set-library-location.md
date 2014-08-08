@@ -7,6 +7,8 @@ Set the top level directory containing demos/help/etc.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`directory`|The new desired library location.|
 
 ## Description

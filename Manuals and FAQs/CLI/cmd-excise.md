@@ -12,6 +12,8 @@ Delete Soar productions from production memory.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-a, --all`|Remove all productions from memory **and** perform an [init-soar](cmd-init-soar) command|
 |`-c, --chunks`|Remove all chunks (learned productions) and justifications from memory|
 |`-d, --default`|Remove all default productions (`:default`) from memory|
