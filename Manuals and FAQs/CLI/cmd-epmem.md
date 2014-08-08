@@ -19,6 +19,8 @@ Control the behavior of episodic memory.
 
 ## Options
 
+|Option|Description|
+|-----|-----|
 |`-e, --enable, --on`|Enable episodic memory.|
 |`-d, --disable, --off`|Disable episodic memory.|
 |`-i, --init`|Re-initialize episodic memory|
