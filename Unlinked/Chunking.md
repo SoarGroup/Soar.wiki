@@ -96,7 +96,7 @@ A chunk is learned when the instantiation INST if and only if all these
 conditions hold
 
 - the RHS of INST creates a result
-- the [learn parameter](CommandLineInterface#learn) is set to
+- the [learn parameter](cmd-learn) is set to
 1. `-e`, `--enable`, `--on`, or
 1. `-o`, `--only`, and the match goal of INST is in the `force-learn` list, or
 1. `-E`, `--except`, and the match goal of INST is not in the `dont-learn` list

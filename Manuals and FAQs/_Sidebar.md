@@ -4,7 +4,7 @@
 
 [Soar Manual](SoarManual)
 
-[Command Line Help](CommandLineInterface)
+[Command Line Help](CommandIndex)
 
 [Soar FAQ](http://acs.ist.psu.edu/soar-faq/soar-faq.html)
 

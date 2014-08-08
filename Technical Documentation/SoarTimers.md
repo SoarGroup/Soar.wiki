@@ -3,14 +3,14 @@
 
 `Core/SoarKernel/src/kernel.h` contains a few relevant preprocessor symbols:
 
-- `NO_TIMING_STUFF`: Defining this symbol removes most timer code from the kernel. The [stats](CommandLineInterface#stats) command output will be much shorter as well, as it will not include timing statistics.
+- `NO_TIMING_STUFF`: Defining this symbol removes most timer code from the kernel. The [stats](cmd-stats) command output will be much shorter as well, as it will not include timing statistics.
 - `DETAILED_TIMING_STATS`: Only valid when `NO_TIMING_STUFF` is not defined. Defining this turns on more timers for more detailed stats for things like chunking and GDS.
 
 Compiling out timer code can result in much faster runs. Timers are compiled-in by default, but not detailed timing stats.
 
 # Stats Output
 
-Some more information regarding the [stats](CommandLineInterface#stats) command.
+Some more information regarding the [stats](cmd-stats) command.
 
 |stats Output|agent struct|Detailed|Description|
 |-----|-----|-----|-----|
@@ -28,7 +28,7 @@ Some more information regarding the [stats](CommandLineInterface#stats) command.
 
 # Timers Command
 
-There is a [timers](CommandLineInterface#timers) command to enable/disable timers at run-time. This should result in a performance improvement but not as much as compiling out the timers completely by defining `NO_TIMING_STUFF` in `kernel.h`.
+There is a [timers](cmd-timers) command to enable/disable timers at run-time. This should result in a performance improvement but not as much as compiling out the timers completely by defining `NO_TIMING_STUFF` in `kernel.h`.
 
 # Timer Implementation
 
