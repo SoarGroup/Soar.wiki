@@ -43,27 +43,33 @@ structure and is specified by dot notation.
 
 Each path can be followed by `help` to print some help 
 info, or followed by `dir` to see the children of that path. 
-The <state> variable is the identifier for the substate you 
+The '<state>' variable is the identifier for the substate you 
 want to examine. For example, to do things to the topstate scene
 you would use `svs S1.scene`. 
 
 ## Examples
 
 Print the full SVS directory structure
+
 `svs . dir`
 
 Print help information about connect_viewer
+
 `svs connect_viewer help`
 
 Print information about a distance filter
+
 `svs filters.distance`
 
 Print all the nodes in the scene for substate S17
+
 `svs S17.scene.world dir`
 
 Print information about the node wheel2 on car5
+
 `svs S1.scene.world.car5.wheel2`
 
 Add a new node to the scene using SGEL
+
 `svs S1.scene.sgel add ball3 world ball .5 position 1 1 1`
 
