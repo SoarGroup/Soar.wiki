@@ -69,6 +69,7 @@ listed with each command's synopsis under "Default Aliases".
 - [srand](cmd-srand)
 - [stats](cmd-stats)
 - [stop-soar](cmd-stop-soar)
+- [svs](cmd-svs)
 - [time](cmd-time)
 - [timers](cmd-timers)
 - [unalias](cmd-unalias)
