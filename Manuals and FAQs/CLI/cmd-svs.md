@@ -23,21 +23,21 @@ SVS can be navigated by specifying a path
 after the svs command. This path mimicks a directory
 structure and is specified by dot notation. 
 
-|Path|Description|
-|-----|-----|
-|`connect_viewer <port>`|Connects to a svs_viewer listening on the given port|
-|`disconnect_viewer`|Disconnects from an active svs_viewer|
-|`filters`|Prints out a list of all the filters|
-|`filters.<filter_name>`|Prints information about a specific filter|
-|`commands`|Prints out a list of all the soar commands|
-|`commands.<command_name>`|Prints information about a specific command|
-|`<state>.scene.world`|Prints information about the world|
-|`<state>.scene.world.<path-to-node>`|Prints information about a specific node|
-|`<state>.scene.properties`|Prints pos/rot/scale/tag info about all nodes|
-|`<state>.scene.sgel <sgel>`|Sends an sgel command to the scene|
-|`<state>.scene.draw on`|Causes this scene to be the one drawn on the viewer|
-|`<state>.scene.draw off`|Stops this scene from being drawn in the viewer|
-|`<state>.scene.clear`|Removes all objects from the given scene|
+|Path|Argument|Description|
+|-----|-----|-----|
+|`connect_viewer`|`<port>`|Connects to a svs_viewer listening on the given port|
+|`disconnect_viewer`||Disconnects from an active svs_viewer|
+|`filters`||Prints out a list of all the filters|
+|`filters.<filter_name>`||Prints information about a specific filter|
+|`commands`||Prints out a list of all the soar commands|
+|`commands.<command_name>`||Prints information about a specific command|
+|`<state>.scene.world`||Prints information about the world|
+|`<state>.scene.world.<path-to-node>`||Prints information about a specific node|
+|`<state>.scene.properties`||Prints pos/rot/scale/tag info about all nodes|
+|`<state>.scene.sgel`|`<sgel>`|Sends an sgel command to the scene|
+|`<state>.scene.draw`|on|Causes this scene to be the one drawn on the viewer|
+|`<state>.scene.draw`|off|Stops this scene from being drawn in the viewer|
+|`<state>.scene.clear`||Removes all objects from the given scene|
 
 ## Description
 
