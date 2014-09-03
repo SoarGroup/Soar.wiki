@@ -33,7 +33,7 @@ structure and is specified by dot notation.
 |`commands`||Prints out a list of all the soar commands|
 |`commands.<command_name>`||Prints information about a specific command|
 |`<state>.scene.world`||Prints information about the world|
-|`<state>.scene.world.<path-to-node>`||Prints information about a specific node|
+|`<state>.scene.<node-path>`||Prints information about a specific node|
 |`<state>.scene.properties`||Prints pos/rot/scale/tag info about all nodes|
 |`<state>.scene.sgel`|`<sgel>`|Sends an sgel command to the scene|
 |`<state>.scene.draw`|`on`|Causes this scene to be the one drawn on the viewer|
