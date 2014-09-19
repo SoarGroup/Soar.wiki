@@ -1,28 +1,25 @@
 # Workshop and Symposium Information
 
-Updated October 22, 2013
+Updated 2014-09-19
 
-|                             Conference                            |                          Full Name                          |EIC |    Conference Date     |      Location     |Abstract Due|     Paper Due      |
-|-------------------------------------------------------------------|-------------------------------------------------------------|----|------------------------|-------------------|----------|--------------------|
-|            [AAAI](http://www.aaai.org/Conferences/AAAI/aaai13.php)|                   AAAI Conference on Artificial Intelligence|0.99|2014-07-27 to 2014-07-31|QuÃ©bec City, Canada|2014-01-31|          2014-02-04|
-|                              [AAMAS](http://aamas2013.cs.umn.edu/)|                    Autonomous Agents and Multi-Agent Systems|0.76|2014-05-05 to 2014-05-09|      Paris, France|2013-10-08|          2013-10-11|
-|                                    [ACL](http://acl2013.org/site/)|   Annual Meeting of Association of Computational Linguistics|    |2014-06-23 to 2014-06-25|      Baltimore, MD|          |          2014-01-10|
-|                                        [AGI](http://agi-conf.org/)|                              Artificial General Intelligence|    |2013-07-31 to 2013-08-03|     Beijing, China|          |                    |
-|                                                              AIIDE|Artificial Intelligence and Interactive Digital Entertainment|    |                        |                   |          |                    |
-|                               [BRIMS](http://brimsconference.org/)|           Behavior Representation in Modeling and Simulation|    |2013-03-12 to 2013-03-12|    San Antonio, TX|          |          2012-11-15|
-|[CogSci](http://cognitivesciencesociety.org/conference-future.html)|           Annual Conference of the Cognitive Science Society|0.92|2013-07-31 to 2012-08-03|    Berlin, Germany|          |                    |
-|                                                               ECAL|                       European Conference on Artificial Life|    |                        |                   |          |                    |
-|                                     [FDG](http://www.fdg2012.org/)|                                 Foundations of Digital Games|    |                        |                   |          |                    |
-|                         [GECCO](http://www.sigevo.org/gecco-2012/)|              Genetic and Evolutionary Computation Conference|0.85|                        |                   |          |                    |
-|                                                              ICCBR|             International Conference on Case-Based Reasoning|    |                        |            unknown|          |                    |
-|                       [ICCM](http://www.iccm-conference.org/2013/)|               International Conference on Cognitive Modeling|    |2013-07-11 to 2013-07-14|     Ottawa, Canada|2013-03-25|          2013-03-25|
-|                                                               ICDL|         International Conference on Development and Learning|    |                        |            unknown|          |                    |
-|                                       [ICML](http://icml.cc/2013/)|                 International Conference on Machine Learning|0.95|2013-06-16 to 2013-06-21|        Atlanta, GA|          |... it's complicated|
-|                            [IJCAI](http://www.ezconf.net/ijcai13/)|    International Joint Conference on Artificial Intelligence|0.96|2013-08-03 to 2013-08-09|     Beijing, China|          |                    |
-|                                      [KR&R](http://kr.org/KR2012/)|                       Knowledge Representation and Reasoning|    |                        |                   |          |                    |
-|                                            [NIPS](http://nips.cc/)|                        Neural Information Processing Systems|0.98|2013-12-05 to 2013-12-08|     Lake Tahoe, NV|          |                    |
-|                             [SC](http://w3.uniroma1.it/icsc/2012/)|                International Conference on Spatial Cognition|    |                        |                   |          |                    |
-|                                [UAI](http://www.auai.org/uai2012/)|                       Uncertainty in Artificial Intelligence|0.91|                        |                   |          |                    |
+|Conference|                             Full Name                            |EIC |    Conference Date     |          Location        |Abstract Due| Paper Due|
+|----------|------------------------------------------------------------------|----|------------------------|--------------------------|------------|----------|
+|  [AAAI][]|                        AAAI Conference on Artificial Intelligence|0.99|2014-07-27 to 2014-07-31|       Quebec City, Canada|  2014-01-31|2014-02-04|
+| [AAMAS][]|                         Autonomous Agents and Multi-Agent Systems|0.76|2015-05-04 to 2015-05-08|          Istanbul, Turkey|  2014-11-12|2014-11-17|
+|   [ACL][]|        Annual Meeting of Association of Computational Linguistics|    |                        |            Beijing, China|            |2014-01-10|
+|   [AGI][]|                                   Artificial General Intelligence|    |                        |                          |            |          |
+| [AIIDE][]|     Artificial Intelligence and Interactive Digital Entertainment|    |                        |                          |            |          |
+| [BRIMS][]|                Behavior Representation in Modeling and Simulation|    |                        |                          |            |          |
+|[CogSci][]|                Annual Conference of the Cognitive Science Society|0.92|2015-07-23 to 2015-07-25|              Pasadena, CA|            |          |
+| [ICCBR][]|                  International Conference on Case-Based Reasoning|    |                        |        Frankfurt, Germany|            |          |
+|  [ICCM][]|                    International Conference on Cognitive Modeling|    |2015-04-09 to 2015-04-11|Groningen, The Netherlands|            |2014-12-08|
+|  [ICDL][]|              International Conference on Development and Learning|    |                        |                          |            |          |
+|  [ICML][]|                      International Conference on Machine Learning|0.95|2015-07-08 to 2015-07-09|             Lille, France|            |2015-02-06|
+| [IJCAI][]|         International Joint Conference on Artificial Intelligence|0.96|2015-07-25 to 2015-07-31|   Buenos Aires, Argentina|  2015-02-08|2015-02-12|
+| [ICKRR][]|International Conference on Knowledge Representation and Reasoning|    |2015-11-20 to 2015-11-21|                          |            |2015-05-20|
+|  [NIPS][]|                             Neural Information Processing Systems|0.98|                        |                          |            |          |
+|  [ICSC][]|                     International Conference on Spatial Cognition|    |2015-09-07 to 2015-09-11|                Rom, Italy|  2015-01-30|          |
+|   [UAI][]|                            Uncertainty in Artificial Intelligence|0.91|                        |                          |            |          |
 
 Recurring workshops / symposia:
 - [Soar Workshop](https://web.eecs.umich.edu/~soar/workshop/)
@@ -31,3 +28,20 @@ Recurring workshops / symposia:
 - [AAAI Spring Symposia](http://www.aaai.org/Symposia/Spring/spring-symposia.php)
 - [AAAI Fall Symposia](http://www.aaai.org/Symposia/Fall/fall-symposia.php)
 - [Michigan Engineering Graduate Symposium](http://gradsymposium.engin.umich.edu/)
+
+[AAAI]: http://www.aaai.org/Conferences/AAAI/aaai15.php
+[AAMAS]: http://aamas2015.cs.umn.edu/
+[ACL]: http://acl2015.org/
+[AGI]: http://agi-conf.org/
+[AIIDE]: http://www.aiide.org/
+[BRIMS]: http://brimsconference.org/
+[CogSci]: http://cognitivesciencesociety.org/conference-future.html
+[ICCBR]: http://www.iccbr.org/
+[ICCM]: http://www.iccm2015.org/
+[ICDL]: http://www.icdl-epirob.org/
+[ICML]: http://icml.cc/2015/
+[IJCAI]: http://ijcai-15.org/
+[ICKRR]: https://www.waset.org/conference/2015/11/paris/ICKRR
+[NIPS]: http://nips.cc/
+[ICSC]: http://www.icsc-rome.org/
+[UAI]: http://www.auai.org/uai2012/
