@@ -33,6 +33,7 @@ Recurring workshops / symposia:
 [AAAI]: http://www.aaai.org/Conferences/AAAI/aaai15.php
 [AAMAS]: http://aamas2015.cs.umn.edu/
 [ACL]: http://acl2015.org/
+[ACS]: http://www.cogsys.org/conference/2015
 [AGI]: http://agi-conf.org/
 [AIIDE]: http://www.aiide.org/
 [BRIMS]: http://brimsconference.org/
