@@ -7,6 +7,7 @@ Updated 2014-09-19
 |  [AAAI][]|                        AAAI Conference on Artificial Intelligence|0.99|2014-07-27 to 2014-07-31|       Quebec City, Canada|  2014-01-31|2014-02-04|
 | [AAMAS][]|                         Autonomous Agents and Multi-Agent Systems|0.76|2015-05-04 to 2015-05-08|          Istanbul, Turkey|  2014-11-12|2014-11-17|
 |   [ACL][]|        Annual Meeting of Association of Computational Linguistics|    |                        |            Beijing, China|            |2014-01-10|
+|   [ACS][]|                                     Advances in Cognitive Systems|    |2015-05-29 to 2015-05-31|               Atlanta, GA|            |2015-02-16|
 |   [AGI][]|                                   Artificial General Intelligence|    |                        |                          |            |          |
 | [AIIDE][]|     Artificial Intelligence and Interactive Digital Entertainment|    |                        |                          |            |          |
 | [BRIMS][]|                Behavior Representation in Modeling and Simulation|    |                        |                          |            |          |
