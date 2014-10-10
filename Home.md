@@ -12,4 +12,4 @@ We intend ultimately to enable the Soar architecture to:
 
 In other words, our intention is for Soar to support all the capabilities required of a general intelligent agent.
 
-For more general information about the **Soar** project, please visit the [Soar home page](http://sitemaker.umich.edu/soar).
+For more general information about the **Soar** project, please visit the [Soar home page](http://soar.eecs.umich.edu).
