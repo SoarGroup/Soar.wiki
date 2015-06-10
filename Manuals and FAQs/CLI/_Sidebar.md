@@ -1,152 +1,154 @@
 [Manuals and FAQs](Documentation)
 
-[cmd-add-wme](cmd-add-wme)
+[Command Index](CommandIndex)
 
-[cmd-alias](cmd-alias)
+[cmd_add_wme](cmd_add_wme)
 
-[cmd-allocate](cmd-allocate)
+[cmd_alias](cmd_alias)
 
-[cmd-capture-input](cmd-capture-input)
+[cmd_allocate](cmd_allocate)
 
-[cmd-cd](cmd-cd)
+[cmd_capture_input](cmd_capture_input)
 
-[cmd-chunk-name-format](cmd-chunk-name-format)
+[cmd_cd](cmd_cd)
 
-[cmd-cli](cmd-cli)
+[cmd_chunk_name_format](cmd_chunk_name_format)
 
-[cmd-clog](cmd-clog)
+[cmd_cli](cmd_cli)
 
-[cmd-command-to-file](cmd-command-to-file)
+[cmd_clog](cmd_clog)
 
-[cmd-default-wme-depth](cmd-default-wme-depth)
+[cmd_command_to_file](cmd_command_to_file)
 
-[cmd-dirs](cmd-dirs)
+[cmd_default_wme_depth](cmd_default_wme_depth)
 
-[cmd-echo-commands](cmd-echo-commands)
+[cmd_dirs](cmd_dirs)
 
-[cmd-echo](cmd-echo)
+[cmd_echo_commands](cmd_echo_commands)
 
-[cmd-edit-production](cmd-edit-production)
+[cmd_echo](cmd_echo)
 
-[cmd-epmem](cmd-epmem)
+[cmd_edit_production](cmd_edit_production)
 
-[cmd-excise](cmd-excise)
+[cmd_epmem](cmd_epmem)
 
-[cmd-explain-backtraces](cmd-explain-backtraces)
+[cmd_excise](cmd_excise)
 
-[cmd-firing-counts](cmd-firing-counts)
+[cmd_explain_backtraces](cmd_explain_backtraces)
 
-[cmd-gds-print](cmd-gds-print)
+[cmd_firing_counts](cmd_firing_counts)
 
-[cmd-gp-max](cmd-gp-max)
+[cmd_gds_print](cmd_gds_print)
 
-[cmd-gp](cmd-gp)
+[cmd_gp_max](cmd_gp_max)
 
-[cmd-help](cmd-help)
+[cmd_gp](cmd_gp)
 
-[cmd-indifferent-selection](cmd-indifferent-selection)
+[cmd_help](cmd_help)
 
-[cmd-init-soar](cmd-init-soar)
+[cmd_indifferent_selection](cmd_indifferent_selection)
 
-[cmd-internal-symbols](cmd-internal-symbols)
+[cmd_init_soar](cmd_init_soar)
 
-[cmd-learn](cmd-learn)
+[cmd_internal_symbols](cmd_internal_symbols)
 
-[cmd-load-library](cmd-load-library)
+[cmd_learn](cmd_learn)
 
-[cmd-ls](cmd-ls)
+[cmd_load_library](cmd_load_library)
 
-[cmd-matches](cmd-matches)
+[cmd_ls](cmd_ls)
 
-[cmd-max-chunks](cmd-max-chunks)
+[cmd_matches](cmd_matches)
 
-[cmd-max-dc-time](cmd-max-dc-time)
+[cmd_max_chunks](cmd_max_chunks)
 
-[cmd-max-elaborations](cmd-max-elaborations)
+[cmd_max_dc_time](cmd_max_dc_time)
 
-[cmd-max-goal-depth](cmd-max-goal-depth)
+[cmd_max_elaborations](cmd_max_elaborations)
 
-[cmd-max-memory-usage](cmd-max-memory-usage)
+[cmd_max_goal_depth](cmd_max_goal_depth)
 
-[cmd-max-nil-output-cycles](cmd-max-nil-output-cycles)
+[cmd_max_memory_usage](cmd_max_memory_usage)
 
-[cmd-memories](cmd-memories)
+[cmd_max_nil_output_cycles](cmd_max_nil_output_cycles)
 
-[cmd-multi-attributes](cmd-multi-attributes)
+[cmd_memories](cmd_memories)
 
-[cmd-numeric-indifferent-mode](cmd-numeric-indifferent-mode)
+[cmd_multi_attributes](cmd_multi_attributes)
 
-[cmd-o-support-mode](cmd-o-support-mode)
+[cmd_numeric_indifferent_mode](cmd_numeric_indifferent_mode)
 
-[cmd-popd](cmd-popd)
+[cmd_o_support_mode](cmd_o_support_mode)
 
-[cmd-port](cmd-port)
+[cmd_popd](cmd_popd)
 
-[cmd-predict](cmd-predict)
+[cmd_port](cmd_port)
 
-[cmd-preferences](cmd-preferences)
+[cmd_predict](cmd_predict)
 
-[cmd-print](cmd-print)
+[cmd_preferences](cmd_preferences)
 
-[cmd-production-find](cmd-production-find)
+[cmd_print](cmd_print)
 
-[cmd-pushd](cmd-pushd)
+[cmd_production_find](cmd_production_find)
 
-[cmd-pwatch](cmd-pwatch)
+[cmd_pushd](cmd_pushd)
 
-[cmd-pwd](cmd-pwd)
+[cmd_pwatch](cmd_pwatch)
 
-[cmd-rand](cmd-rand)
+[cmd_pwd](cmd_pwd)
 
-[cmd-remove-wme](cmd-remove-wme)
+[cmd_rand](cmd_rand)
 
-[cmd-replay-input](cmd-replay-input)
+[cmd_remove_wme](cmd_remove_wme)
 
-[cmd-rete-net](cmd-rete-net)
+[cmd_replay_input](cmd_replay_input)
 
-[cmd-rl](cmd-rl)
+[cmd_rete_net](cmd_rete_net)
 
-[cmd-run](cmd-run)
+[cmd_rl](cmd_rl)
 
-[cmd-save-backtraces](cmd-save-backtraces)
+[cmd_run](cmd_run)
 
-[cmd-select](cmd-select)
+[cmd_save_backtraces](cmd_save_backtraces)
 
-[cmd-set-library-location](cmd-set-library-location)
+[cmd_select](cmd_select)
 
-[cmd-set-stop-phase](cmd-set-stop-phase)
+[cmd_set_library_location](cmd_set_library_location)
 
-[cmd-smem](cmd-smem)
+[cmd_set_stop_phase](cmd_set_stop_phase)
 
-[cmd-soarnews](cmd-soarnews)
+[cmd_smem](cmd_smem)
 
-[cmd-source](cmd-source)
+[cmd_soarnews](cmd_soarnews)
 
-[cmd-sp](cmd-sp)
+[cmd_source](cmd_source)
 
-[cmd-srand](cmd-srand)
+[cmd_sp](cmd_sp)
 
-[cmd-stats](cmd-stats)
+[cmd_srand](cmd_srand)
 
-[cmd-stop-soar](cmd-stop-soar)
+[cmd_stats](cmd_stats)
 
-[cmd-time](cmd-time)
+[cmd_stop_soar](cmd_stop_soar)
 
-[cmd-timers](cmd-timers)
+[cmd_time](cmd_time)
 
-[cmd-unalias](cmd-unalias)
+[cmd_timers](cmd_timers)
 
-[cmd-verbose](cmd-verbose)
+[cmd_unalias](cmd_unalias)
 
-[cmd-version](cmd-version)
+[cmd_verbose](cmd_verbose)
 
-[cmd-waitsnc](cmd-waitsnc)
+[cmd_version](cmd_version)
 
-[cmd-warnings](cmd-warnings)
+[cmd_waitsnc](cmd_waitsnc)
 
-[cmd-watch-wmes](cmd-watch-wmes)
+[cmd_warnings](cmd_warnings)
 
-[cmd-watch](cmd-watch)
+[cmd_watch_wmes](cmd_watch_wmes)
 
-[cmd-wma](cmd-wma)
+[cmd_watch](cmd_watch)
+
+[cmd_wma](cmd_wma)
 
