@@ -1,4 +1,4 @@
-[Manuals and FAQs](Documentation)
+[Soar Wiki Home](Home)
 
 [Command Index](CommandIndex)
 
