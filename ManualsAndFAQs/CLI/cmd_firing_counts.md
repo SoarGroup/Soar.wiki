@@ -17,9 +17,10 @@ firing-counts production_name
 ## Options
 
 If given, an option can take one of two forms -- an integer or a production name:
+
 | `n` | List the top `n` productions. If `n` is 0, only the productions which haven't fired are listed |
-|:----|:-----------------------------------------------------------------------------------------------|
-| `production_name ` | Print how many times the production has fired                                                  |
+|:----|:----|
+| `production_name ` | Print how many times the production has fired |
 
 ## Description
 
