@@ -45,7 +45,7 @@ identifier.
 When an identifier and the `--object` flag are specified, Soar prints the
 preferences / WME support for all WMEs comprising the specified identifier.
 
-For the time being, [cmd\_numeric\_indifferent\_mode
+For the time being, [\_numeric\_indifferent\_mode
 numeric-indifferent] preferences are listed under the heading `binary
 indifferents:`.
 

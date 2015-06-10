@@ -23,4 +23,4 @@ to query the current setting.
 
 ## See Also
 
-[watch](cmd_watch.md)
+[watch](_watch)

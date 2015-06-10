@@ -27,4 +27,4 @@ defaulting to 0 if none exist.
 
 ## See Also
 
-[rl](cmd_rl.md) [indifferent-selection](cmd_indifferent_selection.md)
+[rl](_rl) [indifferent-selection](_indifferent_selection)

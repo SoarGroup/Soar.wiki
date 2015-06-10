@@ -28,4 +28,4 @@ when 1000 are made and return an error.
 
 ## See Also
 
-[sp](cmd_sp.md) [gp](cmd_gp.md)
+[sp](_sp) [gp](_gp)

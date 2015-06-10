@@ -103,5 +103,5 @@ sp {blocks*create-problem-space
 
 ## See Also
 
-[excise](cmd_excise.md) [learn](cmd_learn.md)
-[watch](cmd_watch.md)
+[excise](_excise) [learn](_learn)
+[watch](_watch)

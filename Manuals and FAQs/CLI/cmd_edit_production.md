@@ -31,4 +31,4 @@ edit-production my*production*name
 
 ## See Also
 
-[sp](cmd_sp.md)
+[sp](_sp)

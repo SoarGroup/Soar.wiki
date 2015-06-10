@@ -55,4 +55,4 @@ Does not log everything when structured output is selected.
 
 ## See also
 
-[command-to-file](cmd_command_to_file.md)
+[command-to-file](_command_to_file)

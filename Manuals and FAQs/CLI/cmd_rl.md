@@ -111,4 +111,4 @@ The .svg format works better for large traces.
 
 ## See Also
 
-[excise](cmd_excise.md) [print](cmd_print.md) [watch](cmd_watch.md)
+[excise](_excise) [print](_print) [watch](_watch)

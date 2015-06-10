@@ -44,4 +44,4 @@ select
 
 ## See Also
 
-[predict](cmd_predict.md)
+[predict](_predict)

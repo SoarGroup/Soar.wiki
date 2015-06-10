@@ -71,7 +71,7 @@ Statistics about the time spent executing the decision cycle and number of
 productions fired are also collected and reported by `--max` in this manner.
 `--reset` zeros out these statistics so that new maximums can be recorded for
 future runs. The numbers are also zeroed out with a call to
-[init-soar](cmd_init_soar.md).
+[init-soar](_init_soar).
 
 The `--track` argument starts tracking the same stats as the `--max` argument
 but records all data for each cycle instead of the maximum values. This data
@@ -143,5 +143,5 @@ ctf stats.csv stats --cycle-csv
 
 ## See Also
 
-[timers](cmd_timers.md) [init-soar](cmd_init_soar.md)
-[command-to-file](cmd_command_to_file.md)
+[timers](_timers) [init-soar](_init_soar)
+[command-to-file](_command_to_file)

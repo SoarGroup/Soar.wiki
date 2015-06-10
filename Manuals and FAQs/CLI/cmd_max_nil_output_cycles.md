@@ -18,7 +18,7 @@ max-nil-output-cycles [n]
 
 This command sets and prints the maximum number of nil output cycles (output
 cycles that put nothing on the output link) allowed when
-[running](cmd_run.md) using run-til-output (`run --output`). If
+[running](_run) using run-til-output (`run --output`). If
 `n` is not given, this command prints the current number of nil-output-cycles
 allowed. If `n` is given, it must be a positive integer and is used to reset
 the maximum number of allowed nil output cycles.
@@ -44,4 +44,4 @@ max-nil-output-cycles 25
 
 ## See Also
 
-[run](cmd_run.md)
+[run](_run)

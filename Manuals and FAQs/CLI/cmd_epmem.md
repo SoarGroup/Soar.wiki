@@ -239,4 +239,4 @@ of an identifier in working memory, which is possibly more useful for interactiv
 
 ## See Also
 
-[watch](cmd_watch.md) [wma](cmd_wma.md)
+[watch](_watch) [wma](_wma)

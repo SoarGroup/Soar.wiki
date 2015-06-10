@@ -73,4 +73,4 @@ production-find --rhs (<j> ^* <volume>)
 
 ## See Also
 
-[sp](cmd_sp.md)
+[sp](_sp)

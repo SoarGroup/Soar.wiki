@@ -24,4 +24,4 @@ its prediction.
 
 ## See Also
 
-[select](cmd_select.md)
+[select](_select)

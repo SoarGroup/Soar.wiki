@@ -26,10 +26,10 @@ reloading later.
 
 This command may be used to start and stop the recording of input function
 commands as created by an external simulation. Commands are recorded decision
-cycle by decision cycle. Use the command [replay-input](cmd_replay_input.md) to replay the sequence.
+cycle by decision cycle. Use the command [replay-input](_replay_input) to replay the sequence.
 
 Note that this command seeds the random number generator and writes the seed to
 the capture file.
 
 ## See Also
-[replay-input](cmd_replay_input.md)
+[replay-input](_replay_input)

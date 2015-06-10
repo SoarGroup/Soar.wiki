@@ -32,4 +32,4 @@ echo This is the first run with disks = 12
 
 ## See Also
 
-[clog](cmd_clog.md)
+[clog](_clog)

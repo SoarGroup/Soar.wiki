@@ -92,7 +92,7 @@ for each file.
 
 ## See Also
 
-[cd](cmd_cd.md) [dirs](cmd_dirs.md)
-[ls](cmd_ls.md)
-[pushd](cmd_pushd.md) [popd](cmd_popd.md)
-[pwd](cmd_pwd.md)
+[cd](_cd) [dirs](_dirs)
+[ls](_ls)
+[pushd](_pushd) [popd](_popd)
+[pwd](_pwd)

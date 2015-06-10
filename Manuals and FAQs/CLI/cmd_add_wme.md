@@ -68,4 +68,4 @@ side effects.
 
 ## See Also
 
-[remove-wme](cmd_remove_wme.md)
+[remove-wme](_remove_wme)

@@ -22,11 +22,11 @@ backtracing information (from chunks and justifications) is saved.
 When save-backtraces is set to `off`, backtracing information is not saved and
 explanations of the chunks and justifications that are formed can not be
 retrieved. When save-backtraces is set to `on`, backtracing information can be
-retrieved by using the [cmd\_explain\_backtraces
+retrieved by using the [\_explain\_backtraces
 explain-backtraces] command. Saving backtracing information may slow down the
 execution of your Soar program, but it can be a very useful tool in
 understanding how chunks are formed.
 
 ## See Also
 
-[explain-backtraces](cmd_explain_backtraces.md)
+[explain-backtraces](_explain_backtraces)

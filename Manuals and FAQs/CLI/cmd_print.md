@@ -42,7 +42,7 @@ print [options] identifier|timetag|pattern
 
 ### Printing items in working memory
 
-| `-d, --depth n` | This option overrides the default printing depth (see the [default-wme-depth](cmd_default_wme_depth.md) command for more detail). |
+| `-d, --depth n` | This option overrides the default printing depth (see the [default-wme-depth](_default_wme_depth) command for more detail). |
 |:----------------|:----------------------------------------------------------------------------------------------------------------------------------|
 | `-e, --exact`   | Print only the wmes that match the pattern                                                                                        |
 | `-i, --internal` | items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags and activation, rather than the objects. |
@@ -70,7 +70,7 @@ used, in which case the wmes themselves are printed.
 (identifier ^attribute value [activation] [+])
 ```
 
-The activation value is only printed if activation is turned on. See [wma](cmd_wma.md).
+The activation value is only printed if activation is turned on. See [wma](_wma).
 
 The pattern is surrounded by parentheses. The `identifier`, `attribute`, and
 `value` must be valid Soar symbols or the wildcard symbol `*` which matches all
@@ -125,4 +125,4 @@ print s1 --depth 2 --tree
 
 ## See Also
 
-[default-wme-depth](cmd_default_wme_depth.md) [wma](cmd_wma.md)
+[default-wme-depth](_default_wme_depth) [wma](_wma)

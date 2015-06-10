@@ -19,7 +19,7 @@ List the contents of the working directory.
 
 ## See Also
 
-[cd](cmd_cd.md) [dirs](cmd_dirs.md)
-[pushd](cmd_pushd.md)
-[popd](cmd_popd.md) [source](cmd_source.md)
-[pwd](cmd_pwd.md)
+[cd](_cd) [dirs](_dirs)
+[pushd](_pushd)
+[popd](_popd) [source](_source)
+[pwd](_pwd)

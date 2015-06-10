@@ -16,7 +16,7 @@ excise options
 
 ## Options
 
-| `-a, --all` | Remove all productions from memory **and** perform an [init-soar](cmd_init_soar.md) command |
+| `-a, --all` | Remove all productions from memory **and** perform an [init-soar](_init_soar) command |
 |:------------|:--------------------------------------------------------------------------------------------|
 | `-c, --chunks` | Remove all chunks (learned productions) and justifications from memory                      |
 | `-d, --default` | Remove all default productions (`:default`) from memory                                     |
@@ -41,7 +41,7 @@ This command removes the production `my*first*production` and all chunks:
 excise my*first*production --chunks
 ```
 
-This removes all productions and does an [cmd\_init\_soar
+This removes all productions and does an [\_init\_soar
 init-soar]:
 
 ```
@@ -50,4 +50,4 @@ excise --all
 
 ## See Also
 
-[init-soar](cmd_init_soar.md)
+[init-soar](_init_soar)

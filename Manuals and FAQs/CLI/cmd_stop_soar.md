@@ -31,7 +31,7 @@ pressing a button on a Graphical User Interface (GUI).
 
 ## See Also
 
-[run](cmd_run.md)
+[run](_run)
 
 ## Warnings
 

@@ -23,9 +23,9 @@ allows a Soar program that has been halted to be reset and start its execution
 from the beginning.
 
 init-soar does not remove any productions from production memory; to do this,
-use the [excise](cmd_excise.md) command. Note however, that all
+use the [excise](_excise) command. Note however, that all
 justifications will be removed because they will no longer be supported.
 
 ## See Also
 
-[excise](cmd_excise.md)
+[excise](_excise)

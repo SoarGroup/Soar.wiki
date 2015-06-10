@@ -128,4 +128,4 @@ Level one
 
 ## See Also
 
-[print](cmd_print.md)
+[print](_print)

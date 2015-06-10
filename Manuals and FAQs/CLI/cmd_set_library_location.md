@@ -21,4 +21,4 @@ command-names file for help to work.
 
 ## See Also
 
-[help](cmd_help.md)
+[help](_help)
