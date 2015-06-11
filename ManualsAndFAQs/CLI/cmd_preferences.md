@@ -1,20 +1,20 @@
-# preferences
+## preferences
 
 Examine details about the preferences that support the specified _identifier_
 and _attribute_.
 
-## Synopsis
+### Synopsis
 
 ```
 preferences [options] [identifier [attribute]]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `pref` | `preferences` |
 |:-------|:--------------|
 
-## Options
+### Options
 
 | `-0, -n, --none` | Print just the preferences themselves |
 |:-----------------|:--------------------------------------|
@@ -25,7 +25,7 @@ preferences [options] [identifier [attribute]]
 | `identifier`     | Must be an existing Soar object _identifier_. |
 | `attribute`      | Must be an existing _attribute_ of the specified _identifier_. |
 
-## Description
+### Description
 
 The preferences command prints all the preferences for the given object
 identifier and attribute. If identifier and attribute are not specified, they
@@ -54,7 +54,7 @@ print the timetags. To change this, the kernel can be recompiled with
 `DO_TOP_LEVEL_REF_CTS`, but this has other consequences (see comments in
 `kernel.h`).
 
-## Examples
+### Examples
 
 This example prints the preferences on `(S1 ^operator)` and the production
 names which created the preferences:

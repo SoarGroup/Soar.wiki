@@ -1,14 +1,14 @@
-# command-to-file
+## command-to-file
 
 Dump the printed output and results of a command to a file.
 
-## Synopsis
+### Synopsis
 
 ```
 command-to-file [-a] filename command [args]
 ```
 
-## Options
+### Options
 
 | `-a, --append` | Append if file exists. |
 |:---------------|:-----------------------|
@@ -16,7 +16,7 @@ command-to-file [-a] filename command [args]
 | `command`      | The command to log     |
 | `args`         | Arguments for command  |
 
-## Description
+### Description
 
 This command logs a single command. It is almost equivalent to opening a log
 using [clog](_clog), running the command, then closing the
@@ -28,6 +28,6 @@ instance of multiple logs.
 
 This command echos output both to the screen and to a file, just like clog.
 
-## See also
+### See also
 
 [clog](_clog)

@@ -1,20 +1,20 @@
-# o-support-mode
+## o-support-mode
 
 Choose experimental variations of o-support.
 
-## Synopsis
+### Synopsis
 
 ```
 o-support-mode [n]
 ```
 
-## Options
+### Options
 
 | `3` | Mode 3 is the same as mode 2 except that operator elaborations (adding attributes to operators) now get i-support even though you have to test the operator to elaborate an operator. In cases where the rule mixes support types, support defaults to o-support (and a warning is printed). |
 |:----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `4` | Mode 4 is the default. It is the same as mode 3 except where a rule mixes support types, support defaults to i-support (and a warning is still printed).                                                                                                                                     |
 
-## Description
+### Description
 
 The o-support-mode command is used to control the way that o-support is
 determined for preferences. Only o-support modes 3 & 4 are valid (other modes

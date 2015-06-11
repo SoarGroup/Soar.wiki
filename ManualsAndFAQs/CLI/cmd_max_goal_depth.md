@@ -1,19 +1,19 @@
-# max-goal-depth
+## max-goal-depth
 
 Limit the sub-state stack depth.
 
-## Synopsis
+### Synopsis
 
 ```
 max-goal-depth [n]
 ```
 
-## Options
+### Options
 
 | `n` | Maximum depth of sub-states allowed. |
 |:----|:-------------------------------------|
 
-## Description
+### Description
 
 The max-goal-depth command is used to limit the maximum depth of sub-states.
 The initial value of this variable is 100; allowable settings are any integer greater than 0.

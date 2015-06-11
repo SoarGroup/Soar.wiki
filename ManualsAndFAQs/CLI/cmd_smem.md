@@ -1,8 +1,8 @@
-# smem
+## smem
 
 Control the behavior of semantic memory.
 
-## Synopsis
+### Synopsis
 
 ```
 smem
@@ -19,7 +19,7 @@ smem -v|--viz [<lti>] [<depth>]
 smem -b|--backup <file name>
 ```
 
-## Options
+### Options
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -38,20 +38,20 @@ smem -b|--backup <file name>
 | `-v, --viz` | Print semantic store in graphviz format |
 | `-b, --backup` | Creates a backup of the semantic database on disk |
 
-## Description
+### Description
 
 The `smem` command changes the behavior of and displays information
 about semantic memory.  The command `watch --smem` displays additional
 trace information for semantic memory not controlled by this command.
 
-### Parameters
+#### Parameters
 
 Due to the large number of parameters, the `smem` command uses the
 `--get|--set <parameter> <value>` convention rather than individual
 switches for each parameter.  Running `smem` without any switches
 displays a summary of the parameter settings.
 
-#### Main Parameters
+##### Main Parameters
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
 | `append`      | Controls whether database is overwritten or appended when opening or re-initializing | `on`, `off`         | `off`       |
@@ -106,7 +106,7 @@ The `merge` parameter controls how the augmentations of retrieved long-term iden
 
 The `mirroring` parameter controls a useful form of automatic encoding. If enabled (`on`), all changes to long-term identifiers (LTIs) in working memory are "mirrored" to semantic memory (assuming the LTI in working memory has at least one augmentation - i.e. no accidental clearing). The `mirrors` statistic is incremented for each LTI that is updated in this way.
 
-#### Activation Parameters
+##### Activation Parameters
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
 | `activation-mode` | Sets the ordering bias for retrievals that match more than one memory | `recency`, `frequency`, `base-level` | `recency`   |
@@ -118,7 +118,7 @@ The `mirroring` parameter controls a useful form of automatic encoding. If enabl
 
 If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set.
 
-#### Performance Parameters
+##### Performance Parameters
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
 | `cache-size`  | Number of memory pages used in the SQLite cache | 1, 2, ...           | 10000       |
@@ -138,7 +138,7 @@ lock can be relinquished by setting the database to memory or another
 database and issuing init-soar/`smem --init` or by shutting down
 the Soar kernel.
 
-### Statistics
+#### Statistics
 
 Semantic memory tracks statistics over the lifetime of the agent.
 These can be accessed using `smem --stats <statistic>`.  Running
@@ -159,7 +159,7 @@ Available statistics are:
 | `retrieves` | Retrieves | Number of times the **retrieve** command has been issued |
 | `stores` | Stores    | Number of times the **store** command has been issued |
 
-### Timers
+#### Timers
 
 Semantic memory also has a set of internal timers that record the
 durations of certain operations.  Because fine-grained timing can
@@ -196,7 +196,7 @@ Level three
 |:----------|:----------------|
 | three\_activation | Recency information maintenance |
 
-### Manual Storage
+#### Manual Storage
 
 Concepts can be manually added to the semantic store using the
 `smem --add <concept>`
@@ -219,7 +219,7 @@ example will add a new concept (represented by the temporary
 "arithmetic" variable) with three children.  Each child will be its
 own concept with two constant attribute/value pairs.
 
-### Manual Removal
+#### Manual Removal
 
 Part or all of the information in the semantic store of some LTI can be manually removed from the semantic store using the
 
@@ -258,7 +258,7 @@ smem -r {(@W34 ^bad-attribute ^bad-attribute-2)} force
 ```
 Suppose that LTI `@W34` did not contain `bad-attribute`.  The above example would remove `bad-attribute-2` even though it would indicate an error (having not found `bad-attribute`).
 
-### Manual Query
+#### Manual Query
 
 Queries for LTIs in the semantic store that match some cue can be initialized external to an agent using the
 `smem --query <cue> [<num>]`
@@ -274,7 +274,7 @@ The additional option of `<num>` will trigger the display of the top `<num>` mos
 
 The result of a manual query is either to print that no LTIs could be found or to print the information associated with LTIs that were found in the `smem --print <lti>` format.
 
-### History
+#### History
 
 When the activation-mode of a semantic store is set to base-level, some history of activation events is stored for each LTI.  This history of when some LTI was activated can be displayed:
 ```
@@ -282,7 +282,7 @@ When the activation-mode of a semantic store is set to base-level, some history 
 ```
 In the event that semantic memory is not using base-level activation, `history` will mimic `print`.
 
-### Visualization
+#### Visualization
 
 When debugging agents using semantic memory it is often useful to
 inspect the contents of the semantic store.  Running
@@ -291,6 +291,6 @@ will output the concept rooted at `<ltid>` to depth `<depth>` in
 graphviz format, including long-term identifier activation levels.  If `<ltid>` is omitted, the entire contents of the semantic store are outputted.  For more information on
 this format and visualization tools, see http://www.graphviz.org. The `smem --print` option has the same syntax, but outputs text that is similar to using the `print` command to get the substructure of an identifier in working memory, which is possibly more useful for interactive debugging.
 
-## See Also
+### See Also
 
 [watch](_watch)

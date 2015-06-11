@@ -1,26 +1,26 @@
-# print
+## print
 
 Print items in working memory or production memory.
 
-## Synopsis
+### Synopsis
 
 ```
 print [options] [production_name]
 print [options] identifier|timetag|pattern
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `p` | `print` |
 |:----|:--------|
 | `pc` | `print --chunks` |
 | `wmes` | `print --internal` |
 
-## Options
+### Options
 
-### Printing items in production memory
+#### Printing items in production memory
 
-#### What productions to print:
+##### What productions to print:
 
 | `-a, --all` | print the names of all productions currently loaded |
 |:------------|:----------------------------------------------------|
@@ -32,7 +32,7 @@ print [options] identifier|timetag|pattern
 | `-u, --user` | print the names of all user productions currently loaded |
 | `production_name` | print the production named `production-name`        |
 
-#### How to print the productions:
+##### How to print the productions:
 
 | `-f, --full` | When printing productions, print the whole production. This is the default when printing a named production. |
 |:-------------|:-------------------------------------------------------------------------------------------------------------|
@@ -40,7 +40,7 @@ print [options] identifier|timetag|pattern
 | `-i, --internal` | items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form. |
 | `-n, --name` | When printing productions, print only the name and not the whole production. This is the default when printing any category of productions, as opposed to a named production. |
 
-### Printing items in working memory
+#### Printing items in working memory
 
 | `-d, --depth n` | This option overrides the default printing depth (see the [default-wme-depth](_default_wme_depth) command for more detail). |
 |:----------------|:----------------------------------------------------------------------------------------------------------------------------------|
@@ -52,14 +52,14 @@ print [options] identifier|timetag|pattern
 | `pattern`       | print the object whose working memory elements matching the given `pattern`. See Description for more information on printing objects matching a specific `pattern`. |
 | `timetag`       | print the object in working memory with the given `timetag`                                                                       |
 
-### Printing the current subgoal stack
+#### Printing the current subgoal stack
 
 | `-s, --stack` | Specifies that the Soar goal stack should be printed. By default this includes both states and operators. |
 |:--------------|:----------------------------------------------------------------------------------------------------------|
 | `-o, --operators` | When printing the stack, print only _operators_.                                                          |
 | `-S, --states` | When printing the stack, print only _states_.                                                             |
 
-## Description
+### Description
 
 The print command is used to print items from production memory or working
 memory. It can take several kinds of arguments. When printing items from
@@ -79,7 +79,7 @@ preferences. If wildcards are included, an object will be printed for each
 pattern match, even if this results in the same object being printed multiple
 times.
 
-## Examples
+### Examples
 
 Print the objects in working memory (and their timetags) which have wmes with
 identifier `s1` and value `v2` (note: this will print the entire `s1` object
@@ -123,6 +123,6 @@ print s1 --depth 2 --tree
 (S1 ^type state)
 ```
 
-## See Also
+### See Also
 
 [default-wme-depth](_default_wme_depth) [wma](_wma)

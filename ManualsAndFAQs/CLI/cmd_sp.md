@@ -1,19 +1,19 @@
-# sp
+## sp
 
 Define a Soar production.
 
-## Synopsis
+### Synopsis
 
 ```
 sp {production_body}
 ```
 
-## Options
+### Options
 
 | `production_body` | A Soar production. |
 |:------------------|:-------------------|
 
-## Description
+### Description
 
 The sp command creates a new production and loads it into production memory.
 `production_body` is a single argument parsed by the Soar kernel, so it should
@@ -54,7 +54,7 @@ identifying/updating Soar-RL rules, as well as to make it easy for the agent
 programmer to add/maintain RL capabilities within an agent. See the Soar-RL
 Manual for further details.
 
-### RULE FLAGS
+#### RULE FLAGS
 
 The optional FLAGs are given below. Note that these switches are preceeded by a
 colon instead of a dash -- this is a Soar parser convention.
@@ -89,7 +89,7 @@ actions of the production --- this is not proper coding style. The `o-support`
 and `no-support` flags are included to help with debugging, but should not be
 used in a standard Soar program.
 
-## Examples
+### Examples
 
 ```
 sp {blocks*create-problem-space
@@ -101,7 +101,7 @@ sp {blocks*create-problem-space
 }
 ```
 
-## See Also
+### See Also
 
 [excise](_excise) [learn](_learn)
 [watch](_watch)

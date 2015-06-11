@@ -1,20 +1,20 @@
-# waitsnc
+## waitsnc
 
 Generate a wait state rather than a state-no-change impasse.
 
-## Synopsis
+### Synopsis
 
 ```
 wait -[e|d]
 ```
 
-## Options
+### Options
 
 | `-e, --enable, --on` | Turns a state-no-change into a `wait` state. |
 |:---------------------|:---------------------------------------------|
 | `-d, --disable, --off` | Default. A state-no-change generates an impasse. |
 
-## Description
+### Description
 
 In some systems, espcially those that model expert (fully chunked) knowledge, a
 state-no-change may represent a _wait state_ rather than an impasse.  The

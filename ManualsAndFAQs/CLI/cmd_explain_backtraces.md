@@ -1,26 +1,26 @@
-# explain-backtraces
+## explain-backtraces
 
 Print information about chunk and justification backtraces.
 
-## Synopsis
+### Synopsis
 
 ```
 explain-backtraces [options] [prod_name]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `eb` | `explain-backtraces` |
 |:-----|:---------------------|
 
-## Options
+### Options
 
 | `prod_name` | List all conditions and grounds for the chunk or justification. |
 |:------------|:----------------------------------------------------------------|
 | `-c, --condition` | Explain why condition number `n` is in the chunk or justification. |
 | `-f, --full` | Print the full backtrace for the named production               |
 
-## Description
+### Description
 
 This command provides some interpretation of backtraces generated during
 chunking.
@@ -48,7 +48,7 @@ justifications for which backtracing information is available.
 
 Use with no arguments to list all productions that can be "explained."
 
-## Examples
+### Examples
 
 Examining the chunk `chunk-65*d13*tie*2` generated in a water-jug task:
 
@@ -104,6 +104,6 @@ production selection*select*failure-evaluation-becomes-reject-preference to matc
 A result to be generated.
 ```
 
-## See Also
+### See Also
 
 [save-backtraces](_save_backtraces)

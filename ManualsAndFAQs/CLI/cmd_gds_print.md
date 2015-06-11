@@ -1,19 +1,19 @@
-# gds-print
+## gds-print
 
 Print the WMEs in the goal dependency set for each goal.
 
-## Synopsis
+### Synopsis
 
 ```
 gds-print
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `gds_print` | `gds-print` |
 |:------------|:------------|
 
-## Description
+### Description
 
 The Goal Dependency Set (GDS) is described in an appendix of the Soar manual.
 This command is a debugging command for examining the GDS for each goal in the
@@ -25,7 +25,7 @@ determine why subgoals are disappearing unexpectedly: often something has
 changed in the goal dependency set, causing a subgoal to be regenerated prior
 to producing a result.
 
-## Warnings
+### Warnings
 
 gds-print is horribly inefficient and should not generally be used except when
 something is going wrong and you need to examine the Goal Dependency Set.

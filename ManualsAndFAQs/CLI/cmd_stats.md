@@ -1,19 +1,19 @@
-# stats
+## stats
 
 Print information on Soar's runtime statistics.
 
-## Synopsis
+### Synopsis
 
 ```
 stats [options]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `st` | `stats` |
 |:-----|:--------|
 
-## Options
+### Options
 
 | `-m, --memory` | report usage for Soar's memory pools |
 |:---------------|:-------------------------------------|
@@ -27,7 +27,7 @@ stats [options]
 | `-C, --cycle-csv` | print out collected per-cycle maximum statistics saved by `--track` in comma-separated form |
 | `-S, --sort N` | sort the tracked cycle stats by column number `N`, see table below |
 
-### Tracked Cycle Stats Columns
+#### Tracked Cycle Stats Columns
 
 For use with `--sort` option. **Negative values sorts descending.**
 
@@ -38,7 +38,7 @@ For use with `--sort` option. **Negative values sorts descending.**
 | `3, -3` | Sort by WM changes (use negative for descending) |
 | `4, -4` | Sort by production firings (use negative for descending) |
 
-## Description
+### Description
 
 This command prints Soar internal statistics. The argument indicates the
 component of interest, `--system` is used by default.
@@ -80,7 +80,7 @@ the data with `--cycle`, it may be sorted using the `--sort` argument and a
 column integer. Use negative numbers for descending sort. Issue `--stop-track`
 to reset and clear this data.
 
-### A Note on Timers
+#### A Note on Timers
 
 The current implementation of Soar uses a number of timers to provide
 time-based statistics for use in the stats command calculations. These timers
@@ -112,7 +112,7 @@ two values will also increase. For those concerned about the performance cost
 of the timers, all the run time timing calculations can be compiled out of the
 code by defining `NO_TIMING_STUFF` (in `kernel.h`) before compilation.
 
-## Examples
+### Examples
 
 Track per-cycle stats then print them out using default sort:
 
@@ -141,7 +141,7 @@ Save per-cycle stats to file `stats.csv`
 ctf stats.csv stats --cycle-csv
 ```
 
-## See Also
+### See Also
 
 [timers](_timers) [init-soar](_init_soar)
 [command-to-file](_command_to_file)

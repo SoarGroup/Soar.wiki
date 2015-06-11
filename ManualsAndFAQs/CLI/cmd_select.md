@@ -1,14 +1,14 @@
-# select
+## select
 
 Force the next selected operator
 
-## Synopsis
+### Synopsis
 
 ```
 select id
 ```
 
-## Options
+### Options
 
 If no "id" is supplied, currently "select"ed operator (if applicable) is
 displayed
@@ -16,7 +16,7 @@ displayed
 | `id` | case-insensitive operator id of the operator to be selected in the next decision phase |
 |:-----|:---------------------------------------------------------------------------------------|
 
-## Description
+### Description
 
 The select command will force the selection of an operator, whose id is
 supplied as an argument, during the next decision phase. If the argument is not
@@ -27,7 +27,7 @@ preferences. If select is called with no id argument, the command returns the
 operator id currently forced for selection (by a previous call to select), if
 one exists.
 
-## Examples
+### Examples
 
 Assuming operator "O2" is a valid operator, this would select it as the next
 operator to be selected:
@@ -42,6 +42,6 @@ After this command, issuing just "select" will get "O2" as a return:
 select
 ```
 
-## See Also
+### See Also
 
 [predict](_predict)

@@ -1,8 +1,8 @@
-# clog
+## clog
 
 Record all user-interface input and output to a file.
 
-## Synopsis
+### Synopsis
 
 ```
 clog -[Ae] filename
@@ -10,7 +10,7 @@ clog -a string
 clog [-cdoq]
 ```
 
-## Options
+### Options
 
 | `filename` | Open filename and begin logging. |
 |:-----------|:---------------------------------|
@@ -19,7 +19,7 @@ clog [-cdoq]
 | `-q, --query` | Returns open if logging is active or closed if logging is not active. |
 | `-A, --append, -e, --existing` | Opens existing log file named `filename` and logging is added at the end of the file. |
 
-## Description
+### Description
 
 The `clog` command allows users to save all user-interface input and output to
 a file. When Soar is logging to a file, everything typed by the user and
@@ -29,7 +29,7 @@ Invoke `clog` with no arguments (or with `-q`) to query the current logging
 status. Pass a filename to start logging to that file (relative to the command
 line interface's home directory). Use the `close` option to stop logging.
 
-## Examples
+### Examples
 
 To initiate logging and place the record in foo.log:
 
@@ -49,10 +49,10 @@ To terminate logging and close the open log file:
 clog -c
 ```
 
-## Known Issues
+### Known Issues
 
 Does not log everything when structured output is selected.
 
-## See also
+### See also
 
 [command-to-file](_command_to_file)

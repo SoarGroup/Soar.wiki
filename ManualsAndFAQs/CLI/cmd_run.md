@@ -1,21 +1,21 @@
-# run
+## run
 
 Begin Soar's execution cycle.
 
-## Synopsis
+### Synopsis
 
 ```
 run -[d|e|o|p][g][u|n][s] [count] [-i e|p|d|o]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `d` | `run -d 1` |
 |:----|:-----------|
 | `e` | `run -e 1` |
 | `step` | `run 1`    |
 
-## Options
+### Options
 
 | `-d, --decision` | Run Soar for count decision cycles. |
 |:-----------------|:------------------------------------|
@@ -29,7 +29,7 @@ run -[d|e|o|p][g][u|n][s] [count] [-i e|p|d|o]
 | `-i, --interleave` | Support round robin execution across agents at a finer grain than the run-size parameter. `e` = elaboration, `p` = phase, `d` = decision, `o` = output |
 | `-g, --goal`     | Run agent until a goal retracts     |
 
-### Deprecated Options
+#### Deprecated Options
 
 These may be reimplemented in the future.
 
@@ -37,7 +37,7 @@ These may be reimplemented in the future.
 |:-------------|:-----------------------------------------------------|
 | `--state`    | Run Soar until the nth time a state is selected.     |
 
-## Description
+### Description
 
 The run command starts the Soar execution cycle or continues any execution that
 was temporarily stopped. The default behavior of run, with no arguments, is to
@@ -79,7 +79,7 @@ Some use cases include:
 | `run`        | runs all agents and the environment    |
 | `run --noupdate` | runs all agents but not the environment |
 
-## Setting an interleave size
+### Setting an interleave size
 
 When there are multiple agents running within the same process, it may be
 useful to keep agents more closely aligned in their execution cycle than the
@@ -94,7 +94,7 @@ even though the run command issued is for 5 decisions. Some use cases include:
 The `interleave` parameter must always be equal to or smaller than the
 specified run parameter.
 
-### Note
+#### Note
 
 If Soar has been stopped due to a `halt` action, an
 [init-soar](_init_soar) command must be issued before Soar

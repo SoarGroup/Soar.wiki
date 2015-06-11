@@ -1,14 +1,14 @@
-# set-stop-phase
+## set-stop-phase
 
 Controls the phase where agents stop when running by decision.
 
-## Synopsis
+### Synopsis
 
 ```
 set-stop-phase -[ABadiop]
 ```
 
-## Options
+### Options
 
 Options `-A` and `-B` are optional and mutually exclusive. If not specified,
 the default is `-B`.
@@ -26,7 +26,7 @@ With no options, reports the current stop phase.
 | `-o, --output` | Select the output phase.    |
 | `-p, --proposal` | Select the proposal phase.  |
 
-## Description
+### Description
 
 When running by decision cycle it can be helpful to have agents stop at a
 particular point in its execution cycle. This command allows the user to
@@ -42,7 +42,7 @@ the output phase, however you like to think of it).
 
 Setting the stop phase applies to all agents.
 
-## Examples
+### Examples
 
 ```
 set-stop-phase -Bi                 // stop before input phase

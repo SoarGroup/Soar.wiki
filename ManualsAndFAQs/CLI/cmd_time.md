@@ -1,15 +1,15 @@
-# time
+## time
 
 Use a default system clock timer to record the wall time required while
 executing a command.
 
-## Synopsis
+### Synopsis
 
 ```
 time command [arguments]
 ```
 
-## Options
+### Options
 
 | `command` | The command to execute. |
 |:----------|:------------------------|

@@ -1,14 +1,14 @@
-# production-find
+## production-find
 
 Find productions by condition or action patterns.
 
-## Synopsis
+### Synopsis
 
 ```
 production-find [-lrs[n|c]] pattern
 ```
 
-## Options
+### Options
 
 | `-c, --chunks` | Look _only_ for chunks that match the pattern. |
 |:---------------|:-----------------------------------------------|
@@ -18,7 +18,7 @@ production-find [-lrs[n|c]] pattern
 | `-s, --show-bindings` | Show the bindings associated with a wildcard pattern. |
 | `pattern`      | Any pattern that can appear in productions.    |
 
-## Description
+### Description
 
 The production-find command is used to find productions in production memory
 that include conditions or actions that match a given `pattern`. The pattern
@@ -37,7 +37,7 @@ The production-find command can also be restricted to apply to only certain
 types of productions, or to look only at the conditions or only at the actions
 of productions by using the flags.
 
-## Examples
+### Examples
 
 Find productions that test that some object `gumby` has an attribute `alive`
 with value `t`. In addition, limit the rules to only those that test an
@@ -71,6 +71,6 @@ production-find (<s> ^name *)(<j> ^volume 3)
 production-find --rhs (<j> ^* <volume>)
 ```
 
-## See Also
+### See Also
 
 [sp](_sp)

@@ -1,16 +1,16 @@
-# watch-wmes
+## watch-wmes
 
 Print information about wmes matching a certain pattern as they are added and
 removed.
 
-## Synopsis
+### Synopsis
 
 ```
 watch-wmes -[a|r]  -t type  pattern
 watch-wmes -[l|R] [-t type]
 ```
 
-## Options
+### Options
 
 | `-a, --add-filter` | Add a filter to print wmes that meet the type and pattern criteria. |
 |:-------------------|:--------------------------------------------------------------------|
@@ -19,7 +19,7 @@ watch-wmes -[l|R] [-t type]
 | `-R, --reset-filter` | Delete all filters of this type. Does not use pattern arg.          |
 | `-t, --type`       | Follow with a type of wme filter, see below.                        |
 
-### Pattern
+#### Pattern
 
 The pattern is an id-attribute-value triplet:
 
@@ -30,7 +30,7 @@ id attribute value
 Note that `*` can be used in place of the id, attribute or value as a wildcard
 that maches any string. Note that braces are not used anymore.
 
-### Types
+#### Types
 
 When using the -t flag, it must be followed by one of the following:
 
@@ -42,7 +42,7 @@ When using the -t flag, it must be followed by one of the following:
 When issuing a `-R` or `-l`, the `-t` flag is optional. Its absence is
 equivalent to `-t both`.
 
-## Description
+### Description
 
 This commands allows users to improve state tracing by issuing filter-options
 that are applied when watching wmes. Users can selectively define which
@@ -52,7 +52,7 @@ for addition, removal or both, as they go in and out of working memory.
 **Note:** The functionality of watch-wmes resided in the
 [watch](_watch) command prior to Soar 8.6.
 
-## Examples
+### Examples
 
 Users can watch an `attribute` of a particular object (as long as that object
 already exists):

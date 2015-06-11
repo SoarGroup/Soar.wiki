@@ -1,20 +1,20 @@
-# save-backtraces
+## save-backtraces
 
 Save trace information to explain chunks and justifications.
 
-## Synopsis
+### Synopsis
 
 ```
 save-backtraces [-ed]
 ```
 
-## Options
+### Options
 
 | `-e, --enable, --on` | Turn explain sysparam on. |
 |:---------------------|:--------------------------|
 | `-d, --disable, --off` | Turn explain sysparam off. |
 
-## Description
+### Description
 
 The save-backtraces variable is a toggle that controls whether or not
 backtracing information (from chunks and justifications) is saved.
@@ -27,6 +27,6 @@ explain-backtraces] command. Saving backtracing information may slow down the
 execution of your Soar program, but it can be a very useful tool in
 understanding how chunks are formed.
 
-## See Also
+### See Also
 
 [explain-backtraces](_explain_backtraces)

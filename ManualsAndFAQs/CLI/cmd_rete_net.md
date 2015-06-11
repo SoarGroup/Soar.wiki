@@ -1,26 +1,26 @@
-# rete-net
+## rete-net
 
 Save the current Rete net, or restore a previous one.
 
-## Synopsis
+### Synopsis
 
 ```
 rete-net -s|l filename
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `rn` | `rete-net` |
 |:-----|:-----------|
 
-## Options
+### Options
 
 | `-s, --save` | Save the Rete net in the named file. Cannot be saved when there are justifications present. Use `excise -j` |
 |:-------------|:------------------------------------------------------------------------------------------------------------|
 | `-l, -r, --load, --restore` | Load the named file into the Rete network. working memory and production memory must both be empty. Use [excise](_excise) |
 | `filename`   | The name of the file to save or load.                                                                       |
 
-## Description
+### Description
 
 The rete-net command saves the current Rete net to a file or restores a Rete
 net previously saved. The Rete net is Soar's internal representation of
@@ -40,6 +40,6 @@ automatically when it is saved and uncompressed when it is loaded. Compressed
 files may not be portable to another platform if that platform does not support
 the same uncompress utility.
 
-## See Also
+### See Also
 
 [excise](_excise) [init-soar](_init_soar)

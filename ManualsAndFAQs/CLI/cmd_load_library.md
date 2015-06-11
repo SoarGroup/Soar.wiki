@@ -1,20 +1,20 @@
-# load-library
+## load-library
 
 Load a shared library into the local client (for the purpose of, e.g.,
 providing custom event handling).
 
-## Synopsis
+### Synopsis
 ```
 load-library [library_name] [arguments]
 ```
 
-## Options
+### Options
 
 | library\_name | The root name of the library (without the .dll or .so extension; this is added for you depending on your platform). |
 |:--------------|:--------------------------------------------------------------------------------------------------------------------|
 | arguments     | Whatever arguments the library's initialization function is expecting, if any.                                      |
 
-## Description
+### Description
 
 Sometimes, a user will want to extend an existing environment. For example, the
 person may want to provide custom RHS functions, or register for print events
@@ -60,7 +60,7 @@ This example can also be compiled as a standard remote SML client. The
 `Tools/TestExternalLibraryExe` project tests loading the `TestExternalLibraryLib`
 library.
 
-## Examples
+### Examples
 
 To load `TestExternalLibraryLib`:
 

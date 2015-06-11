@@ -1,30 +1,30 @@
-# cd
+## cd
 
 Change directory.
 
-## Synopsis
+### Synopsis
 
 ```
 cd [directory]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `chdir` | `cd` |
 |:--------|:-----|
 
-## Options
+### Options
 
 | `directory` | The directory to change to, can be relative or full path. |
 |:------------|:----------------------------------------------------------|
 
-## Description
+### Description
 
 Change the current working directory. If run with no arguments, returns to the
 directory that the command line interface was started in, often referred to as
 the _home_ directory.
 
-## Examples
+### Examples
 
 To move to the relative directory named `../home/soar/agents`:
 
@@ -32,6 +32,6 @@ To move to the relative directory named `../home/soar/agents`:
 cd ../home/soar/agents
 ```
 
-## See Also
+### See Also
 
 [dirs](_dirs) [ls](_ls) [pushd](_pushd) [popd](_popd) [source](_source) [pwd](_pwd)

@@ -1,19 +1,19 @@
-# add-wme
+## add-wme
 
 Manually add an element to working memory.
 
-## Synopsis
+### Synopsis
 
 ```
 add-wme id [^]attribute value [+]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `aw` | `add-wme` |
 |:-----|:----------|
 
-## Options
+### Options
 
 | `id` | Must be an existing identifier. |
 |:-----|:--------------------------------|
@@ -22,7 +22,7 @@ add-wme id [^]attribute value [+]
 | `value` | Value can be any soar symbol. Use `*` to have Soar create a new identifier. |
 | `+`  | If the optional preference is specified, its value must be `+` (acceptable). |
 
-## Description
+### Description
 
 Manually add an element to working memory. add-wme is often used by an input
 function to update Soar's information about the state of the external world.
@@ -40,7 +40,7 @@ with other WME's, any WME added via a call to add-wme will automatically be
 removed from working memory once it is no longer attached to the top-level
 state.
 
-## Examples
+### Examples
 
 This example adds the attribute/value pair `^message-status received` to the
 identifier (symbol) S1:
@@ -58,7 +58,7 @@ left off in this case.
 add-wme Z2 message * +
 ```
 
-## Warnings
+### Warnings
 
 Be careful how you use this command. It may have weird side effects (possibly
 even including system crashes). For example, the chunker can't backtrace
@@ -66,6 +66,6 @@ through wmes created via add-wme nor will such wmes ever be removed thru Soar's
 garbage collection. Manually removing context/impasse wmes may have unexpected
 side effects.
 
-## See Also
+### See Also
 
 [remove-wme](_remove_wme)

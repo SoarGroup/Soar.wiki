@@ -1,20 +1,20 @@
-# init-soar
+## init-soar
 
 Empties working memory and resets run-time statistics.
 
-## Synopsis
+### Synopsis
 
 ```
 init-soar
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `init` | `init-soar` |
 |:-------|:------------|
 | `is`   | `init-soar` |
 
-## Description
+### Description
 
 The init-soar command initializes Soar. It removes all elements from working
 memory, wiping out the goal stack, and resets all runtime statistics. The
@@ -26,6 +26,6 @@ init-soar does not remove any productions from production memory; to do this,
 use the [excise](_excise) command. Note however, that all
 justifications will be removed because they will no longer be supported.
 
-## See Also
+### See Also
 
 [excise](_excise)

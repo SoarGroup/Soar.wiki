@@ -1,8 +1,8 @@
-# epmem
+## epmem
 
 Control the behavior of episodic memory.
 
-## Synopsis
+### Synopsis
 
 ```
 epmem
@@ -19,7 +19,7 @@ epmem -p|--print <episode id>
 epmem -b|--backup <file name>
 ```
 
-## Options
+### Options
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -35,20 +35,20 @@ epmem -b|--backup <file name>
 | `-p, --print` | Print episode in user-readable format |
 | `-b, --backup` | Creates a backup of the episodic database on disk |
 
-## Description
+### Description
 
 The `epmem` command is used to change all behaviors of the episodic
 memory module, except for watch output, which is controlled by the
 `watch --epmem` command.
 
-### Parameters
+#### Parameters
 
 Due to the large number of parameters, the `epmem` command uses the
 `--get|--set <parameter> <value>` convention rather than individual
 switches for each parameter.  Running `epmem` without any switches
 displays a summary of the parameter settings.
 
-#### Main Parameters
+##### Main Parameters
 
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
@@ -63,7 +63,7 @@ displays a summary of the parameter settings.
 | `phase`       | Decision cycle phase to encode new episodes and process epmem link commands | `output`, `selection` | `output`    |
 | `trigger`     | How episode encoding is triggered | `dc`, `output`, `none` | `output`    |
 
-#### Performance Parameters
+##### Performance Parameters
 
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
@@ -145,7 +145,7 @@ The `graph-match-ordering` parameter sets the heuristic by which identifiers are
 
 The `merge` parameter controls how the augmentations of retrieved long-term identifiers (LTIs) interact with an existing LTI in working memory. If the LTI is not in working memory or has no augmentations in working memory, this parameter has no effect. If the augmentation is in working memory and has augmentations, by default (`none`), episodic memory will not augment the LTI. If the parameter is set to `add` then any augmentations that augmented the LTI in a retrieved episode are added to working memory.
 
-### Statistics
+#### Statistics
 
 Episodic memory tracks statistics over the lifetime of the agent.
 These can be accessed using `epmem --stats <statistic>`.  Running
@@ -169,7 +169,7 @@ Available statistics are:
 | `qry-card` | Last Query Cardinality | Match cardinality of last cue-based retrieval |
 | `qry-lits` | Last Query Literals | Number of literals in the DNF graph of last cue-based retrieval |
 
-### Timers
+#### Timers
 
 Episodic memory also has a set of internal timers that record the
 durations of certain operations.  Because fine-grained timing can
@@ -226,7 +226,7 @@ Level three
 | `query_walk_edge` | Expanding edges while walking the intervals |
 | `query_walk_interval` | Updating satisfaction while walking the intervals |
 
-### Visualization
+#### Visualization
 
 When debugging agents using episodic memory it is often useful to
 inspect the contents of individual episodes.  Running
@@ -237,6 +237,6 @@ see http://www.graphviz.org. The `epmem --print` option has the same syntax,
 but outputs text that is similar to using the `print` command to get the substructure
 of an identifier in working memory, which is possibly more useful for interactive debugging.
 
-## See Also
+### See Also
 
 [watch](_watch) [wma](_wma)

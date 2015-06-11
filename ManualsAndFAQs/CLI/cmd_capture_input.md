@@ -1,8 +1,8 @@
-# capture-input
+## capture-input
 
 Store the input wmes in a file for reloading later.
 
-## Synopsis
+### Synopsis
 
 ```
 capture-input --open filename [--flush]
@@ -10,7 +10,7 @@ capture-input [--query]
 capture-input --close
 ```
 
-## Options
+### Options
 
 | `filename` | Open filename and begin recording input. |
 |:-----------|:-----------------------------------------|
@@ -19,7 +19,7 @@ capture-input --close
 | `-q, --query` | Returns open if input capturing is active or closed if capturing is not active. |
 | `-c, --close` | Stop capturing input and close the file, writing captured input unless the flush option is given. |
 
-## Description
+### Description
 
 Save agent commands issued from the input cycle function in a file for
 reloading later.
@@ -31,5 +31,5 @@ cycle by decision cycle. Use the command [replay-input](_replay_input) to replay
 Note that this command seeds the random number generator and writes the seed to
 the capture file.
 
-## See Also
+### See Also
 [replay-input](_replay_input)

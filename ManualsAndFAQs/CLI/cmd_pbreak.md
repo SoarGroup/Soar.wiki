@@ -1,8 +1,8 @@
-# pbreak
+## pbreak
 
 Toggles the :interrupt flag on a rule at run-time, which stops the Soar decision cycle when the rule fires.
 
-## Synopsis
+### Synopsis
 
 ```
 rl -c|--clear <production-name>
@@ -11,7 +11,7 @@ rl -s|--set <production-name>
 rl <production-name>
 ```
 
-## Options
+### Options
 
 | **Parameter** | **Argument** | **Description** |
 |:--------------|:-------------|:----------------|
@@ -33,10 +33,10 @@ rl <production-name>
 
  | Set flag :interrupt on a production rule. |
 
-## Description
+### Description
 
 The `pbreak` command can be used to toggle the :interrupt flag on production rules which did not have it set in the original source file, which stops the Soar decision cycle when the rule fires. This is intended to be used for debugging purposes.
 
-## See Also
+### See Also
 
 [matches](_matches) [pwatch](_pwatch) [watch](_watch)

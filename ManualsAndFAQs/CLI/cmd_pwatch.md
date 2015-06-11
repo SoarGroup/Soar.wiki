@@ -1,26 +1,26 @@
-# pwatch
+## pwatch
 
 Trace firings and retractions of specific productions.
 
-## Synopsis
+### Synopsis
 
 ```
 pwatch [-d|e] [production name]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `pw` | `pwatch` |
 |:-----|:---------|
 
-## Options
+### Options
 
 | `-d, --disable, --off` | Turn production watching off for the specified production. If no production is specified, turn production watching off for all productions. |
 |:-----------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
 | `-e, --enable, --on`   | Turn production watching on for the specified production. The use of this flag is optional, so this is pwatch's default behavior. If no production is specified, all productions currently being watched are listed. |
 | `production name`      | The name of the production to watch.                                                                                                        |
 
-## Description
+### Description
 
 The pwatch command enables and disables the tracing of the firings and
 retractions of individual productions. This is a companion command to
@@ -39,6 +39,6 @@ productions.
 Note that pwatch now only takes one production per command. Use multiple times
 to watch multiple functions.
 
-## See Also
+### See Also
 
 [watch](_watch)

@@ -1,15 +1,15 @@
-# matches
+## matches
 
 Prints information about partial matches and the match set.
 
-## Synopsis
+### Synopsis
 
 ```
 matches [options] production_name
 matches [options] -[a|r]
 ```
 
-## Options
+### Options
 
 | `production_name` | Print partial match information for the named production. |
 |:------------------|:----------------------------------------------------------|
@@ -19,14 +19,14 @@ matches [options] -[a|r]
 | `-a, --assertions` | List only productions about to fire.                      |
 | `-r, --retractions` | List only productions about to retract.                   |
 
-## Description
+### Description
 
 The matches command prints a list of productions that have instantiations in
 the match set, i.e., those productions that will retract or fire in the next
 Propose or Apply phase. It also will print partial match information for a
 single, named production.
 
-### Printing the match set
+#### Printing the match set
 
 When printing the match set (i.e., no production name is specified), the
 default action prints only the names of the productions which are about to fire
@@ -39,7 +39,7 @@ When printing the match set, the `--assertions` and `--retractions` arguments
 may be specified to restrict the output to print only the assertions or
 retractions.
 
-### Printing partial matches for productions
+#### Printing partial matches for productions
 
 In addition to printing the current match set, the matches command can be used
 to print information about partial matches for a named production. In this
@@ -55,7 +55,7 @@ At levels `--timetags` and `--wmes` the matches command displays the WME's
 immediately after the first condition that failed to match--temporarily
 interrupting the printing of the production conditions themselves.
 
-### Notes
+#### Notes
 
 When printing partial match information, some of the matches displayed by this
 command may have already fired, depending on when in the execution cycle this
@@ -68,7 +68,7 @@ apply output; it no longer stops for user input after the decision phase when
 wishes to print the match set immediately after the decision phase and before
 the apply phase, then the user must run Soar by _phases_ (`run -p 1`).
 
-## Examples
+### Examples
 
 This example prints the productions which are about to fire and the wmes that
 match the productions on their left-hand sides:

@@ -1,8 +1,8 @@
-# wma
+## wma
 
 Control the behavior of working memory activation.
 
-## Synopsis
+### Synopsis
 
 ```
 wma
@@ -13,7 +13,7 @@ wma -t|--timers [<timer>]
 wma -h|--history <timetag>
 ```
 
-## Options
+### Options
 
 | `-g, --get` | Print current parameter setting |
 |:------------|:--------------------------------|
@@ -22,7 +22,7 @@ wma -h|--history <timetag>
 | `-t, --timers` | Print timer summary or specific timer |
 | `-h, --history` | Print reference history of a WME |
 
-## Description
+### Description
 
 The `wma` command changes the behavior of and displays information about working memory activation.
 
@@ -66,7 +66,7 @@ considering WME for decay @ d1019615
 
 This shows the last 60 references (of 5999999 in total, where the first occurred at decision cycle 1). For each reference, it says how many references occurred in the cycle (such as 6 at decision 1000000, which was one cycle ago at the time of executing this command). Note that references during the current cycle will not be reflected in this command (or computed activation value) until the end of output phase. If `forgetting` is `on`, this command will also display the cycle during which the WME will be considered for decay. Even if the WME is not referenced until then, this is not necessarily the cycle at which the WME will be forgotten. However, it is guaranteed that the WME will not be forgotten before this cycle.
 
-### Parameters
+#### Parameters
 
 The `wma` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.
 Running `wma` without any switches displays a summary of the parameter settings.
@@ -94,7 +94,7 @@ With the current default parameter values, this will incur about 1.04MB of memor
 
 If `forget-wme` is `lti` and `forgetting` is `on`, only those WMEs whose id is a long-term identifier **at the decision of forgetting** will be removed from working memory. If, for instance, the id is stored to semantic memory after the decision of forgetting, the WME will not be removed till some time after the next WME reference (such as testing/creation by a rule).
 
-### Statistics
+#### Statistics
 
 Working memory activation tracks statistics over the lifetime of the agent.
 These can be accessed using `wma --stats <statistic>`.  Running
@@ -106,7 +106,7 @@ Available statistics are:
 |:---------|:----------|:----------------|
 | `forgotten-wmes` | Forgotten WMEs | Number of WMEs removed from working memory due to forgetting |
 
-### Timers
+#### Timers
 
 Working memory activation also has a set of internal timers that record the
 durations of certain operations.  Because fine-grained timing can
@@ -126,6 +126,6 @@ Level one
 |:-----------------|:-------------------------------------------------|
 | `wma_history`    | Time to consolidate reference histories each cycle |
 
-## See Also
+### See Also
 
 [print](_print)

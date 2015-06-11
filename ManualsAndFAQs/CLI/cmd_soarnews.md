@@ -1,14 +1,14 @@
-# soarnews
+## soarnews
 
 Prints information about the current release.
 
-## Synopsis
+### Synopsis
 
 ```
 soarnews
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `sn` | `soarnews` |
 |:-----|:-----------|

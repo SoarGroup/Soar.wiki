@@ -1,20 +1,20 @@
-# internal-symbols
+## internal-symbols
 
 Print information about the Soar symbol table.
 
-## Synopsis
+### Synopsis
 
 ```
 internal-symbols
 ```
 
-## Description
+### Description
 
 The internal-symbols command prints information about the Soar symbol table.
 Such information is typically only useful for users attempting to debug Soar by
 locating memory leaks or examining I/O structure.
 
-## Example
+### Example
 
 ```
  soar> internal-symbols

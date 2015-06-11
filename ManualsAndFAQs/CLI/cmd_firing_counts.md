@@ -1,20 +1,20 @@
-# firing-counts
+## firing-counts
 
 Print the number of times each production has fired.
 
-## Synopsis
+### Synopsis
 
 ```
 firing-counts [n]
 firing-counts production_name
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `fc` | `firing-counts` |
 |:-----|:----------------|
 
-## Options
+### Options
 
 If given, an option can take one of two forms -- an integer or a production name:
 
@@ -22,7 +22,7 @@ If given, an option can take one of two forms -- an integer or a production name
 |:----|:----|
 | `production_name ` | Print how many times the production has fired |
 
-## Description
+### Description
 
 The firing-counts command prints the number of times each production has fired;
 production names are given from most requently fired to least frequently fired.
@@ -34,7 +34,7 @@ as an argument, the firing count for that production is printed.
 Note that firing counts are reset by a call to [\_init\_soar
 init-soar].
 
-## Examples
+### Examples
 
 This example prints the 10 productions which have fired the most times along
 with their firing counts:
@@ -49,13 +49,13 @@ This example prints the firing counts of production `my*first*production`:
 firing-counts my*first*production
 ```
 
-## Warnings
+### Warnings
 
 Firing-counts are reset to zero after an [\_init\_soar
 init-soar].
 
 NB: This command is slow, because the sorting takes time `O(n*log n)`
 
-## See Also
+### See Also
 
 [init-soar](_init_soar)

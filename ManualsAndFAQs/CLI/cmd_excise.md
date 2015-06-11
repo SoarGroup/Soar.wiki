@@ -1,20 +1,20 @@
-# excise
+## excise
 
 Delete Soar productions from production memory.
 
-## Synopsis
+### Synopsis
 
 ```
 excise production_name
 excise options
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `ex` | `excise` |
 |:-----|:---------|
 
-## Options
+### Options
 
 | `-a, --all` | Remove all productions from memory **and** perform an [init-soar](_init_soar) command |
 |:------------|:--------------------------------------------------------------------------------------------|
@@ -26,14 +26,14 @@ excise options
 | `-u, --user` | Remove all user productions (but not chunks or default rules) from memory                   |
 | `production_name` | Remove the specific production with this name.                                              |
 
-## Description
+### Description
 
 This command removes productions from Soar's memory. The command must be called
 with either a specific production name or with a flag that indicates a
 particular group of productions to be removed. Using the flag `-a` or `--all`
 also causes an init-soar.
 
-## Examples
+### Examples
 
 This command removes the production `my*first*production` and all chunks:
 
@@ -48,6 +48,6 @@ init-soar]:
 excise --all
 ```
 
-## See Also
+### See Also
 
 [init-soar](_init_soar)

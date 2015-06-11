@@ -1,24 +1,24 @@
-# default-wme-depth
+## default-wme-depth
 
 Set the level of detail used to print WMEs.
 
-## Synopsis
+### Synopsis
 
 ```
 default-wme-depth [depth]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `set-default-depth` | `default-wme-depth` |
 |:--------------------|:--------------------|
 
-## Options
+### Options
 
 | `depth` | A non-negative integer. |
 |:--------|:------------------------|
 
-## Description
+### Description
 
 The default-wme-depth command reflects the default depth used when working
 memory elements are printed (using the [print](_print)). The
@@ -48,6 +48,6 @@ copies of the same object being printed out. If `--internal` is also specified,
 then individuals WMEs and their timetags will be printed instead of the full
 objects.
 
-## See Also
+### See Also
 
 [print](_print)

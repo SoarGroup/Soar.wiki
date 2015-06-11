@@ -1,14 +1,14 @@
-# predict
+## predict
 
 Predict the next selected operator
 
-## Synopsis
+### Synopsis
 
 ```
 predict
 ```
 
-## Description
+### Description
 
 The predict command determines, based upon current operator proposals, which
 operator will be chosen during the next decision phase. If predict determines
@@ -22,6 +22,6 @@ alterations to the probabilities are made between the call to predict and
 decision phase, predict will manipulate the random number generator to enforce
 its prediction.
 
-## See Also
+### See Also
 
 [select](_select)

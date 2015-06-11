@@ -1,19 +1,19 @@
-# max-chunks
+## max-chunks
 
 Limit the number of chunks created during a decision cycle.
 
-## Synopsis
+### Synopsis
 
 ```
 max-chunks [n]
 ```
 
-## Options
+### Options
 
 | `n` | Maximum number of chunks allowed during a decision cycle. |
 |:----|:----------------------------------------------------------|
 
-## Description
+### Description
 
 The max-chunks command is used to limit the maximum number of chunks that may
 be created during a decision cycle. The initial value of this variable is 50;

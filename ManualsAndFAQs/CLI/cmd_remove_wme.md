@@ -1,24 +1,24 @@
-# remove-wme
+## remove-wme
 
 Manually remove an element from working memory.
 
-## Synopsis
+### Synopsis
 
 ```
 remove-wme timetag
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `rw` | `remove-wme` |
 |:-----|:-------------|
 
-## Options
+### Options
 
 | `timetag` | A positive integer matching the timetag of an existing working memory element. |
 |:----------|:-------------------------------------------------------------------------------|
 
-## Description
+### Description
 
 The remove-wme command removes the working memory element with the given
 timetag. This command is provided primarily for use in Soar input functions;
@@ -28,7 +28,7 @@ input link.
 
 Beware of weird side effects, including system crashes.
 
-## Warnings
+### Warnings
 
 remove-wme should never be called from the RHS: if you try to match a wme on
 the LHS of a production, and then remove the matched wme on the RHS, Soar will
@@ -39,6 +39,6 @@ command may have weird side effects (possibly even including system crashes).
 Removing input wmes or context/impasse wmes may have unexpected side effects.
 You've been warned.
 
-## See Also
+### See Also
 
 [add-wme](_add_wme)

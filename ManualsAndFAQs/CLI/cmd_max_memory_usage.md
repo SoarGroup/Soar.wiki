@@ -1,20 +1,20 @@
-# max-memory-usage
+## max-memory-usage
 
 Get the number of bytes that when exceeded by an agent, will trigger the memory
 usage exceeded event.
 
-## Synopsis
+### Synopsis
 
 ```
 max-memory-usage [n]
 ```
 
-## Options
+### Options
 
 | `n` | Size of limit in bytes. |
 |:----|:------------------------|
 
-## Description
+### Description
 
 The max-memory-usage command is used to trigger the memory usage exceeded
 event. The initial value of this is 100MB (100,000,000); allowable settings are

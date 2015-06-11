@@ -1,8 +1,8 @@
-# indifferent-selection
+## indifferent-selection
 
 Controls indifferent preference arbitration.
 
-## Synopsis
+### Synopsis
 
 ```
 indifferent-selection
@@ -14,13 +14,13 @@ indifferent-selection [-r] parameter reduction_policy [reduction_rate]
 indifferent-selection [-a] [setting]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | **Alias** | **Equivalent Command** |
 |:----------|:-----------------------|
 | `inds`    | `indifferent-selection` |
 
-## Options
+### Options
 |**Option**|**Description**|
 |:---------|:--------------|
 | `-s, --stats` | Summary of settings |
@@ -30,7 +30,7 @@ indifferent-selection [-a] [setting]
 | `parameter reduction_policy [exploration policy parameter]`| Get/Set exploration policy parameter reduction rate for a policy (if rate not give, returns the current)|
 | `-a, --auto-reduce [on,off](reduction-rate]`| Get/Set auto-reduction setting (if setting not provided, returns the current) |
 
-## Description
+### Description
 
 The indifferent-selection command allows the user to set options relating to
 selection between operator proposals that are mutually indifferent in
@@ -48,7 +48,7 @@ setting these policies/rates, the _auto-reduce_ option enables the automatic
 reduction system (disabled by default), for which the Soar decision cycle
 incurs a small performance cost.
 
-## Exploration Policies
+### Exploration Policies
 
 |**Option**|**Description**|
 |:---------|:--------------|
@@ -58,14 +58,14 @@ incurs a small performance cost.
 | `-f, --first` | Deterministic, first indifferent preference is selected |
 | `-l, --last` | Deterministic, last indifferent preference is selected |
 
-## Exploration Policy Parameters
+### Exploration Policy Parameters
 
 | **Parameter Name** | **Acceptable Values** | **Default Value** |
 |:-------------------|:----------------------|:------------------|
 | `-e, --epsilon`    | `[0, 1]`              | `0.1`             |
 | `-t, --temperature` | `(0, inf)`            | `25`              |
 
-## Exploration Policy Parameter Auto-Reduction Policies
+### Exploration Policy Parameter Auto-Reduction Policies
 
 |**Parameter Name**|**Acceptable Values**|**Default Value**|
 |:-----------------|:--------------------|:----------------|
@@ -73,7 +73,7 @@ incurs a small performance cost.
 | `linear`         | `[0, inf]`          | `0`             |
 
 
-## See Also
+### See Also
 
 [numeric-indifferent-mode](_numeric_indifferent_mode)
 [rl](_rl)

@@ -1,9 +1,9 @@
-# rl
+## rl
 
 Control how numeric indifferent preference values in RL rules are
 updated via reinforcement learning.
 
-## Synopsis
+### Synopsis
 
 ```
 rl -g|--get <parameter>
@@ -12,7 +12,7 @@ rl -t|--trace <parameter> <value>
 rl -S|--stats <statistic>
 ```
 
-## Options
+### Options
 
 | `-g, --get` | Print current parameter setting |
 |:------------|:--------------------------------|
@@ -20,13 +20,13 @@ rl -S|--stats <statistic>
 | `-t, --trace` | Print, clear, or init traces    |
 | `-S, --stats` | Print statistic summary or specific statistic |
 
-## Description
+### Description
 
 The `rl` command sets parameters and displays information related to
 reinforcement learning.  The `print` and `watch` commands display
 additional RL related information not covered by this command.
 
-### Parameters
+#### Parameters
 
 Due to the large number of parameters, the `rl` command uses the
 `--get|--set <parameter> <value>` convention rather than individual
@@ -50,7 +50,7 @@ displays a summary of the parameter settings.
 | `trace`       | Update the trace | `on`, `off`         | `off`       |
 | `update-log-path` | File to log information about RL rule updates  | `""`, `<filename>`  | `""`        |
 
-#### Apoptosis Parameters
+##### Apoptosis Parameters
 
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
@@ -61,7 +61,7 @@ displays a summary of the parameter settings.
 Apoptosis is a process to automatically excise chunks via the base-level decay model (where rule firings are the activation events).
 A value of `chunks` has this apply to any chunk, whereas `rl-chunks` means only chunks that are also RL rules can be forgotten.
 
-### Statistics
+#### Statistics
 
 Soar tracks some RL statistics over the lifetime of the agent.  These
 can be accessed using `rl --stats <statistic>`.  Running `rl --stats`
@@ -72,7 +72,7 @@ without a statistic will list the values of all statistics.
 | `total-reward` | Total accumulated reward in the last update                    |
 | `global-reward` | Total accumulated reward since agent initialization            |
 
-### Delta-Bar-Delta
+#### Delta-Bar-Delta
 
 This is an experimental feature of Soar RL. It based on the work in Richard S. Sutton's paper "Adapting Bias by Gradient Descent: An Incremental Version of Delta-Bar-Delta", available online at http://webdocs.cs.ualberta.ca/~sutton/papers/sutton-92a.pdf.
 
@@ -82,11 +82,11 @@ To enable DBD, use "rl --set decay-mode delta-bar-delta". To change the meta lea
 
 Note that DBD is a different feature than "meta". Meta determines whether metadata about a production is stored in its header string. If meta is on and DBD is on, then each rule's beta and h values will be stored in the header string in addition to the update count, so you can print out the rule, source it later and that metadata about the rule will still be in place.
 
-### RL Update Logging
+#### RL Update Logging
 
 Sets a path to a file that Soar RL will write to whenever a production's RL value gets updated. This can be useful for logging these updates without having to capture all of Soar's output and parse it for these updates. Enable with e.g. "rl --set update-log-path rl\_log.txt". Disable with <rl --set update-log-path ""> - that is, use the empty string "" as the log path. The current log path appears under the experimental section when you execute "rl".
 
-### RL Trace
+#### RL Trace
 
 If "rl --set trace on" has been called, then proposed operators will be recorded in the trace for all goal levels. Along with operator names and other attribute-value pairs, transition probabilities derived from their numeric preferences are recorded.
 
@@ -109,6 +109,6 @@ Here are some sample dot invocations for the top state:
 
 The .svg format works better for large traces.
 
-## See Also
+### See Also
 
 [excise](_excise) [print](_print) [watch](_watch)

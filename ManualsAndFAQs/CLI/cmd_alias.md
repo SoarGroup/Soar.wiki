@@ -1,19 +1,19 @@
-# alias
+## alias
 
 Define a new alias, or command, using existing commands and arguments.
 
-## Synopsis
+### Synopsis
 
 ```
 alias [name [ [args]]]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `a` | `alias` |
 |:----|:--------|
 
-## Description
+### Description
 
 This command defines new aliases by creating Soar procedures with the given
 name. The new procedure can then take an arbitrary number of arguments which
@@ -25,7 +25,7 @@ aliases can be removed by using the [unalias](_unalias)
 command. With no arguments, alias returns the list of defined aliases. With
 only the name given, alias returns the current definition.
 
-## Examples
+### Examples
 
 The alias `wmes` is defined as:
 
@@ -51,6 +51,6 @@ To check what a specific alias is defined as, you would type
 alias wmes
 ```
 
-## See Also
+### See Also
 
 [unalias](_unalias)

@@ -1,19 +1,19 @@
-# edit-production
+## edit-production
 
 Move focus in an editor to this production.
 
-## Synopsis
+### Synopsis
 
 ```
 edit-production production_name
 ```
 
-## Options
+### Options
 
 | `production_name` | The name of the production to edit. |
 |:------------------|:------------------------------------|
 
-## Description
+### Description
 
 If an editor (currently limited to Visual Soar) is open and connected to Soar,
 this command causes the editor to open the file containing this production and
@@ -23,12 +23,12 @@ Soar, launch Visual Soar and choose Connect from the Soar Runtime menu.  Then
 open the Visual Soar project that you're working on. At that point, you're set
 up and edit-production will start to work.
 
-## Examples
+### Examples
 
 ```
 edit-production my*production*name
 ```
 
-## See Also
+### See Also
 
 [sp](_sp)

@@ -1,20 +1,20 @@
-# timers
+## timers
 
 Toggle on or off the internal timers used to profile Soar.
 
-## Synopsis
+### Synopsis
 
 ```
 timers [options]
 ```
 
-## Options
+### Options
 
 | `-d, --disable, --off` | Disable all timers. |
 |:-----------------------|:--------------------|
 | `-e, --enable, --on`   | Enable timers as compiled. |
 
-## Description
+### Description
 
 This command is used to control the timers that collect internal profiling
 information while Soar is running. With no arguments, this command prints out
@@ -23,6 +23,6 @@ compilation flags for soar enable the basic timers and disable the detailed
 timers. The timers command can only enable or disable timers that have already
 been enabled with compiler directives. See the [stats](_stats) command for more info on the Soar timing system.
 
-## See Also
+### See Also
 
 [stats](_stats)

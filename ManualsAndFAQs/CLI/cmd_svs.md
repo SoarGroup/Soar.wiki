@@ -1,8 +1,8 @@
-# svs
+## svs
 
 Control the behavior of the Spatial Visual System
 
-### Synopsis
+#### Synopsis
 ```
 svs <path> dir
 svs <path> help
@@ -20,7 +20,7 @@ svs <state>.scene.draw on|off
 svs <state>.scene.clear
 ```
 
-### Paths
+#### Paths
 
 SVS can be navigated by specifying a path
 after the svs command. This path mimicks a directory
@@ -42,7 +42,7 @@ structure and is specified by dot notation.
 | `<state>.scene.draw` | `off`        | Stops this scene from being drawn in the viewer |
 | `<state>.scene.clear` |              | Removes all objects from the given scene |
 
-### Description
+#### Description
 
 Each path can be followed by `help` to print some help
 info, or followed by `dir` to see the children of that path.
@@ -50,7 +50,7 @@ The `<state>` variable is the identifier for the substate you
 want to examine. For example, to do things to the topstate scene
 you would use `svs S1.scene`.
 
-### Examples
+#### Examples
 
 Print the full SVS directory structure
 ```

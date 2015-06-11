@@ -1,20 +1,20 @@
-# max-elaborations
+## max-elaborations
 
 Limit the maximum number of elaboration cycles in a given phase. Print a
 warning message if the limit is reached during a run.
 
-## Synopsis
+### Synopsis
 
 ```
 max-elaborations [n]
 ```
 
-## Options
+### Options
 
 | `n` | Maximum allowed elaboration cycles, must be a positive integer. |
 |:----|:----------------------------------------------------------------|
 
-## Description
+### Description
 
 This command sets and prints the maximum number of elaboration cycles allowed.
 If `n` is given, it must be a positive integer and is used to reset the number
@@ -41,7 +41,7 @@ If Soar runs more than the max-elaborations limit in either of these phases,
 Soar proceeds to the next phase (either Decision or Output) even if quiescence
 has not been reached.
 
-## Examples
+### Examples
 
 The command issued with no arguments, returns the max elaborations allowed:
 

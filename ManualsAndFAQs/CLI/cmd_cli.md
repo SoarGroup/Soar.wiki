@@ -1,20 +1,20 @@
-# cli
+## cli
 
 Manipulate external command line interface modules.
 
-## Synopsis
+### Synopsis
 
 ```
 cli <module-name> on|off
 ```
 
-## Options
+### Options
 
 | `on` | Turn a command-line module on. |
 |:-----|:-------------------------------|
 | `off` | Turn a command-line module on  |
 
-## Description
+### Description
 
 The `cli` command is used to interface to special, external libraries that
 extend the functionality of the Soar command line interface.  For example, a
@@ -43,7 +43,7 @@ Soar directory.  This activates the mode on initial launch, allowing you to
 immediately source files that require that additional functionality, for example,
 files that contain tcl code.
 
-## Examples
+### Examples
 
 To turn on Tcl mode:
 

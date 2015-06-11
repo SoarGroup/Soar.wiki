@@ -1,20 +1,20 @@
-# multi-attributes
+## multi-attributes
 
 Declare a symbol to be multi-attributed.
 
-## Synopsis
+### Synopsis
 
 ```
 multi-attributes [symbol [n]]
 ```
 
-## Options
+### Options
 
 | `symbol` | Any Soar attribute. |
 |:---------|:--------------------|
 | `n`      | Integer greater than 1, estimate of degree of simultaneous values for attribute. |
 
-## Description
+### Description
 
 This command declares the given symbol to be an attribute which can take on
 multiple values. The optional `n` is an integer (greater than 1) indicating an
@@ -31,7 +31,7 @@ contents of working memory and most users needn't use this at all.
 Note that multi-attributes declarations must be made before productions are
 loaded into soar or this command will have no effect.
 
-## Examples
+### Examples
 
 Declare the symbol "thing" to be an attribute likely to take more than 1 but no
 more than 4 values:

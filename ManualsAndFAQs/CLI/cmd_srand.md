@@ -1,25 +1,25 @@
-# srand
+## srand
 
 Seed the random number generator.
 
-## Synopsis
+### Synopsis
 
 ```
 srand [seed]
 ```
 
-## Options
+### Options
 
 | `seed` | Random number generator seed. |
 |:-------|:------------------------------|
 
-## Description
+### Description
 
 Seeds the random number generator with the passed seed. Calling srand without
 providing a seed will seed the generator based on the contents of /dev/urandom
 (if available) or else based on time() and clock() values.
 
-## Examples
+### Examples
 
 ```
 srand 0

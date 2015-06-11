@@ -1,15 +1,15 @@
-# chunk-name-format
+## chunk-name-format
 
 Specify format of the name to use for new chunks.
 
-## Synopsis
+### Synopsis
 
 ```
 chunk-name-format [-nrl] -p [prefix]
 chunk-name-format [-nrl] -c [count]
 ```
 
-## Options
+### Options
 
 | `-n, --numbered` | Name chunks based on the order in which they were created |
 |:-----------------|:----------------------------------------------------------|
@@ -18,7 +18,7 @@ chunk-name-format [-nrl] -c [count]
 | `-p, --prefix [p]` | If given, use `p` as the prefix for naming chunks. Otherwise, return the current prefix. (defaults to _chunk_) |
 | `-c, --count [c]` | If given, set the chunk counter for naming chunks to `c`. Otherwise, return the current value of the chunk counter. |
 
-## Description
+### Description
 
 The short format for naming newly-created chunks is:
 

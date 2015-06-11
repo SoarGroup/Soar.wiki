@@ -1,14 +1,14 @@
-# source
+## source
 
 Load and evaluate the contents of a file.
 
-## Synopsis
+### Synopsis
 
 ```
 source [options] filename
 ```
 
-## Options
+### Options
 
 | `filename` | The file of Soar productions and commands to load. |
 |:-----------|:---------------------------------------------------|
@@ -16,7 +16,7 @@ source [options] filename
 | `-d, --disable` | Disable all summaries                              |
 | `-v, --verbose` | Print excised production names                     |
 
-## Description
+### Description
 
 Load and evaluate the contents of a file. The `filename` can be a relative path
 or a fully qualified path. source will generate an implicit push to the new
@@ -90,7 +90,7 @@ Source finished.
 Combining the `-a` and `-v` flags add excised production names to the output
 for each file.
 
-## See Also
+### See Also
 
 [cd](_cd) [dirs](_dirs)
 [ls](_ls)

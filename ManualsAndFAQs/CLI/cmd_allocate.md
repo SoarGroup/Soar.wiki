@@ -1,14 +1,14 @@
-# allocate
+## allocate
 
 Allocate additional 32 kilobyte blocks of memory for a specified memory pool without running Soar.
 
-## Synopsis
+### Synopsis
 
 ```
 allocate [pool blocks]
 ```
 
-## Description
+### Description
 
 Soar allocates blocks of memory for its memory pools as it is needed during a
 run (or during other actions like loading productions). Unfortunately, this
@@ -27,6 +27,6 @@ given letters, which pool will be chosen is unspecified.
 Memory pool block size in this context is approximately 32 kilobytes, the exact
 size determined during agent initialization.
 
-## See Also
+### See Also
 
 [stats](_stats)

@@ -1,18 +1,18 @@
-# pwd
+## pwd
 
 Print the current working directory.
 
-## Synopsis
+### Synopsis
 
 ```
 pwd
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `topd` | `pwd` |
 |:-------|:------|
 
-## Description
+### Description
 
 Prints the current working directory of Soar.

@@ -1,8 +1,8 @@
-# replay-input
+## replay-input
 
 Load input wmes for each decision cycle from a file.
 
-## Synopsis
+### Synopsis
 
 ```
 replay-input --open filename
@@ -10,7 +10,7 @@ replay-input [--query]
 replay-input --close
 ```
 
-## Options
+### Options
 
 | `filename` | Open filename and load input and random seed. |
 |:-----------|:----------------------------------------------|
@@ -18,11 +18,11 @@ replay-input --close
 | `-q, --query` | Returns open if input replay is active or closed if not active. |
 | `-c, --close` | Stop replaying input.                         |
 
-## Description
+### Description
 
 Replays input stored using the capture-input command. The replay file also
 includes a random number generator seed and seeds the generator with that.
 
-## See Also
+### See Also
 
 [capture-input](_capture_input)

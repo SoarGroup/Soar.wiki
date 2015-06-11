@@ -1,23 +1,23 @@
-# ls
+## ls
 
 List the contents of the current working directory.
 
-## Synopsis
+### Synopsis
 
 ```
 ls
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `dir` | `ls` |
 |:------|:-----|
 
-## Description
+### Description
 
 List the contents of the working directory.
 
-## See Also
+### See Also
 
 [cd](_cd) [dirs](_dirs)
 [pushd](_pushd)

@@ -1,8 +1,8 @@
-# learn
+## learn
 
 Set the parameters for chunking.
 
-## Synopsis
+### Synopsis
 
 ```
 learn [-l]
@@ -10,12 +10,12 @@ learn [-d|E|o]
 learn [-eabnNpP]
 ```
 
-### Default Aliases
+#### Default Aliases
 
 | `l` | `learn` |
 |:----|:--------|
 
-## Options
+### Options
 
 | `-e, --enable, --on` | Turn chunking on. Can be modified by `-a` or `-b`. |
 |:---------------------|:---------------------------------------------------|
@@ -30,7 +30,7 @@ learn [-eabnNpP]
 | `-p, --desirability-prefs` | Add relevant desirability preferences to backtraces. |
 | `-P, --no-desirability-prefs` | Do not add any desirability preferences to backtraces. (default)|
 
-## Description
+### Description
 
 The learn command controls the parameters for chunking.
 With no arguments, this command prints out the current learning
@@ -91,7 +91,7 @@ include desirability preferences.
 
 Learning can be turned on or off at any point during a run.
 
-## Examples
+### Examples
 
 To enable learning only at the lowest subgoal level:
 
@@ -105,6 +105,6 @@ To see all the `force-learn` and `dont-learn` states registered by RHS actions
 learn -l
 ```
 
-## See Also
+### See Also
 
 [watch](_watch) [explain-backtraces](_explain_backtraces) [save-backtraces](_save_backtraces)

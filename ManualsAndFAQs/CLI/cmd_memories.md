@@ -1,15 +1,15 @@
-# memories
+## memories
 
 Print memory usage for partial matches.
 
-## Synopsis
+### Synopsis
 
 ```
 memories [options] [number]
 memories production_name
 ```
 
-## Options
+### Options
 
 | `-c, --chunks` | Print memory usage of chunks. |
 |:---------------|:------------------------------|
@@ -20,7 +20,7 @@ memories production_name
 | `number`       | Number of productions to print, sorted by those that use the most memory. |
 | `-T, --template` | Print memory usage of Soar-RL templates. |
 
-## Description
+### Description
 
 The memories command prints out the internal memory usage for full and partial
 matches of production instantiations, with the productions using the most
@@ -52,6 +52,6 @@ small amount of memory, numbers above 1000 mean that the production is using a
 large amount of memory, and numbers above 10,000 mean that the production is
 using a **very** large amount of memory.
 
-## See Also
+### See Also
 
 [matches](_matches)

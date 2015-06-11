@@ -1,20 +1,20 @@
-# echo
+## echo
 
 Print a string to the current output device.
 
-## Synopsis
+### Synopsis
 
 ```
 echo [--nonewline] [string]
 ```
 
-## Options
+### Options
 
 | `string` | The string to print. |
 |:---------|:---------------------|
 | `-n, --nonewline` | Supress printing of the newline character |
 
-## Description
+### Description
 
 This command echos the args to the current output stream. This is normally
 stdout but can be set to a variety of channels. If an arg is `--nonewline` then
@@ -22,7 +22,7 @@ no newline is printed at the end of the printed strings. Otherwise a newline is
 printed after printing all the given args. Echo is the easiest way to add user
 comments or identification strings in a log file.
 
-## Examples
+### Examples
 
 This example will add these comments to the screen and any open log file.
 
@@ -30,6 +30,6 @@ This example will add these comments to the screen and any open log file.
 echo This is the first run with disks = 12
 ```
 
-## See Also
+### See Also
 
 [clog](_clog)

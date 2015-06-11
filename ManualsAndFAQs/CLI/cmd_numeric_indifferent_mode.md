@@ -1,20 +1,20 @@
-# numeric-indifferent-mode
+## numeric-indifferent-mode
 
 Select method for combining numeric preferences.
 
-## Synopsis
+### Synopsis
 
 ```
 numeric-indifferent-mode [-as]
 ```
 
-## Options
+### Options
 
 | `-a, --avg, --average` | Use average mode |
 |:-----------------------|:-----------------|
 | `-s, --sum`            | Use sum mode (default) |
 
-## Description
+### Description
 
 The numeric-indifferent-mode command sets how multiple numeric
 indifferent preference values given to an operator are combined into a
@@ -25,6 +25,6 @@ preference values given to the operator, defaulting to 0 if none
 exist.  The alternative `--avg` mode will average the values, also
 defaulting to 0 if none exist.
 
-## See Also
+### See Also
 
 [rl](_rl) [indifferent-selection](_indifferent_selection)
