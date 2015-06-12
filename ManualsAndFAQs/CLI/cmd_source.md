@@ -10,8 +10,9 @@ source [options] filename
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `filename` | The file of Soar productions and commands to load. |
-|:-----------|:---------------------------------------------------|
 | `-a, --all` | Enable a summary for each file sourced             |
 | `-d, --disable` | Disable all summaries                              |
 | `-v, --verbose` | Print excised production names                     |

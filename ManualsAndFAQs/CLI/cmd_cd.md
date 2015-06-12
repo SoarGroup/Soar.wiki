@@ -10,13 +10,13 @@ cd [directory]
 
 #### Default Aliases
 
-| `chdir` | `cd` |
-|:--------|:-----|
+- `chdir`
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `directory` | The directory to change to, can be relative or full path. |
-|:------------|:----------------------------------------------------------|
 
 ### Description
 

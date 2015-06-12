@@ -10,8 +10,9 @@ warnings [options]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-e, --enable, --on` | Default. Print all warning messages from the kernel.|
-|:---------------------|:----------------------------------------------------|
 | `-d, --disable, --off` | Disable all, except most critical, warning messages.|
 
 ### Description

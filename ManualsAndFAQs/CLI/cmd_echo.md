@@ -10,8 +10,9 @@ echo [--nonewline] [string]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `string` | The string to print. |
-|:---------|:---------------------|
 | `-n, --nonewline` | Supress printing of the newline character |
 
 ### Description

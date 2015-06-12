@@ -10,13 +10,13 @@ remove-wme timetag
 
 #### Default Aliases
 
-| `rw` | `remove-wme` |
-|:-----|:-------------|
+- `rw`
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `timetag` | A positive integer matching the timetag of an existing working memory element. |
-|:----------|:-------------------------------------------------------------------------------|
 
 ### Description
 

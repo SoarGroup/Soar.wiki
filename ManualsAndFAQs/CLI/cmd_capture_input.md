@@ -12,8 +12,9 @@ capture-input --close
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `filename` | Open filename and begin recording input. |
-|:-----------|:-----------------------------------------|
 | `-o, --open` | Writes captured input to file overwriting any existing data. |
 | `-f, --flush` | Writes input to file as soon as it is encountered instead of storing it in RAM and writing when capturing is turned off. |
 | `-q, --query` | Returns open if input capturing is active or closed if capturing is not active. |

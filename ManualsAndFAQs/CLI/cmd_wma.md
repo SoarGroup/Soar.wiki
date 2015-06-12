@@ -15,8 +15,9 @@ wma -h|--history <timetag>
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-g, --get` | Print current parameter setting |
-|:------------|:--------------------------------|
 | `-s, --set` | Set parameter value             |
 | `-S, --stats` | Print statistic summary or specific statistic |
 | `-t, --timers` | Print timer summary or specific timer |
@@ -122,8 +123,9 @@ All timer values are reported in seconds.
 
 Level one
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `wma_forgetting` | Time to process forgetting operations each cycle |
-|:-----------------|:-------------------------------------------------|
 | `wma_history`    | Time to consolidate reference histories each cycle |
 
 ### See Also

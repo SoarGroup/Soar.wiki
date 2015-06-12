@@ -11,6 +11,7 @@ time command [arguments]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `command` | The command to execute. |
-|:----------|:------------------------|
 | `arguments` | Optional command arguments. |

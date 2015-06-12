@@ -10,8 +10,7 @@ alias [name [ [args]]]
 
 #### Default Aliases
 
-| `a` | `alias` |
-|:----|:--------|
+- `a`
 
 ### Description
 

@@ -13,8 +13,9 @@ select id
 If no "id" is supplied, currently "select"ed operator (if applicable) is
 displayed
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `id` | case-insensitive operator id of the operator to be selected in the next decision phase |
-|:-----|:---------------------------------------------------------------------------------------|
 
 ### Description
 

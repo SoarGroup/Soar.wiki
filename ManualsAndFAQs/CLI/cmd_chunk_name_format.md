@@ -11,8 +11,9 @@ chunk-name-format [-nrl] -c [count]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-n, --numbered` | Name chunks based on the order in which they were created |
-|:-----------------|:----------------------------------------------------------|
 | `-r, --rule`     | Name chunks based on the rule that created the result (default) |
 | `-l, --long`     | Name chunks based on the impasse type that created the substate |
 | `-p, --prefix [p]` | If given, use `p` as the prefix for naming chunks. Otherwise, return the current prefix. (defaults to _chunk_) |

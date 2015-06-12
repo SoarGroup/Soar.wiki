@@ -10,15 +10,15 @@ stop-soar [-s] [reason string]
 
 #### Default Aliases
 
-| `interrupt` | `stop-soar` |
-|:------------|:------------|
-| `ss`        | `stop-soar` |
-| `stop`      | `stop-soar` |
+- `interrupt`
+- `ss`
+- `stop`
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-s, --self` | Stop only the soar agent where the command is issued. All other agents continue running as previously specified. |
-|:-------------|:-----------------------------------------------------------------------------------------------------------------|
 | `reason_string` | An optional string which will be printed when Soar is stopped, to indicate why it was stopped. If left blank, no message will be printed when Soar is stopped. |
 
 ### Description

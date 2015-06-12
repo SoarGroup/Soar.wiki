@@ -11,8 +11,9 @@ memories production_name
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-c, --chunks` | Print memory usage of chunks. |
-|:---------------|:------------------------------|
 | `-d, --default` | Print memory usage of default productions. |
 | `-j, --justifications` | Print memory usage of justifications. |
 | `-u, --user`   | Print memory usage of user-defined productions. |

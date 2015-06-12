@@ -10,8 +10,7 @@ gds-print
 
 #### Default Aliases
 
-| `gds_print` | `gds-print` |
-|:------------|:------------|
+- `gds_print`
 
 ### Description
 

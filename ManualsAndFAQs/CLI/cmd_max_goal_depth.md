@@ -10,8 +10,9 @@ max-goal-depth [n]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `n` | Maximum depth of sub-states allowed. |
-|:----|:-------------------------------------|
 
 ### Description
 

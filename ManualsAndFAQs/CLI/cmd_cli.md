@@ -10,9 +10,10 @@ cli <module-name> on|off
 
 ### Options
 
-| `on` | Turn a command-line module on. |
-|:-----|:-------------------------------|
-| `off` | Turn a command-line module on  |
+| **Option** | **Description** |
+|:-----------|:----------------|
+| `on` | Turn a command-line module on |
+| `off` | Turn a command-line module off  |
 
 ### Description
 

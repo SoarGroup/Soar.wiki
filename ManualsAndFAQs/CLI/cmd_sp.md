@@ -10,8 +10,9 @@ sp {production_body}
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `production_body` | A Soar production. |
-|:------------------|:-------------------|
 
 ### Description
 

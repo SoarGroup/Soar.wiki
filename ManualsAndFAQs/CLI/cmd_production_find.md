@@ -10,8 +10,9 @@ production-find [-lrs[n|c]] pattern
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-c, --chunks` | Look _only_ for chunks that match the pattern. |
-|:---------------|:-----------------------------------------------|
 | `-l, --lhs`    | Match pattern only against the conditions (left-hand side) of productions (default). |
 | `-n, --nochunks` | _Disregard_ chunks when looking for the pattern. |
 | `-r, --rhs`    | Match pattern against the actions (right-hand side) of productions. |

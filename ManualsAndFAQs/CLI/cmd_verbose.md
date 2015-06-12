@@ -10,8 +10,9 @@ verbose [-ed]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-d, --disable, --off` | Turn verbosity off. (default) |
-|:-----------------------|:------------------------------|
 | `-e, --enable, --on`   | Turn verbosity on.            |
 
 ### Description

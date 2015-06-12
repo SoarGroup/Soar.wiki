@@ -10,8 +10,9 @@ edit-production production_name
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `production_name` | The name of the production to edit. |
-|:------------------|:------------------------------------|
 
 ### Description
 

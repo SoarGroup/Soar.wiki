@@ -10,8 +10,7 @@ ls
 
 #### Default Aliases
 
-| `dir` | `ls` |
-|:------|:-----|
+`dir`
 
 ### Description
 

@@ -8,10 +8,14 @@ Dump the printed output and results of a command to a file.
 command-to-file [-a] filename command [args]
 ```
 
-### Options
+#### Default Aliases
 
+- `ctf`
+
+### Options
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-a, --append` | Append if file exists. |
-|:---------------|:-----------------------|
 | `filename`     | The file to log the results of the command to |
 | `command`      | The command to log     |
 | `args`         | Arguments for command  |

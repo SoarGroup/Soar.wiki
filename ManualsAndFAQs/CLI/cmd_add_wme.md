@@ -10,13 +10,13 @@ add-wme id [^]attribute value [+]
 
 #### Default Aliases
 
-| `aw` | `add-wme` |
-|:-----|:----------|
+- `aw`
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `id` | Must be an existing identifier. |
-|:-----|:--------------------------------|
 | `^`  | Leading `^` on attribute is optional. |
 | `attribute` | Attribute can be any Soar symbol. Use `*` to have Soar create a new identifier. |
 | `value` | Value can be any soar symbol. Use `*` to have Soar create a new identifier. |

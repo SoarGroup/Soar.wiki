@@ -10,8 +10,9 @@ numeric-indifferent-mode [-as]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-a, --avg, --average` | Use average mode |
-|:-----------------------|:-----------------|
 | `-s, --sum`            | Use sum mode (default) |
 
 ### Description

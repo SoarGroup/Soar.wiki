@@ -10,8 +10,7 @@ unalias name
 
 #### Default Aliases
 
-| `un` | `[_unalias unalias]` |
-|:-----|:------------------------|
+- `un`
 
 ### Description
 

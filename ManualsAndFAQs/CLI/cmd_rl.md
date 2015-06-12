@@ -14,8 +14,9 @@ rl -S|--stats <statistic>
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-g, --get` | Print current parameter setting |
-|:------------|:--------------------------------|
 | `-s, --set` | Set parameter value             |
 | `-t, --trace` | Print, clear, or init traces    |
 | `-S, --stats` | Print statistic summary or specific statistic |
@@ -67,8 +68,9 @@ Soar tracks some RL statistics over the lifetime of the agent.  These
 can be accessed using `rl --stats <statistic>`.  Running `rl --stats`
 without a statistic will list the values of all statistics.
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `update-error` | Difference between target and current values in last RL update |
-|:---------------|:---------------------------------------------------------------|
 | `total-reward` | Total accumulated reward in the last update                    |
 | `global-reward` | Total accumulated reward since agent initialization            |
 
@@ -92,8 +94,9 @@ If "rl --set trace on" has been called, then proposed operators will be recorded
 
 Legal arguments following "rl -t" or "rl --trace" are as follows:
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `print` |  Print the trace for the top state. |
-|:--------|:------------------------------------|
 | `clear` |  Erase the traces for all goal levels. |
 | `init`  | Restart recording from the beginning of the traces for all goal levels. |
 
@@ -103,8 +106,9 @@ The format in which the trace is printed is designed to be used by the program d
 
 Here are some sample dot invocations for the top state:
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `dot -Tps rl.dot -o rl.ps` | `ps2pdf rl.ps` | Generate a .ps file and convert it to .pdf. |
-|:---------------------------|:---------------|:--------------------------------------------|
 | `dot -Tsvg rl.dot -o rl.svg` | `inkscape -f rl.svg -A rl.pdf` | Generate a .svg file and convert it to .pdf. |
 
 The .svg format works better for large traces.

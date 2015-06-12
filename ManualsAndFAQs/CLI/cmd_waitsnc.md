@@ -10,8 +10,9 @@ wait -[e|d]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-e, --enable, --on` | Turns a state-no-change into a `wait` state. |
-|:---------------------|:---------------------------------------------|
 | `-d, --disable, --off` | Default. A state-no-change generates an impasse. |
 
 ### Description

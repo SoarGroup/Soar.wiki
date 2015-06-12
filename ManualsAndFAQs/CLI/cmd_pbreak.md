@@ -15,23 +15,11 @@ rl <production-name>
 
 | **Parameter** | **Argument** | **Description** |
 |:--------------|:-------------|:----------------|
-| `-c, --clear` | 
-
-&lt;production-name&gt;
-
- | Clear :interrupt flag from a production. |
+| `-c, --clear` | &lt;production-name&gt; | Clear :interrupt flag from a production. |
 | `-p, --print` | (none)       | Print which production rules have had their :interrupt flags set. |
 |  (none)       | (none)       | Print which production rules have had their :interrupt flags set. |
-| `-s, --set`   | 
-
-&lt;production-name&gt;
-
- | Set :interrupt flag on a production rule. |
-| (none)        | 
-
-&lt;production-name&gt;
-
- | Set flag :interrupt on a production rule. |
+| `-s, --set`   | &lt;production-name&gt; | Set :interrupt flag on a production rule. |
+| (none)        | &lt;production-name&gt; | Set flag :interrupt on a production rule. |
 
 ### Description
 

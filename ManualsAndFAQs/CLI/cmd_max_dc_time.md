@@ -11,8 +11,9 @@ max-dc-time -d
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `n` | Maximum decision cycle time in **microseconds** |
-|:----|:------------------------------------------------|
 | `-d`, `--disable` | Disable this interrupt.                         |
 | `-s`, `--seconds` | Interpret n as seconds (floating point OK)      |
 

@@ -12,13 +12,13 @@ learn [-eabnNpP]
 
 #### Default Aliases
 
-| `l` | `learn` |
-|:----|:--------|
+- `l`
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-e, --enable, --on` | Turn chunking on. Can be modified by `-a` or `-b`. |
-|:---------------------|:---------------------------------------------------|
 | `-d, --disable, --off` | Turn all chunking off. (default)                   |
 | `-E, --except`       | Learning is on, except as specified by RHS `dont-learn` actions. |
 | `-o, --only`         | Chunking is on only as specified by RHS `force-learn` actions. |

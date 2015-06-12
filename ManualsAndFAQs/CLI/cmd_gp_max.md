@@ -8,8 +8,9 @@ gp-max [value]
 ```
 
 ### Options
+| **Option** | **Description** |
+|:-----------|:----------------|
 | value | Maximum number of productions to produce |
-|:------|:-----------------------------------------|
 
 ### Description
 

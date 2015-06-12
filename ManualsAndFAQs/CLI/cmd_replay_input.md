@@ -12,8 +12,9 @@ replay-input --close
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `filename` | Open filename and load input and random seed. |
-|:-----------|:----------------------------------------------|
 | `-o, --open` | Reads captured input from file in to memory and seeds the random number generator. |
 | `-q, --query` | Returns open if input replay is active or closed if not active. |
 | `-c, --close` | Stop replaying input.                         |

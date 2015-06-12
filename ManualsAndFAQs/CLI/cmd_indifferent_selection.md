@@ -16,9 +16,7 @@ indifferent-selection [-a] [setting]
 
 #### Default Aliases
 
-| **Alias** | **Equivalent Command** |
-|:----------|:-----------------------|
-| `inds`    | `indifferent-selection` |
+- `inds`
 
 ### Options
 |**Option**|**Description**|

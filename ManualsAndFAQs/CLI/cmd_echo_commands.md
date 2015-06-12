@@ -10,8 +10,9 @@ echo-commands [-yn]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-n, --no` | Do not echo commands. |
-|:-----------|:----------------------|
 | `-y, --yes` | Do echo commands.     |
 
 ### Description

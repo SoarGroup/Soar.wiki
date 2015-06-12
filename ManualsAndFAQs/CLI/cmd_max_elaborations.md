@@ -11,8 +11,9 @@ max-elaborations [n]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `n` | Maximum allowed elaboration cycles, must be a positive integer. |
-|:----|:----------------------------------------------------------------|
 
 ### Description
 

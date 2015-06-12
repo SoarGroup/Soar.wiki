@@ -10,14 +10,13 @@ set-library-location [directory]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `directory` | The new desired library location. |
-|:------------|:----------------------------------|
 
 ### Description
 
-Invoke with no arguments to query what the current library location is. The
-library location should contain at least the help/ subdirectory and the
-command-names file for help to work.
+Invoke with no arguments to query what the current library location is.
 
 ### See Also
 

@@ -10,8 +10,7 @@ pwd
 
 #### Default Aliases
 
-| `topd` | `pwd` |
-|:-------|:------|
+- `topd`
 
 ### Description
 

@@ -10,8 +10,9 @@ timers [options]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-d, --disable, --off` | Disable all timers. |
-|:-----------------------|:--------------------|
 | `-e, --enable, --on`   | Enable timers as compiled. |
 
 ### Description

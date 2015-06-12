@@ -10,10 +10,9 @@ help [command_name]
 
 #### Default Aliases
 
-| `?` | `help` |
-|:----|:-------|
-| `h` | `help` |
-| `man` | `help` |
+- `?`
+- `h`
+- `man`
 
 ### Description
 

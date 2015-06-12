@@ -10,13 +10,13 @@ default-wme-depth [depth]
 
 #### Default Aliases
 
-| `set-default-depth` | `default-wme-depth` |
-|:--------------------|:--------------------|
+- `set-default-depth`
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `depth` | A non-negative integer. |
-|:--------|:------------------------|
 
 ### Description
 

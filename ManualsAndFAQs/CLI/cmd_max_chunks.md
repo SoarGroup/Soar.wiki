@@ -10,8 +10,9 @@ max-chunks [n]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `n` | Maximum number of chunks allowed during a decision cycle. |
-|:----|:----------------------------------------------------------|
 
 ### Description
 

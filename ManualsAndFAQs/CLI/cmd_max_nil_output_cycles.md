@@ -11,8 +11,9 @@ max-nil-output-cycles [n]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `n` | Maximum number of consecutive output cycles allowed without producing output. Must be a positive integer. |
-|:----|:----------------------------------------------------------------------------------------------------------|
 
 ### Description
 

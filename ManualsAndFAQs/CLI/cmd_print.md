@@ -11,10 +11,10 @@ print [options] identifier|timetag|pattern
 
 #### Default Aliases
 
-| `p` | `print` |
-|:----|:--------|
-| `pc` | `print --chunks` |
-| `wmes` | `print --internal` |
+- `p`
+- `pc`       -> `print --chunks`
+- `wmes`     -> `print --internal`
+- `varprint` -> `print -v -d 100`
 
 ### Options
 
@@ -22,8 +22,9 @@ print [options] identifier|timetag|pattern
 
 ##### What productions to print:
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-a, --all` | print the names of all productions currently loaded |
-|:------------|:----------------------------------------------------|
 | `-c, --chunks` | print the names of all chunks currently loaded      |
 | `-D, --defaults` | print the names of all default productions currently loaded |
 | `-j, --justifications` | print the names of all justifications currently loaded. |
@@ -34,16 +35,18 @@ print [options] identifier|timetag|pattern
 
 ##### How to print the productions:
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-f, --full` | When printing productions, print the whole production. This is the default when printing a named production. |
-|:-------------|:-------------------------------------------------------------------------------------------------------------|
 | `-F, --filename` | also prints the name of the file that contains the production.                                               |
 | `-i, --internal` | items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form. |
 | `-n, --name` | When printing productions, print only the name and not the whole production. This is the default when printing any category of productions, as opposed to a named production. |
 
 #### Printing items in working memory
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-d, --depth n` | This option overrides the default printing depth (see the [default-wme-depth](_default_wme_depth) command for more detail). |
-|:----------------|:----------------------------------------------------------------------------------------------------------------------------------|
 | `-e, --exact`   | Print only the wmes that match the pattern                                                                                        |
 | `-i, --internal` | items should be printed in their internal form. For working memory, this means printing the individual elements with their timetags and activation, rather than the objects. |
 | `-t, --tree`    | wmes should be printed in in a tree form (one wme per line).                                                                      |
@@ -54,8 +57,9 @@ print [options] identifier|timetag|pattern
 
 #### Printing the current subgoal stack
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-s, --stack` | Specifies that the Soar goal stack should be printed. By default this includes both states and operators. |
-|:--------------|:----------------------------------------------------------------------------------------------------------|
 | `-o, --operators` | When printing the stack, print only _operators_.                                                          |
 | `-S, --states` | When printing the stack, print only _states_.                                                             |
 

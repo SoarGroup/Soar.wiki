@@ -11,13 +11,14 @@ preferences [options] [identifier [attribute]]
 
 #### Default Aliases
 
-| `pref` | `preferences` |
-|:-------|:--------------|
+- `pref`
+- `pr`
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-0, -n, --none` | Print just the preferences themselves |
-|:-----------------|:--------------------------------------|
 | `-1, -N, --names` | Print the preferences and the names of the productions that generated them |
 | `-2, -t, --timetags` | Print the information for the `--names` option above plus the timetags of the wmes matched by the LHS of the indicated productions |
 | `-3, -w, --wmes` | Print the information for the `--timetags` option above plus the entire WME matched on the LHS. |

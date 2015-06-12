@@ -10,8 +10,9 @@ srand [seed]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `seed` | Random number generator seed. |
-|:-------|:------------------------------|
 
 ### Description
 

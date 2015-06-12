@@ -10,8 +10,9 @@ load-library [library_name] [arguments]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | library\_name | The root name of the library (without the .dll or .so extension; this is added for you depending on your platform). |
-|:--------------|:--------------------------------------------------------------------------------------------------------------------|
 | arguments     | Whatever arguments the library's initialization function is expecting, if any.                                      |
 
 ### Description

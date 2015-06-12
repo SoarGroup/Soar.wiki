@@ -10,5 +10,4 @@ soarnews
 
 #### Default Aliases
 
-| `sn` | `soarnews` |
-|:-----|:-----------|
+- `sn`

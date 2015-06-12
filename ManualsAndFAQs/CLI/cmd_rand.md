@@ -13,8 +13,9 @@ rand --integer n    ## returns an integer in [0,n], n<2^32 (calls SoarRandInt(ma
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `-i, --integer` | Return an integer, optional argument is upper-bound (inclusive) |
-|:----------------|:----------------------------------------------------------------|
 
 ### Description
 

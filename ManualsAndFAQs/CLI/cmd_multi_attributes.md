@@ -10,8 +10,9 @@ multi-attributes [symbol [n]]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `symbol` | Any Soar attribute. |
-|:---------|:--------------------|
 | `n`      | Integer greater than 1, estimate of degree of simultaneous values for attribute. |
 
 ### Description

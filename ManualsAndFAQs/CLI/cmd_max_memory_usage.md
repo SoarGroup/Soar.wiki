@@ -11,8 +11,9 @@ max-memory-usage [n]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `n` | Size of limit in bytes. |
-|:----|:------------------------|
 
 ### Description
 

@@ -11,8 +11,7 @@ watch level
 
 #### Default Aliases
 
-| `w` | `watch` |
-|:----|:--------|
+- `w`
 
 ### Options
 
@@ -37,8 +36,9 @@ mix of formats is acceptable, even in the same command line.
 
 Use of the `--level` (`-l`) flag is optional but recommended.
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `0` | watch nothing; equivalent to `-N` |
-|:----|:----------------------------------|
 | `1` | watch decisions; equivalent to `-d` |
 | `2` | watch phases, gds, and decisions; equivalent to `-dpg` |
 | `3` | watch productions, phases, and decisions; equivalent to `-dpgP` |
@@ -76,7 +76,7 @@ be displayed for WMEs that are added or retracted as productions fire and
 retract. Note that detailed information about WMEs will be printed only for
 productions that are being watched.
 
-| `Option Flag` | `Description` |
+| **Option Flag** | **Description** |
 |:--------------|:--------------|
 | `-n, --nowmes` | When watching productions, do not print any information about matching wmes |
 | `-t, --timetags` | When watching productions, print only the timetags for matching wmes |

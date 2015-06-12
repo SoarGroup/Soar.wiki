@@ -10,9 +10,8 @@ init-soar
 
 #### Default Aliases
 
-| `init` | `init-soar` |
-|:-------|:------------|
-| `is`   | `init-soar` |
+- `init`
+- `is`
 
 ### Description
 

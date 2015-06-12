@@ -11,8 +11,9 @@ matches [options] -[a|r]
 
 ### Options
 
+| **Option** | **Description** |
+|:-----------|:----------------|
 | `production_name` | Print partial match information for the named production. |
-|:------------------|:----------------------------------------------------------|
 | `-n, --names, -c, --count` | For the match set, print only the names of the productions that are about to fire or retract (the default). If printing partial matches for a production, just list the partial match counts. |
 | `-t, --timetags`  | Also print the timetags of the wmes at the first failing condition |
 | `-w, --wmes`      | Also print the full wmes, not just the timetags, at the first failing condition. |
