@@ -2,153 +2,153 @@
 
 [Command Index](CommandIndex)
 
-[_add_wme](_add_wme)
+[cmd_add_wme](cmd_add_wme)
 
-[_alias](_alias)
+[cmd_alias](cmd_alias)
 
-[_allocate](_allocate)
+[cmd_allocate](cmd_allocate)
 
-[_capture_input](_capture_input)
+[cmd_capture_input](cmd_capture_input)
 
-[_cd](_cd)
+[cmd_cd](cmd_cd)
 
-[_chunk_name_format](_chunk_name_format)
+[cmd_chunk_name_format](cmd_chunk_name_format)
 
-[_cli](_cli)
+[cmd_cli](cmd_cli)
 
-[_clog](_clog)
+[cmd_clog](cmd_clog)
 
-[_command_to_file](_command_to_file)
+[cmd_command_to_file](cmd_command_to_file)
 
-[_default_wme_depth](_default_wme_depth)
+[cmd_default_wme_depth](cmd_default_wme_depth)
 
-[_dirs](_dirs)
+[cmd_dirs](cmd_dirs)
 
-[_echo_commands](_echo_commands)
+[cmd_echo_commands](cmd_echo_commands)
 
-[_echo](_echo)
+[cmd_echo](cmd_echo)
 
-[_edit_production](_edit_production)
+[cmd_edit_production](cmd_edit_production)
 
-[_epmem](_epmem)
+[cmd_epmem](cmd_epmem)
 
-[_excise](_excise)
+[cmd_excise](cmd_excise)
 
-[_explain_backtraces](_explain_backtraces)
+[cmd_explain_backtraces](cmd_explain_backtraces)
 
-[_firing_counts](_firing_counts)
+[cmd_firing_counts](cmd_firing_counts)
 
-[_gds_print](_gds_print)
+[cmd_gds_print](cmd_gds_print)
 
-[_gp_max](_gp_max)
+[cmd_gp_max](cmd_gp_max)
 
-[_gp](_gp)
+[cmd_gp](cmd_gp)
 
-[_help](_help)
+[cmd_help](cmd_help)
 
-[_indifferent_selection](_indifferent_selection)
+[cmd_indifferent_selection](cmd_indifferent_selection)
 
-[_init_soar](_init_soar)
+[cmd_init_soar](cmd_init_soar)
 
-[_internal_symbols](_internal_symbols)
+[cmd_internal_symbols](cmd_internal_symbols)
 
-[_learn](_learn)
+[cmd_learn](cmd_learn)
 
-[_load_library](_load_library)
+[cmd_load_library](cmd_load_library)
 
-[_ls](_ls)
+[cmd_ls](cmd_ls)
 
-[_matches](_matches)
+[cmd_matches](cmd_matches)
 
-[_max_chunks](_max_chunks)
+[cmd_max_chunks](cmd_max_chunks)
 
-[_max_dc_time](_max_dc_time)
+[cmd_max_dc_time](cmd_max_dc_time)
 
-[_max_elaborations](_max_elaborations)
+[cmd_max_elaborations](cmd_max_elaborations)
 
-[_max_goal_depth](_max_goal_depth)
+[cmd_max_goal_depth](cmd_max_goal_depth)
 
-[_max_memory_usage](_max_memory_usage)
+[cmd_max_memory_usage](cmd_max_memory_usage)
 
-[_max_nil_output_cycles](_max_nil_output_cycles)
+[cmd_max_nil_output_cycles](cmd_max_nil_output_cycles)
 
-[_memories](_memories)
+[cmd_memories](cmd_memories)
 
-[_multi_attributes](_multi_attributes)
+[cmd_multi_attributes](cmd_multi_attributes)
 
-[_numeric_indifferent_mode](_numeric_indifferent_mode)
+[cmd_numeric_indifferent_mode](cmd_numeric_indifferent_mode)
 
-[_o_support_mode](_o_support_mode)
+[cmd_o_support_mode](cmd_o_support_mode)
 
-[_popd](_popd)
+[cmd_popd](cmd_popd)
 
-[_port](_port)
+[cmd_port](cmd_port)
 
-[_predict](_predict)
+[cmd_predict](cmd_predict)
 
-[_preferences](_preferences)
+[cmd_preferences](cmd_preferences)
 
-[_print](_print)
+[cmd_print](cmd_print)
 
-[_production_find](_production_find)
+[cmd_production_find](cmd_production_find)
 
-[_pushd](_pushd)
+[cmd_pushd](cmd_pushd)
 
-[_pwatch](_pwatch)
+[cmd_pwatch](cmd_pwatch)
 
-[_pwd](_pwd)
+[cmd_pwd](cmd_pwd)
 
-[_rand](_rand)
+[cmd_rand](cmd_rand)
 
-[_remove_wme](_remove_wme)
+[cmd_remove_wme](cmd_remove_wme)
 
-[_replay_input](_replay_input)
+[cmd_replay_input](cmd_replay_input)
 
-[_rete_net](_rete_net)
+[cmd_rete_net](cmd_rete_net)
 
-[_rl](_rl)
+[cmd_rl](cmd_rl)
 
-[_run](_run)
+[cmd_run](cmd_run)
 
-[_save_backtraces](_save_backtraces)
+[cmd_save_backtraces](cmd_save_backtraces)
 
-[_select](_select)
+[cmd_select](cmd_select)
 
-[_set_library_location](_set_library_location)
+[cmd_set_library_location](cmd_set_library_location)
 
-[_set_stop_phase](_set_stop_phase)
+[cmd_set_stop_phase](cmd_set_stop_phase)
 
-[_smem](_smem)
+[cmd_smem](cmd_smem)
 
-[_soarnews](_soarnews)
+[cmd_soarnews](cmd_soarnews)
 
-[_source](_source)
+[cmd_source](cmd_source)
 
-[_sp](_sp)
+[cmd_sp](cmd_sp)
 
-[_srand](_srand)
+[cmd_srand](cmd_srand)
 
-[_stats](_stats)
+[cmd_stats](cmd_stats)
 
-[_stop_soar](_stop_soar)
+[cmd_stop_soar](cmd_stop_soar)
 
-[_time](_time)
+[cmd_time](cmd_time)
 
-[_timers](_timers)
+[cmd_timers](cmd_timers)
 
-[_unalias](_unalias)
+[cmd_unalias](cmd_unalias)
 
-[_verbose](_verbose)
+[cmd_verbose](cmd_verbose)
 
-[_version](_version)
+[cmd_version](cmd_version)
 
-[_waitsnc](_waitsnc)
+[cmd_waitsnc](cmd_waitsnc)
 
-[_warnings](_warnings)
+[cmd_warnings](cmd_warnings)
 
-[_watch_wmes](_watch_wmes)
+[cmd_watch_wmes](cmd_watch_wmes)
 
-[_watch](_watch)
+[cmd_watch](cmd_watch)
 
-[_wma](_wma)
+[cmd_wma](cmd_wma)
 
