@@ -6,18 +6,6 @@ Control the behavior of semantic memory.
 
 ```
 smem
-smem -e|--enable|--on
-smem -d|--disable|--off
-smem -i|--init
-smem -g|--get <parameter>
-smem -s|--set <parameter> <value>
-smem -S|--stats [<statistic>]
-smem -t|--timers [<timer>]
-smem -a|--add <concept>
-smem -p|--print [<lti>] [<depth>]
-smem -v|--viz [<lti>] [<depth>]
-smem -b|--backup <file name>
-```
 
 ### Options
 
@@ -32,7 +20,6 @@ smem -b|--backup <file name>
 | `-t, --timers` | Print timer summary or specific statistic |
 | `-a, --add` | Add concepts to semantic memory |
 | `-r, --remove`| Remove concepts from semantic memory|
-| `-p, --print` | Print semantic store in user-readable format |
 | `-q, --query`| Print concepts in semantic store matching some cue|
 | `-h, --history`| Print activation history for some LTI|
 | `-v, --viz` | Print semantic store in graphviz format |
@@ -43,6 +30,15 @@ smem -b|--backup <file name>
 The `smem` command changes the behavior of and displays information
 about semantic memory.  The command `watch --smem` displays additional
 trace information for semantic memory not controlled by this command.
+
+#### Printing
+
+To print from semantic memory, the standard print command can be used, 
+for example, to print a specific LTI:
+`p @23`
+To print the entire semantic store:
+`p @`
+Note that such print commands will honor the --depth parameter passed in.
 
 #### Parameters
 
@@ -57,8 +53,6 @@ displays a summary of the parameter settings.
 | `append`      | Controls whether database is overwritten or appended when opening or re-initializing | `on`, `off`         | `off`       |
 | `database`    | Database storage method | `file`, `memory`    | `memory`    |
 | `learning`    | Semantic memory enabled | `on`, `off`         | `off`       |
-| `merge`       | Controls how retrievals interact with long-term identifiers in working memory | `none`, `add`       | `add`       |
-| `mirroring`   | Controls automatic encoding of working-memory changes | `on`, `off`         | `off`       |
 | `path`        |  Location of database file | _empty_, _some path_ | _empty_     |
 
 The `learning` parameter turns the episodic memory module on or off.
@@ -87,24 +81,6 @@ The `smem --backup` command can be used to make
 a copy of the current state of the database, whether in memory or on
 disk. This command will commit all outstanding changes before
 initiating the copy.
-
-For semantic memory to be reinitialized, all
-references to long-term identifiers in all of Soar's memories must be
-removed.  Consequently,
-`smem --init`
-will reinitialize episodic, semantic, procedural, and working
-memories.  It is equivalent to wiping the semantic store and executing
-these commands:
-
-```
-epmem --close
-excise --all
-init-soar
-```
-
-The `merge` parameter controls how the augmentations of retrieved long-term identifiers (LTIs) interact with an existing LTI in working memory. If the LTI is not in working memory or has no augmentations in working memory, this parameter has no effect. If the augmentation is in working memory and has augmentations, by default (`add`), semantic memory will add any augmentations that augmented the LTI in a retrieved LTI are added to working memory. If the parameter is set to `none` then semantic memory will not augment the LTI. Note this is opposite of the value of the same parameter in episodic memory.
-
-The `mirroring` parameter controls a useful form of automatic encoding. If enabled (`on`), all changes to long-term identifiers (LTIs) in working memory are "mirrored" to semantic memory (assuming the LTI in working memory has at least one augmentation - i.e. no accidental clearing). The `mirrors` statistic is incremented for each LTI that is updated in this way.
 
 ##### Activation Parameters
 | **Parameter** | **Description** | **Possible values** | **Default** |
@@ -153,7 +129,6 @@ Available statistics are:
 | `edges`  | Edges     | Number of edges in the semantic store |
 | `mem-usage` | Memory Usage | Current SQLite memory usage in bytes |
 | `mem-high` | Memory Highwater | High SQLite memory usage watermark in bytes |
-| `mirrors` | Mirrors   | Number of LTIs that have been automatically encoded via `mirroring` |
 | `nodes`  | Nodes     | Number of nodes in the semantic store |
 | `queries` | Queries   | Number of times the **query** command has been issued |
 | `retrieves` | Retrieves | Number of times the **retrieve** command has been issued |
@@ -231,7 +206,7 @@ command.  The format for specifying what to remove is similar to that of
 adding WMEs to working memory on the RHS of productions.  For example:
 ```
 smem --remove {
-   (@W34 ^good-attribute |gibberish value|)
+   (@34 ^good-attribute |gibberish value|)
 }
 ```
 If `good-attribute` is multi-valued, then all values will remain in the store except `|gibberish value|`.  If `|gibberish value|` is the only value, then `good-attribute` will also be removed.  It is not possible to use the common "dot-notation" for this command.  Manual removal is not recursive.
@@ -239,7 +214,7 @@ If `good-attribute` is multi-valued, then all values will remain in the store ex
 Another example highlights the ability to remove all of the values for an attribute:
 ```
 smem --remove {
-   (@W34 ^bad-attribute)
+   (@34 ^bad-attribute)
 }
 ```
 When a value is not given, all of the values for the given attribute are removed from the LTI in the semantic store.
@@ -247,16 +222,16 @@ When a value is not given, all of the values for the given attribute are removed
 Also, it is possible to remove all augmentations of some LTI from the semantic store:
 ```
 smem --remove {
-   (@W34)
+   (@34)
 }
 ```
-This would remove all attributes and values of `@W34` from the semantic store. The LTI will remain in the store, but will lack augmentations.
+This would remove all attributes and values of `@34` from the semantic store. The LTI will remain in the store, but will lack augmentations.
 
 (Use the following at your own risk.)  Optionally, the user can force removal even in the event of an error:
 ```
-smem -r {(@W34 ^bad-attribute ^bad-attribute-2)} force
+smem -r {(@34 ^bad-attribute ^bad-attribute-2)} force
 ```
-Suppose that LTI `@W34` did not contain `bad-attribute`.  The above example would remove `bad-attribute-2` even though it would indicate an error (having not found `bad-attribute`).
+Suppose that LTI `@34` did not contain `bad-attribute`.  The above example would remove `bad-attribute-2` even though it would indicate an error (having not found `bad-attribute`).
 
 #### Manual Query
 
@@ -278,19 +253,10 @@ The result of a manual query is either to print that no LTIs could be found or t
 
 When the activation-mode of a semantic store is set to base-level, some history of activation events is stored for each LTI.  This history of when some LTI was activated can be displayed:
 ```
-        smem --history @W34
+        smem --history @34
 ```
 In the event that semantic memory is not using base-level activation, `history` will mimic `print`.
 
-#### Visualization
-
-When debugging agents using semantic memory it is often useful to
-inspect the contents of the semantic store.  Running
-`smem --viz [<ltid>] [<depth>]`
-will output the concept rooted at `<ltid>` to depth `<depth>` in
-graphviz format, including long-term identifier activation levels.  If `<ltid>` is omitted, the entire contents of the semantic store are outputted.  For more information on
-this format and visualization tools, see http://www.graphviz.org. The `smem --print` option has the same syntax, but outputs text that is similar to using the `print` command to get the substructure of an identifier in working memory, which is possibly more useful for interactive debugging.
-
 ### See Also
 
-[watch](_watch)
+[watch](_watch) [print](_print) [visualize](_visualize)
