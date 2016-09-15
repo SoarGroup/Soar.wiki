@@ -1,20 +1,35 @@
-## internal-symbols
+## debug
 
-Print information about the Soar symbol table.
 
 ### Synopsis
 
 ```
-internal-symbols
+debug <sub-command>
 ```
 
 ### Description
+
+Contains commands that provide access to Soar's internals.  Most users will not
+need to access these commands.
+
+### Sub-Commands
+
+| **Command** | **Options** |
+|:-----------|:-----------------|
+| `port` |  |
+| `symbols` |  |
+
+### port 
+
+Returns the port the kernel instance is listening on.
+
+### symbols
 
 The internal-symbols command prints information about the Soar symbol table.
 Such information is typically only useful for users attempting to debug Soar by
 locating memory leaks or examining I/O structure.
 
-### Example
+Example:
 
 ```
  soar> internal-symbols
@@ -41,3 +56,4 @@ locating memory leaks or examining I/O structure.
  <so>
  <sss>
 ```
+

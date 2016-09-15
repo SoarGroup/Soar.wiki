@@ -20,6 +20,7 @@ excise options
 | `-a, --all` | Remove all productions from memory **and** perform an [init-soar](_init_soar) command |
 | `-c, --chunks` | Remove all chunks (learned productions) and justifications from memory                      |
 | `-d, --default` | Remove all default productions (`:default`) from memory                                     |
+| `-n, --never-fired`  | Excise rules that have a firing count of 0                                              |
 | `-r, --rl`  | Excise Soar-RL rules                                                                        |
 | `-t, --task` | Remove chunks, justifications, and user productions from memory                             |
 | `-T, --templates` | Excise Soar-RL templates                                                                    |

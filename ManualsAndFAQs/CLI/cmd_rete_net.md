@@ -24,7 +24,7 @@ rete-net -s|l filename
 
 The rete-net command saves the current Rete net to a file or restores a Rete
 net previously saved. The Rete net is Soar's internal representation of
-production and working memory; the conditions of productions are reordered and
+production memory; the conditions of productions are reordered and
 common substructures are shared across different productions. This command
 provides a fast method of saving and loading productions since a special format
 is used and no parsing is necessary. Rete-net files are portable across

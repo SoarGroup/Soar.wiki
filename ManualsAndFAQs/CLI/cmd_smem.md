@@ -6,6 +6,7 @@ Control the behavior of semantic memory.
 
 ```
 smem
+```
 
 ### Options
 
@@ -22,7 +23,6 @@ smem
 | `-r, --remove`| Remove concepts from semantic memory|
 | `-q, --query`| Print concepts in semantic store matching some cue|
 | `-h, --history`| Print activation history for some LTI|
-| `-v, --viz` | Print semantic store in graphviz format |
 | `-b, --backup` | Creates a backup of the semantic database on disk |
 
 ### Description
@@ -35,9 +35,13 @@ trace information for semantic memory not controlled by this command.
 
 To print from semantic memory, the standard print command can be used, 
 for example, to print a specific LTI:
+
 `p @23`
+
 To print the entire semantic store:
+
 `p @`
+
 Note that such print commands will honor the --depth parameter passed in.
 
 #### Parameters
@@ -48,6 +52,7 @@ switches for each parameter.  Running `smem` without any switches
 displays a summary of the parameter settings.
 
 ##### Main Parameters
+
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
 | `append`      | Controls whether database is overwritten or appended when opening or re-initializing | `on`, `off`         | `off`       |

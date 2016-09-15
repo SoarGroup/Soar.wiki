@@ -22,10 +22,10 @@ soar <sub-command> [value]
 | `stop-phase` | <phase> | apply |
 | `wait-snc` | >= 1 | 1 |
 
-### Description
-
 Invoke a sub-command with no arguments to query the current setting.
 Partial commands are accepted.
+
+#### max-dc-time
 
 'max-dc-time' sets a maximum amount of time a deicsion cycle is permitted.
 After output phase, the elapsed decision cycle time is checked to see if it
@@ -33,6 +33,8 @@ is greater than the old maximum, and the maximum dc time stat is updated
 (see [stats](_stats)). At this time, this threshold is also checked. If met 
 or exceeded, Soar stops at the end of the current output phase with an 
 interrupted state.
+
+#### max-elaborations
 
 'max-elaborations' sets and prints the maximum number of elaboration cycles allowed.
 If `n` is given, it must be a positive integer and is used to reset the number
@@ -59,16 +61,22 @@ If Soar runs more than the max-elaborations limit in either of these phases,
 Soar proceeds to the next phase (either Decision or Output) even if quiescence
 has not been reached.
 
+#### max-goal-depth
+
 The 'max-goal-depth' command is used to limit the maximum depth of sub-states.
 The initial value of this variable is 100; allowable settings are any integer 
 greater than 0. This limit is also  included in Soar to prevent getting stuck 
 in an infinite recursive loop, which may come about due to deliberate actions
 or via an agent bug, such as dropping inadvertently to state-no-change impasses.
 
+#### max-gp
+
 'max-gp' is used to limit the number of productions produced by a gp production.
 It is easy to write a gp production that has a combinatorial explosion and
 hangs for a long time while those productions are added to memory. The gp-max
 command bounds this.
+
+#### max-memory-usage
 
 The 'max-memory-usage' command is used to trigger the memory usage exceeded
 event. The initial value of this is 100MB (100,000,000); allowable settings are
@@ -76,6 +84,8 @@ any integer greater than 0. The code supporting this event is not enabled by
 default because the test can be computationally expensive and is needed only
 for specific embedded applications. Users may enable the test and event
 generation by uncommenting code in `mem.cpp`.
+
+#### max-nil-output-cycles
 
 'max-nil-output-cycles' sets and prints the maximum number of nil output 
 cycles (output cycles that put nothing on the output link) allowed when
@@ -87,6 +97,8 @@ the maximum number of allowed nil output cycles.
 'max-nil-output-cycles' controls the maximum number of output cycles that
 generate no output allowed when a `run --out` command is issued. After this
 limit has been reached, Soar stops. The default initial setting of `n` is 15.
+
+#### o-support-mode
 
 The 'o-support-mode' command is used to control the way that o-support is
 determined for preferences. Only o-support modes 3 & 4 are valid (other modes
@@ -100,6 +112,8 @@ handle productions with both operator and non-operator augmentations on the
 RHS. For more information on o-support calculations, see the relevant appendix
 in the Soar manual.
 
+#### stop-phase
+
 'stop-phase' allows the user to control which phase Soar stops in.  
 When running by decision cycle it can be helpful to have agents stop at a
 particular point in its execution cycle.  The precise definition is that "running for
@@ -108,6 +122,8 @@ cycle counter has increased by _n_ and then stop when the next phase is _ph_".
 The phase sequence (as of this writing) is: input, proposal, decision, apply,
 output. Stopping after one phase is exactly equivalent to stopping before the
 next phase.
+
+#### wait-snc
 
 'wait-snc' controls an architectural wait state.  On some systems, especially 
 those that model expert knowledge, a state-no-change may represent a 

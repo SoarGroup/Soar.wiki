@@ -17,14 +17,16 @@ output <sub-command> [value]
 | `verbose` | yes or no | no |
 | `warnings` | yes or no | yes |
 
-### Description
-
 Invoke a sub-command with no arguments to query the current setting.
 Partial commands are accepted.
+
+#### echo-commands
 
 'echo-commands' will echo typed commands to other connected debuggers.
 Otherwise, the output is displayed without the initiating command, and this can
 be confusing.
+
+#### print-depth
 
 The 'print-depth' command reflects the default depth used when working
 memory elements are printed (using the [print](_print)). The
@@ -51,9 +53,13 @@ copies of the same object being printed out. If `--internal` is also specified,
 then individuals WMEs and their timetags will be printed instead of the full
 objects.
 
+#### verbose
+
 The 'verbose' command enables tracing of a number of low-level Soar execution
 details during a run. The details printed by verbose are usually only valuable
 to developers debugging Soar implementation details.
+
+#### warnings
 
 The 'warnings' command enables and disables the printing of warning messages. 
 At startup, warnings are initially enabled. If warnings are disabled using 
