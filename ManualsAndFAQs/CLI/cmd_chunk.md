@@ -1,34 +1,39 @@
-## learn
+## chunk
 
 Set the parameters for chunking.
 
 ### Synopsis
 
 ```
-learn [-l]
-learn [-d|E|o]
-learn [-eabnNpP]
+========== Chunk Commands and Settings ============
+? | help                                              Print this help listing
+history                                               Print a bullet-point list of all chunking events
+stats                                                 Print statistics on learning that has occurred
+------------------- Settings ----------------------
+always | NEVER | flagged | all-except                 When Soar will learn new rules
+bottom-only                            [ on | OFF ]   Learn only from bottom sub-state
+naming-style                     [ numbered | RULE]   Simple numeric chunk names or informational rule-based name
+max-chunks                                 50         Maximum chunks that can be learned (per phase)
+max-dupes                                   3         Maximum duplicate chunks (per rule, per phase)
+------------------- Debugging ---------------------
+interrupt                              [ on | OFF ]   Stop Soar after learning from a watched rule
+interrupt-on-failure                   [ on | OFF ]   Stop Soar after learning failure
+record-utility                         [ on | OFF ]   Record utility instead of firing
+----------------- EBC Mechanisms ------------------
+add-osk                                [ on | OFF ]   Learn from operator selection knowledge
+variablize-identity                    [ ON | off ]   Variablize symbols based on identity analysis
+variablize-rhs-funcs                   [ ON | off ]   Variablize and compose RHS functions
+enforce-constraints                    [ ON | off ]   Track and enforce transitive constraints
+repair                                 [ ON | off ]   Repair rules that aren't fully connected
+merge                                  [ ON | off ]   Merge redundant conditions
+user-singletons                        [ on | OFF ]   Unify identities using domain-specific singletons
+--------- Correctness Guarantee Filters ------------
+allow-local-negations                  [ ON | off ]   Used local negative reasoning
+allow-missing-osk                      [ ON | off ]   Used operator selection rules to choose operator
+allow-opaque                           [ ON | off ]   Used knowledge from opaque knowledge retrieval
+allow-uncertain-operators              [ ON | off ]   Used operators selected probabilistically
+allow-conflated-reasoning              [ ON | off ]   Tests a WME that has multiple reasons it exists
 ```
-
-#### Default Aliases
-
-- `l`
-
-### Options
-
-| **Option** | **Description** |
-|:-----------|:----------------|
-| `-e, --enable, --on` | Turn chunking on. Can be modified by `-a` or `-b`. |
-| `-d, --disable, --off` | Turn all chunking off. (default)                   |
-| `-E, --except`       | Learning is on, except as specified by RHS `dont-learn` actions. |
-| `-o, --only`         | Chunking is on only as specified by RHS `force-learn` actions. |
-| `-l, --list`         | Prints listings of `dont-learn` and `force-learn` states. |
-| `-a, --all-levels`   | Build chunks whenever a subgoal returns a result. Learning must be enabled. |
-| `-b, --bottom-up`    | Build chunks only for subgoals that have not yet had any subgoals with chunks built. Learning must be enabled. |
-| `-n, --local-negations` | Build chunks when local negation encountered in backtraces. (default) |
-| `-N, --no-local-negations` | Do not build chunks when local negation encountered in backtraces. |
-| `-p, --desirability-prefs` | Add relevant desirability preferences to backtraces. |
-| `-P, --no-desirability-prefs` | Do not add any desirability preferences to backtraces. (default)|
 
 ### Description
 
@@ -46,7 +51,7 @@ levels of detail when productions are learned.
 Chunking is _disabled_ by default. Learning can be turned on or off at any point 
 during a run.  Also note that Soar uses most aspects of EBC to create 
 justifications as well, and they cannot be turned off.
-
+```
 `chunk always`:      Soar will always attempt to learn rules from sub-state 
                        problem-solving. 
 `chunk never`:       Soar will never attempt to learn rules.
@@ -54,7 +59,7 @@ justifications as well, and they cannot be turned off.
                        had RHS `dont-learn` actions executed in them. 
 `chunk flagged`:     Chunking is off for all states except those that are 
                        flagged via a RHS `force-learn` actions.
-
+```
 The `flagged` argument and its companion `force-learn` RHS action allow Soar
 developers to turn learning on in a particular problem space, so that they can
 focus on debugging the learning problems in that particular problem space
@@ -96,7 +101,7 @@ decision cycles spent in that impasse are recorded and stored for the rule. Rule
 are also flagged if a duplicate is not detected or if an impasse is not generated.
 This feature is not yet implemented.
 
-### Other Settings that Control WHEN Rules are Learned
+### Options that Prevent Rules with Possible Correctness Issues from forming
 
 The option `allow-local-negations` control whether or not chunks can be created 
 that are derived from rules that check local WMEs in the substate don't exist. 
@@ -107,6 +112,15 @@ is to enable chunking through local negations.
 If chunking through local negations is disabled, to see when chunks are
 discarded (and why), set `watch --learning print` (see
 [watch](_watch) command).
+
+Not yet enabled:
+```
+allow-missing-osk                      [ ON | off ]   Used operator selection rules to choose operator
+allow-opaque                           [ ON | off ]   Used knowledge from opaque knowledge retrieval
+allow-uncertain-operators              [ ON | off ]   Used operators selected probabilistically
+allow-conflated-reasoning              [ ON | off ]   Tests a WME that has multiple reasons it exists
+```
+### Other Settings that Control WHEN Rules are Learned
 
 The `max-chunks` command is used to limit the maximum number of chunks that may
 be created during a decision cycle. The initial value of this variable is 50;
@@ -151,6 +165,17 @@ backtraced through.  When this option is enabled, relevant desirability prefs
 producing more specific and possibly correct chunks. This feature is still
 experimental, so the default is to not include operator selection knowledge.
 
+Not yet enabled:
+```
+variablize-identity                    [ ON | off ]   Variablize symbols based on identity analysis
+variablize-rhs-funcs                   [ ON | off ]   Variablize and compose RHS functions
+enforce-constraints                    [ ON | off ]   Track and enforce transitive constraints
+repair                                 [ ON | off ]   Repair rules that aren't fully connected
+merge                                  [ ON | off ]   Merge redundant conditions
+user-singletons                        [ on | OFF ]   Unify identities using domain-specific singletons
+```
+### Other Options
+
 #### Naming Style
 
 The numbered style for naming newly-created chunks is:
@@ -175,20 +200,6 @@ where:
 Note that when using the rule-based naming format, a chunk based on another
 chunk will have a name that begins with prefix followed by -xN, for example
 chunk-x3*apply-rule*42-2.
-
-### Examples
-
-To enable learning only at the lowest subgoal level:
-
-```
-chunk bottom-only on
-```
-
-To see all the `force-learn` and `dont-learn` states registered by RHS actions
-
-```
-chunk
-```
 
 ### See Also
 
