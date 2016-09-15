@@ -1,15 +1,15 @@
 ## chunk
 
-Set the parameters for chunking.
+Sets the parameters for explanation-based chunking.
 
 ### Synopsis
 
 ```
-========== Chunk Commands and Settings ============
-? | help                                              Print this help listing
+================ Chunk Commands ===================
+? | help                                              Print help listing
 history                                               Print a bullet-point list of all chunking events
 stats                                                 Print statistics on learning that has occurred
-------------------- Settings ----------------------
+------------------- Settings ------------Default----
 always | NEVER | flagged | all-except                 When Soar will learn new rules
 bottom-only                            [ on | OFF ]   Learn only from bottom sub-state
 naming-style                     [ numbered | RULE]   Simple numeric chunk names or informational rule-based name
@@ -52,13 +52,10 @@ Chunking is _disabled_ by default. Learning can be turned on or off at any point
 during a run.  Also note that Soar uses most aspects of EBC to create 
 justifications as well, and they cannot be turned off.
 ```
-`chunk always`:      Soar will always attempt to learn rules from sub-state 
-                       problem-solving. 
-`chunk never`:       Soar will never attempt to learn rules.
-`chunk all-except`: Chunking is on in all states _except_ those that have 
-                       had RHS `dont-learn` actions executed in them. 
-`chunk flagged`:     Chunking is off for all states except those that are 
-                       flagged via a RHS `force-learn` actions.
+chunk always:      Soar will always attempt to learn rules from sub-state problem-solving. 
+chunk never:       Soar will never attempt to learn rules.
+chunk all-except:  Chunking is on in all states _except_ those that have had RHS `dont-learn` actions executed in them. 
+chunk flagged:     Chunking is off for all states except those that are flagged via a RHS `force-learn` actions.
 ```
 The `flagged` argument and its companion `force-learn` RHS action allow Soar
 developers to turn learning on in a particular problem space, so that they can
@@ -179,13 +176,13 @@ user-singletons                        [ on | OFF ]   Unify identities using dom
 #### Naming Style
 
 The numbered style for naming newly-created chunks is:
-
+```
 <prefix><chunknum>
-
+```
 The rule-based (default) style for naming chunks is:
-
+```
 <prefix>*<original-rule-name>*<impassetype>*<dc>-<dcChunknum>
-
+```
 where:
 
   * prefix is either chunk or justification, depending on whether learning was
@@ -198,8 +195,8 @@ where:
   * dcChunknum is the number of the chunk within that specific decision cycle.
 
 Note that when using the rule-based naming format, a chunk based on another
-chunk will have a name that begins with prefix followed by -xN, for example
-chunk-x3*apply-rule*42-2.
+chunk will have a name that begins with prefix followed by `-xN`, for example
+`chunk-x3*apply-rule*42-2`.
 
 ### See Also
 
