@@ -6,6 +6,7 @@ Creates visualizations of Soar's memory systems or processing.
 
 ```
 visualize
+```
 
 ### Options
 
