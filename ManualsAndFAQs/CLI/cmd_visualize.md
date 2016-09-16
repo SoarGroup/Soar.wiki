@@ -43,4 +43,4 @@ Note that such print commands will honor the --depth parameter passed in.
 
 ### See Also
 
-[explain](_explain)
+[explain](cmd_explain)

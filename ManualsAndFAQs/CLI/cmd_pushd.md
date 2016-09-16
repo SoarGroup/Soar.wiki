@@ -15,7 +15,7 @@ Can be relative path name or fully specified.
 
 ### See Also
 
-[cd](_cd) [dirs](_dirs)
-[ls](_ls)
-[popd](_popd) [source](_source)
-[pwd](_pwd)
+[cd](cmd_cd) [dirs](cmd_dirs)
+[ls](cmd_ls)
+[popd](cmd_popd) [source](cmd_source)
+[pwd](cmd_pwd)

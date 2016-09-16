@@ -67,7 +67,7 @@ the following flags:
 | `-j, --justifications` | `remove` (optional)    | Control only justifications as they fire and retract |
 | `-T, --template` | `remote` (optional)    | Soar-RL template firing trace |
 
-**Note:** The [pwatch](_pwatch) command is used to watch
+**Note:** The [pwatch](cmd_pwatch) command is used to watch
 individual productions specified by name rather than watch a type of
 productions, such as `--user`.
 
@@ -222,5 +222,5 @@ watch -f -l 3 -u 0 -j 0
 
 ### See Also
 
-[epmem](_epmem) [pwatch](_pwatch) [print](_print)
-[run](_run) [watch-wmes](_watch_wmes)
+[epmem](cmd_epmem) [pwatch](cmd_pwatch) [print](cmd_print)
+[run](cmd_run) [watch-wmes](cmd_watch_wmes)

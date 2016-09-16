@@ -26,4 +26,4 @@ includes a random number generator seed and seeds the generator with that.
 
 ### See Also
 
-[capture-input](_capture_input)
+[capture-input](cmd_capture_input)

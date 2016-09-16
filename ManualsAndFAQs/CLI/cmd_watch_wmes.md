@@ -52,7 +52,7 @@ that are applied when watching wmes. Users can selectively define which
 for addition, removal or both, as they go in and out of working memory.
 
 **Note:** The functionality of watch-wmes resided in the
-[watch](_watch) command prior to Soar 8.6.
+[watch](cmd_watch) command prior to Soar 8.6.
 
 ### Examples
 

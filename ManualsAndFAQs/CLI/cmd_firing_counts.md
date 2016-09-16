@@ -58,4 +58,4 @@ NB: This command is slow, because the sorting takes time `O(n*log n)`
 
 ### See Also
 
-[init-soar](_init_soar)
+[init-soar](cmd_init_soar)

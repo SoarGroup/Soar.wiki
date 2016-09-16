@@ -29,15 +29,15 @@ be confusing.
 #### print-depth
 
 The 'print-depth' command reflects the default depth used when working
-memory elements are printed (using the [print](_print)). The
+memory elements are printed (using the [print](cmd_print)). The
 default value is 1. This default depth can be overridden on any particular call 
-to the [print](_print) command by explicitly using the `--depth`
+to the [print](cmd_print) command by explicitly using the `--depth`
 flag, e.g. `print --depth 10 args`.
 
-By default, the [print](_print) command prints _objects_ in
+By default, the [print](cmd_print) command prints _objects_ in
 working memory, not just the individual working memory element. To limit the
 output to individual working memory elements, the `--internal` flag must also
-be specified in the [print](_print) command. Thus when the
+be specified in the [print](cmd_print) command. Thus when the
 print depth is `0`, by default Soar prints the entire object, which is the same
 behavior as when the print depth is `1`. But if `--internal` is also specified,
 then a depth of `0` prints just the individual WME, while a depth of `1` prints

@@ -130,4 +130,4 @@ Level one
 
 ### See Also
 
-[print](_print)
+[print](cmd_print)

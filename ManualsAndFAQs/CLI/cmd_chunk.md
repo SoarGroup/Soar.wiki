@@ -43,7 +43,7 @@ learning parameters, how many rules have been learned and which states have
 learning active. With an `?` argument, it will list all sub-commands, 
 options and their current values.
 
-The [watch](_watch) command can be used to provide various
+The [watch](cmd_watch) command can be used to provide various
 levels of detail when productions are learned. 
 
 #### Turning on Explanation-Based Chunking
@@ -52,10 +52,13 @@ Chunking is _disabled_ by default. Learning can be turned on or off at any point
 during a run.  Also note that Soar uses most aspects of EBC to create 
 justifications as well, and they cannot be turned off.
 ```
-chunk always:      Soar will always attempt to learn rules from sub-state problem-solving. 
+chunk always:      Soar will always attempt to learn rules from sub-state 
+                   problem-solving. 
 chunk never:       Soar will never attempt to learn rules.
-chunk all-except:  Chunking is on in all states _except_ those that have had RHS `dont-learn` actions executed in them. 
-chunk flagged:     Chunking is off for all states except those that are flagged via a RHS `force-learn` actions.
+chunk all-except:  Chunking is on in all states _except_ those that have had RHS 
+                   `dont-learn` actions executed in them. 
+chunk flagged:     Chunking is off for all states except those that are flagged 
+                   via a RHS `force-learn` actions.
 ```
 The `flagged` argument and its companion `force-learn` RHS action allow Soar
 developers to turn learning on in a particular problem space, so that they can
@@ -73,7 +76,6 @@ chunks are learned only for the "bottom" of the subgoal hierarchy and not the
 intermediate levels. With experience, the subgoals at the bottom will be
 replaced by the chunks, allowing higher level subgoals to be chunked.
 
-
 ### Debugging Explanation-Based Chunking
 
 The `history` command will print a bullet-point list of when an agent attempted
@@ -86,7 +88,7 @@ form a rule but fails.
 
 The best way to understand why and how rules formed is to use the `explain` 
 command. It will create detailed snapshots of everything that existed when a rule 
-or justification formed that you can interactively explore.  See  [explain](_explain)
+or justification formed that you can interactively explore.  See  [explain](cmd_explain)
 for more information.  You can even use it in conjunction with the visualizer to
 create graphs depicting the dependency between rules in a sub-state.
 
@@ -108,7 +110,7 @@ is to enable chunking through local negations.
 
 If chunking through local negations is disabled, to see when chunks are
 discarded (and why), set `watch --learning print` (see
-[watch](_watch) command).
+[watch](cmd_watch) command).
 
 Not yet enabled:
 ```
@@ -200,4 +202,4 @@ chunk will have a name that begins with prefix followed by `-xN`, for example
 
 ### See Also
 
-[watch](_watch) [explain](_explain) [visualize](_visualize)
+[watch](cmd_watch) [explain](cmd_explain) [visualize](cmd_visualize)

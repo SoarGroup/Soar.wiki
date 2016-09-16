@@ -41,4 +41,4 @@ You've been warned.
 
 ### See Also
 
-[add-wme](_add_wme)
+[add-wme](cmd_add_wme)

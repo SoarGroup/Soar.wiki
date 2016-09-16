@@ -73,5 +73,5 @@ incurs a small performance cost.
 
 ### See Also
 
-[numeric-indifferent-mode](_numeric_indifferent_mode)
-[rl](_rl)
+[numeric-indifferent-mode](cmd_numeric_indifferent_mode)
+[rl](cmd_rl)

@@ -33,4 +33,4 @@ echo This is the first run with disks = 12
 
 ### See Also
 
-[clog](_clog)
+[clog](cmd_clog)

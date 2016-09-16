@@ -30,7 +30,7 @@ Partial commands are accepted.
 'max-dc-time' sets a maximum amount of time a deicsion cycle is permitted.
 After output phase, the elapsed decision cycle time is checked to see if it
 is greater than the old maximum, and the maximum dc time stat is updated 
-(see [stats](_stats)). At this time, this threshold is also checked. If met 
+(see [stats](cmd_stats)). At this time, this threshold is also checked. If met 
 or exceeded, Soar stops at the end of the current output phase with an 
 interrupted state.
 
@@ -89,7 +89,7 @@ generation by uncommenting code in `mem.cpp`.
 
 'max-nil-output-cycles' sets and prints the maximum number of nil output 
 cycles (output cycles that put nothing on the output link) allowed when
-[running](_run) using run-til-output (`run --output`). If
+[running](cmd_run) using run-til-output (`run --output`). If
 `n` is not given, this command prints the current number of nil-output-cycles
 allowed. If `n` is given, it must be a positive integer and is used to reset
 the maximum number of allowed nil output cycles.

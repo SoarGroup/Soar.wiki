@@ -45,4 +45,4 @@ select
 
 ### See Also
 
-[predict](_predict)
+[predict](cmd_predict)

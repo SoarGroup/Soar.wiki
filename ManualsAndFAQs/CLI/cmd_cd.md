@@ -34,4 +34,4 @@ cd ../home/soar/agents
 
 ### See Also
 
-[dirs](_dirs) [ls](_ls) [pushd](_pushd) [popd](_popd) [source](_source) [pwd](_pwd)
+[dirs](cmd_dirs) [ls](cmd_ls) [pushd](cmd_pushd) [popd](cmd_popd) [source](cmd_source) [pwd](cmd_pwd)

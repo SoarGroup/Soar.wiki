@@ -27,4 +27,4 @@ The `pbreak` command can be used to toggle the :interrupt flag on production rul
 
 ### See Also
 
-[matches](_matches) [pwatch](_pwatch) [watch](_watch)
+[matches](cmd_matches) [pwatch](cmd_pwatch) [watch](cmd_watch)

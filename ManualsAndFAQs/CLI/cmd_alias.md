@@ -20,7 +20,7 @@ are post-pended to the given definition and then that entire string is executed
 as a command. The definition must be a single command, multiple commands are
 not allowed. The alias procedure checks to see if the name already exists, and
 does not destroy existing procedures or aliases by the same name. Existing
-aliases can be removed by using the [unalias](_unalias)
+aliases can be removed by using the [unalias](cmd_unalias)
 command. With no arguments, alias returns the list of defined aliases. With
 only the name given, alias returns the current definition.
 
@@ -52,4 +52,4 @@ alias wmes
 
 ### See Also
 
-[unalias](_unalias)
+[unalias](cmd_unalias)

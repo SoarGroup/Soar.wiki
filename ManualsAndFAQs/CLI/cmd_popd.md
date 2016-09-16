@@ -12,12 +12,12 @@ popd
 ### Description
 
 This command pops a directory off of the directory stack and
-[changes to it](_cd). See the [\_dirs
+[changes to it](cmd_cd). See the [\_dirs
 dirs] command for an explanation of the directory stack.
 
 ### See Also
 
-[cd](_cd) [dirs](_dirs)
-[ls](_ls)
-[pushd](_pushd) [source](_source)
-[pwd](_pwd)
+[cd](cmd_cd) [dirs](cmd_dirs)
+[ls](cmd_ls)
+[pushd](cmd_pushd) [source](cmd_source)
+[pwd](cmd_pwd)

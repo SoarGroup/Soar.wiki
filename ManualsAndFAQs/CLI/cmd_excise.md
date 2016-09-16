@@ -17,7 +17,7 @@ excise options
 
 | **Option** | **Description** |
 |:-----------|:----------------|
-| `-a, --all` | Remove all productions from memory **and** perform an [init-soar](_init_soar) command |
+| `-a, --all` | Remove all productions from memory **and** perform an [init-soar](cmd_init_soar) command |
 | `-c, --chunks` | Remove all chunks (learned productions) and justifications from memory                      |
 | `-d, --default` | Remove all default productions (`:default`) from memory                                     |
 | `-n, --never-fired`  | Excise rules that have a firing count of 0                                              |
@@ -51,4 +51,4 @@ excise --all
 
 ### See Also
 
-[init-soar](_init_soar)
+[init-soar](cmd_init_soar)

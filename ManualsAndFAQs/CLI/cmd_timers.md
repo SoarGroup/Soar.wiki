@@ -22,8 +22,8 @@ information while Soar is running. With no arguments, this command prints out
 the current timer status. Timers are ENABLED by default. The default
 compilation flags for soar enable the basic timers and disable the detailed
 timers. The timers command can only enable or disable timers that have already
-been enabled with compiler directives. See the [stats](_stats) command for more info on the Soar timing system.
+been enabled with compiler directives. See the [stats](cmd_stats) command for more info on the Soar timing system.
 
 ### See Also
 
-[stats](_stats)
+[stats](cmd_stats)

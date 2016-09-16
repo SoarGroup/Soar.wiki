@@ -264,4 +264,4 @@ In the event that semantic memory is not using base-level activation, `history` 
 
 ### See Also
 
-[watch](_watch) [print](_print) [visualize](_visualize)
+[watch](cmd_watch) [print](cmd_print) [visualize](cmd_visualize)
