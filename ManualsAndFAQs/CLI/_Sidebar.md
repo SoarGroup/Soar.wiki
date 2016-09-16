@@ -12,35 +12,21 @@
 
 [cmd_cd](cmd_cd)
 
-[cmd_chunk_name_format](cmd_chunk_name_format)
-
-[cmd_cli](cmd_cli)
-
 [cmd_clog](cmd_clog)
 
 [cmd_command_to_file](cmd_command_to_file)
 
-[cmd_default_wme_depth](cmd_default_wme_depth)
-
 [cmd_dirs](cmd_dirs)
 
-[cmd_echo_commands](cmd_echo_commands)
-
 [cmd_echo](cmd_echo)
-
-[cmd_edit_production](cmd_edit_production)
 
 [cmd_epmem](cmd_epmem)
 
 [cmd_excise](cmd_excise)
 
-[cmd_explain_backtraces](cmd_explain_backtraces)
-
 [cmd_firing_counts](cmd_firing_counts)
 
 [cmd_gds_print](cmd_gds_print)
-
-[cmd_gp_max](cmd_gp_max)
 
 [cmd_gp](cmd_gp)
 
@@ -50,27 +36,11 @@
 
 [cmd_init_soar](cmd_init_soar)
 
-[cmd_internal_symbols](cmd_internal_symbols)
-
-[cmd_learn](cmd_learn)
-
 [cmd_load_library](cmd_load_library)
 
 [cmd_ls](cmd_ls)
 
 [cmd_matches](cmd_matches)
-
-[cmd_max_chunks](cmd_max_chunks)
-
-[cmd_max_dc_time](cmd_max_dc_time)
-
-[cmd_max_elaborations](cmd_max_elaborations)
-
-[cmd_max_goal_depth](cmd_max_goal_depth)
-
-[cmd_max_memory_usage](cmd_max_memory_usage)
-
-[cmd_max_nil_output_cycles](cmd_max_nil_output_cycles)
 
 [cmd_memories](cmd_memories)
 
@@ -78,11 +48,9 @@
 
 [cmd_numeric_indifferent_mode](cmd_numeric_indifferent_mode)
 
-[cmd_o_support_mode](cmd_o_support_mode)
+[cmd_output](cmd_output)
 
 [cmd_popd](cmd_popd)
-
-[cmd_port](cmd_port)
 
 [cmd_predict](cmd_predict)
 
@@ -110,17 +78,11 @@
 
 [cmd_run](cmd_run)
 
-[cmd_save_backtraces](cmd_save_backtraces)
-
 [cmd_select](cmd_select)
-
-[cmd_set_library_location](cmd_set_library_location)
-
-[cmd_set_stop_phase](cmd_set_stop_phase)
 
 [cmd_smem](cmd_smem)
 
-[cmd_soarnews](cmd_soarnews)
+[cmd_soar](cmd_soar)
 
 [cmd_source](cmd_source)
 
@@ -132,19 +94,17 @@
 
 [cmd_stop_soar](cmd_stop_soar)
 
+[cmd_tcl](cmd_tcl)
+
 [cmd_time](cmd_time)
 
 [cmd_timers](cmd_timers)
 
 [cmd_unalias](cmd_unalias)
 
-[cmd_verbose](cmd_verbose)
-
 [cmd_version](cmd_version)
 
-[cmd_waitsnc](cmd_waitsnc)
-
-[cmd_warnings](cmd_warnings)
+[cmd_waitsnc](cmd_visualize)
 
 [cmd_watch_wmes](cmd_watch_wmes)
 
