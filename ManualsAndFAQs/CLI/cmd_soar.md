@@ -2,8 +2,6 @@
 
 Controls settings related to running Soar
 
-## Synopsis
-
 ```
 soar <sub-command or option> [value]
 ```
