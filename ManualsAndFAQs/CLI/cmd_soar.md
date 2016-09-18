@@ -1,24 +1,22 @@
-## soar
+# soar
 
 Controls settings related to running Soar
 
-### Synopsis
+## Synopsis
 
 ```
 soar <sub-command or option> [value]
 ```
 
-### Soar Sub-commands
+## Soar Sub-commands
 
-#### init
+### init
 
 ```
 soar init
 ```
 
-### Description
-
-The init-soar command initializes Soar. It removes all elements from working
+The init-soar command re-initializes Soar. It removes all elements from working
 memory, wiping out the goal stack, and resets all runtime statistics. The
 firing counts for all productions are reset to zero. The init-soar command
 allows a Soar program that has been halted to be reset and start its execution
