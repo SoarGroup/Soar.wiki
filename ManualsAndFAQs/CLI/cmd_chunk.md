@@ -78,6 +78,12 @@ replaced by the chunks, allowing higher level subgoals to be chunked.
 
 ### Debugging Explanation-Based Chunking
 
+The best way to understand why and how rules formed is to use the `explain` 
+command. It will create detailed snapshots of everything that existed when a rule 
+or justification formed that you can interactively explore.  See  [explain](cmd_explain)
+for more information.  You can even use it in conjunction with the visualizer to
+create graphs depicting the dependency between rules in a sub-state.
+
 The `history` command will print a bullet-point list of when an agent attempted
 to learn a rule.
 The `stats` command will print a detailed table containing statistics about all
@@ -85,12 +91,6 @@ chunking activity during that run.
 The `interrupt` setting forces Soar to stop after forming a rule.
 The `interrupt-on-failure` setting forces Soar to stop when it attempts to
 form a rule but fails.
-
-The best way to understand why and how rules formed is to use the `explain` 
-command. It will create detailed snapshots of everything that existed when a rule 
-or justification formed that you can interactively explore.  See  [explain](cmd_explain)
-for more information.  You can even use it in conjunction with the visualizer to
-create graphs depicting the dependency between rules in a sub-state.
 
 The `record-utility` command is a tool to determine how much processing may be
 saved by a particular learned rule.  When enabled, Soar will detect that a chunk
@@ -101,6 +101,8 @@ are also flagged if a duplicate is not detected or if an impasse is not generate
 This feature is not yet implemented.
 
 ### Options that Prevent Rules with Possible Correctness Issues from forming
+
+####allow-local-negations
 
 The option `allow-local-negations` control whether or not chunks can be created 
 that are derived from rules that check local WMEs in the substate don't exist. 
@@ -114,12 +116,18 @@ discarded (and why), set `watch --learning print` (see
 
 Not yet enabled:
 ```
-allow-missing-osk                      [ ON | off ]   Used operator selection rules to choose operator
-allow-opaque                           [ ON | off ]   Used knowledge from opaque knowledge retrieval
-allow-uncertain-operators              [ ON | off ]   Used operators selected probabilistically
-allow-conflated-reasoning              [ ON | off ]   Tests a WME that has multiple reasons it exists
+#### allow-missing-osk
+Used operator selection rules to choose operator
+#### allow-opaque
+Used knowledge from opaque knowledge retrieval
+#### allow-uncertain-operators
+Used operators selected probabilistically
+#### allow-conflated-reasoning
+Tests a WME that has multiple reasons it exists
 ```
 ### Other Settings that Control WHEN Rules are Learned
+
+#### max-chunks
 
 The `max-chunks` command is used to limit the maximum number of chunks that may
 be created during a decision cycle. The initial value of this variable is 50;
@@ -140,6 +148,8 @@ program in this situation; stop and determine whether your program needs to
 build more chunks or whether you've discovered a bug (in your program or in
 Soar itself).
 
+#### max-dupes
+
 The `max-dupes` command is used to limit the maximum number of duplicate chunks 
 that can form from a particular rule in a single decision cycle. The initial value 
 of this variable is 3; allowable settings are any integer greater than 0.  Note that
@@ -156,6 +166,8 @@ being created multiple times in the same decision cycle.
 
 ### Settings that Alter the Mechanisms that EBC Uses
 
+#### add-osk
+
 The option `add-osk` control whether or not operator selection knowledge is
 backtraced through when creating justifications and chunks.  When this option 
 is disabled, only requirement preferences (requires and prohibits) will be added 
@@ -166,12 +178,19 @@ experimental, so the default is to not include operator selection knowledge.
 
 Not yet enabled:
 ```
-variablize-identity                    [ ON | off ]   Variablize symbols based on identity analysis
-variablize-rhs-funcs                   [ ON | off ]   Variablize and compose RHS functions
-enforce-constraints                    [ ON | off ]   Track and enforce transitive constraints
-repair                                 [ ON | off ]   Repair rules that aren't fully connected
-merge                                  [ ON | off ]   Merge redundant conditions
-user-singletons                        [ on | OFF ]   Unify identities using domain-specific singletons
+#### variablize-identity
+Variablize symbols based on identity analysis
+#### variablize-rhs-funcs
+Variablize and compose RHS functions
+#### enforce-constraints
+Track and enforce transitive constraints
+#### repair
+Repair rules that aren't fully connected
+#### merge
+Merge redundant conditions
+#### user-singletons
+Unify identities using domain-specific singletons
+
 ```
 ### Other Options
 
