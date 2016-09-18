@@ -1,10 +1,15 @@
 # soar
 
-Controls settings related to running Soar
-
 ```
 soar <sub-command or option> [value]
 ```
+
+Invoke a sub-command with no arguments to query the current setting.
+Partial commands are accepted.
+
+## Synopsis
+
+Controls settings related to running Soar
 
 ## Soar Sub-commands
 
@@ -38,8 +43,6 @@ justifications will be removed because they will no longer be supported.
 | `stop-phase` | <phase> | apply |
 | `wait-snc` | >= 1 | 1 |
 
-Invoke a sub-command with no arguments to query the current setting.
-Partial commands are accepted.
 
 #### max-dc-time
 
