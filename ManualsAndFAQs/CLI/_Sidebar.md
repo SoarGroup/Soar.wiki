@@ -2,6 +2,8 @@
 
 [Command Index](CommandIndex)
 
+[cmd__file_system](cmd__file_system)
+
 [cmd_add_wme](cmd_add_wme)
 
 [cmd_alias](cmd_alias)
@@ -13,8 +15,6 @@
 [cmd_clog](cmd_clog)
 
 [cmd_command_to_file](cmd_command_to_file)
-
-[cmd_file_system_commands](cmd_file_system_commands)
 
 [cmd_echo](cmd_echo)
 

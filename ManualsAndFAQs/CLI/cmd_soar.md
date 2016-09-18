@@ -5,10 +5,30 @@ Controls settings related to running Soar
 ### Synopsis
 
 ```
-soar <sub-command> [value]
+soar <sub-command or option> [value]
 ```
 
-### Options
+### Soar Sub-commands
+
+#### init
+
+```
+soar init
+```
+
+### Description
+
+The init-soar command initializes Soar. It removes all elements from working
+memory, wiping out the goal stack, and resets all runtime statistics. The
+firing counts for all productions are reset to zero. The init-soar command
+allows a Soar program that has been halted to be reset and start its execution
+from the beginning.
+
+init-soar does not remove any productions from production memory; to do this,
+use the [excise](cmd_excise) command. Note however, that all
+justifications will be removed because they will no longer be supported.
+
+### Soar Options
 
 | **Option** | **Valid Values** | **Default** |
 |:-----------|:-----------------|:------------|
@@ -132,9 +152,18 @@ to switch to a mode where a state-no-change that would normally generate an
 impasse (and subgoaling), instead generates a _wait_ state. At a _wait_ state, 
 the decision cycle will repeat (and the decision cycle count is incremented) 
 but no _state-no-change_ impasse (and therefore no substate) will be generated.
+
+#### Default Aliases
+
+- `init-soar`
+- `init`
+- `is`
+- All of the options also have their soar 9.5 command names as aliases
+
 ### Examples
 
 ```
+soar init
 soar stop-phase output                 // stop before output phase
 soar max-goal-depth 100
 soar max-elaborations

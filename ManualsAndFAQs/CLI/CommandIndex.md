@@ -4,6 +4,7 @@ ambiguity (e.g., `pref` instead of `preferences`). Arbitrary aliases may also
 be assigned using the `alias` command. Some of the more common shortcuts are
 listed with each command's synopsis under "Default Aliases".
 
+1. [File System Commands](cmd__file_system)
 1. [add_wme](cmd_add_wme)
 1. [alias](cmd_alias)
 1. [allocate](cmd_allocate)
@@ -16,13 +17,11 @@ listed with each command's synopsis under "Default Aliases".
 1. [epmem](cmd_epmem)
 1. [excise](cmd_excise)
 1. [explain](cmd_explain)
-1. [File System Commands](cmd_file_system_commands)
 1. [firing_counts](cmd_firing_counts)
 1. [gds_print](cmd_gds_print)
 1. [gp](cmd_gp)
 1. [help](cmd_help)
 1. [indifferent_selection](cmd_indifferent_selection)
-1. [init_soar](cmd_init_soar)
 1. [load_library](cmd_load_library)
 1. [matches](cmd_matches)
 1. [memories](cmd_memories)
