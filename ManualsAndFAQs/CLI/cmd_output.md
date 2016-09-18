@@ -2,7 +2,7 @@
 
 Controls settings related to Soar's output
 
-### Synopsis
+### Usage
 
 ```
 output <sub-command> [value]
@@ -10,15 +10,15 @@ output <sub-command> [value]
 
 ### Options
 
+Invoke a sub-command with no arguments to query the current setting.
+Partial commands are accepted.
+
 | **Option** | **Valid Values** | **Default** |
 |:-----------|:-----------------|:------------|
 | `echo-commands` | yes or no | off |
 | `print-depth` | >= 1 | 1 |
 | `verbose` | yes or no | no |
 | `warnings` | yes or no | yes |
-
-Invoke a sub-command with no arguments to query the current setting.
-Partial commands are accepted.
 
 #### echo-commands
 
