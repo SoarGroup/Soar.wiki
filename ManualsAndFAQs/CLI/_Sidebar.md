@@ -12,6 +12,8 @@
 
 [capture_input](cmd_capture_input)
 
+[chunk](cmd_chunk)
+
 [clog](cmd_clog)
 
 [command_to_file](cmd_command_to_file)
