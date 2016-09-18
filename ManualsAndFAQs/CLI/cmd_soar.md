@@ -1,17 +1,15 @@
 # soar
 
+Controls settings related to running Soar
+
+## Usage
+
 ```
 soar <sub-command or option> [value]
 ```
 
-Invoke a sub-command with no arguments to query the current setting.
-Partial commands are accepted.
 
-## Synopsis
-
-Controls settings related to running Soar
-
-## Soar Sub-commands
+## Sub-commands
 
 ### init
 
@@ -30,6 +28,9 @@ use the [excise](cmd_excise) command. Note however, that all
 justifications will be removed because they will no longer be supported.
 
 ### Soar Options
+
+Invoke a sub-command with no arguments to query the current setting.
+Partial commands are accepted.
 
 | **Option** | **Valid Values** | **Default** |
 |:-----------|:-----------------|:------------|
