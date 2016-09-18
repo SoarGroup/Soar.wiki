@@ -10,13 +10,11 @@
 
 [cmd_capture_input](cmd_capture_input)
 
-[cmd_cd](cmd_cd)
-
 [cmd_clog](cmd_clog)
 
 [cmd_command_to_file](cmd_command_to_file)
 
-[cmd_dirs](cmd_dirs)
+[cmd_file_system_commands](cmd_file_system_commands)
 
 [cmd_echo](cmd_echo)
 
@@ -38,8 +36,6 @@
 
 [cmd_load_library](cmd_load_library)
 
-[cmd_ls](cmd_ls)
-
 [cmd_matches](cmd_matches)
 
 [cmd_memories](cmd_memories)
@@ -50,8 +46,6 @@
 
 [cmd_output](cmd_output)
 
-[cmd_popd](cmd_popd)
-
 [cmd_predict](cmd_predict)
 
 [cmd_preferences](cmd_preferences)
@@ -60,11 +54,7 @@
 
 [cmd_production_find](cmd_production_find)
 
-[cmd_pushd](cmd_pushd)
-
 [cmd_pwatch](cmd_pwatch)
-
-[cmd_pwd](cmd_pwd)
 
 [cmd_rand](cmd_rand)
 
