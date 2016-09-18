@@ -18,6 +18,8 @@
 
 [command_to_file](cmd_command_to_file)
 
+[debug](cmd_debug)
+
 [echo](cmd_echo)
 
 [epmem](cmd_epmem)
