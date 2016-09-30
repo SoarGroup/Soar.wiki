@@ -62,7 +62,7 @@ graph.  This shows all rules that fired in a substate that contributed to a
 rule being learned.  Conditions are connected to the actions that created
 the working memory elements that they matched.
 
-Visualizing 'contributors' will create a visualization of the instantiation
+```visualize contributors``` will create a visualization of the instantiation
 graph that also includes the chunk that was learned.  In addition to all of
 the dependencies between rules, this visualization also shows which conditions
 in the instantiations tested knowledge in the superstate and hence contributed 
