@@ -104,8 +104,7 @@ but disabling this ability will reduce the number of chunks formed. The default
 is to enable chunking through local negations.
 
 If chunking through local negations is disabled, to see when chunks are
-discarded (and why), set `watch --learning print` (see
-[watch](cmd_watch) command).
+discarded (and why), set `watch --learning print` (see [watch](cmd_watch) command).
 
 The following commands are not yet enabled.  Soar will currently allow 
 all of these situations.
@@ -135,12 +134,15 @@ to notify the user that the limit has been reached.
 This limit is included in Soar to prevent getting stuck in an infinite loop
 during the chunking process. This could conceivably happen because newly-built
 chunks may match immediately and are fired immediately when this happens; this
-can in turn lead to additional chunks being formed, etc. If you see this
-warning, something is seriously wrong; Soar is unable to guarantee consistency
-of its internal structures. You should not continue execution of the Soar
-program in this situation; stop and determine whether your program needs to
-build more chunks or whether you've discovered a bug (in your program or in
-Soar itself).
+can in turn lead to additional chunks being formed, etc. 
+
+Important note:
+
+If you see this warning, something is seriously wrong; Soar will be unable to 
+guarantee consistency of its internal structures. You should not continue 
+execution of the Soar program in this situation; stop and determine whether 
+your program needs to build more chunks or whether you've discovered a bug 
+(in your program or in Soar itself).
 
 #### max-dupes
 
