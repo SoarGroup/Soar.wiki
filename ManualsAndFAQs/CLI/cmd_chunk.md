@@ -5,34 +5,25 @@ Sets the parameters for explanation-based chunking.
 ### Synopsis
 
 ```
-================ Chunk Commands ===================
-? | help                                              Print help listing
-history                                               Print a bullet-point list of all chunking events
+========== Chunk Commands and Settings ============
+? | help                                              Print this help listing
 stats                                                 Print statistics on learning that has occurred
-------------------- Settings ------------Default----
-always | NEVER | flagged | all-except                 When Soar will learn new rules
+------------------- Settings ----------------------
+always | NEVER | flagged | unflagged                  When Soar will learn new rules
 bottom-only                            [ on | OFF ]   Learn only from bottom sub-state
 naming-style                     [ numbered | RULE]   Simple numeric chunk names or informational rule-based name
 max-chunks                                 50         Maximum chunks that can be learned (per phase)
 max-dupes                                   3         Maximum duplicate chunks (per rule, per phase)
 ------------------- Debugging ---------------------
-interrupt                              [ on | OFF ]   Stop Soar after learning from a watched rule
+interrupt                              [ on | OFF ]   Stop Soar after learning from any rule
+interrupt-on-watched                   [ ON | off ]   Stop Soar after learning from watched production
 interrupt-on-failure                   [ on | OFF ]   Stop Soar after learning failure
-record-utility                         [ on | OFF ]   Record utility instead of firing
 ----------------- EBC Mechanisms ------------------
 add-osk                                [ on | OFF ]   Learn from operator selection knowledge
-variablize-identity                    [ ON | off ]   Variablize symbols based on identity analysis
-variablize-rhs-funcs                   [ ON | off ]   Variablize and compose RHS functions
-enforce-constraints                    [ ON | off ]   Track and enforce transitive constraints
-repair                                 [ ON | off ]   Repair rules that aren't fully connected
-merge                                  [ ON | off ]   Merge redundant conditions
-user-singletons                        [ on | OFF ]   Unify identities using domain-specific singletons
+repair-rhs                             [ ON | off ]   Repair rules with unconnected RHS actions
+repair-lhs                             [ ON | off ]   Repair rules with unconnected LHS conditions
 --------- Correctness Guarantee Filters ------------
 allow-local-negations                  [ ON | off ]   Used local negative reasoning
-allow-missing-osk                      [ ON | off ]   Used operator selection rules to choose operator
-allow-opaque                           [ ON | off ]   Used knowledge from opaque knowledge retrieval
-allow-uncertain-operators              [ ON | off ]   Used operators selected probabilistically
-allow-conflated-reasoning              [ ON | off ]   Tests a WME that has multiple reasons it exists
 ```
 
 ### Description
@@ -43,19 +34,17 @@ learning parameters, how many rules have been learned and which states have
 learning active. With an `?` argument, it will list all sub-commands, 
 options and their current values.
 
-The [watch](cmd_watch) command can be used to provide various
-levels of detail when productions are learned. 
-
 #### Turning on Explanation-Based Chunking
 
 Chunking is _disabled_ by default. Learning can be turned on or off at any point 
 during a run.  Also note that Soar uses most aspects of EBC to create 
-justifications as well, and they cannot be turned off.
+justifications as well, so many aspects of the chunking algorithm still occur
+even when learning is off.
 ```
 chunk always:      Soar will always attempt to learn rules from sub-state 
                    problem-solving. 
 chunk never:       Soar will never attempt to learn rules.
-chunk all-except:  Chunking is on in all states _except_ those that have had RHS 
+chunk unflagged:   Chunking is on in all states _except_ those that have had RHS 
                    `dont-learn` actions executed in them. 
 chunk flagged:     Chunking is off for all states except those that are flagged 
                    via a RHS `force-learn` actions.
@@ -64,7 +53,7 @@ The `flagged` argument and its companion `force-learn` RHS action allow Soar
 developers to turn learning on in a particular problem space, so that they can
 focus on debugging the learning problems in that particular problem space
 without having to address the problems elsewhere in their programs at the same
-time. Similarly, the `all-except` flag and its companion `dont-learn` RHS action
+time. Similarly, the `unflagged` flag and its companion `dont-learn` RHS action
 allow developers to temporarily turn learning off for debugging purposes. These
 facilities are provided as debugging tools, and do not correspond to any theory
 of learning in Soar.
@@ -84,11 +73,15 @@ or justification formed that you can interactively explore.  See  [explain](cmd_
 for more information.  You can even use it in conjunction with the visualizer to
 create graphs depicting the dependency between rules in a sub-state.
 
-The `history` command will print a bullet-point list of when an agent attempted
-to learn a rule.
 The `stats` command will print a detailed table containing statistics about all
 chunking activity during that run.
-The `interrupt` setting forces Soar to stop after forming a rule.
+
+The `interrupt` setting forces Soar to stop after forming any rule.
+
+The `interrupt-on-watched` setting forces Soar to stop when it attempts to
+form a rule from a production that is being watched by the explainer. See  
+[explain](cmd_explain) for more information.
+
 The `interrupt-on-failure` setting forces Soar to stop when it attempts to
 form a rule but fails.
 
