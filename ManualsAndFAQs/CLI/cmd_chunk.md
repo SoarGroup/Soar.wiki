@@ -107,7 +107,8 @@ If chunking through local negations is disabled, to see when chunks are
 discarded (and why), set `watch --learning print` (see
 [watch](cmd_watch) command).
 
-Not yet enabled:
+The following commands are not yet enabled.  Soar will currently allow 
+all of these situations.
 ```
 #### allow-missing-osk
 Used operator selection rules to choose operator
@@ -169,7 +170,8 @@ backtraced through.  When this option is enabled, relevant desirability prefs
 producing more specific and possibly correct chunks. This feature is still
 experimental, so the default is to not include operator selection knowledge.
 
-Not yet enabled:
+The following commands are not yet enabled.  Soar will always use the EBC
+mechanisms listed below.
 ```
 #### variablize-identity
 Variablize symbols based on identity analysis
