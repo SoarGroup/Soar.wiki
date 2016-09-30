@@ -78,8 +78,8 @@ The ```name``` format will only print a simple object with the rule name.
 
 ```memory-format```:  This setting only applies to visualizing memory systems.
 The ```node``` format will print a single graphical object for every symbol,
-using a circle for identifiers and a square for constants.    
-The ```record``` format will print a database-style record for each identifier
+using a circle for identifiers and a square for constants.  The ```record``` 
+format will print a database-style record for each identifier
 with all of its augmentations as fields.  Links to other identifiers appear
 as arrows.
 
@@ -92,10 +92,10 @@ state symbol is drawn.  When this setting is on, Soar will not connect
 states and instead will represent it as a constant.  This setting only 
 applies to visualizing memory systems.
 
-```architectural-wmes``` is a parameter that determines whether a link to a
-state symbol is drawn.  When this setting is on, Soar will not connect
-states and instead will represent it as a constant.  This setting only 
-applies to visualizing memory systems.
+```architectural-wmes``` is a parameter that determines whether working
+memory elements created by the architecture, for example I/O and the 
+various memory sub-system links, will be included in the visualization.
+This setting only applies to visualizing memory systems.
 
 ### File Handling Settings
 
