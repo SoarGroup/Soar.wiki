@@ -137,6 +137,10 @@ OmniGraffle can be used to great effect.
 ```print-debug``` specifies whether to print the raw graphviz output
 to the screen.  If you are having problems, you may want to use this
 setting to see what it is generating for your agent.
+
+Note that your operating system chooses which program to launch based on
+the file type.   This feature has not been tested extensively on other
+platforms.  Certain systems may not allow Soar to launch an external program.
   
 ### See Also
 
