@@ -54,10 +54,10 @@ be printed.
 
 ```visualize [ last | instantiations | contributors]```
 
-Visualizing 'last' will create a visualization of the last chunk or 
+```visualize last``` will create a visualization of the last chunk or 
 instantiation printed by the explainer.
 
-Visualizing 'instantiation' will create a visualization of the instantiation
+```visualize instantiation``` will create a visualization of the instantiation
 graph.  This shows all rules that fired in a substate that contributed to a 
 rule being learned.  Conditions are connected to the actions that created
 the working memory elements that they matched.
@@ -66,12 +66,78 @@ Visualizing 'contributors' will create a visualization of the instantiation
 graph that also includes the chunk that was learned.  In addition to all of
 the dependencies between rules, this visualization also shows which conditions
 in the instantiations tested knowledge in the superstate and hence contributed 
-to a conditions in the final learned rule.
+to a conditions in the final learned rule.  For complex visualizations,
+sometimes the additional connections can make things too cluttered, which is 
+why this is a separate option.
 
-### Settings
+### Presentation Settings
 
+```rule-format```:  This setting only applies to visualizing EBC processing.
+The ```full``` format will print all conditions and actions of the rule.  
+The ```name``` format will only print a simple object with the rule name.
 
+```memory-format```:  This setting only applies to visualizing memory systems.
+The ```node``` format will print a single graphical object for every symbol,
+using a circle for identifiers and a square for constants.    
+The ```record``` format will print a database-style record for each identifier
+with all of its augmentations as fields.  Links to other identifiers appear
+as arrows.
 
+```line-style``` is a parameter that is passed to Graphviz and affects how
+lines are drawn between objects.  See the graphviz documentation for legal
+values.
+
+```separate-states``` is a parameter that determines whether a link to a
+state symbol is drawn.  When this setting is on, Soar will not connect
+states and instead will represent it as a constant.  This setting only 
+applies to visualizing memory systems.
+
+```architectural-wmes``` is a parameter that determines whether a link to a
+state symbol is drawn.  When this setting is on, Soar will not connect
+states and instead will represent it as a constant.  This setting only 
+applies to visualizing memory systems.
+
+### File Handling Settings
+
+```file-name``` specifies the base file name that Soar will use when
+creating both graphviz data files and images.  You can specify a 
+path as well, for example "visualization/soar_viz", but make sure
+the directory exists first.
+
+```use-same-file``` tells the visualizer to always overwrite the 
+same files for each visualization.  When off, Soar will create 
+a new visualization each time by using the base file name and adding
+a new number to it each time.  Note that this command does not yet 
+handle file creation as robustly as it could.  If the file already 
+exists, it will simply overwrite it rather than looking for a new file name. 
+
+```generate-image``` specifies whether the visualizer should create
+render the graphviz file into an image.  This setting is overridden
+if the viewer-launch setting is enabled. 
+
+```image-type``` specifies what kind of image that visualizer should 
+create.  Graphviz is capable of rendering to a staggering number of
+different image types.  The default that the visualizer uses is 
+SVG, which is a vector-based format that can be scaled without loss
+of clarity.  For other legal formats, see the Graphviz or DOT
+documentation. 
+
+### Post Action Settings
+
+After the data and image files are generated, the visualizer can
+automatically launch an external program to view or edit the output.
+
+```viewer-launch``` specifies whether to launch an image viewer.  Most
+web browser can view SVG files.
+
+```editor-launch``` specifies whether to launch whatever program is
+associated with ```.gv``` files.  For example, on OSX, the program
+OmniGraffle can be used to great effect.
+
+```print-debug``` specifies whether to print the raw graphviz output
+to the screen.  If you are having problems, you may want to use this
+setting to see what it is generating for your agent.
+  
 ### See Also
 
 [explain](cmd_explain) [epmem](cmd_epmem) [smem](cmd_smem) [chunk](cmd_chunk)
