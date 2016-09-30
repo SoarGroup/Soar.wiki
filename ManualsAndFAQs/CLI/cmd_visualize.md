@@ -111,9 +111,9 @@ a new number to it each time.  Note that this command does not yet
 handle file creation as robustly as it could.  If the file already 
 exists, it will simply overwrite it rather than looking for a new file name. 
 
-```generate-image``` specifies whether the visualizer should create
-render the graphviz file into an image.  This setting is overridden
-if the viewer-launch setting is enabled. 
+```generate-image``` specifies whether the visualizer should render the 
+graphviz file into an image.  This setting is overridden if the viewer-launch 
+setting is enabled. 
 
 ```image-type``` specifies what kind of image that visualizer should 
 create.  Graphviz is capable of rendering to a staggering number of
