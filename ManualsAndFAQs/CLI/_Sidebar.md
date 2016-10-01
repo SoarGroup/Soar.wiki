@@ -4,19 +4,19 @@
 
 [File System Commands](cmd_file_system)
 
-[add_wme](cmd_add_wme)
+[add-wme](cmd_add_wme)
 
 [alias](cmd_alias)
 
 [allocate](cmd_allocate)
 
-[capture_input](cmd_capture_input)
+[capture-input](cmd_capture_input)
 
 [chunk](cmd_chunk)
 
 [clog](cmd_clog)
 
-[command_to_file](cmd_command_to_file)
+[command-to-file](cmd_command_to_file)
 
 [debug](cmd_debug)
 
@@ -26,9 +26,11 @@
 
 [excise](cmd_excise)
 
-[firing_counts](cmd_firing_counts)
+[explain](cmd_excise)
 
-[gds_print](cmd_gds_print)
+[firing-counts](cmd_firing_counts)
+
+[gds-print](cmd_gds_print)
 
 [gp](cmd_gp)
 
@@ -36,15 +38,15 @@
 
 [indifferent_selection](cmd_indifferent_selection)
 
-[load_library](cmd_load_library)
+[load-library](cmd_load_library)
 
 [matches](cmd_matches)
 
 [memories](cmd_memories)
 
-[multi_attributes](cmd_multi_attributes)
+[multi-attributes](cmd_multi_attributes)
 
-[numeric_indifferent_mode](cmd_numeric_indifferent_mode)
+[numeric-indifferent-mode](cmd_numeric_indifferent_mode)
 
 [output](cmd_output)
 
@@ -54,17 +56,17 @@
 
 [print](cmd_print)
 
-[production_find](cmd_production_find)
+[production-find](cmd_production_find)
 
 [pwatch](cmd_pwatch)
 
 [rand](cmd_rand)
 
-[remove_wme](cmd_remove_wme)
+[remove-wme](cmd_remove_wme)
 
-[replay_input](cmd_replay_input)
+[replay-input](cmd_replay_input)
 
-[rete_net](cmd_rete_net)
+[rete-net](cmd_rete_net)
 
 [rl](cmd_rl)
 
@@ -84,7 +86,7 @@
 
 [stats](cmd_stats)
 
-[stop_soar](cmd_stop_soar)
+[stop-soar](cmd_stop_soar)
 
 [tcl](cmd_tcl)
 
@@ -98,7 +100,7 @@
 
 [visualize](cmd_visualize)
 
-[watch_wmes](cmd_watch_wmes)
+[watch-wmes](cmd_watch_wmes)
 
 [watch](cmd_watch)
 
