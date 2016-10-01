@@ -26,7 +26,7 @@
 
 [excise](cmd_excise)
 
-[explain](cmd_excise)
+[explain](cmd_explain)
 
 [firing-counts](cmd_firing_counts)
 
