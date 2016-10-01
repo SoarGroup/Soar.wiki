@@ -96,7 +96,7 @@
 
 [version](cmd_version)
 
-[waitsnc](cmd_visualize)
+[visualize](cmd_visualize)
 
 [watch_wmes](cmd_watch_wmes)
 
