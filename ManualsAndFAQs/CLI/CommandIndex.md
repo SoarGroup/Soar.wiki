@@ -53,6 +53,7 @@ listed with each command's synopsis under "Default Aliases".
 1. [timers](cmd_timers)
 1. [unalias](cmd_unalias)
 1. [version](cmd_version)
+1. [visualize](cmd_visualize)
 1. [watch](cmd_watch)
 1. [watch_wmes](cmd_watch_wmes)
 1. [wma](cmd_wma)
