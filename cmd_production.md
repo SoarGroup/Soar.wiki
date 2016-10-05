@@ -449,15 +449,14 @@ to watch multiple functions.
 
 ### Default Aliases
 ```
+production break                        pbreak 
 production excise                       ex 
-production firing-counts                fc
-production watch                        pw
 production excise                       excise
+production find                         production-find 
 production firing-counts                firing-counts 
 production matches                      matches
 production optimize-multi-attribute     multi-attributes 
-production break                        pbreak 
-production find                         production-find 
+production watch                        pw
 production watch                        pwatch 
 ```
 ### See Also
