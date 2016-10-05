@@ -23,6 +23,27 @@ wait-snc                                       off    Wait after state-no-change
 To change a setting:                                  soar <setting> [<value>]
 For a detailed explanation of these settings:         help soar
 ```
+## Summary View
+
+Using the `soar` command without any arguments will display a summary of Soar's
+current state of execution and which capabilities of Soar are enabled:
+```
+=======================================================
+                     Soar 9.6.0 Summary
+=======================================================
+Enabled:                         Core, EBC, SMem, EpMem
+Disabled:                             SVS, RL, WMA, SSA
+-------------------------------------------------------
+Number of rules:                                     52
+Decisions                                            20
+Inferences                                           61
+-------------------------------------------------------
+State stack                        S1, S21 ... S29, S33
+Current number of states                              5
+Next phase                                        apply
+
+For a full list of sub-commands and settings:  soar ?
+```
 ## Sub-commands
 
 ### init
