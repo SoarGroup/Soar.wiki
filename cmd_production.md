@@ -312,6 +312,140 @@ This example prints the wme timetags for a single production.
 ```
 production matches -t my*first*production
 ```
+### memory-usage
+
+Print memory usage for partial matches.
+
+#### Synopsis
+
+```
+production memory-usage [options] [number]
+production memory-usage production_name
+```
+
+#### Options
+
+| **Option** | **Description** |
+|:-----------|:----------------|
+| `-c, --chunks` | Print memory usage of chunks. |
+| `-d, --default` | Print memory usage of default productions. |
+| `-j, --justifications` | Print memory usage of justifications. |
+| `-u, --user`   | Print memory usage of user-defined productions. |
+| `production_name` | Print memory usage for a specific production. |
+| `number`       | Number of productions to print, sorted by those that use the most memory. |
+| `-T, --template` | Print memory usage of Soar-RL templates. |
+
+#### Description
+
+The memory-usage command prints out the internal memory usage for full and partial
+matches of production instantiations, with the productions using the most
+memory printed first. With no arguments, the memory-usage command prints memory
+usage for all productions.  If a `production_name` is specified, memory usage
+will be printed only for that production. If a positive integer `number` is
+given, only `number` productions will be printed: the `number` productions that
+use the most memory. Output may be restricted to print memory usage for
+particular types of productions using the command options.
+
+Memory usage is recorded according to the tokens that are allocated in the rete
+network for the given production(s). This number is a function of the number of
+elements in working memory that match each production. Therefore, this command
+will not provide useful information at the beginning of a Soar run (when
+working memory is empty) and should be called in the middle (or at the end) of
+a Soar run.
+
+The memory-usage command is used to find the productions that are using the most
+memory and, therefore, may be taking the longest time to match (this is only a
+heuristic). By identifying these productions, you may be able to rewrite your
+program so that it will run more quickly. Note that memory usage is just a
+heuristic measure of the match time: A production might not use much memory
+relative to others but may still be time-consuming to match, and excising a
+production that uses a large number of tokens may not speed up your program,
+because the Rete matcher shares common structure among different productions.
+
+As a rule of thumb, numbers less than 100 mean that the production is using a
+small amount of memory, numbers above 1000 mean that the production is using a
+large amount of memory, and numbers above 10,000 mean that the production is
+using a **very** large amount of memory.
+
+## multi-attributes
+
+Declare a symbol to be multi-attributed so that conditions in productions
+that test that attribute are re-ordered so that the rule can be matched 
+more efficiently.
+
+#### Synopsis
+
+```
+production multi-attributes [symbol [n]]
+```
+
+#### Multi-attributes Options
+
+| **Option** | **Description** |
+|:-----------|:----------------|
+| `symbol` | Any Soar attribute. |
+| `n`      | Integer greater than 1, estimate of degree of simultaneous values for attribute. |
+
+#### Multi-attributes Description
+
+This command declares the given symbol to be an attribute which can take on
+multiple values. The optional `n` is an integer (greater than 1) indicating an
+upper limit on the number of expected values that will appear for an attribute.
+If `n` is not specified, the value 10 is used for each declared
+multi-attribute. More informed values will tend to result in greater
+efficiency.
+
+This command is used only to provide hints to the production condition
+reorderer so it can produce better condition orderings. Better orderings enable
+the rete network to run faster. This command has no effect on the actual
+contents of working memory and most users needn't use this at all.
+
+Note that multi-attributes declarations must be made before productions are
+loaded into soar or this command will have no effect.
+
+#### Multi-attributes Examples
+
+Declare the symbol "thing" to be an attribute likely to take more than 1 but no
+more than 4 values:
+
+```
+production multi-attributes thing 4
+```
+### watch
+
+Trace firings and retractions of specific productions.
+
+#### Synopsis
+
+```
+production watch [-d|e] [production name]
+```
+#### Production Watch Options
+
+| **Option** | **Description** |
+|:-----------|:----------------|
+| `-d, --disable, --off` | Turn production watching off for the specified production. If no production is specified, turn production watching off for all productions. |
+| `-e, --enable, --on`   | Turn production watching on for the specified production. The use of this flag is optional, so this is pwatch's default behavior. If no production is specified, all productions currently being watched are listed. |
+| `production name`      | The name of the production to watch.                                                                                                        |
+
+#### Production Watch Description
+
+The production watch command enables and disables the tracing of the firings and
+retractions of individual productions. This is a companion command to
+[watch](cmd_watch), which cannot specify individual productions
+by name.
+
+With no arguments, production watch lists the productions currently being traced. With
+one production-name argument, production watch enables tracing the production; `--enable`
+can be explicitly stated, but it is the default action.
+
+If `--disable` is specified followed by a production-name, tracing is turned
+off for the production. When no production-name is specified, `--enable` lists
+all productions currently being traced, and `--disable` disables tracing of all
+productions.
+
+Note that production watch now only takes one production per command. Use multiple times
+to watch multiple functions.
 
 ### Default Aliases
 
