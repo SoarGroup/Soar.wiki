@@ -116,13 +116,13 @@ preferences. If select is called with no id argument, the command returns the
 operator id currently forced for selection (by a previous call to select), if
 one exists.
 
-#### select Example
+#### select example
 
 Assuming operator "O2" is a valid operator, this would select it as the next
 operator to be selected:
 
 ```
-select O2
+decide select O2
 ```
 
 ### set-random-seed
@@ -131,10 +131,17 @@ Seeds the random number generator with the passed seed. Calling srand without
 providing a seed will seed the generator based on the contents of /dev/urandom
 (if available) or else based on time() and clock() values.
 
+#### srand example
+
+```
+decide set-random-seed 23
+```
+
 #### Default Aliases
 ```
 indifferent-selection    inds
 set-random-seed          srand
+```
 
 ### See Also
 
