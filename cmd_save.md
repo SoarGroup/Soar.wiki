@@ -38,7 +38,7 @@ automatically when it is saved and uncompressed when it is loaded. Compressed
 files may not be portable to another platform if that platform does not support
 the same uncompress utility.
 
-#### Synopsis
+#### Usage
 ```
 save rete-network -s <filename>
 ```
@@ -60,6 +60,13 @@ the capture file.
 | `-o, --open` | Writes captured input to file overwriting any existing data. |
 | `-f, --flush` | Writes input to file as soon as it is encountered instead of storing it in RAM and writing when capturing is turned off. |
 | `-c, --close` | Stop capturing input and close the file, writing captured input unless the flush option is given. |
+
+#### Usage
+```
+save percepts -o <filename>
+...
+save percepts -c
+```
 
 ### Default Aliases
 ```
