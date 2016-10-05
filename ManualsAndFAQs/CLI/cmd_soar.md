@@ -27,6 +27,25 @@ init-soar does not remove any productions from production memory; to do this,
 use the [excise](cmd_excise) command. Note however, that all
 justifications will be removed because they will no longer be supported.
 
+## stop
+
+```
+soar stop [--self]
+```
+
+The stop command stops any running Soar agents. It sets a flag in the Soar
+kernel so that Soar will stop running at a "safe" point and return control to
+the user.  The `--self` option will stop only the soar agent where the command 
+is issued. All other agents continue running as previously specified.
+
+This command is usually not issued at the command line prompt - a
+more common use of this command would be, for instance, as a side-effect of
+pressing a button on a Graphical User Interface (GUI).
+
+Note that if a graphical interface doesn't periodically do an "update"/flush 
+the pending I/O, then it may not be possible to interrupt a Soar agent from the
+command line.
+
 ### Soar Options
 
 Invoke a sub-command with no arguments to query the current setting.
@@ -158,13 +177,39 @@ but no _state-no-change_ impasse (and therefore no substate) will be generated.
 - `init-soar`
 - `init`
 - `is`
-- All of the options also have their soar 9.5 command names as aliases
+- `interrupt`
+- `ss`
+- `stop`
 
 ### Examples
 
 ```
 soar init
+soar stop -s
 soar stop-phase output                 // stop before output phase
 soar max-goal-depth 100
 soar max-elaborations
 ```
+
+#### Default Aliases
+```
+soar init                      init
+soar stop                      interrupt
+soar init                      is
+soar stop                      ss
+soar stop                      stop
+soar init                      init-soar
+soar stop                      stop-soar
+soar max-gp                    gp-max
+soar max-dc-time               max-dc-time
+soar max-elaborations          max-elaborations 
+soar max-goal-depth            max-goal-depth
+soar max-memory-usage          max-memory-usage
+soar max-nil-output-cycles     max-nil-output-cycles
+soar stop-phase                set-stop-phase
+soar wait-snc                  waitsnc 
+```
+
+### See Also
+
+[run](cmd_run)
