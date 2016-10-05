@@ -14,17 +14,17 @@ locating memory leaks or examining I/O structure.
 
 Returns the port the kernel instance is listening on.
 
-## debug allocate
+### debug allocate
 
 Allocate additional 32 kilobyte blocks of memory for a specified memory pool without running Soar.
 
-### Usage
+#### Usage
 
 ```
 allocate [pool blocks]
 ```
 
-### Description
+#### Description
 
 Soar allocates blocks of memory for its memory pools as it is needed during a
 run (or during other actions like loading productions). Unfortunately, this
