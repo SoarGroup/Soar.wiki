@@ -2,19 +2,22 @@
 
 Contains commands that provide access to Soar's internals.  Most users will not need to access these commands.
 
+## Usage
+```debug <sub-command> [options]```
+
 ## Sub-Commands
 
-### debug internal-symbols
+### internal-symbols
 
 The internal-symbols command prints information about the Soar symbol table.
 Such information is typically only useful for users attempting to debug Soar by
 locating memory leaks or examining I/O structure.
 
-### debug port 
+### port 
 
 Returns the port the kernel instance is listening on.
 
-### debug allocate
+### allocate
 
 Allocate additional 32 kilobyte blocks of memory for a specified memory pool without running Soar.
 
