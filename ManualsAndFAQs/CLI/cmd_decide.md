@@ -137,7 +137,7 @@ providing a seed will seed the generator based on the contents of /dev/urandom
 decide set-random-seed 23
 ```
 
-#### Default Aliases
+### Default Aliases
 ```
 indifferent-selection    inds
 set-random-seed          srand
