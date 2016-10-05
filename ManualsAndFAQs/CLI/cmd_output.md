@@ -2,13 +2,102 @@
 
 Controls settings related to Soar's output
 
-### Usage
+### Synopsis
 
 ```
-output <sub-command> [value]
+=======================================================
+-           Output Sub-Commands and Options           -
+=======================================================
+output                                       [? | help]
+-------------------------------------------------------
+output log                   [--append | -A] <filename>   Log all output to file
+output log                               --add <string>
+output log                                    [--close]
+-------------------------------------------------------
+output command-to-file         [-a] <file> <cmd> [args]   Log execution of single command
+-------------------------------------------------------
+print-depth                                           2   Default print depth for 'print'
+warnings                                             on   Print all warnings
+verbose                                             off   Include verbose output
+echo-commands                                       off   Echo commands to debugger
+-------------------------------------------------------
+To view/change a setting:                                output <setting> [<value>]
+For a detailed explanation of these settings:            help output```
+```
+### Sub-Commands
+
+### command-to-file
+
+This command logs a single command. It is almost equivalent to opening a log
+using [clog](cmd_clog), running the command, then closing the
+log, the only difference is that input isn't recorded.
+
+Running this command while a log is open is an error. There is currently not
+support for multiple logs in the command line interface, and this would be an
+instance of multiple logs.
+
+This command echoes output both to the screen and to a file, just like clog.
+
+#### Command-to-file Options
+| **Option** | **Description** |
+|:-----------|:----------------|
+| `-a, --append` | Append if file exists. |
+| `filename`     | The file to log the results of the command to |
+| `command`      | The command to log     |
+| `args`         | Arguments for command  |
+
+### log
+
+The `output log` command allows users to save all user-interface input and output to
+a file. When Soar is logging to a file, everything typed by the user and
+everything printed by Soar is written to the file (in addition to the screen).
+
+Invoke `output log` with no arguments to query the current logging
+status. Pass a filename to start logging to that file (relative to the command
+line interface's home directory). Use the `close` option to stop logging.
+
+#### Log Usage
+
+```
+output log [-A] filename
+output log --add string
+output log --close
 ```
 
-### Options
+#### Log Options
+
+| **Option** | **Description** |
+|:-----------|:----------------|
+| `filename` | Open filename and begin logging. |
+| `-c, --close` | Stop logging, close the file.    |
+| `-a, --add string` | Add the given string to the open log file. |
+| `-A, --append` | Opens existing log file named `filename` and logging is added at the end of the file. |
+
+#### Log Examples
+
+To initiate logging and place the record in foo.log:
+
+```
+output log foo.log
+```
+
+To append log data to an existing foo.log file:
+
+```
+output log -A foo.log
+```
+
+To terminate logging and close the open log file:
+
+```
+output log -c
+```
+
+#### Known Issues with log
+
+Does not log everything when structured output is selected.
+
+### Output General Settings
 
 Invoke a sub-command with no arguments to query the current setting.
 Partial commands are accepted.
@@ -19,6 +108,7 @@ Partial commands are accepted.
 | `print-depth` | >= 1 | 1 |
 | `verbose` | yes or no | no |
 | `warnings` | yes or no | yes |
+
 
 #### echo-commands
 
@@ -75,3 +165,14 @@ matching process. In this case, a warning would be printed only if warnings
 were `on`.  Righthand side errors, such as preferences that are not linked to
 the state, usually result in the production not being loaded, and a warning
 regardless of the warnings setting.
+
+### Default Aliases
+```
+output command-to-file     ctf
+output log                 clog
+output print-depth         default-wme-depth 
+output echo-commands       echo-commands 
+output verbose             verbose 
+output warnings            warnings
+```
+
