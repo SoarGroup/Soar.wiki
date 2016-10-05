@@ -2,63 +2,34 @@
 
 [Command Index](CommandIndex)
 
-[File System Commands](cmd_file_system)
-
-[alias](cmd_alias)
-
-[chunk](cmd_chunk)
-
-[debug](cmd_debug)
-
-[echo](cmd_echo)
-
-[epmem](cmd_epmem)
-
-[explain](cmd_explain)
-
-[gp](cmd_gp)
-
-[help](cmd_help)
-
-[load](cmd_load)
-
-[matches](cmd_matches)
-
-[output](cmd_output)
-
-[preferences](cmd_preferences)
-
-[production](cmd_production)
-
-[print](cmd_print)
-
-[rand](cmd_rand)
-
-[rl](cmd_rl)
-
-[run](cmd_run)
-
-[save](cmd_save)
-
-[smem](cmd_smem)
-
-[soar](cmd_soar)
-
-[sp](cmd_sp)
-
-[stats](cmd_stats)
-
-[tcl](cmd_tcl)
-
-[time](cmd_time)
-
-[timers](cmd_timers)
-
-[version](cmd_version)
-
-[visualize](cmd_visualize)
-
-[watch](cmd_watch)
-
-[wm](cmd_wm)
-
+1. [File System Commands](cmd_file_system)
+1. [alias](cmd_alias)
+1. [chunk](cmd_chunk)
+1. [debug](cmd_debug)
+1. [decide](cmd_decide)
+1. [echo](cmd_echo)
+1. [epmem](cmd_epmem)
+1. [explain](cmd_explain)
+1. [gp](cmd_gp)
+1. [help](cmd_help)
+1. [load](cmd_load)
+1. [matches](cmd_matches)
+1. [output](cmd_output)
+1. [preferences](cmd_preferences)
+1. [production](cmd_production)
+1. [print](cmd_print)
+1. [rl](cmd_rl)
+1. [run](cmd_run)
+1. [save](cmd_save)
+1. [smem](cmd_smem)
+1. [soar](cmd_soar)
+1. [sp](cmd_sp)
+1. [stats](cmd_stats)
+1. [svs](cmd_svs)
+1. [tcl](cmd_tcl)
+1. [time](cmd_time)
+1. [timers](cmd_timers)
+1. [version](cmd_version)
+1. [visualize](cmd_visualize)
+1. [watch](cmd_watch)
+1. [wm](cmd_wm)
