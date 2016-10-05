@@ -1,6 +1,6 @@
 # soar
 
-Controls settings related to running Soar
+Commands and settings related to running Soar
 
 ## Synopsis
 
@@ -228,21 +228,21 @@ soar max-elaborations
 
 #### Default Aliases
 ```
-soar init                      init
-soar stop                      interrupt
-soar init                      is
-soar stop                      ss
-soar stop                      stop
-soar init                      init-soar
-soar stop                      stop-soar
-soar max-gp                    gp-max
-soar max-dc-time               max-dc-time
-soar max-elaborations          max-elaborations 
-soar max-goal-depth            max-goal-depth
-soar max-memory-usage          max-memory-usage
-soar max-nil-output-cycles     max-nil-output-cycles
-soar stop-phase                set-stop-phase
-soar wait-snc                  waitsnc 
+init                             soar init
+is                               soar init
+init-soar                        soar init
+interrupt                        soar stop
+ss                               soar stop
+stop                             soar stop
+stop-soar                        soar stop
+gp-max                           soar max-gp
+max-dc-time                      soar max-dc-time 
+max-elaborations                 soar max-elaborations
+max-goal-depth                   soar max-goal-depth
+max-memory-usage                 soar max-memory-usage
+max-nil-output-cycles            soar max-nil-output-cycles 
+set-stop-phase                   soar stop-phase
+waitsnc                          soar wait-snc
 ```
 
 ### See Also
