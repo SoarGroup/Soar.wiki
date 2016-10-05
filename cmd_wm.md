@@ -152,6 +152,8 @@ Timer Levels:
 | `wma_forgetting` | Time to process forgetting operations each cycle |
 | `wma_history`    | Time to consolidate reference histories each cycle |
 
+***
+
 ### add
 
 Manually add an element to working memory.
@@ -160,7 +162,7 @@ Manually add an element to working memory.
 wm add id [^]attribute value [+]
 ```
 
-### Add Options
+#### Add Options
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -214,6 +216,8 @@ through wmes created via wm add nor will such wmes ever be removed thru Soar's
 garbage collection. Manually removing context/impasse wmes may have unexpected
 side effects.
 
+***
+
 ### remove
 
 Manually remove an element from working memory.
@@ -221,13 +225,13 @@ Manually remove an element from working memory.
 ```
 wm remove timetag
 ```
-### Remove Options
+#### Remove Options
 
 | **Option** | **Description** |
 |:-----------|:----------------|
 | `timetag` | A positive integer matching the timetag of an existing working memory element. |
 
-### Description
+#### Description
 
 The `wm remove` command removes the working memory element with the given
 timetag. This command is provided primarily for use in Soar input functions;
@@ -237,7 +241,7 @@ input link.
 
 Beware of weird side effects, including system crashes.
 
-### Warnings
+#### Warnings
 
 `wm remove` should never be called from the RHS: if you try to match a wme on
 the LHS of a production, and then remove the matched wme on the RHS, Soar will
@@ -248,7 +252,9 @@ command may have weird side effects (possibly even including system crashes).
 Removing input wmes or context/impasse wmes may have unexpected side effects.
 You've been warned.
 
-## watch
+***
+
+### watch
 
 Print information about wmes matching a certain pattern as they are added and
 removed.
@@ -258,7 +264,7 @@ wm watch -[a|r]  -t <type>  >pattern>
 wm watch -[l|R] [-t <type>]
 ```
 
-### Watch Options
+#### Watch Options
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -321,7 +327,9 @@ or watch any relationship between objects:
 soar> wm watch --add-filter -t both * ontop *
 ```
 
-#### Default Aliases
+***
+
+### Default Aliases
 ```
 aw            wm add
 add-wme       wm add
