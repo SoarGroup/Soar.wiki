@@ -26,19 +26,9 @@ decide select                    <operator ID>
 decide set-random-seed           [<seed>]
 -----------------------------------------------------------------------------
 ```
+## Sub-Commands
 
 ### numeric-indifferent-mode
-
-Select method for combining numeric preferences.
-
-#### Options
-
-| **Option** | **Description** |
-|:-----------|:----------------|
-| `-a, --avg, --average` | Use average mode |
-| `-s, --sum`            | Use sum mode (default) |
-
-#### Description
 
 The numeric-indifferent-mode command sets how multiple numeric
 indifferent preference values given to an operator are combined into a
@@ -50,20 +40,6 @@ exist.  The alternative `--avg` mode will average the values, also
 defaulting to 0 if none exist.
 
 ### indifferent-selection
-
-Controls indifferent preference arbitration.
-
-### indifferent-selection Options
-|**Option**|**Description**|
-|:---------|:--------------|
-| `-s, --stats` | Summary of settings |
-| `policy` | Set exploration policy |
-| `parameter [exploration policy parameters]`| Get/Set exploration policy parameters (if value not given, returns the current value) |
-| `parameter [reduction_policy](value]`| Get/Set exploration policy parameter reduction policy (if policy not given, returns the current) |
-| `parameter reduction_policy [exploration policy parameter]`| Get/Set exploration policy parameter reduction rate for a policy (if rate not give, returns the current)|
-| `-a, --auto-reduce [on,off](reduction-rate]`| Get/Set auto-reduction setting (if setting not provided, returns the current) |
-
-### Description
 
 The indifferent-selection command allows the user to set options relating to
 selection between operator proposals that are mutually indifferent in
@@ -81,7 +57,17 @@ setting these policies/rates, the _auto-reduce_ option enables the automatic
 reduction system (disabled by default), for which the Soar decision cycle
 incurs a small performance cost.
 
-### indifferent-selection Exploration Policies
+#### indifferent-selection Options
+|**Option**|**Description**|
+|:---------|:--------------|
+| `-s, --stats` | Summary of settings |
+| `policy` | Set exploration policy |
+| `parameter [exploration policy parameters]`| Get/Set exploration policy parameters (if value not given, returns the current value) |
+| `parameter [reduction_policy](value]`| Get/Set exploration policy parameter reduction policy (if policy not given, returns the current) |
+| `parameter reduction_policy [exploration policy parameter]`| Get/Set exploration policy parameter reduction rate for a policy (if rate not give, returns the current)|
+| `-a, --auto-reduce [on,off](reduction-rate]`| Get/Set auto-reduction setting (if setting not provided, returns the current) |
+
+#### indifferent-selection Exploration Policies
 
 |**Option**|**Description**|
 |:---------|:--------------|
@@ -91,14 +77,14 @@ incurs a small performance cost.
 | `-f, --first` | Deterministic, first indifferent preference is selected |
 | `-l, --last` | Deterministic, last indifferent preference is selected |
 
-### indifferent-selection Exploration Policy Parameters
+#### indifferent-selection Exploration Policy Parameters
 
 | **Parameter Name** | **Acceptable Values** | **Default Value** |
 |:-------------------|:----------------------|:------------------|
 | `-e, --epsilon`    | `[0, 1]`              | `0.1`             |
 | `-t, --temperature` | `(0, inf)`            | `25`              |
 
-### indifferent-selection Exploration Policy Parameter Auto-Reduction Policies
+#### indifferent-selection Exploration Policy Parameter Auto-Reduction Policies
 
 |**Parameter Name**|**Acceptable Values**|**Default Value**|
 |:-----------------|:--------------------|:----------------|
@@ -106,10 +92,6 @@ incurs a small performance cost.
 | `linear`         | `[0, inf]`          | `0`             |
 
 ### predict
-
-Predict the next selected operator
-
-#### Description
 
 The predict command determines, based upon current operator proposals, which
 operator will be chosen during the next decision phase. If predict determines
@@ -124,19 +106,6 @@ decision phase, predict will manipulate the random number generator to enforce
 its prediction.
 
 ### select
-
-Force the next selected operator
-
-### Options
-
-If no "id" is supplied, currently "select"ed operator (if applicable) is
-displayed
-
-| **Option** | **Description** |
-|:-----------|:----------------|
-| `id` | case-insensitive operator id of the operator to be selected in the next decision phase |
-
-#### Description
 
 The select command will force the selection of an operator, whose id is
 supplied as an argument, during the next decision phase. If the argument is not
@@ -156,23 +125,16 @@ operator to be selected:
 select O2
 ```
 
-### srand
-
-Seed the random number generator.
-
-### Options
-
-| **Option** | **Description** |
-|:-----------|:----------------|
-| `seed` | Random number generator seed. |
-
-### Description
+### set-random-seed
 
 Seeds the random number generator with the passed seed. Calling srand without
 providing a seed will seed the generator based on the contents of /dev/urandom
-(if available) or else based on time() and clock() values.#### Default Aliases
+(if available) or else based on time() and clock() values.
 
-`indifferent-selection` - `inds`
+#### Default Aliases
+```
+indifferent-selection    inds
+set-random-seed          srand
 
 ### See Also
 
