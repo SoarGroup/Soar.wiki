@@ -108,7 +108,7 @@ This removes all productions:
 production excise --all
 ```
 
-### production find
+### find
 
 Find productions by condition or action patterns.
 
@@ -454,4 +454,4 @@ to watch multiple functions.
 
 ### See Also
 
-[soar init](cmd_soar) [watch](cmd_watch) [sp](cmd_sp)
+[soar init](cmd_soar)  [sp](cmd_sp) [watch](cmd_watch)
