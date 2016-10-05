@@ -9,6 +9,7 @@ Commands and settings related to running Soar
 soar ?                                                Print this help listing
 soar init                                             Re-initializes current state of Soar
 soar stop                                             Stop Soar execution
+soar version                                          Print version number of Soar
 ----------------- Settings --------------------
 max-elaborations                               100    Maximum elaboration in a phase
 max-goal-depth                                  23    Maximum goal stack depth
@@ -242,6 +243,7 @@ max-goal-depth                   soar max-goal-depth
 max-memory-usage                 soar max-memory-usage
 max-nil-output-cycles            soar max-nil-output-cycles 
 set-stop-phase                   soar stop-phase
+version                          soar version
 waitsnc                          soar wait-snc
 ```
 
