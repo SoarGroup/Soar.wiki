@@ -65,7 +65,7 @@ alias wmes
 #### Default Aliases
 
 ```
-alias:    a
-alias -r: unalias, ua
+alias        a
+alias -r     unalias, ua
 ```
 
