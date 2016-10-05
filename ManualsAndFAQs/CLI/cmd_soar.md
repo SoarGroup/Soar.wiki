@@ -2,13 +2,27 @@
 
 Controls settings related to running Soar
 
-## Usage
+## Synopsis
 
 ```
-soar <sub-command or option> [value]
+====== Soar General Commands and Settings =====
+soar ?                                                Print this help listing
+soar init                                             Re-initializes current state of Soar
+soar stop                                             Stop Soar execution
+----------------- Settings --------------------
+max-elaborations                               100    Maximum elaboration in a phase
+max-goal-depth                                  23    Maximum goal stack depth
+max-nil-output-cycles                           15    Used with run --out
+max-dc-time                                      0    Maximum time per decision
+max-memory-usage                         100000000    Maximum memory usage
+max-gp                                       20000    Maximum rules gp can generate
+stop-phase                                   apply    Phase before which Soar will stop
+wait-snc                                       off    Wait after state-no-change
+---------------------------------------------
+
+To change a setting:                                  soar <setting> [<value>]
+For a detailed explanation of these settings:         help soar
 ```
-
-
 ## Sub-commands
 
 ### init
