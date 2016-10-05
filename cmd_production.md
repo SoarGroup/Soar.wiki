@@ -34,7 +34,7 @@ production matches            [--names --count  ] [--assertions ]
 production memory-usage       [options] [max]                        Prints memory usage for a type of rule
 production memory-usage       <production_name>                      Prints memory usage for a specific rule
 ------------------------------------------------------------------
-production multi-attributes   [symbol [n]]
+production optimize-multi-attribute                 [symbol [n]]
 ------------------------------------------------------------------
 production watch              [--disable --enable] <prod-name>
 ------------------------------------------------------------------
@@ -367,7 +367,7 @@ small amount of memory, numbers above 1000 mean that the production is using a
 large amount of memory, and numbers above 10,000 mean that the production is
 using a **very** large amount of memory.
 
-## multi-attributes
+## optimize-multi-attribute
 
 Declare a symbol to be multi-attributed so that conditions in productions
 that test that attribute are re-ordered so that the rule can be matched 
@@ -376,7 +376,7 @@ more efficiently.
 #### Synopsis
 
 ```
-production multi-attributes [symbol [n]]
+production optimize-multi-attribute [symbol [n]]
 ```
 
 #### Multi-attributes Options
@@ -386,7 +386,7 @@ production multi-attributes [symbol [n]]
 | `symbol` | Any Soar attribute. |
 | `n`      | Integer greater than 1, estimate of degree of simultaneous values for attribute. |
 
-#### Multi-attributes Description
+#### Optimize-multi-attribute Description
 
 This command declares the given symbol to be an attribute which can take on
 multiple values. The optional `n` is an integer (greater than 1) indicating an
@@ -400,16 +400,16 @@ reorderer so it can produce better condition orderings. Better orderings enable
 the rete network to run faster. This command has no effect on the actual
 contents of working memory and most users needn't use this at all.
 
-Note that multi-attributes declarations must be made before productions are
+Note that optimize-multi-attribute declarations must be made before productions are
 loaded into soar or this command will have no effect.
 
-#### Multi-attributes Examples
+#### Optimize-multi-attribute Examples
 
 Declare the symbol "thing" to be an attribute likely to take more than 1 but no
 more than 4 values:
 
 ```
-production multi-attributes thing 4
+production optimize-multi-attribute thing 4
 ```
 ### watch
 
@@ -448,10 +448,18 @@ Note that production watch now only takes one production per command. Use multip
 to watch multiple functions.
 
 ### Default Aliases
-
-- `ex`
-- `fc`
-
+```
+production excise                       ex 
+production firing-counts                fc
+production watch                        pw
+production excise                       excise
+production firing-counts                firing-counts 
+production matches                      matches
+production optimize-multi-attribute     multi-attributes 
+production break                        pbreak 
+production find                         production-find 
+production watch                        pwatch 
+```
 ### See Also
 
 [soar init](cmd_soar)  [sp](cmd_sp) [watch](cmd_watch)
