@@ -7,6 +7,7 @@ Print items in working memory or production memory.
 ```
 print [options] [production_name]
 print [options] identifier|timetag|pattern
+print [--gds --stack]
 ```
 
 #### Default Aliases
@@ -62,6 +63,23 @@ print [options] identifier|timetag|pattern
 | `-s, --stack` | Specifies that the Soar goal stack should be printed. By default this includes both states and operators. |
 | `-o, --operators` | When printing the stack, print only _operators_.                                                          |
 | `-S, --states` | When printing the stack, print only _states_.                                                             |
+
+#### Printing the Goal Dependency Set
+
+```print --gds```
+
+The Goal Dependency Set (GDS) is described in an appendix of the Soar manual.
+This command is a debugging command for examining the GDS for each goal in the
+stack. First it steps through all the working memory elements in the rete,
+looking for any that are included in _any_ goal dependency set, and prints each
+one. Then it also lists each goal in the stack and prints the wmes in the goal
+dependency set for that particular goal. This command is useful when trying to
+determine why subgoals are disappearing unexpectedly: often something has
+changed in the goal dependency set, causing a subgoal to be regenerated prior
+to producing a result.
+
+`print --gds` is horribly inefficient and should not generally be used except when
+something is going wrong and you need to examine the Goal Dependency Set.
 
 ### Description
 
@@ -129,4 +147,4 @@ print s1 --depth 2 --tree
 
 ### See Also
 
-[default-wme-depth](cmd_default_wme_depth) [wma](cmd_wma)
+[output](cmd_output) [wma](cmd_wma)
