@@ -9,11 +9,6 @@ and _attribute_.
 preferences [options] [identifier [attribute]]
 ```
 
-#### Default Aliases
-
-- `pref`
-- `pr`
-
 ### Options
 
 | **Option** | **Description** |
@@ -135,3 +130,7 @@ Arch-created wmes for S1 :
 Input (IO) wmes for S1 :
 (3: S1 ^io I1)
 ```
+
+#### Default Aliases
+
+- `pref`
