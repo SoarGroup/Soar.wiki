@@ -24,6 +24,15 @@ constraints                                           Display extra transitive c
 identity                                              Display identity to identity set mappings
 stats                                                 Display statistics about currently discussed chunk
 ```
+
+### Default Aliases
+```
+c    explain chunk
+i    explain instantiation
+et   explain explanation-trace
+wt   explain wm-trace
+```
+
 ### See Also
 
 [chunk](cmd_chunk) [visualize](cmd_visualize)
