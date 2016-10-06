@@ -11,7 +11,6 @@ help [command_name]
 #### Default Aliases
 
 - `?`
-- `h`
 - `man`
 
 ### Description
