@@ -34,7 +34,7 @@ production matches            [--names --count  ] [--assertions ]
 production memory-usage       [options] [max]                        Prints memory usage for a type of rule
 production memory-usage       <production_name>                      Prints memory usage for a specific rule
 ------------------------------------------------------------------
-production optimize-multi-attribute                 [symbol [n]]
+production optimize-attribute [symbol [n]]
 ------------------------------------------------------------------
 production watch              [--disable --enable] <prod-name>
 ------------------------------------------------------------------
