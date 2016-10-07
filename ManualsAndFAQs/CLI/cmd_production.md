@@ -376,40 +376,48 @@ more efficiently.
 #### Synopsis
 
 ```
-production optimize-multi-attribute [symbol [n]]
+production optimize-attribute [symbol [n]]
 ```
 
-#### Multi-attributes Options
+#### Optimize-attribute Options
 
 | **Option** | **Description** |
 |:-----------|:----------------|
 | `symbol` | Any Soar attribute. |
 | `n`      | Integer greater than 1, estimate of degree of simultaneous values for attribute. |
 
-#### Optimize-multi-attribute Description
+#### Optimize-attribute Description
 
-This command declares the given symbol to be an attribute which can take on
+This command is used to improve efficiency of matching against attributes
+that can have multiple values at once.
+```
+(S1 ^foo bar1)
+(S1 ^foo bar2)
+(S1 ^foo bar3)
+```
+If you know that a certain attribute will take on multiple values, 
+`optimize-attribute` can be used to provide hints to the production condition
+reorderer so that it can produce better orderings that allow the rete network 
+to match faster. This command has no effect on the actual contents of working 
+memory and is only used to improve efficiency in problematic situations.
+
+`optimize-attribute` declares a symbol to be an attribute which can take on
 multiple values. The optional `n` is an integer (greater than 1) indicating an
 upper limit on the number of expected values that will appear for an attribute.
 If `n` is not specified, the value 10 is used for each declared
 multi-attribute. More informed values will tend to result in greater
 efficiency.
 
-This command is used only to provide hints to the production condition
-reorderer so it can produce better condition orderings. Better orderings enable
-the rete network to run faster. This command has no effect on the actual
-contents of working memory and most users needn't use this at all.
-
-Note that optimize-multi-attribute declarations must be made before productions are
+Note that optimize-attribute declarations must be made before productions are
 loaded into soar or this command will have no effect.
 
-#### Optimize-multi-attribute Examples
+#### Optimize-attribute Example
 
 Declare the symbol "thing" to be an attribute likely to take more than 1 but no
 more than 4 values:
 
 ```
-production optimize-multi-attribute thing 4
+production optimize-attribute thing 4
 ```
 ### watch
 
