@@ -1,8 +1,8 @@
-# soar
+## soar
 
 Commands and settings related to running Soar
 
-## Synopsis
+### Synopsis
 
 ```
 ====== Soar General Commands and Settings =====
@@ -24,7 +24,7 @@ wait-snc                                       off    Wait after state-no-change
 To change a setting:                                  soar <setting> [<value>]
 For a detailed explanation of these settings:         help soar
 ```
-## Summary View
+### Summary View
 
 Using the `soar` command without any arguments will display a summary of Soar's
 current state of execution and which capabilities of Soar are enabled:
@@ -37,7 +37,7 @@ Disabled:                             SVS, RL, WMA, SSA
 -------------------------------------------------------
 Number of rules:                                     52
 Decisions                                            20
-Inferences                                           61
+Elaborations                                         61
 -------------------------------------------------------
 State stack                        S1, S21 ... S29, S33
 Current number of states                              5
@@ -45,7 +45,7 @@ Next phase                                        apply
 
 For a full list of sub-commands and settings:  soar ?
 ```
-## Sub-commands
+### Sub-commands
 
 ### init
 
@@ -63,7 +63,7 @@ init-soar does not remove any productions from production memory; to do this,
 use the [excise](cmd_excise) command. Note however, that all
 justifications will be removed because they will no longer be supported.
 
-## stop
+### stop
 
 ```
 soar stop [--self]
@@ -81,6 +81,10 @@ pressing a button on a Graphical User Interface (GUI).
 Note that if a graphical interface doesn't periodically do an "update"/flush 
 the pending I/O, then it may not be possible to interrupt a Soar agent from the
 command line.
+
+### version
+
+This command prints the version of Soar to the screen.
 
 ### Soar Options
 
@@ -208,15 +212,6 @@ impasse (and subgoaling), instead generates a _wait_ state. At a _wait_ state,
 the decision cycle will repeat (and the decision cycle count is incremented) 
 but no _state-no-change_ impasse (and therefore no substate) will be generated.
 
-#### Default Aliases
-
-- `init-soar`
-- `init`
-- `is`
-- `interrupt`
-- `ss`
-- `stop`
-
 ### Examples
 
 ```
@@ -227,7 +222,7 @@ soar max-goal-depth 100
 soar max-elaborations
 ```
 
-#### Default Aliases
+### Default Aliases
 ```
 init                             soar init
 is                               soar init
