@@ -27,7 +27,6 @@
 * [sp](cmd_sp)
 * [stats](cmd_stats)
 * [svs](cmd_svs)
-* [time](cmd_time)
 * [visualize](cmd_visualize)
 * [trace](cmd_trace)
 * [wm](cmd_wm)
