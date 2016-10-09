@@ -12,13 +12,14 @@ soar stop [--self]                                 Stop Soar execution
 soar version                                       Print version number of Soar
 ----------------- Settings --------------------
 max-elaborations                            100    Maximum elaboration in a decision cycle
-max-goal-depth                               23    Maximum goal stack depth
+max-goal-depth                               23    Halt if goal stack reaches this depth
 max-nil-output-cycles                        15    Impasse only after this many nil outputs
-max-dc-time                                   0    Maximum time per decision
+max-dc-time                                   0    Interrupt decision after this much time
 max-memory-usage                      100000000    Threshold for memory warning (see help)
 max-gp                                    20000    Maximum rules gp can generate
 stop-phase                                apply    Phase before which Soar will stop
-timers                                       on    Whether to profile where Soar spends its time
+tcl                                         off    Allow Tcl code in commands (see help)
+timers                                       on    Profile where Soar spends its time
 wait-snc                                    off    Wait after state-no-change
 -----------------------------------------------
 
@@ -103,6 +104,7 @@ Partial commands are accepted.
 | `max-nil-output-cycles` | > 0 | 15 |
 | `o-support-mode` | 3 or 4 | 4 |
 | `stop-phase` | <phase> | apply |
+| `tcl` | on or off | off |
 | `timers` | on or off | on |
 | `wait-snc` | >= 1 | 1 |
 
@@ -187,21 +189,37 @@ limit has been reached, Soar stops. The default initial setting of `n` is 15.
 
 'stop-phase' allows the user to control which phase Soar stops in.  
 When running by decision cycle it can be helpful to have agents stop at a
-particular point in its execution cycle.  The precise definition is that "running for
-_n_ decisions and stopping before phase _ph_ means to run until the decision
+particular point in its execution cycle.  The precise definition is that "running 
+for _n_ decisions and stopping before phase _ph_ means to run until the decision
 cycle counter has increased by _n_ and then stop when the next phase is _ph_".
 The phase sequence (as of this writing) is: input, proposal, decision, apply,
 output. Stopping after one phase is exactly equivalent to stopping before the
 next phase.
 
-### timers
+#### tcl
+
+The `tcl` command enables the TCL command line interface. It provides the 
+ability to run Tcl code from any Soar command line.  When the `on` parameter 
+is given, all future Soar commands will be passed to a Tcl interpreter
+for processing.
+
+Note that you cannot turn Tcl on and use Tcl code within the same file.
+If you'd like to have Tcl turned on automatically when Soar
+launches, add the `tcl on` command to your settings.soar file in the main
+Soar directory.  This activates the mode on initial launch, allowing you to
+immediately source files that use tcl code.
+
+Note that 'tcl off' is currently not supported due to memory issues.
+
+#### timers
 
 This command is used to control the timers that collect internal profiling
 information while Soar is running. With no arguments, this command prints out
 the current timer status. Timers are ENABLED by default. The default
 compilation flags for soar enable the basic timers and disable the detailed
 timers. The timers command can only enable or disable timers that have already
-been enabled with compiler directives. See the [stats](cmd_stats) command for more info on the Soar timing system.
+been enabled with compiler directives. See the [stats](cmd_stats) command for 
+more info on the Soar timing system.
 
 #### wait-snc
 
