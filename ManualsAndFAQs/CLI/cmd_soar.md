@@ -46,6 +46,9 @@ Next phase                                        apply
 -------------------------------------------------------
 For a full list of sub-commands and settings:  soar ?
 ```
+
+***
+
 ### Sub-commands
 
 ### init
@@ -83,7 +86,9 @@ command line.
 
 This command prints the version of Soar to the screen.
 
-### Soar General Options
+***
+
+### Options
 
 Invoke a sub-command with no arguments to query the current setting.
 Partial commands are accepted.
