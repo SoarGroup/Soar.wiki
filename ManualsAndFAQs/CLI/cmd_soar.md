@@ -213,6 +213,8 @@ impasse (and subgoaling), instead generates a _wait_ state. At a _wait_ state,
 the decision cycle will repeat (and the decision cycle count is incremented) 
 but no _state-no-change_ impasse (and therefore no substate) will be generated.
 
+***
+
 ### Examples
 
 ```
