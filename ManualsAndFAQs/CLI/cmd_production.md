@@ -433,7 +433,7 @@ production watch [-d|e] [production name]
 | **Option** | **Description** |
 |:-----------|:----------------|
 | `-d, --disable, --off` | Turn production watching off for the specified production. If no production is specified, turn production watching off for all productions. |
-| `-e, --enable, --on`   | Turn production watching on for the specified production. The use of this flag is optional, so this is pwatch's default behavior. If no production is specified, all productions currently being watched are listed. |
+| `-e, --enable, --on`   | Turn production watching on for the specified production. The use of this flag is optional, so this is watch's default behavior. If no production is specified, all productions currently being watched are listed. |
 | `production name`      | The name of the production to watch.                                                                                                        |
 
 #### Production Watch Description
@@ -457,16 +457,16 @@ to watch multiple functions.
 
 ### Default Aliases
 ```
-production break                        pbreak 
-production excise                       ex 
-production excise                       excise
-production find                         production-find 
-production firing-counts                firing-counts 
-production matches                      matches
-production optimize-multi-attribute     multi-attributes 
-production watch                        pw
-production watch                        pwatch 
+pbreak                     production break                   
+ex                         production excise                  
+excise                     production excise                  
+production-find            production find                    
+firing-counts              production firing-counts           
+matches                    production matches                 
+multi-attributes           production optimize-multi-attribute
+pw                         production watch                   
+pwatch                     production watch                   
 ```
 ### See Also
 
-[soar init](cmd_soar)  [sp](cmd_sp) [watch](cmd_watch)
+[soar init](cmd_soar)  [sp](cmd_sp) [trace](cmd_trace)

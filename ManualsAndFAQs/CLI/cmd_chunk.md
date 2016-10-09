@@ -218,4 +218,4 @@ chunk will have a name that begins with prefix followed by `-xN`, for example
 
 ### See Also
 
-[watch](cmd_watch) [explain](cmd_explain) [visualize](cmd_visualize)
+[explain](cmd_explain) [trace](cmd_trace) [visualize](cmd_visualize)

@@ -340,4 +340,4 @@ watch-wmes    wm watch
 ```
 ### See Also
 
-[print](cmd_print)
+[print](cmd_print) [trace](cmd_trace)

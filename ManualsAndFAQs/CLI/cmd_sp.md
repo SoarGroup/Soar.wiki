@@ -68,7 +68,7 @@ colon instead of a dash -- this is a Soar parser convention.
                 i-support when the production fires
 
 :default        specifies that this production is a default production
-                (this matters for excise -task and watch task)
+                (this matters for excise -task and trace task)
 
 :chunk          specifies that this production is a chunk
                 (this matters for learn trace)
@@ -104,5 +104,4 @@ sp {blocks*create-problem-space
 
 ### See Also
 
-[excise](cmd_excise) [learn](cmd_learn)
-[watch](cmd_watch)
+[production excise](cmd_production) [learn](cmd_learn) [trace](cmd_trace)

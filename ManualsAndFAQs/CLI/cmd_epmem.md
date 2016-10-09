@@ -39,7 +39,7 @@ epmem -b|--backup <file name>
 
 The `epmem` command is used to change all behaviors of the episodic
 memory module, except for watch output, which is controlled by the
-`watch --epmem` command.
+`trace --epmem` command.
 
 #### Parameters
 
@@ -239,4 +239,4 @@ of an identifier in working memory, which is possibly more useful for interactiv
 
 ### See Also
 
-[watch](cmd_watch) [wma](cmd_wma)
+[trace](cmd_trace) [wm](cmd_wm)

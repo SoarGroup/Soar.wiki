@@ -28,7 +28,7 @@ smem
 ### Description
 
 The `smem` command changes the behavior of and displays information
-about semantic memory.  The command `watch --smem` displays additional
+about semantic memory.  The command `trace --smem` displays additional
 trace information for semantic memory not controlled by this command.
 
 #### Printing
@@ -264,4 +264,4 @@ In the event that semantic memory is not using base-level activation, `history` 
 
 ### See Also
 
-[watch](cmd_watch) [print](cmd_print) [visualize](cmd_visualize)
+[print](cmd_print) [trace](cmd_trace) [visualize](cmd_visualize)

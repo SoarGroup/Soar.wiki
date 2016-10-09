@@ -24,7 +24,7 @@ rl -S|--stats <statistic>
 ### Description
 
 The `rl` command sets parameters and displays information related to
-reinforcement learning.  The `print` and `watch` commands display
+reinforcement learning.  The `print` and `trace` commands display
 additional RL related information not covered by this command.
 
 #### Parameters
@@ -115,4 +115,4 @@ The .svg format works better for large traces.
 
 ### See Also
 
-[excise](cmd_excise) [print](cmd_print) [watch](cmd_watch)
+[excise](cmd_excise) [print](cmd_print) [trace](cmd_trace)

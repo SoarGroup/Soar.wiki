@@ -27,6 +27,6 @@ listed with each command's synopsis under "Default Aliases".
 1. [sp](cmd_sp)
 1. [stats](cmd_stats)
 1. [svs](cmd_svs)
+1. [trace](cmd_trace)
 1. [visualize](cmd_visualize)
-1. [watch](cmd_watch)
 1. [wm](cmd_wm)
