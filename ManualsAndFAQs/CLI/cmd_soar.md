@@ -7,20 +7,21 @@ Commands and settings related to running Soar
 ```
 ====== Soar General Commands and Settings =====
 soar ?                                             Print this help listing
-soar init                                          Re-initializes current state of Soar
+soar init                                          Re-initializes Soar
+soar reset                                         Resets Soar completely
 soar stop [--self]                                 Stop Soar execution
-soar version                                       Print version number of Soar
+soar version                                       Print version number
 ----------------- Settings --------------------
-max-elaborations                            100    Maximum elaboration in a decision cycle
-max-goal-depth                               23    Halt if goal stack reaches this depth
-max-nil-output-cycles                        15    Impasse only after this many nil outputs
-max-dc-time                                   0    Interrupt decision after this much time
-max-memory-usage                      100000000    Threshold for memory warning (see help)
-max-gp                                    20000    Maximum rules gp can generate
-stop-phase                                apply    Phase before which Soar will stop
-tcl                                         off    Allow Tcl code in commands (see help)
-timers                                       on    Profile where Soar spends its time
-wait-snc                                    off    Wait after state-no-change
+max-elaborations                            100    Maximum elabs in a cycle
+max-goal-depth                               23    Halt at this depth
+max-nil-output-cycles                        15    Impasse after nil outputs
+max-dc-time                                   0    Interrupt after time
+max-memory-usage                      100000000    Threshold for memory warning
+max-gp                                    20000    Max rules gp can generate
+stop-phase                                apply    Phase before which Soar stop
+tcl                                         off    Allow Tcl code in commands
+timers                                       on    Profile Soar
+wait-snc                                    off    Wait instead of impasse
 -----------------------------------------------
 
 To change a setting:                               soar <setting> [<value>]
