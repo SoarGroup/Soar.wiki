@@ -5,9 +5,6 @@ Control the run-time tracing of Soar.
 ### Synopsis
 
 ```
-trace [options]
-trace level
-
 ============================================================
                     Soar Trace Messages
 ============================================================
@@ -42,7 +39,9 @@ WME Detail Level                                        none     -n, -t, -f
 
 
 ### Trace Levels
-
+```
+trace 0-5
+```
 Use of the `--level` (`-l`) flag is optional but recommended.
 
 | **Option** | **Description** |
@@ -61,7 +60,9 @@ changed from its default, it will retain its new setting until it is either
 explicitly changed again or the trace level is set to `0`.
 
 ### Specific Trace Settings
-
+```
+trace [options]
+```
 | **Option Flag** | **Argument to Option** | **Description** |
 |:----------------|:-----------------------|:----------------|
 | `-l, --level`   | `0` to `5` (see _Trace Levels_ below) | This flag is optional but recommended. Set a specific trace level using an integer `0` to `5`, this is an inclusive operation |
