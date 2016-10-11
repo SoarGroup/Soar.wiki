@@ -1,6 +1,6 @@
 ## smem
 
-Control the behavior of semantic memory.
+Controls the behavior of and displays information about semantic memory. 
 
 ### Synopsis
 
@@ -9,41 +9,70 @@ Control the behavior of semantic memory.
 -      Semantic Memory Sub-Commands and Options       -
 =======================================================
 enabled                                             off
-database                                         memory  
-append                                               on   
-path                                                      
+database                                         memory
+append                                               on
+path                                                   
 -------------------------------------------------------
-smem [? | help]                                           
-smem [--enable | --disable ]                              
-smem [--get | --set]                 <option> [<value>]   
-smem --add                        { (id ^attr value)* }   
-smem --backup                                <filename>   
-smem --init                                               
-smem --query                         {(<cue>*} [<num>]}   
-smem --remove                 { (id [^attr [value]])* }   
+smem [? | help]                                        
+smem [--enable | --disable ]                           
+smem [--get | --set]                 <option> [<value>]
+smem --add                        { (id ^attr value)* }
+smem --backup                                <filename>
+smem --export                        <filename> [<LTI>]
+smem --init                                            
+smem --query                           {(cue)* [<num>]}
+smem --remove                 { (id [^attr [value]])* }
 ------------------------ Printing ---------------------
-print                                                 @   
-print                                             <LTI>   
+print                                                 @
+print                                             <LTI>
 ---------------------- Activation --------------------
-smem --history                                    <LTI>   
-activation-mode                                 recency   
-activate-on-query                                    on   
-base-decay                                          0.5   
-base-update-policy                               stable   
-base-incremental-threshes                            10   
-thresh                                              100   
+smem --history                                    <LTI>
+activation-mode                                 recency
+activate-on-query                                    on
+base-decay                                          0.5
+base-update-policy                               stable
+base-incremental-threshes                            10
+thresh                                              100
 ------------- Database Optimization Settings ----------
-lazy-commit                                          on   
-optimization                                performance   
-cache-size                                        10000   
-page-size                                            8k   
+lazy-commit                                          on
+optimization                                performance
+cache-size                                        10000
+page-size                                            8k
 ----------------- Timers and Statistics ---------------
-timers                                              off   
-smem --timers                                 [<timer>]   
-smem --stats                                   [<stat>] 
+timers <detail>                                     off
+smem --timers                                 [<timer>]
+smem --stats                                   [<stat>]
+                  ---------------------
+Detail: off, one, two, three
+Timers: smem_api, smem_hash, smem_init, smem_query,
+        smem_ncb_retrieval, three_activation
+        smem_storage, _total
+Stats:  act_updates, db-lib-version, edges, mem-usage,
+        mem-high, nodes, queries, retrieves, stores
+-------------------------------------------------------
+
+For a detailed explanation of these settings:             help smem
 ```
 
-### Options
+### Summary Output
+
+With no arguments, `smem` will return a quick summary of key aspects of 
+semantic memory.
+```
+====================================================
+              Semantic Memory Summary
+====================================================
+Enabled                                          off
+Storage                                       Memory   (append after init)
+----------------------------------------------------
+Nodes                                              2
+Edges                                              1
+Memory Usage                                  406784   bytes
+----------------------------------------------------
+For a full list of smem's sub-commands and settings:  smem ?
+```
+
+### Sub-Commands
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -60,12 +89,6 @@ smem --stats                                   [<stat>]
 | `-h, --history`| Print activation history for some LTI|
 | `-b, --backup` | Creates a backup of the semantic database on disk |
 
-### Description
-
-The `smem` command changes the behavior of and displays information
-about semantic memory.  The command `trace --smem` displays additional
-trace information for semantic memory not controlled by this command.
-
 #### Printing
 
 To print from semantic memory, the standard print command can be used, 
@@ -78,6 +101,9 @@ To print the entire semantic store:
 `p @`
 
 Note that such print commands will honor the --depth parameter passed in.
+
+The command `trace --smem` displays additional trace information for 
+semantic memory not controlled by this command.
 
 #### Parameters
 
