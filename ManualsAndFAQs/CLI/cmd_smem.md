@@ -5,7 +5,42 @@ Control the behavior of semantic memory.
 ### Synopsis
 
 ```
-smem
+=======================================================
+-      Semantic Memory Sub-Commands and Options       -
+=======================================================
+enabled                                             off
+database                                         memory  
+append                                               on   
+path                                                      
+-------------------------------------------------------
+smem [? | help]                                           
+smem [--enable | --disable ]                              
+smem [--get | --set]                 <option> [<value>]   
+smem --add                        { (id ^attr value)* }   
+smem --backup                                <filename>   
+smem --init                                               
+smem --query                         {(<cue>*} [<num>]}   
+smem --remove                 { (id [^attr [value]])* }   
+------------------------ Printing ---------------------
+print                                                 @   
+print                                             <LTI>   
+---------------------- Activation --------------------
+smem --history                                    <LTI>   
+activation-mode                                 recency   
+activate-on-query                                    on   
+base-decay                                          0.5   
+base-update-policy                               stable   
+base-incremental-threshes                            10   
+thresh                                              100   
+------------- Database Optimization Settings ----------
+lazy-commit                                          on   
+optimization                                performance   
+cache-size                                        10000   
+page-size                                            8k   
+----------------- Timers and Statistics ---------------
+timers                                              off   
+smem --timers                                 [<timer>]   
+smem --stats                                   [<stat>] 
 ```
 
 ### Options
