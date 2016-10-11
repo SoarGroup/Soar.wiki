@@ -7,6 +7,37 @@ Control the run-time tracing of Soar.
 ```
 trace [options]
 trace level
+
+============================================================
+                    Soar Trace Messages
+============================================================
+------------------------- Level 1 --------------------------
+Operator decisions and states                             on     -d
+------------------------- Level 2 --------------------------
+Phases                                                   off     -p
+State removals caused by GDS violation                   off     -g
+------------------ Level 3: Rule firings -------------------
+Default rules                                            off     -D
+User rules                                               off     -u
+Chunks                                                   off     -c
+Justifications                                           off     -j
+Templates                                                off     -T
+Firings inhibited by higher-level firings                off     -W
+------------------------- Level 4 --------------------------
+WME additions and removals                               off     -w
+------------------------- Level 5 --------------------------
+Preferences                                              off     -r
+---------------- Additional Trace Messages -----------------
+Chunking dependency analysis                             off     -b
+Goal dependency set changes                              off     -G
+Episodic memory recording and queries                    off     -e
+Numeric preference calculations                          off     -i
+Learning Level                                           off     -L 0-2
+Reinforcement learning value updates                     off     -R
+Semantic memory additions                                off     -s
+Working memory activation and forgetting                 off     -a
+
+WME Detail Level                                        none     -n, -t, -f
 ```
 
 
