@@ -8,20 +8,28 @@ Saves rete networks and percept streams.
 ======================================================
 -            Save Sub-Commands and Options           -
 ======================================================
-save                                 [? | help]
+save [? | help]
+------------------------------------------------------
+save chunks                          <filename>
 ------------------------------------------------------
 save percepts                        --open <filename>
 save percepts                        [--close --flush]
 ------------------------------------------------------
 save rete-network                    --save <filename>
 ------------------------------------------------------
+For a detailed explanation of sub-commands:  help save
 ```
 
 ### Sub-Commands
 
+### save chunks
+
+The `save chunks` command will write all productions labeled as chunks
+to a file.  It is equivalent to a `output command-to-file <filename> print --chunks --full`.
+
 ### save rete-network
 
-The save rete-network command saves the current Rete net to a file. The 
+The `save rete-network` command saves the current Rete net to a file. The 
 Rete net is Soar's internal representation of production memory; the 
 conditions of productions are reordered and common substructures are 
 shared across different productions. This command provides a fast 
