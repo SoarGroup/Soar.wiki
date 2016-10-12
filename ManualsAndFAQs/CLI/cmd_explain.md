@@ -268,6 +268,10 @@ Constraints attached                                       0
 Duplicates chunks later created                            0
 Conditions merged                                          2
 ```
+### Visualizing an Explanation
+
+Soar's `visualize` command allows you to create an image that shows the entire instantiation graph at once, with arrows showing the dependencies between actions in one rule and conditions in others.  This image is one of the most effective ways to understand how a chunk was formed, especially for particularly complex chunks.  To use this feature, first choose a chunk for discussion.  You can then issue the `visualize` command with the appropriate settings.
+
 ### Default Aliases
 ```
 c    explain chunk
@@ -275,9 +279,6 @@ i    explain instantiation
 et   explain explanation-trace
 wt   explain wm-trace
 ```
-### Visualizing an Explanation
-
-Soar's `visualize` command allows you to create an image that shows the entire instantiation graph at once, with arrows showing the dependencies between actions in one rule and conditions in others.  This image is one of the most effective ways to understand how a chunk was formed, especially for particularly complex chunks.  To use this feature, first choose a chunk for discussion.  You can then issue the `visualize` command with the appropriate settings.
 
 ### See Also
 
