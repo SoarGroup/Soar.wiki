@@ -313,7 +313,7 @@ Note that the root of the cue structure must be a variable and should be unused 
 
 The additional option of `<num>` will trigger the display of the top `<num>` most activated LTIs that matched the cue.
 
-The result of a manual query is either to print that no LTIs could be found or to print the information associated with LTIs that were found in the `smem --print <lti>` format.
+The result of a manual query is either to print that no LTIs could be found or to print the information associated with LTIs that were found in the `print <lti>` format.
 
 #### History
 
