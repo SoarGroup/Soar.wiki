@@ -18,6 +18,7 @@ smem [--enable | --disable ]
 smem [--get | --set]                 <option> [<value>]
 smem --add                        { (id ^attr value)* }
 smem --backup                                <filename>
+smem --clear
 smem --export                        <filename> [<LTI>]
 smem --init                                            
 smem --query                           {(cue)* [<num>]}
@@ -80,7 +81,8 @@ For a full list of smem's sub-commands and settings:  smem ?
 | `-d, --disable, --off` | Disable semantic memory. |
 | `-g, --get` | Print current parameter setting |
 | `-s, --set` | Set parameter value |
-| `-i, --init` | Reinitialize ALL memories |
+| `-c, --clear` | Deletes all memories |
+| `-i, --init` | Deletes all memories if append is off |
 | `-S, --stats` | Print statistic summary or specific statistic |
 | `-t, --timers` | Print timer summary or specific statistic |
 | `-a, --add` | Add concepts to semantic memory |
