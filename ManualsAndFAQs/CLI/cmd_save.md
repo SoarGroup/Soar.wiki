@@ -24,8 +24,8 @@ For a detailed explanation of sub-commands:  help save
 
 ### save chunks
 
-The `save chunks` command will write all productions labeled as chunks
-to a file.  It is equivalent to a `output command-to-file <filename> print --chunks --full`.
+The `save chunks` command will write all chunks in memory to disk.  This
+command creates a standard `.soar` text file.  
 
 ### save rete-network
 
