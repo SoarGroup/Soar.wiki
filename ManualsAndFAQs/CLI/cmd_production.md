@@ -40,7 +40,7 @@ production watch              [--disable --enable] <prod-name>
 ------------------------------------------------------------------
 For a detailed explanation of sub-commands:    help production
 ```
-### Production Summary Screen
+### Summary Screen
 Using the `production` command without any arguments will display a summary 
 of the sub-commands and their settings:
 ```
@@ -56,7 +56,7 @@ Total                                                 0
 -------------------------------------------------------
 Use 'production ?' to learn more about the command
 ```
-### Production Sub-Commands
+### Sub-Commands
 
 ### break
 
@@ -481,7 +481,8 @@ ex                         production excise
 excise                     production excise                  
 production-find            production find                    
 firing-counts              production firing-counts           
-matches                    production matches                 
+matches                    production matches
+memories                   production memory-usage
 multi-attributes           production optimize-multi-attribute
 pw                         production watch                   
 pwatch                     production watch                   
