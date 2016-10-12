@@ -29,9 +29,9 @@ For a detailed explanation of these settings:         help explain
 ```
 ### Summary Screen
 
-Using the ```explain``` command without any arguments will display a summary of which rule formation the explain is watching and which chunk or justification is currently the focus of its output, i.e. the chunk being discussed.
+Using the ```explain``` command without any arguments will display a summary of which rule firings the explainer is watching for learning.  It also shows which chunk or justification the user has specified is the current focus of its output, i.e. the chunk being discussed.
 
-This is a good way to get a chunk id so that you don't have to type or paste in a chunk name.
+Tip:  This is a good way to get a chunk id so that you don't have to type or paste in a chunk name.
 
 ```
 =======================================================
@@ -41,16 +41,16 @@ Watch all chunk formations                            Yes
 Explain justifications                                No
 Number of specific rules watched                      0
 
-Chunks available for discussion:                      chunkx2*apply2 (c14)
-                                                      chunk*apply*o (c13)
-                                                      chunkx2*apply2 (c12)
-                                                      chunk*apply*d (c11)
-                                                      chunkx2*apply2 (c6)
-                                                      chunk*apply* (c15)
-                                                      chunkx2*apply (c8)
-                                                      chunk*apply*c (c5)
-                                                      chunkx2*apply (c10)
-                                                      chunk*apply (c1)
+Chunks available for discussion:                      chunkx2*apply2 (c 14)
+                                                      chunk*apply*o (c 13)
+                                                      chunkx2*apply2 (c 12)
+                                                      chunk*apply*d (c 11)
+                                                      chunkx2*apply2 (c 6)
+                                                      chunk*apply* (c 15)
+                                                      chunkx2*apply (c 8)
+                                                      chunk*apply*c (c 5)
+                                                      chunkx2*apply (c 10)
+                                                      chunk*apply (c 1)
 
 * Note:  Printed the first 10 chunks. 'explain --list' to see other 6 chunks.
 
@@ -60,11 +60,11 @@ Use 'explain chunk [ <chunk-name> | id ]' to discuss the formation of that chunk
 Use 'explain ?' to learn more about explain's sub-command and settings.
 ```
 
-### Explain a chunk
+### Explaining a chunk
 
 This starts the process.
 
-Note:  This uses the default alias of `c` which maps to `explain chunk`.
+Tip:  Use `c`, which is an alias to `explain chunk`, to quickly start discussing a chunk, for example:
 
 ```
 soar % c 3
@@ -96,10 +96,10 @@ sp {chunk*apply*move-gripper-above*pass*top-state*OpNoChange*t6-1
 2:    (<g2> ^destination <c1> +)                           ([165] ^destination [161] +)
 }
 ```
-### Explaining the formation
+### Explaining the Initial Formation of the Chunk
 
-This provides an explanation of the initial rule that fired which created a result.  This
-is what led to the chunk being learned.
+`explain formation` provides an explanation of the initial rule that fired which created a result.  This
+is what is called the 'base instantiation' and is what led to the chunk being learned.  Other rules may also be base instantiations if they previously created children of the base instantiation's results.  They also will be listed in the intial formation output.
 
 ```
 soar % explain formation
@@ -138,7 +138,7 @@ This is probably one of the most common things you will do while using
 the explainer.  You are essentially browsing the instantiation graph
 one rule at a time.
 
-Note:  This uses the default alias of `i` which maps to `explain instantiation`.
+Tip:  Use `i`, which is an alias to `explain instantiation`, to quickly view an instantiation, for example:
 
 ```
 soar % i 30
@@ -164,8 +164,12 @@ Explanation trace of instantiation # 30                 (match of rule pick-up*p
 
 In most cases, users spend most of their time browsing the explanation trace.  This is where
 chunking learns most of the subtle relationships that you are likely to be debugging.  But
-users will also need to examine the working memory trace.  To switch between traces, you can
-use the `explain e` and the `explain w` commands.
+users will also need to examine the working memory trace to see the specific values matched.  
+
+To switch between traces, you can use the `explain e` and the `explain w` commands.
+
+Tip:  Use `et` and 'wt', which are aliases to the above two commands, to quickly switch between traces.
+
 ```
 soar % explain w
 Working memory trace of instantiation # 30              (match of rule pick-up*propose*move-gripper-above at level 3)
@@ -191,11 +195,13 @@ would not have occurred.
 
 Explanation-based chunking tracks constraints as they apply to identity sets rather than how they apply to specific variables or identifiers.  This means that sometimes constraints that appear in a chunk may have been a result of conditions that tested sub-state working memory element.  Such conditions don't result in actual conditions in the chunk, but they can provide constraints.  `explain constraints` allows users to see where such constraints came from.
 
-This feature is not yet implemented.
+This feature is not yet implemented.  You can use `explain stats` to see if any transitive constraints were added to a particular chunk.
 
 ### Explaining Identity Set Mappings
 
-`explain identity` will show the mappings from variable identities to identity sets.  Variable identities are the ID values that are displayed when explaining an individual chunk or instantiation.  An identity set is a set of variable identities that were unified to a particular variable mapping or literal value.
+`explain identity` will show the mappings from variable identities to identity sets.  If available, the variable in a chunk that an identity set maps to will also be displayed.  (Requires a debug build because of efficiency cost.)
+
+Variable identities are the ID values that are displayed when explaining an individual chunk or instantiation.  An identity set is a set of variable identities that were unified to a particular variable mapping.  The null identity set indicates identities that should not be generalized, i.e. they retain their matched literal value even if the explanation trace indicates that the original rule had a variable in that element.
 
 ```
 soar % explain identity
@@ -269,9 +275,9 @@ i    explain instantiation
 et   explain explanation-trace
 wt   explain wm-trace
 ```
-### Visualizing an Explanations
+### Visualizing an Explanation
 
-Soar's `visualize` command allows you to create an image that shows the entire instantiation graph at once, with arrows showing the dependencies between actions in one rule and conditions in others.  This image is one of the most effective ways to understand how a chunk was formed, especially for particularly complex chunks.
+Soar's `visualize` command allows you to create an image that shows the entire instantiation graph at once, with arrows showing the dependencies between actions in one rule and conditions in others.  This image is one of the most effective ways to understand how a chunk was formed, especially for particularly complex chunks.  To use this feature, first choose a chunk for discussion.  You can then issue the `visualize` command with the appropriate settings.
 
 ### See Also
 
