@@ -10,19 +10,40 @@ Controls settings related to Soar's output
 =======================================================
 output                                       [? | help]
 -------------------------------------------------------
-output log                   [--append | -A] <filename>   Log all output to file
+enabled                                              on   Global toggle
+console                                             off   For debugging
+callbacks                                            on   Standard printing
+-------------------------------------------------------
+output log                   [--append | -A] <filename>   Log output to file
 output log                               --add <string>
 output log                                    [--close]
 -------------------------------------------------------
-output command-to-file         [-a] <file> <cmd> [args]   Log execution of single command
+output command-to-file         [-a] <file> <cmd> [args]   Log single command
 -------------------------------------------------------
-print-depth                                           2   Default print depth for 'print'
+print-depth                                           2   Default print depth
 warnings                                             on   Print all warnings
-verbose                                             off   Include verbose output
-echo-commands                                       off   Echo commands to debugger
+verbose                                             off   Print erbose output
+echo-commands                                       off   Echo to debugger
 -------------------------------------------------------
-To view/change a setting:                                output <setting> [<value>]
-For a detailed explanation of these settings:            help output```
+To view/change a setting:    output <setting> [<value>]
+
+For a detailed explanation of these settings:             help output
+```
+### Summary Screen
+
+Using the `output` command without any arguments will display some key output 
+settings:
+```
+=======================================================
+-                   Output Status                     -
+=======================================================
+Printing enabled                                    Yes
+Print warnings                                      Yes
+Print verbose output                                 No
+
+To enable specific types of trace messages, use the 'trace' command.
+
+Use 'output ?' for a command overview or 'help output' for the manual page.
 ```
 ### Sub-Commands
 
