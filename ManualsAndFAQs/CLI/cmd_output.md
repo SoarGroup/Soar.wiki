@@ -22,7 +22,7 @@ output command-to-file         [-a] <file> <cmd> [args]   Log single command
 -------------------------------------------------------
 print-depth                                           2   Default print depth
 warnings                                             on   Print all warnings
-verbose                                             off   Print erbose output
+verbose                                             off   Print verbose output
 echo-commands                                       off   Echo to debugger
 -------------------------------------------------------
 To view/change a setting:    output <setting> [<value>]
