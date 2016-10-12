@@ -31,22 +31,41 @@ production matches            [--names --count  ]  <prod-name>
 production matches            [--names --count  ] [--assertions ]
                               [--timetags --wmes] [--retractions]
 ------------------------------------------------------------------
-production memory-usage       [options] [max]                        Prints memory usage for a type of rule
-production memory-usage       <production_name>                      Prints memory usage for a specific rule
+production memory-usage       [options] [max]
+production memory-usage       <production_name>
 ------------------------------------------------------------------
 production optimize-attribute [symbol [n]]
 ------------------------------------------------------------------
 production watch              [--disable --enable] <prod-name>
 ------------------------------------------------------------------
-For a detailed explanation of sub-commands:        help production
+For a detailed explanation of sub-commands:    help production
+```
+### Production Summary Screen
+Using the `production` command without any arguments will display a summary 
+of the sub-commands and their settings:
+```
+=======================================================
+-                     Productions                     -
+=======================================================
+User rules                                            0
+Default rules                                         0
+Chunks                                                0
+Justifications                                        0
+-------------------------------------------------------
+Total                                                 0
+-------------------------------------------------------
+Use 'production ?' to learn more about the command
 ```
 ### Production Sub-Commands
 
 ### break
 
-Toggles the :interrupt flag on a rule at run-time, which stops the Soar decision cycle when the rule fires.
-
-The `break` command can be used to toggle the :interrupt flag on production rules which did not have it set in the original source file, which stops the Soar decision cycle when the rule fires. This is intended to be used for debugging purposes.
+Toggles the :interrupt flag on a rule at run-time, which stops the Soar 
+decision cycle when the rule fires.  The `break` command can be used to 
+toggle the :interrupt flag on production rules which did not have it set 
+in the original source file, which stops the Soar decision cycle when the 
+rule fires. This is intended to be used for 
+debugging purposes.
 
 #### Synopsis
 
