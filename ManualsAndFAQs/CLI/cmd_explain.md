@@ -236,6 +236,31 @@ not be generalized:
 
 `explain stats` prints statistics about the chunk being discussed.
 ```
+===========================================================
+Statistics for 'chunk*apply*move-gripper-above*pass*top-state*OpNoChange*t6-1' (c 1):
+===========================================================
+Number of conditions                                       14
+Number of actions                                          2
+Base instantiation                                         i 31 (apply*move-gripper-above*pass*top-state)
+
+===========================================================
+                 Generality and Correctness
+===========================================================
+
+Tested negation in local substate                          No
+LHS required repair                                        No
+RHS required repair                                        No
+Was unrepairable chunk                                     No
+
+===========================================================
+                      Work Performed
+===========================================================
+Instantiations backtraced through                          5
+Instantiations skipped                                     6
+Constraints collected                                      1
+Constraints attached                                       0
+Duplicates chunks later created                            0
+Conditions merged                                          2
 ```
 ### Default Aliases
 ```
@@ -244,6 +269,9 @@ i    explain instantiation
 et   explain explanation-trace
 wt   explain wm-trace
 ```
+### Visualizing an Explanations
+
+Soar's `visualize` command allows you to create an image that shows the entire instantiation graph at once, with arrows showing the dependencies between actions in one rule and conditions in others.  This image is one of the most effective ways to understand how a chunk was formed, especially for particularly complex chunks.
 
 ### See Also
 
