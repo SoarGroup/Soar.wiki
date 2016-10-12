@@ -42,7 +42,7 @@ For a detailed explanation of sub-commands:    help production
 ```
 ### Summary Screen
 Using the `production` command without any arguments will display a summary 
-of the sub-commands and their settings:
+of how many rules are loaded into memory:
 ```
 =======================================================
 -                     Productions                     -
