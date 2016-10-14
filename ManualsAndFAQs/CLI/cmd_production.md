@@ -244,13 +244,19 @@ This example prints the 10 productions which have fired the most times along
 with their firing counts:
 
 ```
-firing-counts 10
+production firing-counts 10
 ```
 
 This example prints the firing counts of production `my*first*production`:
 
 ```
-firing-counts my*first*production
+production firing-counts my*first*production
+```
+
+This example prints all rules that have fired at least once:
+
+```
+production firing-counts -f
 ```
 ### matches
 
