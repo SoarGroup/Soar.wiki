@@ -217,9 +217,11 @@ If given, an option can take one of two forms -- an integer or a production name
 | **Option** | **Description** |
 |:-----------|:----------------|
 | `n` | List the top `n` productions. If `n` is 0, only the productions which haven't fired are listed |
-| `production_name ` | Print how many times the production has fired |
-| `-c, --chunks` | Print how many times chunks (learned productions) and justifications fired |
-| `-d, --default` | Print how many timesdefault productions (`:default`) fired |
+| `production_name ` | Print how many times a specific production has fired |
+| `-f, --fired` | Prints only rules that have fired |
+| `-c, --chunks` | Print how many times chunks (learned rules) fired |
+| `-j, --justifications` | Print how many times justifications fired |
+| `-d, --default` | Print how many times default productions (`:default`) fired |
 | `-r, --rl`  | Print how many times Soar-RL rules fired |
 | `-T, --templates` | Print how many times Soar-RL templates fired |
 | `-u, --user` | Print how many times user productions (but not chunks or default rules) fired |
@@ -230,11 +232,11 @@ The firing-counts command prints the number of times each production has fired;
 production names are given from most requently fired to least frequently fired.
 With no arguments, it lists all productions. If an integer argument, `n`, is
 given, only the top `n` productions are listed.  If `n` is zero (0), only the
-productions that haven't fired at all are listed. If a production name is given
+productions that haven't fired at all are listed. If --fired is used, the opposite
+happens.  Only rules that have fired are listed.  If a production name is given
 as an argument, the firing count for that production is printed.
 
-Note that firing counts are reset by a call to [\_init\_soar
-init-soar].
+Note that firing counts are reset by a call to [soar init] (cmd_soar).
 
 #### Firing-counts Examples
 
