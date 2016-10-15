@@ -52,7 +52,7 @@ Chunks available for discussion:                      chunkx2*apply2 (c 14)
                                                       chunkx2*apply (c 10)
                                                       chunk*apply (c 1)
 
-* Note:  Printed the first 10 chunks. 'explain --list' to see other 6 chunks.
+* Note:  Printed the first 10 chunks. 'explain list' to see other 6 chunks.
 
 Current chunk being discussed:                        chunk*apply*down-gripper(c 3)
 
