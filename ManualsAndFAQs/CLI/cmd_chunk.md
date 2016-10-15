@@ -16,12 +16,12 @@ max-chunks                                 50         Maximum chunks that can be
 max-dupes                                   3         Maximum duplicate chunks (per rule, per phase)
 ------------------- Debugging ---------------------
 interrupt                              [ on | OFF ]   Stop Soar after learning from any rule
-interrupt-on-watched                   [ ON | off ]   Stop Soar after learning from watched production
-interrupt-on-failure                   [ on | OFF ]   Stop Soar after learning failure
+explain-interrupt                      [ on | OFF ]   Stop Soar after learning rule watched by explainer
+warning-interrupt                      [ ON | off ]   Stop Soar after detecting learning issue
 ----------------- EBC Mechanisms ------------------
 add-osk                                [ on | OFF ]   Learn from operator selection knowledge
-repair-rhs                             [ ON | off ]   Repair rules with unconnected RHS actions
-repair-lhs                             [ ON | off ]   Repair rules with unconnected LHS conditions
+lhs-repair                             [ ON | off ]   Add grounding conditions for unconnected LHS identifiers
+rhs-repair                             [ ON | off ]   Add grounding conditions for unconnected RHS identifiers
 --------- Correctness Guarantee Filters ------------
 allow-local-negations                  [ ON | off ]   Used local negative reasoning
 ```
@@ -78,12 +78,12 @@ chunking activity during that run.
 
 The `interrupt` setting forces Soar to stop after forming any rule.
 
-The `interrupt-on-watched` setting forces Soar to stop when it attempts to
+The `explain-interrupt` setting forces Soar to stop when it attempts to
 form a rule from a production that is being watched by the explainer. See  
 [explain](cmd_explain) for more information.
 
-The `interrupt-on-failure` setting forces Soar to stop when it attempts to
-form a rule but fails.
+The `warning interrupts` setting forces Soar to stop when it attempts to
+form a rule but detects an issue that may be problematic.
 
 The `record-utility` command is a tool to determine how much processing may be
 saved by a particular learned rule.  When enabled, Soar will detect that a chunk
