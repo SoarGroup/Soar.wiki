@@ -1,6 +1,6 @@
 ## save
 
-Saves rete networks and percept streams.
+Saves chunks, rete networks and percept streams.
 
 ### Synopsis
 
