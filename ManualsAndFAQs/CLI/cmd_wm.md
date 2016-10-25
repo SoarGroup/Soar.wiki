@@ -1,6 +1,6 @@
 ## wm
 
-Commands and settings related to working memomory and working
+Commands and settings related to working memory and working
 memory activation.  There are four sub-commands:  add, remove,
 activation and watch.
 
