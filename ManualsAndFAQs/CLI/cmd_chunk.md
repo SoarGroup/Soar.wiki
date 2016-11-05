@@ -216,6 +216,8 @@ Note that when using the rule-based naming format, a chunk based on another
 chunk will have a name that begins with prefix followed by `-xN`, for example
 `chunk-x3*apply-rule*42-2`.
 
-### See Also
+### Default Aliases
+`cs`   -->  `chunk --stats`
 
+### See Also
 [explain](cmd_explain) [trace](cmd_trace) [visualize](cmd_visualize)
