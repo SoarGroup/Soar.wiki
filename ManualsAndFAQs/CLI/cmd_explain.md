@@ -22,6 +22,7 @@ wm-trace                                              Switch to WM trace
 -------------- Supporting Analysis ----------------
 constraints                                           Explain constraints 
 identity                                              Explain identity sets
+only-chunk-identities                  [ ON | off ]   Only prints ID sets in chunk
 stats                                                 Display statistics
 
 To change a setting:                                  explain <setting> [<value>]
@@ -203,41 +204,46 @@ This feature is not yet implemented.  You can use `explain stats` to see if any 
 
 Variable identities are the ID values that are displayed when explaining an individual chunk or instantiation.  An identity set is a set of variable identities that were unified to a particular variable mapping.  The null identity set indicates identities that should not be generalized, i.e. they retain their matched literal value even if the explanation trace indicates that the original rule had a variable in that element.
 
+By default, only identity sets that appear in the chunk will be displayed in the identity analysis.  To see the identity set mappings for other sets, change the ```only-chunk-identities``` setting to ```off```.
+
 ```
 soar % explain identity
-How the element identities in problem solving map to identity sets:
+=========================================================================
+-             Variablization Identity to Identity Set Mappings          -
+=========================================================================
 
-Identity            Identity Set     Chunk Variable
-   145       ->        10           <o1>
-   155       ->        2            <s2>
-   144       ->        1            <s1>
-   151       ->        16           #
-   148       ->        1            <s1>
-   158       ->        15           #
-   147       ->        14           #
-   152       ->        13           #
-   143       ->        12           #
-   154       ->        9            <b1>
-   150       ->        9            <b1>
-   149       ->        10           <o1>
-   162       ->        2            <s2>
-   139       ->        11           #
-   161       ->        9            <b1>
-   142       ->        2            <s2>
-   165       ->        8            <g2>
-   141       ->        3            <o*1>
-   164       ->        7            <i1>
-   156       ->        4            <g1>
-   140       ->        1            <s1>
-   163       ->        6            <i2>
-   157       ->        5            <t1>
+-== NULL Identity Set ==-
 
-The following element identities in problem solving map to the null
-identity set. Elements in conditions that test those identities will
-not be generalized:
+The following variable identities map to the null identity set and will
+not be generalized: 282 301 138 291 355 336 227 309 328 318 128 218 345
 
-    146
+-== How variable identities map to identity sets ==-
+
+Variablization IDs      Identity     CVar    Mapping Type
+
+Instantiation 36:
+  125 -> 482          | IdSet 12  | <s>       | New identity set
+  126 -> 493          | IdSet 11  | <o>       | New identity set
+Instantiation 38:
+Instantiation 41:
+  146 -> 482          | IdSet 12  | <s>       | New identity set
+  147 -> 493          | IdSet 11  | <o>       | New identity set
+Instantiation 42:
+  151 -> 180          | IdSet 1   | <ss>      | New identity set
+  149 -> 482          | IdSet 12  | <s>       | New identity set
+  150 -> 493          | IdSet 11  | <o>       | New identity set
+  307 -> 180          | IdSet 1   | <ss>      | Added to identity set
+  187 -> 180          | IdSet 1   | <ss>      | Added to identity set
+  334 -> 180          | IdSet 1   | <ss>      | Added to identity set
+  173 -> 180          | IdSet 1   | <ss>      | Added to identity set
+  280 -> 180          | IdSet 1   | <ss>      | Added to identity set
+Instantiation 53:
+  219 -> 489          | IdSet 15  | <b>       | New identity set
+Instantiation 61:
+Instantiation 65:
+  319 -> 492          | IdSet 20  | <t>       | New identity set
 ```
+
 ### Printing statistics
 
 `explain stats` prints statistics about the chunk being discussed.
