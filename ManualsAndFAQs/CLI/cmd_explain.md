@@ -276,6 +276,11 @@ Soar's `visualize` command allows you to create an image that shows the entire i
 ```
 c    explain chunk
 i    explain instantiation
+
+ef   explain formation
+ei   explain identities
+es   explain stats
+
 et   explain explanation-trace
 wt   explain wm-trace
 ```
