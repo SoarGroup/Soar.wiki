@@ -9,14 +9,6 @@ print [options] [production_name]
 print [options] identifier|timetag|pattern
 print [--gds --stack]
 ```
-
-#### Default Aliases
-
-- `p`
-- `pc`       -> `print --chunks`
-- `wmes`     -> `print --internal`
-- `varprint` -> `print -v -d 100`
-
 ### Options
 
 #### Printing items in production memory
@@ -144,7 +136,13 @@ print s1 --depth 2 --tree
 (S1 ^superstate nil)
 (S1 ^type state)
 ```
-
+#### Default Aliases
+- `p`
+- `pc`       -> `print --chunks`
+- `ps`       -> `print --stack`
+- `wmes`     -> `print --internal`
+- `varprint` -> `print --varprint --depth 100`
+- `gds`      -> `print --gds`
 ### See Also
 
-[output](cmd_output) [wma](cmd_wma)
+[output](cmd_output) [trace](cmd_trace) [wm](cmd_wm)
