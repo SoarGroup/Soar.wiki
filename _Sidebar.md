@@ -5,7 +5,6 @@
 [Command Index](CommandIndex)
 
 * [File System Commands](cmd_file_system)
-* [9.4 Command Cheat Sheet](cmd_94_cheat_sheet)
 * [alias](cmd_alias)
 * [chunk](cmd_chunk)
 * [debug](cmd_debug)
