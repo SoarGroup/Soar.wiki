@@ -31,7 +31,7 @@ arguments indicates the level of detail to print about each preference.
 
 This command is useful for examining which candidate operators have been
 proposed and what relationships, if any, exist among them.  If a preference has
-O-support, the string, `:O` will also be printed.
+o-support, the string, `:O` will also be printed.
 
 When only the identifier is specified on the commandline, if the identifier is
 a state, Soar uses the default attribute `^operator`. If the identifier is not
@@ -41,8 +41,7 @@ identifier.
 When an identifier and the `--object` flag are specified, Soar prints the
 preferences / WME support for all WMEs comprising the specified identifier.
 
-For the time being, [\_numeric\_indifferent\_mode
-numeric-indifferent] preferences are listed under the heading `binary
+For the time being, numeric-indifferent preferences are listed under the heading `binary
 indifferents:`.
 
 By default, using the `--wmes` option with a WME on the top state will only
@@ -134,3 +133,7 @@ Input (IO) wmes for S1 :
 #### Default Aliases
 
 - `pref`
+
+
+### See Also
+[decide](cmd_decide)

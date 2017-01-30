@@ -84,7 +84,7 @@ colon instead of a dash -- this is a Soar parser convention.
 
 Multiple flags may be used, but not both of `o-support` and `no-support`.
 
-Although you could force your productions to provide O-support or I-support by
+Although you could force your productions to provide o-support or i-support by
 using these commands --- regardless of the structure of the conditions and
 actions of the production --- this is not proper coding style. The `o-support`
 and `no-support` flags are included to help with debugging, but should not be
