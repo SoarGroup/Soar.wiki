@@ -12,6 +12,7 @@ soar reset                                         Resets Soar completely
 soar stop [--self]                                 Stop Soar execution
 soar version                                       Print version number
 ----------------- Settings --------------------
+keep-all-top-oprefs                         off    Top state o-supported WMEs
 max-elaborations                            100    Maximum elabs in a cycle
 max-goal-depth                               23    Halt at this depth
 max-nil-output-cycles                        15    Impasse after nil outputs

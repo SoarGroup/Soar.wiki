@@ -10,6 +10,7 @@ Saves chunks, rete networks and percept streams.
 ======================================================
 save [? | help]
 ------------------------------------------------------
+save agent                           <filename>
 save chunks                          <filename>
 ------------------------------------------------------
 save percepts                        --open <filename>

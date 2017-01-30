@@ -11,22 +11,23 @@ explain ?                                             Print this help listing
 all                                    [ on | OFF ]   Record all rules learned
 justifications                         [ on | OFF ]   Record justifications
 record <chunk-name>                                   Record specific rule
-list                                                  List all rules learned
+list-chunks                                           List all rules learned
+list-justifications                                   List all justifications
 ----------- Starting an Explanation -----------
 chunk [<chunk name> | <chunk id> ]                    Start discussing chunk
 formation                                             Describe formation
 ----------- Browsing an Explanation -----------
 instantiation <inst id>                               Explain instantiation
-explanation-trace                                     Switch explanation trace 
+explanation-trace                                     Switch explanation trace
 wm-trace                                              Switch to WM trace
 -------------- Supporting Analysis ----------------
 constraints                                           Explain constraints 
 identity                                              Explain identity sets
-only-chunk-identities                  [ ON | off ]   Only prints ID sets in chunk
+only-chunk-identities                  [ ON | off ]   Prints ID sets in chunk
 stats                                                 Display statistics
 
-To change a setting:                                  explain <setting> [<value>]
-For a detailed explanation of these settings:         help explain
+To change a setting:                               explain <setting> [<value>]
+For a detailed explanation of these settings:      help explain
 ```
 ### Summary Screen
 

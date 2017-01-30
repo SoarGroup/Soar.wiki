@@ -9,6 +9,7 @@ Controls settings related to Soar's output
 -           Output Sub-Commands and Options           -
 =======================================================
 output                                       [? | help]
+agent-trace                 <channel-number> [on | off]   Controls agent-trace
 -------------------------------------------------------
 enabled                                              on   Global toggle
 console                                             off   For debugging
@@ -20,9 +21,9 @@ output log                                    [--close]
 -------------------------------------------------------
 output command-to-file         [-a] <file> <cmd> [args]   Log single command
 -------------------------------------------------------
-print-depth                                           2   Default print depth
+print-depth                                           1   Default print depth
+agent-writes                                         on   Print RHS output
 warnings                                             on   Print all warnings
-verbose                                             off   Print verbose output
 echo-commands                                       off   Echo to debugger
 -------------------------------------------------------
 To view/change a setting:    output <setting> [<value>]

@@ -7,24 +7,28 @@ Commands and settings related to the selection of operators during the Soar deci
 =============================================================================
 -                      Decide Sub-Commands and Options                      -
 =============================================================================
-decide                           [? | help]
+decide                          [? | help]
 -----------------------------------------------------------------------------
-decide numeric-indifferent-mode  [--avg --sum]
+decide numeric-indifferent-mode [--avg --sum]
 -----------------------------------------------------------------------------
 decide indifferent-selection
-decide indifferent-selection     [--stats]
-decide indifferent-selection     [--boltzmann | --epsilon-greedy |
-decide indifferent-selection      --first | --last | -- softmax   ]
-decide indifferent-selection     [--epsilon --temperature] [value]
-decide indifferent-selection     [--reduction-policy] <param> [<policy>]
-decide indifferent-selection     [--reduction-rate] <param> <policy> [<rate>]
-decide indifferent-selection     [--auto-reduce] [setting]
------------------------------------------------------------------------------
+decide indifferent-selection   <policy>
+                               <policy> = [--boltzmann | --epsilon-greedy |
+                                           --first | --last | -- softmax ]
+decide indifferent-selection   <param> [value]
+                               <param> = [--epsilon --temperature]
+decide indifferent-selection   [--reduction-policy| -p] <param> [<policy>]
+decide indifferent-selection   [--reduction-rate| -r] <param> <policy> [<rate>]
+decide indifferent-selection   [--auto-reduce] [setting]
+decide indifferent-selection   [--stats]
+----------------------------------------------------------------------------
 decide predict
-decide select                    <operator ID>
+decide select                  <operator ID>
 -----------------------------------------------------------------------------
-decide set-random-seed           [<seed>]
+decide set-random-seed         [<seed>] 
 -----------------------------------------------------------------------------
+For a detailed explanation of sub-commands:    help decide
+
 ```
 ## Sub-Commands
 

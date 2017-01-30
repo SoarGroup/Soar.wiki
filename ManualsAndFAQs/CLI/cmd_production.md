@@ -23,7 +23,7 @@ production find               [--lhs --rhs         ] <pattern>
                               [--chunks --nochunks ]
 ------------------------------------------------------------------
 production firing-counts      [--all --chunks --default --rl]  [n]
-                              [--task --templates --user    ]
+                              [--task --templates --user --fired]
 production firing-counts      <prod-name>
 ------------------------------------------------------------------
 production matches            [--names --count  ]  <prod-name>
