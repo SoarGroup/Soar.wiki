@@ -1,4 +1,11 @@
-_**In an effort to make the issues list focused on things that can get immediate attention and don't require re-design or major refactoring, I've moved some of the issues that we've classified as architectural suggestions or feature-requests here.   **_
+_**In an effort to make the issues list focused on things that can get immediate attention and don't require re-design or major refactoring, I've moved some of the issues that we've classified as documentation requests here.   **_
+
+***
+Bob Marinier 2006-01-26:  It seems clear that one of the reasons people get burned by the GDS is because they don't even know it exists, much less the constraints it places on good programming practices. This is because the only mention of it in the manual is in an appendix, and there is no tutorial on it.
+
+I think it would be a good idea to add a short tutorial on th GDS to the current tutorials. It could be based on a simple counting example to demonstrate thepotential pitfalls and how to debug problems when you run into them. Karen also suggested doing something with the water-jug-look-ahead code, since it's a good example of why one would want to create o-supported structures in substates and how to properly do it.
+
+It would be great if this tutorial was written in time for the Soar workshop, since then we could give an advanced tutorial on it.
 
 ***
 bluechill commented on May 21, 2015:  We need better documentation on how to handle soar init in SML applications
