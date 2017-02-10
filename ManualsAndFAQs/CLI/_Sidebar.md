@@ -1,5 +1,5 @@
 [Soar Wiki Home](Home)
-
+[Suggestions - Architectural] (Suggested-Low-Level-Improvements)
 [Command Index](CommandIndex)
 
 * [File System Commands](cmd_file_system)
