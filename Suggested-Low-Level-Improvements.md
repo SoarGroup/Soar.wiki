@@ -1,4 +1,4 @@
-In an effort to make the issues list focused on things that can get immediate attention and don't require re-design or major refactoring, I've moved some of the issues that we've classified as architectural suggestions or feature-requests here.   
+_**In an effort to make the issues list focused on things that can get immediate attention and don't require re-design or major refactoring, I've moved some of the issues that we've classified as architectural suggestions or feature-requests here.   **_
 
 ***
 Jon Voight: Many kernel data structures are still in 32 bits that could be 64 bits, such as the hash tables. These things need to be moved to 64 bits.
@@ -67,3 +67,16 @@ That's a good point about handling arguments with embedded spaces. Another optio
 From Douglas Pearson on October 28, 2007 22:52:43
 
 I meant to also say, we could still offer a method to parse the XML back as an array of strings -- so the client side could still just see it in that form.
+
+***
+
+Bob Marinier 2006-05-22: Make java debugger context menu not block trace printing
+
+Start debugger
+Load TOH
+run
+While running, right-click in trace window. Leave context menu up while
+Soar runs.
+When TOH completes, click somewhere to remove context menu.
+Notice that the message "An agent halted during the run." doesn't get printed
+until after the context menu is removed.
