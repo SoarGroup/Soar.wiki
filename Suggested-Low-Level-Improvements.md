@@ -1,4 +1,4 @@
-In an effort to make the issues list less cluttered, more informative and more current, I've moved some of the issues that we've classified as architectural suggestions or feature-requests here.  We're to keep the issues list focusing on things that can get immediate attention and don't require re-design or major refactoring.  
+In an effort to make the issues list focused on things that can get immediate attention and don't require re-design or major refactoring, I've moved some of the issues that we've classified as architectural suggestions or feature-requests here.   
 
 ***
 Jon Voight: Many kernel data structures are still in 32 bits that could be 64 bits, such as the hash tables. These things need to be moved to 64 bits.
