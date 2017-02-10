@@ -1,9 +1,5 @@
 [Soar Wiki Home](Home)
 
-Suggestions
-* [Technical Improvements] (Suggested-Low-Level-Improvements)
-* [Documentation Requests] (Suggested-Documentation)
-
 [Command Index](CommandIndex)
 
 * [File System Commands](cmd_file_system)
