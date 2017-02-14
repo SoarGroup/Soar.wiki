@@ -30,6 +30,27 @@ decide set-random-seed         [<seed>]
 For a detailed explanation of sub-commands:    help decide
 
 ```
+### Summary View
+
+Using the `decide` command without any arguments will display key 
+elements of Soar's current decision settings:
+```
+=======================================================
+                     Decide Summary
+=======================================================
+Numeric indifference mode:                          sum
+-------------------------------------------------------
+Exploration Policy:                             softmax
+Automatic Policy Parameter Reduction:               off
+Epsilon:                                       0.100000
+Epsilon Reduction Policy:                   exponential
+Temperature:                                  25.000000
+Temperature Reduction Policy:               exponential
+-------------------------------------------------------
+
+Use 'decide ?' for a command overview or 'help decide' for the manual page.
+```
+
 ## Sub-Commands
 
 ### numeric-indifferent-mode
