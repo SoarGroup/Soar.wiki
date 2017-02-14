@@ -1,0 +1,6 @@
+Sam Wintermute 2008-09-10: Soar has numeric tests for >,<,<=,>=, but not plain equality. This is apparently because that should be handled by just matching values, but that does not work when one number is internally an integer and the other is internally a float. So, Soar can detect that 1 <= 1.0 and 1 >= 1.0, but 1 != 1.0 as detected by matching.
+
+There should be a operator for equality across ints and floats, or the matcher should do implicit conversions, since these types are hidden from the user, and for symmetry with the rest of the numeric tests. If this isn't done, the manual should be updated to note this when the comparison operators are discussed.
+
+Mazin:  My guess is that this was not added because it would introduce a computational cost to all equality tests that the rete makes, a very small portion of which would be numeric tests.  Right now, it just compares pointers to symbols.  The other relational tests all do conditional stuff based on the type of the symbols.   It may be less elegant, but another option would be to add a special equality and inequality tests that agents can use when they know they have to compare floats and ints.
+---
