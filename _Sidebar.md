@@ -3,6 +3,7 @@
 
 Summary Documents
 * [Conferences](ConferenceSchedule)
+* [Feature Requests] (Feature-Requests)
 * [Documentation Requests] (Suggested-Documentation)
 * [Technical Suggestions] (Suggested-Low-Level-Improvements)
 
