@@ -1,4 +1,4 @@
-_Sam Wintermute 2008-09-10:_ Add numeric equality operator
+**_Sam Wintermute 2008-09-10:_ Add numeric equality operator**
 
 Soar has numeric tests for >,<,<=,>=, but not plain equality. This is apparently because that should be handled by just matching values, but that does not work when one number is internally an integer and the other is internally a float. So, Soar can detect that 1 <= 1.0 and 1 >= 1.0, but 1 != 1.0 as detected by matching.
 
@@ -8,7 +8,7 @@ _Mazin_:  My guess is that this was not added because it would introduce a compu
 
 ***
 
-_Bob Marinier 2008-02-28:_ add #define/ifdef/ifndef/endif -like functionality
+**_Bob Marinier 2008-02-28:_ add #define/ifdef/ifndef/endif -like functionality**
 
 Sometimes I find myself with a large group of productions that I want to easily enable or disable. I could add a flag to the top state and change every production to test this flag, but this is a pain (and error prone, if I mistype something). A much easier solution would be to incorporate #define-like syntax in Soar, so entire blocks of code can be included or excluded easily.
 
@@ -43,12 +43,12 @@ I think this is a good idea... just a few requests from the Tcl world:
 Please don't add special purpose code to distinguish comments and #define. Avoid built-in Tcl function names. "define", "ifdef", "ifndef", "endif" are fine. Also, you probably also want an "undef" command. You might also want to say that the if and endif have to be in the same file. Otherwise, things could get pretty confusing when this stuff is mixed with source commands.
 
 ***
-_Mazin Sep 29, 2016_:  Ability to put tcl library in a different directory
+**_Mazin Sep 29, 2016_:  Ability to put tcl library in a different directory**
 
 Soar is now more aggressive about finding the tcl library, but something about how the libraries are linked prevents them from finding each other unless they're in the same directory or they put their directory in their system path or LD_LIBRARY_PATH variables, which we don't want to deal with. Someone with more knowledge about shared library linking might be able to figure out a simple fix or a better design that would be more flexible.
 
 ***
-_Mazin Sep 29, 2016_:  Ability to turn tcl library on in the same file that Tcl is used
+**_Mazin Sep 29, 2016_:  Ability to turn tcl library on in the same file that Tcl is used**
 ```
 tcl on
 puts "hello world"
