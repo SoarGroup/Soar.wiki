@@ -5,25 +5,43 @@ Sets the parameters for explanation-based chunking.
 ### Synopsis
 
 ```
-========== Chunk Commands and Settings ============
+===================================================
+           Chunk Commands and Settings
+===================================================
 ? | help                                              Print this help listing
-stats                                                 Print statistics on learning that has occurred
+stats                                                 Print statistics on learning
 ------------------- Settings ----------------------
-always | NEVER | flagged | unflagged                  When Soar will learn new rules
+always | NEVER | only | except                        When Soar will learn new rules
 bottom-only                            [ on | OFF ]   Learn only from bottom sub-state
-naming-style                     [ numbered | RULE]   Simple numeric chunk names or informational rule-based name
-max-chunks                                 50         Maximum chunks that can be learned (per phase)
-max-dupes                                   3         Maximum duplicate chunks (per rule, per phase)
+naming-style                     [ numbered | RULE]   Numeric names or rule-based names
+max-chunks                                 50         Maximum chunks that can be learned 
+max-dupes                                   3         Maximum duplicate chunks (per rule)
 ------------------- Debugging ---------------------
-interrupt                              [ on | OFF ]   Stop Soar after learning from any rule
-explain-interrupt                      [ on | OFF ]   Stop Soar after learning rule watched by explainer
-warning-interrupt                      [ ON | off ]   Stop Soar after detecting learning issue
+interrupt                              [ on | OFF ]   Stop after learning from any rule
+explain-interrupt                      [ on | OFF ]   Stop after learning rule watched 
+warning-interrupt                      [ on | OFF ]   Stop after detecting learning issue
+------------------- Fine Tune ---------------------
+singleton                                             Print all WME singletons
+singleton                <type> <attribute> <type>    Add a WME singleton pattern
+singleton -r             <type> <attribute> <type>    Remove a WME singleton pattern
 ----------------- EBC Mechanisms ------------------
-add-osk                                [ on | OFF ]   Learn from operator selection knowledge
-lhs-repair                             [ ON | off ]   Add grounding conditions for unconnected LHS identifiers
-rhs-repair                             [ ON | off ]   Add grounding conditions for unconnected RHS identifiers
---------- Correctness Guarantee Filters ------------
-allow-local-negations                  [ ON | off ]   Used local negative reasoning
+add-ltm-links                          [ ON | off ]   Recreate LTM links in results
+add-osk                                [ on | OFF ]   Incorporate operator selection rules
+merge                                  [ ON | off ]   Merge redundant conditions
+lhs-repair                             [ ON | off ]   Add conds for unconnected LHS IDs
+rhs-repair                             [ ON | off ]   Add conds for unconnected RHS IDs
+user-singletons                        [ ON | off ]   Unify with domain singletons
+---------- Correctness Guarantee Filters ----------
+allow-local-negations                  [ ON | off ]   Allow local negative reasoning
+allow-opaque*                          [ ON | off ]   Allow knowledge from a LTM recall
+allow-missing-osk*                     [ ON | off ]   Allow problem-solving that used OSK
+allow-uncertain-operators*             [ ON | off ]   Allow operators decided probabilist
+allow-conflated-reasoning*             [ ON | off ]   Allow problem-solving with multiple 
+* disabled
+---------------------------------------------------
+
+To change a setting:                                  chunk <setting> [<value>]
+For a detailed explanation of these settings:         help chunk
 ```
 
 ### Description
@@ -217,7 +235,10 @@ chunk will have a name that begins with prefix followed by `-xN`, for example
 `chunk-x3*apply-rule*42-2`.
 
 ### Default Aliases
-`cs`   -->  `chunk --stats`
+```
+learn    chunk
+cs       chunk --stats
+```
 
 ### See Also
 [explain](cmd_explain) [trace](cmd_trace) [visualize](cmd_visualize)
