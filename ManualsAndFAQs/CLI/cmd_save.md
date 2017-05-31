@@ -62,9 +62,7 @@ save percepts -c
 
 ### Default Aliases
 ```
-rete-net             save rete-network   
-rn                   save rete-network   
-capture-input        save percepts       
+capture-input        save percepts
 ```
 
 ### See Also
