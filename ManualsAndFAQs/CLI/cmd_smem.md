@@ -106,7 +106,8 @@ The command `trace --smem` displays additional trace information for semantic me
 
 ### Parameters
 
-Due to the large number of parameters, the `smem` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `smem` without any switches displays a summary of the parameter settings.
+Due to the large number of parameters, the `smem` command uses the 
+`--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `smem` without any switches displays a summary of the parameter settings.
 
 #### Main Parameters:
 
