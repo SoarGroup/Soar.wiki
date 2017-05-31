@@ -56,7 +56,7 @@ Due to the large number of parameters, the `rl` command uses the
 
 Apoptosis is a process to automatically excise chunks via the base-level decay model (where rule firings are the activation events). A value of `chunks` has this apply to any chunk, whereas `rl-chunks` means only chunks that are also RL rules can be forgotten.
 
-### Statistics
+### RL Statistics
 
 Soar tracks some RL statistics over the lifetime of the agent.  These can be accessed using `rl --stats <statistic>`.  Running `rl --stats` without a statistic will list the values of all statistics.
 
