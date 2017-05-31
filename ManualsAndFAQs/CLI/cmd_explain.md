@@ -100,8 +100,7 @@ sp {chunk*apply*move-gripper-above*pass*top-state*OpNoChange*t6-1
 ```
 ### Explaining the Initial Formation of the Chunk
 
-`explain formation` provides an explanation of the initial rule that fired which created a result.  This
-is what is called the 'base instantiation' and is what led to the chunk being learned.  Other rules may also be base instantiations if they previously created children of the base instantiation's results.  They also will be listed in the intial formation output.
+`explain formation` provides an explanation of the initial rule that fired which created a result. This is what is called the 'base instantiation' and is what led to the chunk being learned.  Other rules may also be base instantiations if they previously created children of the base instantiation's results.  They also will be listed in the intial formation output.
 
 ```
 soar % explain formation
@@ -164,9 +163,7 @@ Explanation trace of instantiation # 30                 (match of rule pick-up*p
 ```
 ### Switching to the Working Memory Trace
 
-In most cases, users spend most of their time browsing the explanation trace.  This is where
-chunking learns most of the subtle relationships that you are likely to be debugging.  But
-users will also need to examine the working memory trace to see the specific values matched.  
+In most cases, users spend most of their time browsing the explanation trace. This is where chunking learns most of the subtle relationships that you are likely to be debugging. But users will also need to examine the working memory trace to see the specific values matched.  
 
 To switch between traces, you can use the `explain e` and the `explain w` commands.
 
@@ -191,21 +188,19 @@ Working memory trace of instantiation # 30              (match of rule pick-up*p
 ```
 ### Explaining Transitive Constraints
 
-This feature explains any constraints on the value of variables in the chunk that were required by 
-the problem-solving that occurred in the substate.  If these constraints were not met, the problem-solving
-would not have occurred.
+This feature explains any constraints on the value of variables in the chunk that were required by the problem-solving that occurred in the substate. If these constraints were not met, the problem-solving would not have occurred.
 
-Explanation-based chunking tracks constraints as they apply to identity sets rather than how they apply to specific variables or identifiers.  This means that sometimes constraints that appear in a chunk may have been a result of conditions that tested sub-state working memory element.  Such conditions don't result in actual conditions in the chunk, but they can provide constraints.  `explain constraints` allows users to see where such constraints came from.
+Explanation-based chunking tracks constraints as they apply to identity sets rather than how they apply to specific variables or identifiers.  This means that sometimes constraints that appear in a chunk may have been a result of conditions that tested sub-state working memory element. Such conditions don't result in actual conditions in the chunk, but they can provide constraints. `explain constraints` allows users to see where such constraints came from.
 
-This feature is not yet implemented.  You can use `explain stats` to see if any transitive constraints were added to a particular chunk.
+This feature is not yet implemented. You can use `explain stats` to see if any transitive constraints were added to a particular chunk.
 
 ### Explaining Identity Set Mappings
 
-`explain identity` will show the mappings from variable identities to identity sets.  If available, the variable in a chunk that an identity set maps to will also be displayed.  (Requires a debug build because of efficiency cost.)
+`explain identity` will show the mappings from variable identities to identity sets. If available, the variable in a chunk that an identity set maps to will also be displayed. (Requires a debug build because of efficiency cost.)
 
-Variable identities are the ID values that are displayed when explaining an individual chunk or instantiation.  An identity set is a set of variable identities that were unified to a particular variable mapping.  The null identity set indicates identities that should not be generalized, i.e. they retain their matched literal value even if the explanation trace indicates that the original rule had a variable in that element.
+Variable identities are the ID values that are displayed when explaining an individual chunk or instantiation. An identity set is a set of variable identities that were unified to a particular variable mapping. The null identity set indicates identities that should not be generalized, i.e. they retain their matched literal value even if the explanation trace indicates that the original rule had a variable in that element.
 
-By default, only identity sets that appear in the chunk will be displayed in the identity analysis.  To see the identity set mappings for other sets, change the ```only-chunk-identities``` setting to ```off```.
+By default, only identity sets that appear in the chunk will be displayed in the identity analysis. To see the identity set mappings for other sets, change the ```only-chunk-identities``` setting to ```off```.
 
 ```
 soar % explain identity

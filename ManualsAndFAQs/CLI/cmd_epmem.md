@@ -37,16 +37,11 @@ epmem -b|--backup <file name>
 
 ### Description
 
-The `epmem` command is used to change all behaviors of the episodic
-memory module, except for watch output, which is controlled by the
-`trace --epmem` command.
+The `epmem` command is used to change all behaviors of the episodic memory module, except for watch output, which is controlled by the `trace --epmem` command.
 
 #### Parameters
 
-Due to the large number of parameters, the `epmem` command uses the
-`--get|--set <parameter> <value>` convention rather than individual
-switches for each parameter.  Running `epmem` without any switches
-displays a summary of the parameter settings.
+Due to the large number of parameters, the `epmem` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `epmem` without any switches displays a summary of the parameter settings.
 
 ##### Main Parameters
 
@@ -75,69 +70,23 @@ displays a summary of the parameter settings.
 | `page-size`   | Size of each memory page used in the SQLite cache | 1k, 2k, 4k, 8k, 16k, 32k, 64k | 8k          |
 | `timers`      | Timer granularity | `off`, `one`, `two`, `three` | `off`       |
 
-The `learning` parameter turns the episodic memory module on or off.
-When `learning` is set to `off`, no new episodes are encoded and no
-commands put on the epmem link are processed.  This is the same as
-using the enable and disable commands.
+The `learning` parameter turns the episodic memory module on or off. When `learning` is set to `off`, no new episodes are encoded and no commands put on the epmem link are processed.  This is the same as using the enable and disable commands.
 
-The `phase` parameter determines which decision cycle phase episode encoding and retrieval
-will be performed.
+The `phase` parameter determines which decision cycle phase episode encoding and retrieval will be performed.
 
-The `trigger` parameter controls when new episodes
-will be encoded.  When it is set to `output`, new episodes will be
-encoded only if the agent made modifications to the output-link during
-that decision cycle.  When set to 'dc', new episodes will be encoded
-every decision cycle.
+The `trigger` parameter controls when new episodes will be encoded.  When it is set to `output`, new episodes will be encoded only if the agent made modifications to the output-link during that decision cycle.  When set to 'dc', new episodes will be encoded every decision cycle.
 
-The `exclusions` parameter can be used to prevent episodic memory from
-encoding parts of working memory into new episodes.  The value of
-`exclusions` is a list of string constants.  During encoding, episodic
-memory will walk working memory starting from the top state
-identifier.  If it encounters a WME whose attribute is a member of the
-`exclusions` list, episodic memory will ignore that WME and abort
-walking the children of that WME, and they will not be included in the
-encoded episode.  Note that if the children of the excluded WME can be
-reached from top state via an alternative non-excluded path, they
-will still be included in the encoded episode.  The `exclusions`
-parameter behaves differently from other parameters in that issuing
-`epmem --set exclusions <val>` does not set its value to `<val>`.
-Instead, it will toggle the membership of `<val>` in the `exclusions`
-list.
+The `exclusions` parameter can be used to prevent episodic memory from encoding parts of working memory into new episodes.  The value of `exclusions` is a list of string constants.  During encoding, episodic memory will walk working memory starting from the top state identifier.  If it encounters a WME whose attribute is a member of the `exclusions` list, episodic memory will ignore that WME and abort walking the children of that WME, and they will not be included in the encoded episode.  Note that if the children of the excluded WME can be reached from top state via an alternative non-excluded path, they will still be included in the encoded episode.  The `exclusions` parameter behaves differently from other parameters in that issuing `epmem --set exclusions <val>` does not set its value to `<val>`. Instead, it will toggle the membership of `<val>` in the `exclusions` list.
 
-The `path` parameter specifies the file system path the database is stored
-in.  When `path` is set to a valid file system path and database mode is set to
-file, then the SQLite database is written to that path.
+The `path` parameter specifies the file system path the database is stored in.  When `path` is set to a valid file system path and database mode is set to file, then the SQLite database is written to that path.
 
-The append parameter will determine
-whether all existing episodes recorded in a database on disk will be erased
-when epmem loads it. Note that this affects episodic memory re-initialization
-also, i.e. if the append setting is off, all episodic memories
-stored to disk will be lost when an init-soar is performed. Note that
-episodic memory cannot currently append to an in-memory database.  If you perform
-an init-soar while using an in-memory database, all current episodes stored will
-be cleared.
+The append parameter will determine whether all existing episodes recorded in a database on disk will be erased when epmem loads it. Note that this affects episodic memory re-initialization also, i.e. if the append setting is off, all episodic memories stored to disk will be lost when an init-soar is performed. Note that episodic memory cannot currently append to an in-memory database. If you perform an init-soar while using an in-memory database, all current episodes stored will be cleared.
 
-Note that changes to database, path and append will not have
-an effect until the database is used after an initialization.  This
-happens either shortly after launch (on first use) or after a database initialization
-command is issued.  To switch databases or database storage types after
-running, set your new parameters and then perform an `epmem --init`.
+Note that changes to database, path and append will not have an effect until the database is used after an initialization. This happens either shortly after launch (on first use) or after a database initialization command is issued.  To switch databases or database storage types after running, set your new parameters and then perform an `epmem --init`.
 
-The `epmem --backup` command can be used to make
-a copy of the current state of the database, whether in memory or on
-disk. This command will commit all outstanding changes before
-initiating the copy.
+The `epmem --backup` command can be used to make a copy of the current state of the database, whether in memory or on disk. This command will commit all outstanding changes before initiating the copy.
 
-When the database is stored to disk, the
-`lazy-commit` and `optimization` parameters control how
-often cached database changes are written to disk.  These parameters
-trade off safety in the case of a program crash with database
-performance.  When `optimization` is set to `performance`, the agent
-will have an exclusive lock on the database, meaning it cannot be
-opened concurrently by another SQLite process such as SQLiteMan.  The
-lock can be relinquished by setting the database to memory or another
-database and issuing init-soar/`epmem --init` or by shutting down
-the Soar kernel.
+When the database is stored to disk, the `lazy-commit` and `optimization` parameters control how often cached database changes are written to disk.  These parameters trade off safety in the case of a program crash with database performance.  When `optimization` is set to `performance`, the agent will have an exclusive lock on the database, meaning it cannot be opened concurrently by another SQLite process such as SQLiteMan.  The lock can be relinquished by setting the database to memory or another database and issuing init-soar/`epmem --init` or by shutting down the Soar kernel.
 
 The `balance` parameter sets the linear weight of match cardinality vs. cue activation. As a performance optimization, when the value is 1 (default), activation is not computed. If this value is not 1 (even close, such as 0.99), and working memory activation is enabled, this value will be computed for each leaf WME, which may incur a noticeable cost, depending upon the overall complexity of the retrieval.
 
@@ -147,11 +96,7 @@ The `merge` parameter controls how the augmentations of retrieved long-term iden
 
 #### Statistics
 
-Episodic memory tracks statistics over the lifetime of the agent.
-These can be accessed using `epmem --stats <statistic>`.  Running
-`epmem --stats` without a statistic will list the values of all
-statistics.  Unlike timers, statistics will always be updated.
-Available statistics are:
+Episodic memory tracks statistics over the lifetime of the agent. These can be accessed using `epmem --stats <statistic>`.  Running `epmem --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated. Available statistics are:
 
 | **Name** | **Label** | **Description** |
 |:---------|:----------|:----------------|
@@ -171,14 +116,7 @@ Available statistics are:
 
 #### Timers
 
-Episodic memory also has a set of internal timers that record the
-durations of certain operations.  Because fine-grained timing can
-incur runtime costs, episodic memory timers are off by default.
-Timers of different levels of detail can be turned on by issuing
-`epmem --set timers <level>`, where the levels can be `off`, `one`,
-`two`, or `three`, `three` being most detailed and resulting in all
-timers being turned on.  Note that none of the episodic memory
-statistics nor timing information is reported by the `stats` command.
+Episodic memory also has a set of internal timers that record the durations of certain operations.  Because fine-grained timing can incur runtime costs, episodic memory timers are off by default. Timers of different levels of detail can be turned on by issuing `epmem --set timers <level>`, where the levels can be `off`, `one`, `two`, or `three`, `three` being most detailed and resulting in all timers being turned on.  Note that none of the episodic memory statistics nor timing information is reported by the `stats` command.
 
 All timer values are reported in seconds.
 
@@ -228,14 +166,7 @@ Level three
 
 #### Visualization
 
-When debugging agents using episodic memory it is often useful to
-inspect the contents of individual episodes.  Running
-`epmem --viz <episode id>`
-will output the contents of an episode in graphviz
-format.  For more information on this format and visualization tools,
-see http://www.graphviz.org. The `epmem --print` option has the same syntax,
-but outputs text that is similar to using the `print` command to get the substructure
-of an identifier in working memory, which is possibly more useful for interactive debugging.
+When debugging agents using episodic memory it is often useful to inspect the contents of individual episodes.  Running `epmem --viz <episode id>` will output the contents of an episode in graphviz format.  For more information on this format and visualization tools, see http://www.graphviz.org. The `epmem --print` option has the same syntax, but outputs text that is similar to using the `print` command to get the substructure of an identifier in working memory, which is possibly more useful for interactive debugging.
 
 ### See Also
 

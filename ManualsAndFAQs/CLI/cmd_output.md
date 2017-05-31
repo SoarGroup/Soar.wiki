@@ -50,13 +50,9 @@ Use 'output ?' for a command overview or 'help output' for the manual page.
 
 ### command-to-file
 
-This command logs a single command. It is almost equivalent to opening a log
-using [clog](cmd_clog), running the command, then closing the
-log, the only difference is that input isn't recorded.
+This command logs a single command. It is almost equivalent to opening a log using [clog](cmd_clog), running the command, then closing the log, the only difference is that input isn't recorded.
 
-Running this command while a log is open is an error. There is currently not
-support for multiple logs in the command line interface, and this would be an
-instance of multiple logs.
+Running this command while a log is open is an error. There is currently not support for multiple logs in the command line interface, and this would be an instance of multiple logs.
 
 This command echoes output both to the screen and to a file, just like clog.
 
@@ -70,13 +66,9 @@ This command echoes output both to the screen and to a file, just like clog.
 
 ### log
 
-The `output log` command allows users to save all user-interface input and output to
-a file. When Soar is logging to a file, everything typed by the user and
-everything printed by Soar is written to the file (in addition to the screen).
+The `output log` command allows users to save all user-interface input and output to a file. When Soar is logging to a file, everything typed by the user and everything printed by Soar is written to the file (in addition to the screen).
 
-Invoke `output log` with no arguments to query the current logging
-status. Pass a filename to start logging to that file (relative to the command
-line interface's home directory). Use the `close` option to stop logging.
+Invoke `output log` with no arguments to query the current logging status. Pass a filename to start logging to that file (relative to the command line interface's home directory). Use the `close` option to stop logging.
 
 #### Log Usage
 
@@ -134,59 +126,25 @@ Partial commands are accepted.
 
 #### echo-commands
 
-'echo-commands' will echo typed commands to other connected debuggers.
-Otherwise, the output is displayed without the initiating command, and this can
-be confusing.
+'echo-commands' will echo typed commands to other connected debuggers. Otherwise, the output is displayed without the initiating command, and this can be confusing.
 
 #### print-depth
 
-The 'print-depth' command reflects the default depth used when working
-memory elements are printed (using the [print](cmd_print)). The
-default value is 1. This default depth can be overridden on any particular call 
-to the [print](cmd_print) command by explicitly using the `--depth`
-flag, e.g. `print --depth 10 args`.
+The 'print-depth' command reflects the default depth used when working memory elements are printed (using the [print](cmd_print)). The default value is 1. This default depth can be overridden on any particular call to the [print](cmd_print) command by explicitly using the `--depth` flag, e.g. `print --depth 10 args`.
 
-By default, the [print](cmd_print) command prints _objects_ in
-working memory, not just the individual working memory element. To limit the
-output to individual working memory elements, the `--internal` flag must also
-be specified in the [print](cmd_print) command. Thus when the
-print depth is `0`, by default Soar prints the entire object, which is the same
-behavior as when the print depth is `1`. But if `--internal` is also specified,
-then a depth of `0` prints just the individual WME, while a depth of `1` prints
-all WMEs which share that same identifier. This is true when printing timetags,
-identifiers or WME patterns.
+By default, the [print](cmd_print) command prints _objects_ in working memory, not just the individual working memory element. To limit the output to individual working memory elements, the `--internal` flag must also be specified in the [print](cmd_print) command. Thus when the print depth is `0`, by default Soar prints the entire object, which is the same behavior as when the print depth is `1`. But if `--internal` is also specified, then a depth of `0` prints just the individual WME, while a depth of `1` prints all WMEs which share that same identifier. This is true when printing timetags, identifiers or WME patterns.
 
-When the depth is greater than `1`, the identifier links from the specified
-WME's will be followed, so that additional substructure is printed. For
-example, a depth of `2` means that the object specified by the identifier,
-wme-pattern, or timetag will be printed, along with all other objects whose
-identifiers appear as values of the first object. This may result in multiple
-copies of the same object being printed out. If `--internal` is also specified,
-then individuals WMEs and their timetags will be printed instead of the full
-objects.
+When the depth is greater than `1`, the identifier links from the specified WME's will be followed, so that additional substructure is printed. For example, a depth of `2` means that the object specified by the identifier, wme-pattern, or timetag will be printed, along with all other objects whose identifiers appear as values of the first object. This may result in multiple copies of the same object being printed out. If `--internal` is also specified, then individuals WMEs and their timetags will be printed instead of the full objects.
 
 #### verbose
 
-The 'verbose' command enables tracing of a number of low-level Soar execution
-details during a run. The details printed by verbose are usually only valuable
-to developers debugging Soar implementation details.
+The 'verbose' command enables tracing of a number of low-level Soar execution details during a run. The details printed by verbose are usually only valuable to developers debugging Soar implementation details.
 
 #### warnings
 
-The 'warnings' command enables and disables the printing of warning messages. 
-At startup, warnings are initially enabled. If warnings are disabled using 
-this command, then some warnings may still be printed, since some are considered 
-too important to ignore.
+The 'warnings' command enables and disables the printing of warning messages. At startup, warnings are initially enabled. If warnings are disabled using this command, then some warnings may still be printed, since some are considered too important to ignore.
 
-The warnings that are printed apply to the syntax of the productions, to notify
-the user when they are not in the correct syntax. When a lefthand side error is
-discovered (such as conditions that are not linked to a common state or impasse
-object), the production is generally loaded into production memory anyway,
-although this production may never match or may seriously slow down the
-matching process. In this case, a warning would be printed only if warnings
-were `on`.  Righthand side errors, such as preferences that are not linked to
-the state, usually result in the production not being loaded, and a warning
-regardless of the warnings setting.
+The warnings that are printed apply to the syntax of the productions, to notify the user when they are not in the correct syntax. When a lefthand side error is discovered (such as conditions that are not linked to a common state or impasse object), the production is generally loaded into production memory anyway, although this production may never match or may seriously slow down the matching process. In this case, a warning would be printed only if warnings were `on`. Righthand side errors, such as preferences that are not linked to the state, usually result in the production not being loaded, and a warning regardless of the warnings setting.
 
 ### Default Aliases
 ```

@@ -15,5 +15,4 @@ help [command_name]
 
 ### Description
 
-This command prints formatted help for the given command name. Issue alone to
-see what topics have help available.
+This command prints formatted help for the given command name. Issue alone to see what topics have help available.

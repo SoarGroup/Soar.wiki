@@ -1,7 +1,6 @@
 ## rl
 
-Control how numeric indifferent preference values in RL rules are
-updated via reinforcement learning.
+Control how numeric indifferent preference values in RL rules are updated via reinforcement learning.
 
 ### Synopsis
 
@@ -23,16 +22,11 @@ rl -S|--stats <statistic>
 
 ### Description
 
-The `rl` command sets parameters and displays information related to
-reinforcement learning.  The `print` and `trace` commands display
-additional RL related information not covered by this command.
+The `rl` command sets parameters and displays information related to reinforcement learning.  The `print` and `trace` commands display additional RL related information not covered by this command.
 
 #### Parameters
 
-Due to the large number of parameters, the `rl` command uses the
-`--get|--set <parameter> <value>` convention rather than individual
-switches for each parameter.  Running `rl` without any switches
-displays a summary of the parameter settings.
+Due to the large number of parameters, the `rl` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `rl` without any switches displays a summary of the parameter settings.
 
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
@@ -59,14 +53,11 @@ displays a summary of the parameter settings.
 | `apoptosis-decay` | Base-level decay parameter | `[`0, 1`]`          | 0.5         |
 | `apoptosis-thresh` | Base-level threshold parameter (negates supplied value) | (0, inf)            | 2           |
 
-Apoptosis is a process to automatically excise chunks via the base-level decay model (where rule firings are the activation events).
-A value of `chunks` has this apply to any chunk, whereas `rl-chunks` means only chunks that are also RL rules can be forgotten.
+Apoptosis is a process to automatically excise chunks via the base-level decay model (where rule firings are the activation events). A value of `chunks` has this apply to any chunk, whereas `rl-chunks` means only chunks that are also RL rules can be forgotten.
 
 #### Statistics
 
-Soar tracks some RL statistics over the lifetime of the agent.  These
-can be accessed using `rl --stats <statistic>`.  Running `rl --stats`
-without a statistic will list the values of all statistics.
+Soar tracks some RL statistics over the lifetime of the agent. These can be accessed using `rl --stats <statistic>`. Running `rl --stats` without a statistic will list the values of all statistics.
 
 | **Option** | **Description** |
 |:-----------|:----------------|

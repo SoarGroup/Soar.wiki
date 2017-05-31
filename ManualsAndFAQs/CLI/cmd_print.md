@@ -60,25 +60,13 @@ print [--gds --stack]
 
 ```print --gds```
 
-The Goal Dependency Set (GDS) is described in an appendix of the Soar manual.
-This command is a debugging command for examining the GDS for each goal in the
-stack. First it steps through all the working memory elements in the rete,
-looking for any that are included in _any_ goal dependency set, and prints each
-one. Then it also lists each goal in the stack and prints the wmes in the goal
-dependency set for that particular goal. This command is useful when trying to
-determine why subgoals are disappearing unexpectedly: often something has
-changed in the goal dependency set, causing a subgoal to be regenerated prior
-to producing a result.
+The Goal Dependency Set (GDS) is described in an appendix of the Soar manual. This command is a debugging command for examining the GDS for each goal in the stack. First it steps through all the working memory elements in the rete, looking for any that are included in _any_ goal dependency set, and prints each one. Then it also lists each goal in the stack and prints the wmes in the goal dependency set for that particular goal. This command is useful when trying to determine why subgoals are disappearing unexpectedly: often something has changed in the goal dependency set, causing a subgoal to be regenerated prior to producing a result.
 
-`print --gds` is horribly inefficient and should not generally be used except when
-something is going wrong and you need to examine the Goal Dependency Set.
+`print --gds` is horribly inefficient and should not generally be used except when something is going wrong and you need to examine the Goal Dependency Set.
 
 ### Description
 
-The print command is used to print items from production memory or working
-memory. It can take several kinds of arguments. When printing items from
-working memory, the Soar objects are printed unless the `--internal` flag is
-used, in which case the wmes themselves are printed.
+The print command is used to print items from production memory or working memory. It can take several kinds of arguments. When printing items from working memory, the Soar objects are printed unless the `--internal` flag is used, in which case the wmes themselves are printed.
 
 ```
 (identifier ^attribute value [activation] [+])
@@ -86,18 +74,11 @@ used, in which case the wmes themselves are printed.
 
 The activation value is only printed if activation is turned on. See [wma](cmd_wma).
 
-The pattern is surrounded by parentheses. The `identifier`, `attribute`, and
-`value` must be valid Soar symbols or the wildcard symbol `*` which matches all
-occurrences. The optional `+` symbol restricts pattern matches to acceptable
-preferences. If wildcards are included, an object will be printed for each
-pattern match, even if this results in the same object being printed multiple
-times.
+The pattern is surrounded by parentheses. The `identifier`, `attribute`, and `value` must be valid Soar symbols or the wildcard symbol `*` which matches all occurrences. The optional `+` symbol restricts pattern matches to acceptable preferences. If wildcards are included, an object will be printed for each pattern match, even if this results in the same object being printed multiple times.
 
 ### Examples
 
-Print the objects in working memory (and their timetags) which have wmes with
-identifier `s1` and value `v2` (note: this will print the entire `s1` object
-for each match found):
+Print the objects in working memory (and their timetags) which have wmes with identifier `s1` and value `v2` (note: this will print the entire `s1` object for each match found):
 
 ```
 print --internal (s1 ^* v2)

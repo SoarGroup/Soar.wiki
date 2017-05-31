@@ -25,11 +25,7 @@ load percepts                   --close
 
 ### load file
 
-Load and evaluate the contents of a file. The `filename` can be a relative path
-or a fully qualified path. source will generate an implicit push to the new
-directory, execute the command, and then pop back to the current working
-directory from which the command was issued.  This is traditionally known as the
-source command.
+Load and evaluate the contents of a file. The `filename` can be a relative path or a fully qualified path. source will generate an implicit push to the new directory, execute the command, and then pop back to the current working directory from which the command was issued. This is traditionally known as the source command.
 
 #### Options
 
@@ -42,8 +38,7 @@ source command.
 
 #### Summaries
 
-After the source completes, the number of productions sourced and excised is
-summarized:
+After the source completes, the number of productions sourced and excised is summarized:
 
 ```
 agent> source demos/mac/mac.soar
@@ -113,17 +108,9 @@ for each file.
 
 ### load rete-network
 
-The load rete-network command loads a Rete net previously saved. The Rete 
-net is Soar's internal representation of production memory; the conditions 
-of productions are reordered and common substructures are shared across 
-different productions. This command provides a fast method of saving 
-and loading productions since a special format is used and no parsing 
-is necessary. Rete-net files are portable across platforms that support Soar.
+The load rete-network command loads a Rete net previously saved. The Rete net is Soar's internal representation of production memory; the conditions of productions are reordered and common substructures are shared across different productions. This command provides a fast method of saving and loading productions since a special format is used and no parsing is necessary. Rete-net files are portable across platforms that support Soar.
 
-If the filename contains a suffix of `.Z`, then the file is compressed
-automatically when it is saved and uncompressed when it is loaded. Compressed
-files may not be portable to another platform if that platform does not support
-the same uncompress utility.
+If the filename contains a suffix of `.Z`, then the file is compressed automatically when it is saved and uncompressed when it is loaded. Compressed files may not be portable to another platform if that platform does not support the same uncompress utility.
 
 #### Usage
 
@@ -132,8 +119,7 @@ load rete-network -l <filename>
 ```
 ### load percepts
 
-Replays input stored using the capture-input command. The replay file also
-includes a random number generator seed and seeds the generator with that.
+Replays input stored using the capture-input command. The replay file also includes a random number generator seed and seeds the generator with that.
 
 #### Synopsis
 
@@ -152,8 +138,7 @@ load percepts --close
 
 ### load library
 
-Load a shared library into the local client (for the purpose of, e.g.,
-providing custom event handling).
+Load a shared library into the local client (for the purpose of, e.g., providing custom event handling).
 
 ### Options
 
@@ -164,13 +149,7 @@ providing custom event handling).
 
 ### Technical Details
 
-Sometimes, a user will want to extend an existing environment. For example, the
-person may want to provide custom RHS functions, or register for print events
-for the purpose of logging trace information. If modifying the existing
-environment is cumbersome or impossible, then the user has two options: create
-a remote client that provides the functionality, or use load library.
-Load library creates extensions in the local client, making it orders of
-magnitude faster than a remote client.
+Sometimes, a user will want to extend an existing environment. For example, the person may want to provide custom RHS functions, or register for print events for the purpose of logging trace information. If modifying the existing environment is cumbersome or impossible, then the user has two options: create a remote client that provides the functionality, or use load library. Load library creates extensions in the local client, making it orders of magnitude faster than a remote client.
 
 To create a loadable library, the library must contain the following function:
 
@@ -188,25 +167,13 @@ extern "C" {
 #endif
 ```
 
-This function is called when load-library loads your library. It is responsible
-for any initialization that you want to take place (e.g.  registering custom
-RHS functions, registering for events, etc).
+This function is called when load-library loads your library. It is responsible for any initialization that you want to take place (e.g.  registering custom RHS functions, registering for events, etc).
 
-The argc and argv arguments are intended to mirror the arguments that a
-standard SML client would get. Thus, the first argument is the name of the
-library, and the rest are whatever other arguments are provided. This is to
-make it easy to use the same codebase to create a loadable library or a
-standard remote SML client (e.g. when run as a standard client, just pass the
-arguments main gets into `sml_InitLibrary`).
+The argc and argv arguments are intended to mirror the arguments that a standard SML client would get. Thus, the first argument is the name of the library, and the rest are whatever other arguments are provided. This is to make it easy to use the same codebase to create a loadable library or a standard remote SML client (e.g. when run as a standard client, just pass the arguments main gets into `sml_InitLibrary`).
 
-The return value of `sml_InitLibrary` is for any error messages you want to
-return to the load-library call. If no error occurs, return a zero-length
-string.
+The return value of `sml_InitLibrary` is for any error messages you want to return to the load-library call. If no error occurs, return a zero-length string.
 
-An example library is provided in the `Tools/TestExternalLibraryLib` project.
-This example can also be compiled as a standard remote SML client. The
-`Tools/TestExternalLibraryExe` project tests loading the `TestExternalLibraryLib`
-library.
+An example library is provided in the `Tools/TestExternalLibraryLib` project. This example can also be compiled as a standard remote SML client. The `Tools/TestExternalLibraryExe` project tests loading the `TestExternalLibraryLib` library.
 
 #### Load Library Examples
 

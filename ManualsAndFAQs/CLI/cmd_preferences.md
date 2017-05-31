@@ -1,7 +1,6 @@
 ## preferences
 
-Examine details about the preferences that support the specified _identifier_
-and _attribute_.
+Examine details about the preferences that support the specified _identifier_ and _attribute_.
 
 ### Synopsis
 
@@ -23,36 +22,21 @@ preferences [options] [identifier [attribute]]
 
 ### Description
 
-The preferences command prints all the preferences for the given object
-identifier and attribute. If identifier and attribute are not specified, they
-default to the current state and the current operator. The Soar syntax
-attribute carat (`^`) is optional when specifying the attribute. The optional
-arguments indicates the level of detail to print about each preference.
+The preferences command prints all the preferences for the given object identifier and attribute. If identifier and attribute are not specified, they default to the current state and the current operator. The Soar syntax attribute carat (`^`) is optional when specifying the attribute. The optional arguments indicates the level of detail to print about each preference.
 
-This command is useful for examining which candidate operators have been
-proposed and what relationships, if any, exist among them.  If a preference has
-o-support, the string, `:O` will also be printed.
+This command is useful for examining which candidate operators have been proposed and what relationships, if any, exist among them.  If a preference has o-support, the string, `:O` will also be printed.
 
-When only the identifier is specified on the commandline, if the identifier is
-a state, Soar uses the default attribute `^operator`. If the identifier is not
-a state, Soar prints the support information for all WMEs whose value is the
-identifier.
+When only the identifier is specified on the commandline, if the identifier is a state, Soar uses the default attribute `^operator`. If the identifier is not a state, Soar prints the support information for all WMEs whose value is the identifier.
 
-When an identifier and the `--object` flag are specified, Soar prints the
-preferences / WME support for all WMEs comprising the specified identifier.
+When an identifier and the `--object` flag are specified, Soar prints the preferences / WME support for all WMEs comprising the specified identifier.
 
-For the time being, numeric-indifferent preferences are listed under the heading `binary
-indifferents:`.
+For the time being, numeric-indifferent preferences are listed under the heading `binary indifferents:`.
 
-By default, using the `--wmes` option with a WME on the top state will only
-print the timetags. To change this, the kernel can be recompiled with
-`DO_TOP_LEVEL_REF_CTS`, but this has other consequences (see comments in
-`kernel.h`).
+By default, using the `--wmes` option with a WME on the top state will only print the timetags. To change this, the kernel can be recompiled with `DO_TOP_LEVEL_REF_CTS`, but this has other consequences (see comments in `kernel.h`).
 
 ### Examples
 
-This example prints the preferences on `(S1 ^operator)` and the production
-names which created the preferences:
+This example prints the preferences on `(S1 ^operator)` and the production names which created the preferences:
 
 ```
 soar> preferences S1 operator --names

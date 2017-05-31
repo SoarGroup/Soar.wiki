@@ -22,9 +22,7 @@ svs <state>.scene.clear
 
 #### Paths
 
-SVS can be navigated by specifying a path
-after the svs command. This path mimicks a directory
-structure and is specified by dot notation.
+SVS can be navigated by specifying a path after the svs command. This path mimicks a directory structure and is specified by dot notation.
 
 | **Path** | **Argument** | **Description** |
 |:---------|:-------------|:----------------|
@@ -44,11 +42,7 @@ structure and is specified by dot notation.
 
 #### Description
 
-Each path can be followed by `help` to print some help
-info, or followed by `dir` to see the children of that path.
-The `<state>` variable is the identifier for the substate you
-want to examine. For example, to do things to the topstate scene
-you would use `svs S1.scene`.
+Each path can be followed by `help` to print some help info, or followed by `dir` to see the children of that path. The `<state>` variable is the identifier for the substate you want to examine. For example, to do things to the topstate scene you would use `svs S1.scene`.
 
 #### Examples
 
