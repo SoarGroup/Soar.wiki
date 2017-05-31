@@ -46,7 +46,7 @@ Due to the large number of parameters, the `rl` command uses the
 | trace       | Update the trace | `on`, `off`         | `off`       |
 | update-log-path | File to log information about RL rule updates  | `""`, `<filename>`  | `""`        |
 
-#### Apoptosis Parameters
+#### Apoptosis Parameters:
 
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
