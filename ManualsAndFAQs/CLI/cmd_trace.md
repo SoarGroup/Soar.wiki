@@ -2,7 +2,7 @@
 
 Control the run-time tracing of Soar.
 
-### Synopsis
+#### Synopsis
 
 ```
 ============================================================
@@ -37,7 +37,6 @@ Working memory activation and forgetting                 off     -a
 WME Detail Level                                        none     -n, -t, -f
 ```
 
-
 ### Trace Levels
 ```
 trace 0-5
@@ -53,13 +52,9 @@ Use of the `--level` (`-l`) flag is optional but recommended.
 | `4` | trace wmes, productions, phases, and decisions; equivalent to `-dpgPw` |
 | `5` | trace preferences, wmes, productions, phases, and decisions; equivalent to `-dpgPwr` |
 
-It is important to note that trace level `0` turns off ALL trace options,
-including backtracing, indifferent selection and learning. However, the other
-trace levels do not change these settings. That is, if any of these settings is
-changed from its default, it will retain its new setting until it is either
-explicitly changed again or the trace level is set to `0`.
+It is important to note that trace level `0` turns off ALL trace options, including backtracing, indifferent selection and learning. However, the other trace levels do not change these settings. That is, if any of these settings is changed from its default, it will retain its new setting until it is either explicitly changed again or the trace level is set to `0`.
 
-### Specific Trace Settings
+### Options
 ```
 trace [options]
 ```
@@ -80,20 +75,13 @@ trace [options]
 | `-s, --smem`    | `remove` (optional)    | Print log of semantic memory storage events |
 | `-w, --wmes`    | `remove` (optional)    | Controls the printing of working memory elements that are added and deleted as productions are fired and retracted. |
 | `-a, --wma`     | `remove` (optional)    | Print log of working memory activation events  |
+| `-A, --assertions` | `remove` (optional)    | Print assertions of rule instantiations and the preferences they generate. |
 
-#### Options
-
-When appropriate, a specific option may be turned off using the `remove`
-argument. This argument has a numeric alias; you can use `0` for `remove`. A
-mix of formats is acceptable, even in the same command line.
+When appropriate, a specific option may be turned off using the `remove` argument. This argument has a numeric alias; you can use `0` for `remove`. A mix of formats is acceptable, even in the same command line.
 
 #### Tracing Productions
 
-By default, the names of the productions are printed as each production fires
-and retracts (at trace levels `3` and higher). However, it may be more helpful
-to trace only a specific _type_ of production.  The tracing of firings and
-retractions of productions can be limited to only certain types by the use of
-the following flags:
+By default, the names of the productions are printed as each production fires and retracts (at trace levels `3` and higher). However, it may be more helpful to trace only a specific _type_ of production.  The tracing of firings and retractions of productions can be limited to only certain types by the use of the following flags:
 
 | **Option Flag** | **Argument to Option** | **Description** |
 |:----------------|:-----------------------|:----------------|
@@ -103,14 +91,9 @@ the following flags:
 | `-j, --justifications` | `remove` (optional)    | Control only justifications as they fire and retract |
 | `-T, --template` | `remote` (optional)    | Soar-RL template firing trace |
 
-**Note:** The [production watch](cmd_production) command is used to trace
-individual productions specified by name rather than trace a type of
-productions, such as `--user`.
+**Note:** The [production watch](cmd_production) command is used to trace individual productions specified by name rather than trace a type of productions, such as `--user`.
 
-Additionally, when tracing productions, users may set the level of detail to
-be displayed for WMEs that are added or retracted as productions fire and
-retract. Note that detailed information about WMEs will be printed only for
-productions that are being traced.
+Additionally, when tracing productions, users may set the level of detail to be displayed for WMEs that are added or retracted as productions fire and retract. Note that detailed information about WMEs will be printed only for productions that are being traced.
 
 | **Option Flag** | **Description** |
 |:--------------|:--------------|
@@ -124,10 +107,7 @@ productions that are being traced.
 |:----------------|:-----------------------|:----------------|
 | `-L, --learning` | `noprint`, `print`, or `fullprint` (see table below) | Controls the printing of chunks/justifications as they are created |
 
-As Soar is running, it may create justifications and chunks which are added to
-production memory. The trace command allows users to monitor when chunks and
-justifications are created by specifying one of the following arguments to the
-`--learning` command:
+As Soar is running, it may create justifications and chunks which are added to production memory. The trace command allows users to monitor when chunks and justifications are created by specifying one of the following arguments to the `--learning` command:
 
 | **Argument** | **Alias** | **Effect** |
 |:-------------|:----------|:-----------|
@@ -137,37 +117,19 @@ justifications are created by specifying one of the following arguments to the
 
 ### Description
 
-The trace command controls the amount of information that is printed out as
-Soar runs. The basic functionality of this command is to trace various _levels_
-of information about Soar's internal workings.  The higher the _level_, the
-more information is printed as Soar runs. At the lowest setting, `0`
-(`--none`), nothing is printed.  The levels are cumulative, so that each
-successive level prints the information from the previous level as well as some
-additional information. The default setting for the _level_ is `1`,
-(`--decisions`).
+The `trace` command controls the amount of information that is printed out as Soar runs. The basic functionality of this command is to trace various _levels_ of information about Soar's internal workings.  The higher the _level_, the  more information is printed as Soar runs. At the lowest setting, `0` (`--none`), nothing is printed.  The levels are cumulative, so that each successive level prints the information from the previous level as well as some additional information. The default setting for the _level_ is `1`, (`--decisions`).
 
-The numerical arguments _inclusively_ turn on all levels up to the number
-specified. To use numerical arguments to turn off a level, specify a number
-which is less than the level to be turned off. For instance, to turn off
-tracing of productions, specify `--level 2` (or 1 or 0). Numerical arguments
-are provided for shorthand convenience. For more detailed control over the
-trace settings, the named arguments should be used.
+The numerical arguments _inclusively_ turn on all levels up to the number specified. To use numerical arguments to turn off a level, specify a number which is less than the level to be turned off. For instance, to turn off tracing of productions, specify `--level 2` (or 1 or 0). Numerical arguments are provided for shorthand convenience. For more detailed control over the trace settings, the named arguments should be used.
 
-With no arguments, this command prints information about the current trace
-status, i.e., the values of each parameter.
+With no arguments, this command prints information about the current trace status, i.e., the values of each parameter.
 
-For the named arguments, including the named argument turns on only that
-setting. To turn off a specific setting, follow the named argument with
-`remove` or `0`.
+For the named arguments, including the named argument turns on only that setting. To turn off a specific setting, follow the named argument with `remove` or `0`.
 
-The named argument `--productions` is shorthand for the four arguments
-`--default`, `--user`, `--justifications`, and `--chunks`.
+The named argument `--productions` is shorthand for the four arguments `--default`, `--user`, `--justifications`, and `--chunks`.
 
 ### Examples
 
-The most common uses of trace are by using the numeric arguments which indicate
-trace levels. To turn off all printing of Soar internals, do any one of the
-following (not all possibilities listed):
+The most common uses of trace are by using the numeric arguments which indicate trace levels. To turn off all printing of Soar internals, do any one of the following (not all possibilities listed):
 
 ```
 trace --level 0
@@ -175,8 +137,7 @@ trace -l 0
 trace -N
 ```
 
-Note: You can turn off printing at an even lower level using the `output`
-command.
+Note: You can turn off printing at an even lower level using the `output` command.
 
 Although the `--level` flag is optional, its use is recommended:
 
@@ -185,8 +146,7 @@ trace --level 5   ## OK
 trace 5           ## OK, avoid
 ```
 
-Be careful of where the level is on the command line, for example, if you want
-level 2 and preferences:
+Be careful of where the level is on the command line, for example, if you want level 2 and preferences:
 
 ```
 trace -r -l 2 ## Incorrect: -r flag ignored, level 2 parsed after it and overrides the setting
@@ -196,8 +156,7 @@ trace 2 -r    ## OK, avoid
 trace -l 2 -r ## OK
 ```
 
-To turn on printing of decisions, phases and productions, do any one of the
-following (not all possibilities listed):
+To turn on printing of decisions, phases and productions, do any one of the following (not all possibilities listed):
 
 ```
 trace --level 3
@@ -206,9 +165,7 @@ trace --decisions --phases --productions
 trace -d -p -P
 ```
 
-Individual options can be changed as well. To turn on printing of decisions and
-wmes, but not phases and productions, do any one of the following (not all
-possibilities listed):
+Individual options can be changed as well. To turn on printing of decisions and WMEs, but not phases and productions, do any one of the following (not all possibilities listed):
 
 ```
 trace --level 1 --wmes
@@ -219,8 +176,7 @@ trace -w --decisions
 trace -w -d
 ```
 
-To turn on printing of decisions, productions and wmes, and turns phases off,
-do any one of the following (not all possibilities listed):
+To turn on printing of decisions, productions and WMEs, and turns phases off, do any one of the following (not all possibilities listed):
 
 ```
 trace --level 4 --phases remove
@@ -229,17 +185,14 @@ trace -l 4 -p 0
 trace -d -P -w -p remove
 ```
 
-To trace the firing and retraction of decisions and _only_ user productions, do
-any one of the following (not all possibilities listed):
+To trace the firing and retraction of decisions and _only_ user productions, do any one of the following (not all possibilities listed):
 
 ```
 trace -l 1 -u
 trace -d -u
 ```
 
-To trace decisions, phases and all productions _except_ user productions and
-justifications, and to see full wmes, do any one of the following (not all
-possibilities listed):
+To trace decisions, phases and all productions _except_ user productions and justifications, and to see full WMEs, do any one of the following (not all possibilities listed):
 
 ```
 trace --decisions --phases --productions --user remove --justifications remove --fullwmes
@@ -249,10 +202,16 @@ trace -f -l 3 -u 0 -j 0
 
 ### Default Aliases
 ```
+v           trace -A
 w           trace
 watch       trace
 ```
 
 ### See Also
 
-[epmem](cmd_epmem) [production](cmd_production) [output] (cmd_output) [print](cmd_print) [run](cmd_run) [wm](cmd_wm)
+[epmem](cmd_epmem) 
+[production](cmd_production) 
+[output] (cmd_output) 
+[print](cmd_print) 
+[run](cmd_run) 
+[wm](cmd_wm)
