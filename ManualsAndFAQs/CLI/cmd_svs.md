@@ -40,7 +40,7 @@ SVS can be navigated by specifying a path after the svs command. This path mimic
 | &lt;state&gt;.scene.draw | off        | Stops this scene from being drawn in the viewer |
 | &lt;state&gt;.scene.clear|              | Removes all objects from the given scene |
 
-#### Description
+### Description
 
 Each path can be followed by `help` to print some help info, or followed by `dir` to see the children of that path.
 The `<state>` variable is the identifier for the substate you want to examine. For example, to do things to the topstate scene you would use `svs S1.scene`.
