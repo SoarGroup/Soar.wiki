@@ -94,7 +94,7 @@ Some policies have parameters to temper behavior. The indifferent-selection comm
 | `-e, --epsilon`    | `[0, 1]`              | `0.1`             |
 | `-t, --temperature` | `(0, inf)`            | `25`              |
 
-#### indifferent-selection Auto-Reduction Policies:
+#### indifferent-selection auto-reduction policies:
 
 |**Parameter Name**|**Acceptable Values**|**Default Value**|
 |:-----------------|:--------------------|:----------------|
