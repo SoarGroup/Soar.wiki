@@ -150,8 +150,7 @@ If `activation-mode` is `base-level`, three parameters control bias values. The 
 | page-size   | Size of each memory page used in the SQLite cache | 1k, 2k, 4k, 8k, 16k, 32k, 64k | 8k          |
 | timers      | Timer granularity | `off`, `one`, `two`, `three` | `off`       |
 
-When the database is stored to disk, the
-`lazy-commit` and `optimization` parameters control how often cached database changes are written to disk.  These parameters trade off safety in the case of a program crash with database performance.  When `optimization` is set to `performance`, the agent will have an exclusive lock on the database, meaning it cannot be opened concurrently by another SQLite process such as SQLiteMan.  The lock can be relinquished by setting the database to memory or another database and issuing init-soar/`smem --init` or by shutting down the Soar kernel.
+When the database is stored to disk, the `lazy-commit` and `optimization` parameters control how often cached database changes are written to disk.  These parameters trade off safety in the case of a program crash with database performance.  When `optimization` is set to `performance`, the agent will have an exclusive lock on the database, meaning it cannot be opened concurrently by another SQLite process such as SQLiteMan.  The lock can be relinquished by setting the database to memory or another database and issuing init-soar/`smem --init` or by shutting down the Soar kernel.
 
 ### Statistics
 
