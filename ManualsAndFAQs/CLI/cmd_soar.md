@@ -95,16 +95,16 @@ Partial commands are accepted.
 | `timers` | on or off | on |
 | `wait-snc` | >= 1 | 1 |
 
-#### keep-all-top-oprefs
+#### soar keep-all-top-oprefs
 
 Enabling `keep-all-top-oprefs` turns off an optimization that reduces memory usage by discarding any internal preferences for WMEs that already have top-level o-support. This allows such preferences to be examined during debugging.
 
-#### max-dc-time
+#### soar max-dc-time
 
 `max-dc-time` sets a maximum amount of time a decision cycle is permitted. After output phase, the elapsed decision cycle time is checked to see if it is greater than the old maximum, and the maximum dc time stat is updated 
 (see [stats](cmd_stats)). At this time, this threshold is also checked. If met or exceeded, Soar stops at the end of the current output phase with an interrupted state.
 
-#### max-elaborations
+#### soar max-elaborations
 
 `max-elaborations` sets and prints the maximum number of elaboration cycles allowed in a single decision cycle. 
 
@@ -117,34 +117,34 @@ This limit is included in Soar to prevent getting stuck in infinite loops (such 
 
 `max-elaborations` is checked during both the Propose Phase and the Apply Phase. If Soar runs more than the max-elaborations limit in either of these phases, Soar proceeds to the next phase (either Decision or Output) even if quiescence has not been reached.
 
-#### max-goal-depth
+#### soar max-goal-depth
 
 The `max-goal-depth` command is used to limit the maximum depth of sub-states. The initial value of this variable is 100; allowable settings are any integer greater than 0. This limit is also included in Soar to prevent getting stuck 
 in an infinite recursive loop, which may come about due to deliberate actions or via an agent bug, such as dropping inadvertently to state-no-change impasses.
 
-#### max-gp
+#### soar max-gp
 
 `max-gp` is used to limit the number of productions produced by a gp command. It is easy to write a gp rule that has a combinatorial explosion and hangs for a long time while those productions are added to memory. The `max-gp` setting bounds this.
 
-#### max-memory-usage
+#### soar max-memory-usage
 
 The `max-memory-usage` setting is used to trigger the memory usage exceeded event. The initial value of this is 100MB (100,000,000); allowable settings are any integer greater than 0. 
 
 NOTE: The code supporting this event is not enabled by default because the test can be computationally expensive and is needed only for specific embedded applications. Users may enable the test and event generation by uncommenting 
 code in `mem.cpp`.
 
-#### max-nil-output-cycles
+#### soar max-nil-output-cycles
 
 `max-nil-output-cycles` sets and prints the maximum number of nil output cycles (output cycles that put nothing on the output link) allowed when [running](cmd_run) using run-til-output (`run --output`). If `n` is not given, this command prints the current number of nil-output-cycles allowed. If `n` is given, it must be a positive integer and is used to reset the maximum number of allowed nil output cycles.
 
 `max-nil-output-cycles` controls the maximum number of output cycles that generate no output allowed when a `run --out` command is issued. After this limit has been reached, Soar stops. The default initial setting of `n` is 15.
 
-#### stop-phase
+#### soar stop-phase
 
 `stop-phase` allows the user to control which phase Soar stops in. When running by decision cycle it can be helpful to have agents stop at a particular point in its execution cycle.  The precise definition is that "running for _n_ decisions and stopping before phase _ph_ means to run until the decision cycle counter has increased by _n_ and then stop when the next phase is _ph_". The phase sequence (as of this writing) is: input, proposal, decision, apply,
 output. Stopping after one phase is exactly equivalent to stopping before the next phase.
 
-#### tcl
+#### soar tcl
 
 The `tcl` setting enables the TCL command line interface. It provides the ability to run Tcl code from any Soar command line.  When the `on` parameter is given, all future Soar commands will be passed to a Tcl interpreter for processing.
 
@@ -152,11 +152,11 @@ Note that you cannot turn Tcl on and use Tcl code within the same file. If you'd
 
 Note that `tcl off` is currently not supported due to memory issues.
 
-#### timers
+#### soar timers
 
 This setting is used to control the timers that collect internal profiling information while Soar is running. With no arguments, this command prints out the current timer status. Timers are ENABLED by default. The default compilation flags for soar enable the basic timers and disable the detailed timers. The timers command can only enable or disable timers that have already been enabled with compiler directives. See the [stats](cmd_stats) command for more info on the Soar timing system.
 
-#### wait-snc
+#### soar wait-snc
 
 `wait-snc` controls an architectural wait state. On some systems, especially those that model expert knowledge, a state-no-change may represent a _wait state_ rather than an impasse. The waitsnc command allows the user to switch to a mode where a state-no-change that would normally generate an impasse (and subgoaling), instead generates a _wait_ state. At a _wait_ state, the decision cycle will repeat (and the decision cycle count is incremented) but no _state-no-change_ impasse (and therefore no substate) will be generated.
 
