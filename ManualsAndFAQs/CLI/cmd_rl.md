@@ -33,8 +33,8 @@ Due to the large number of parameters, the `rl` command uses the `--get|--set <p
 | `chunk-stop`  | If enabled, chunking does not create duplicate RL rules that differ only in numeric-indifferent preference value | `on`, `off`         | `on`        |
 | `decay-mode`  | How the learning rate changes over time | `normal`, `exponential`, `logarithmic`, `delta-bar-delta` | `normal`    |
 | `discount-rate` | Temporal discount (gamma) | `[`0, 1`]`          | 0.9         |
-| `eligibility-trace-<br>decay-rate` | Eligibility trace decay factor (lambda) | `[`0, 1`]`          | 0           |
-| `eligibility-trace-<br>tolerance` | Smallest eligibility trace value not considered 0 | (0, inf)            | 0.001       |
+| `eligibility-trace-`<br>`decay-rate` | Eligibility trace decay factor (lambda) | `[`0, 1`]`          | 0           |
+| `eligibility-trace-`<br>`tolerance` | Smallest eligibility trace value not considered 0 | (0, inf)            | 0.001       |
 | `hrl-discount` | Discounting of RL updates over time in impassed states | `on`, `off`         | `off`       |
 | `learning`    | Reinforcement learning enabled | `on`, `off`         | `off`       |
 | `learning-rate` | Learning rate (alpha) | `[`0, 1`]`          | 0.3         |
