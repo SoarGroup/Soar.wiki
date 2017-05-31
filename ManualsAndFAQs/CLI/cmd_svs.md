@@ -25,20 +25,20 @@ svs <state>.scene.clear
 SVS can be navigated by specifying a path after the svs command. This path mimicks a directory structure and is specified by dot notation.
 
 | **Path** | **Argument** | **Description** |
-|:----------------------------|:---------|:----------------|
+|:---------|:-------------|:----------------|
 | `connect_viewer` | `<port>`     | Connects to a svs\_viewer listening on the given port |
 | `disconnect_viewer` |              | Disconnects from an active svs\_viewer |
-| `filters` |              | Prints out a list of all the filters |
-| `filters.<filter_name>` |              | Prints information about a specific filter |
-| `commands` |              | Prints out a list of all the soar commands |
-| `commands.<command_name>` |              | Prints information about a specific command |
-| `<state>.scene.world` |              | Prints information about the world |
-| `<state>.scene.<node-path>` |              | Prints information about a specific node |
-| `<state>.scene.properties` |              | Prints pos/rot/scale/tag info about all nodes |
-| `<state>.scene.sgel` | `<sgel>`     | Sends an sgel command to the scene |
-| `<state>.scene.draw` | `on`         | Causes this scene to be the one drawn on the viewer |
-| `<state>.scene.draw` | `off`        | Stops this scene from being drawn in the viewer |
-| `<state>.scene.clear` |              | Removes all objects from the given scene |
+| <man-ss>`filters`</man-ss> |              | Prints out a list of all the filters |
+| <man-ss>`filters.<filter_name>`</man-ss> |              | Prints information about a specific filter |
+| <man-ss>`commands`</man-ss> |              | Prints out a list of all the soar commands |
+| <man-ss>`commands.<command_name>`</man-ss> |              | Prints information about a specific command |
+| <man-ss>`<state>.scene.world`</man-ss> |              | Prints information about the world |
+| <man-ss>`<state>.scene.<node-path>`</man-ss> |              | Prints information about a specific node |
+| <man-ss>`<state>.scene.properties`</man-ss> |              | Prints pos/rot/scale/tag info about all nodes |
+| <man-ss>`<state>.scene.sgel`</man-ss> | `<sgel>`     | Sends an sgel command to the scene |
+| <man-ss>`<state>.scene.draw`</man-ss> | `on`         | Causes this scene to be the one drawn on the viewer |
+| <man-ss>`<state>.scene.draw`</man-ss> | `off`        | Stops this scene from being drawn in the viewer |
+| <man-ss>`<state>.scene.clear`</man-ss> |              | Removes all objects from the given scene |
 
 #### Description
 
