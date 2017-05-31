@@ -57,8 +57,7 @@ For a detailed explanation of these settings:             help smem
 
 ### Summary Output
 
-With no arguments, `smem` will return a quick summary of key aspects of 
-semantic memory.
+With no arguments, `smem` will return a quick summary of key aspects of semantic memory.
 ```
 ====================================================
               Semantic Memory Summary
@@ -93,8 +92,7 @@ For a full list of smem's sub-commands and settings:  smem ?
 
 #### Printing
 
-To print from semantic memory, the standard print command can be used, 
-for example, to print a specific LTI:
+To print from semantic memory, the standard print command can be used, for example, to print a specific LTI:
 
 `p @23`
 
@@ -104,15 +102,11 @@ To print the entire semantic store:
 
 Note that such print commands will honor the --depth parameter passed in.
 
-The command `trace --smem` displays additional trace information for 
-semantic memory not controlled by this command.
+The command `trace --smem` displays additional trace information for semantic memory not controlled by this command.
 
 ### Parameters
 
-Due to the large number of parameters, the `smem` command uses the
-`--get|--set <parameter> <value>` convention rather than individual
-switches for each parameter.  Running `smem` without any switches
-displays a summary of the parameter settings.
+Due to the large number of parameters, the `smem` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `smem` without any switches displays a summary of the parameter settings.
 
 #### Main Parameters:
 
@@ -123,32 +117,17 @@ displays a summary of the parameter settings.
 | learning    | Semantic memory enabled | `on`, `off`         | `off`       |
 | path        |  Location of database file | _empty_, _some path_ | _empty_     |
 
-The `learning` parameter turns the episodic memory module on or off.
-When `learning` is set to `off`, no new episodes are encoded and no
-commands put on the epmem link are processed.  This is the same as
-using the enable and disable commands.
+The `learning` parameter turns the episodic memory module on or off. When `learning` is set to `off`, no new episodes are encoded and no commands put on the epmem link are processed.  This is the same as using the enable and disable commands.
 
-The `path` parameter specifies the file system path the database is stored
-in.  When `path` is set to a valid file system path and database mode is set to
-file, then the SQLite database is written to that path.
+The `path` parameter specifies the file system path the database is stored in.  When `path` is set to a valid file system path and database mode is set to file, then the SQLite database is written to that path.
 
-The append parameter will determine
-whether all existing facts stored in a database on disk will be erased
-when semantic memory loads. Note that this affects semantic memory re-initialization
-also, i.e. if the append setting is off, all semantic facts
-stored to disk will be lost when an init-soar is performed. For semantic memory,
+The append parameter will determine whether all existing facts stored in a database on disk will be erased when semantic memory loads. Note that this affects semantic memory re-initialization also, i.e. if the append setting is off, all semantic facts stored to disk will be lost when an init-soar is performed. For semantic memory,
 append mode is by default on.
 
-Note that changes to database, path and append will not have
-an effect until the database is used after an initialization.  This
-happens either shortly after launch (on first use) or after a database initialization
-command is issued.  To switch databases or database storage types while
-running, set your new parameters and then perform an `smem --init` command.
+Note that changes to database, path and append will not have an effect until the database is used after an initialization.  This happens either shortly after launch (on first use) or after a database initialization command is issued.  To switch databases or database storage types while running, set your new parameters and then perform an `smem --init` command.
 
-The `smem --backup` command can be used to make
-a copy of the current state of the database, whether in memory or on
-disk. This command will commit all outstanding changes before
-initiating the copy.
+The `smem --backup` command can be used to make a copy of the current state of the database, whether in memory or on
+disk. This command will commit all outstanding changes before initiating the copy.
 
 #### Activation Parameters:
 | **Parameter** | **Description** | **Possible values** | **Default** |
@@ -162,7 +141,7 @@ initiating the copy.
 
 If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set.
 
-##### Performance Parameters
+#### Performance Parameters:
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
 | cache-size  | Number of memory pages used in the SQLite cache | 1, 2, ...           | 10000       |
@@ -172,22 +151,11 @@ If `activation-mode` is `base-level`, three parameters control bias values. The 
 | timers      | Timer granularity | `off`, `one`, `two`, `three` | `off`       |
 
 When the database is stored to disk, the
-`lazy-commit` and `optimization` parameters control how
-often cached database changes are written to disk.  These parameters
-trade off safety in the case of a program crash with database
-performance.  When `optimization` is set to `performance`, the agent
-will have an exclusive lock on the database, meaning it cannot be
-opened concurrently by another SQLite process such as SQLiteMan.  The
-lock can be relinquished by setting the database to memory or another
-database and issuing init-soar/`smem --init` or by shutting down
-the Soar kernel.
+`lazy-commit` and `optimization` parameters control how often cached database changes are written to disk.  These parameters trade off safety in the case of a program crash with database performance.  When `optimization` is set to `performance`, the agent will have an exclusive lock on the database, meaning it cannot be opened concurrently by another SQLite process such as SQLiteMan.  The lock can be relinquished by setting the database to memory or another database and issuing init-soar/`smem --init` or by shutting down the Soar kernel.
 
 ### Statistics
 
-Semantic memory tracks statistics over the lifetime of the agent.
-These can be accessed using `smem --stats <statistic>`.  Running
-`smem --stats` without a statistic will list the values of all
-statistics.  Unlike timers, statistics will always be updated.
+Semantic memory tracks statistics over the lifetime of the agent. These can be accessed using `smem --stats <statistic>`.  Running `smem --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated. 
 Available statistics are:
 
 | **Name** | **Label** | **Description** |
@@ -204,15 +172,7 @@ Available statistics are:
 
 ### Timers
 
-Semantic memory also has a set of internal timers that record the
-durations of certain operations.  Because fine-grained timing can
-incur runtime costs, semantic memory timers are off by default.
-Timers of different levels of detail can be turned on by issuing
-`smem --set timers <level>`,
-where the levels can be `off`, `one`, `two`, or `three`, `three` being
-most detailed and resulting in all timers being turned on.  Note that
-none of the semantic memory statistics nor timing information is
-reported by the `stats` command.
+Semantic memory also has a set of internal timers that record the durations of certain operations.  Because fine-grained timing can incur runtime costs, semantic memory timers are off by default. Timers of different levels of detail can be turned on by issuing `smem --set timers <level>`, where the levels can be `off`, `one`, `two`, or `three`, `three` being most detailed and resulting in all timers being turned on.  Note that none of the semantic memory statistics nor timing information is reported by the `stats` command.
 
 All timer values are reported in seconds.
 
@@ -243,8 +203,8 @@ Level three
 
 Concepts can be manually added to the semantic store using the
 `smem --add <concept>`
-command.  The format for specifying the concept is similar to that of
-adding WMEs to working memory on the RHS of productions.  For example:
+command.  The format for specifying the concept is similar to that of adding WMEs to working memory on the RHS of productions.
+For example:
 
 ```
 smem --add {
@@ -255,12 +215,7 @@ smem --add {
 }
 ```
 
-Although not shown here, the common "dot-notation" format used in
-writing productions can also be used for this command.  Unlike agent
-storage, manual storage is automatically recursive.  Thus, the above
-example will add a new concept (represented by the temporary
-"arithmetic" variable) with three children.  Each child will be its
-own concept with two constant attribute/value pairs.
+Although not shown here, the common "dot-notation" format used in writing productions can also be used for this command.  Unlike agent storage, manual storage is automatically recursive.  Thus, the above example will add a new concept (represented by the temporary "arithmetic" variable) with three children.  Each child will be its own concept with two constant attribute/value pairs.
 
 ### smem --remove
 
@@ -270,8 +225,8 @@ Part or all of the information in the semantic store of some LTI can be manually
 smem --remove <concept>
 ```
 
-command.  The format for specifying what to remove is similar to that of
-adding WMEs to working memory on the RHS of productions.  For example:
+command.  The format for specifying what to remove is similar to that of adding WMEs to working memory on the RHS of productions.  
+For example:
 ```
 smem --remove {
    (@34 ^good-attribute |gibberish value|)
