@@ -34,7 +34,7 @@ base-decay                                          0.5
 base-update-policy                               stable
 base-incremental-threshes                            10
 thresh                                              100
------------- Experimental Spreading Activation --------
+---------- Experimental Spreading Activation ----------
 spreading                                           off
 spreading-limit                                     300
 spreading-depth-limit                                10
