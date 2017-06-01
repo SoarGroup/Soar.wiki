@@ -109,8 +109,6 @@ The command `trace --smem` displays additional trace information for semantic me
 Due to the large number of parameters, the `smem` command uses the 
 `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `smem` without any switches displays a summary of the parameter settings.
 
-#### Main Parameters:
-
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
 | append      | Controls whether database is overwritten or appended when opening or re-initializing | `on`, `off`         | off       |
@@ -118,14 +116,14 @@ Due to the large number of parameters, the `smem` command uses the
 | learning    | Semantic memory enabled | `on`, `off`         | `off`       |
 | path        |  Location of database file | _empty_, _some path_ | _empty_     |
 
-The `learning` parameter turns the episodic memory module on or off. When `learning` is set to `off`, no new episodes are encoded and no commands put on the epmem link are processed.  This is the same as using the enable and disable commands.
+The `learning` parameter turns the semantic memory module on or off. This is the same as using the enable and disable commands.
 
 The `path` parameter specifies the file system path the database is stored in.  When `path` is set to a valid file system path and database mode is set to file, then the SQLite database is written to that path.
 
-The append parameter will determine whether all existing facts stored in a database on disk will be erased when semantic memory loads. Note that this affects semantic memory re-initialization also, i.e. if the append setting is off, all semantic facts stored to disk will be lost when an init-soar is performed. For semantic memory,
-append mode is by default on.
+The `append` parameter will determine whether all existing facts stored in a database on disk will be erased when semantic memory loads. Note that this affects semantic memory re-initialization also, i.e. if the append setting is off, all semantic facts stored to disk will be lost when a `soar init` is performed. For semantic memory,
+`append` mode is by default on.
 
-Note that changes to database, path and append will not have an effect until the database is used after an initialization.  This happens either shortly after launch (on first use) or after a database initialization command is issued.  To switch databases or database storage types while running, set your new parameters and then perform an `smem --init` command.
+Note that changes to database, `path` and `append` will not have an effect until the database is used after an initialization.  This happens either shortly after launch (on first use) or after a database initialization command is issued.  To switch databases or database storage types while running, set your new parameters and then perform an `smem --init` command.
 
 The `smem --backup` command can be used to make a copy of the current state of the database, whether in memory or on
 disk. This command will commit all outstanding changes before initiating the copy.
