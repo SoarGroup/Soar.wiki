@@ -144,7 +144,7 @@ disk. This command will commit all outstanding changes before initiating the cop
 | base-update-policy | Sets the policy for re-computing base-level activation | `stable`, `naive`, `incremental` | `stable`    |
 | base-incremental-threshes | Sets time deltas after which base-level activation is re-computed for old memories | 1, 2, 3, ...        | 10          |
 | thresh      | Threshold for activation locality | 0, 1, ...           | 100         |
-| base-inhibition | Sets whether or not base-level activation has a short-term inhibition factor. | `on`, `off`         | `on`        |
+| base-inhibition | Sets whether or not base-level activation has a short-term inhibition factor. | `on`, `off`         | `off`        |
 
 If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set. The `base-inhibition` parameter switches an additional prohibition factor `on` or `off`.
 
@@ -285,6 +285,14 @@ When the activation-mode of a semantic store is set to base-level, some history 
         smem --history @34
 ```
 In the event that semantic memory is not using base-level activation, `history` will mimic `print`.
+
+### Experimental Spreading Activation
+
+Spreading activation has been added as an additional mechanism for ranking LTIs in response to a query. Spreading activation is only compatible with base-level activation. `activation-mode` must be set to `base-level` in order to also use spreading. They are additive. Spreading activation serves to rank LTIs that are connected to those currently instanced in Working Memory more highly than those which are unconnected.
+
+Spreading activation introduces additional parameters. `spreading-limit` is an absolute cap on the number of LTIs that can receive spread from a given instanced LTI. `spreading-depth-limit` is an absolute cap on the depth to which a Working Memory instance of some LTI can spread into the SMem network. `spreading-baseline` provides a minimum amount of spread that an element can receive. `spreading-continue-probability` sets the amount of spread that is passed on with greater depth. (It can also be thought of as 1-decay where decay is the loss of spread magnitude with depth.) `spreading-loop-avoidance` is a boolean parameter which controls whether or not any given spread traversal can loop back onto itself.
+
+Note that the default settings here are not necessarily appropriate for your application. For many applications, simply changing the structure of the network can yield wildly different query results even with the same spreading parameters.
 
 ### See Also
 
