@@ -172,7 +172,8 @@ The `argc` and `argv` arguments are intended to mirror the arguments that a stan
 
 The return value of `sml_InitLibrary` is for any error messages you want to return to the load-library call. If no error occurs, return a zero-length string.
 
-An example library is provided in the `Tools/TestExternalLibraryLib` project. This example can also be compiled as a standard remote SML client. The `Tools/TestExternalLibraryExe` project tests loading the `TestExternalLibraryLib` library.
+An example library is provided in the `Tools/TestExternalLibraryLib` project. This example can also be compiled as a standard remote SML client. The 
+`Tools/TestExternalLibraryExe` project tests loading the `TestExternalLibraryLib` library.
 
 #### Load Library Examples
 
