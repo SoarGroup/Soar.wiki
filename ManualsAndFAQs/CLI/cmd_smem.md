@@ -2,7 +2,7 @@
 
 Controls the behavior of and displays information about semantic memory. 
 
-### Synopsis
+#### Synopsis
 
 ```
 =======================================================
@@ -57,8 +57,7 @@ For a detailed explanation of these settings:             help smem
 
 ### Summary Output
 
-With no arguments, `smem` will return a quick summary of key aspects of 
-semantic memory.
+With no arguments, `smem` will return a quick summary of key aspects of semantic memory.
 ```
 ====================================================
               Semantic Memory Summary
@@ -73,7 +72,7 @@ Memory Usage                                  406784   bytes
 For a full list of smem's sub-commands and settings:  smem ?
 ```
 
-### Sub-Commands
+#### Options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -105,11 +104,12 @@ Note that such print commands will honor the --depth parameter passed in.
 
 The command `trace --smem` displays additional trace information for semantic memory not controlled by this command.
 
-#### Parameters
+### Parameters
 
-Due to the large number of parameters, the `smem` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter. Running `smem` without any switches displays a summary of the parameter settings.
+Due to the large number of parameters, the `smem` command uses the 
+`--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `smem` without any switches displays a summary of the parameter settings.
 
-##### Main Parameters
+#### Main Parameters:
 
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
@@ -128,32 +128,34 @@ Note that changes to database, path and append will not have an effect until the
 
 The `smem --backup` command can be used to make a copy of the current state of the database, whether in memory or on disk. This command will commit all outstanding changes before initiating the copy.
 
-##### Activation Parameters
+
+#### Activation Parameters:
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
-| `activation-mode` | Sets the ordering bias for retrievals that match more than one memory | `recency`, `frequency`, `base-level` | `recency`   |
-| `activate-on-query` | Determines if the results of queries should be activated | `on`, `off`         | `on`        |
-| `base-decay`  | Sets the decay parameter for base-level activation computation | `>` 0               | 0.5         |
-| `base-update-policy` | Sets the policy for re-computing base-level activation | `stable`, `naive`, `incremental` | `stable`    |
-| `base-incremental-threshes` | Sets time deltas after which base-level activation is re-computed for old memories | 1, 2, 3, ...        | 10          |
-| `thresh`      | Threshold for activation locality | 0, 1, ...           | 100         |
+| activation-mode | Sets the ordering bias for retrievals that match more than one memory | `recency`, `frequency`, `base-level` | `recency`   |
+| activate-on-query | Determines if the results of queries should be activated | `on`, `off`         | `on`        |
+| base-decay  | Sets the decay parameter for base-level activation computation | `>` 0               | 0.5         |
+| base-update-policy | Sets the policy for re-computing base-level activation | `stable`, `naive`, `incremental` | `stable`    |
+| base-incremental-threshes | Sets time deltas after which base-level activation is re-computed for old memories | 1, 2, 3, ...        | 10          |
+| thresh      | Threshold for activation locality | 0, 1, ...           | 100         |
 
 If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set.
 
-##### Performance Parameters
+#### Performance Parameters:
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
-| `cache-size`  | Number of memory pages used in the SQLite cache | 1, 2, ...           | 10000       |
-| `lazy-commit` | Delay writing semantic store changes to file until agent exits | `on`, `off`         | `on`        |
-| `optimization` |  Policy for committing data to disk | `safety`, `performance` | `performance` |
-| `page-size`   | Size of each memory page used in the SQLite cache | 1k, 2k, 4k, 8k, 16k, 32k, 64k | 8k          |
-| `timers`      | Timer granularity | `off`, `one`, `two`, `three` | `off`       |
+| cache-size  | Number of memory pages used in the SQLite cache | 1, 2, ...           | 10000       |
+| lazy-commit | Delay writing semantic store changes to file until agent exits | `on`, `off`         | `on`        |
+| optimization |  Policy for committing data to disk | `safety`, `performance` | `performance` |
+| page-size   | Size of each memory page used in the SQLite cache | 1k, 2k, 4k, 8k, 16k, 32k, 64k | 8k          |
+| timers      | Timer granularity | `off`, `one`, `two`, `three` | `off`       |
 
-When the database is stored to disk, the `lazy-commit` and `optimization` parameters control how often cached database changes are written to disk.  These parameters trade off safety in the case of a program crash with database performance. When `optimization` is set to `performance`, the agent will have an exclusive lock on the database, meaning it cannot be opened concurrently by another SQLite process such as SQLiteMan. The lock can be relinquished by setting the database to memory or another database and issuing init-soar/`smem --init` or by shutting down the Soar kernel.
+When the database is stored to disk, the `lazy-commit` and `optimization` parameters control how often cached database changes are written to disk.  These parameters trade off safety in the case of a program crash with database performance.  When `optimization` is set to `performance`, the agent will have an exclusive lock on the database, meaning it cannot be opened concurrently by another SQLite process such as SQLiteMan.  The lock can be relinquished by setting the database to memory or another database and issuing init-soar/`smem --init` or by shutting down the Soar kernel.
 
-#### Statistics
+### Statistics
 
-Semantic memory tracks statistics over the lifetime of the agent. These can be accessed using `smem --stats <statistic>`. Running `smem --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated.
+Semantic memory tracks statistics over the lifetime of the agent. These can be accessed using `smem --stats <statistic>`.  Running `smem --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated. 
+
 Available statistics are:
 
 | **Name** | **Label** | **Description** |
@@ -168,7 +170,7 @@ Available statistics are:
 | `retrieves` | Retrieves | Number of times the **retrieve** command has been issued |
 | `stores` | Stores    | Number of times the **store** command has been issued |
 
-#### Timers
+### Timers
 
 Semantic memory also has a set of internal timers that record the durations of certain operations.  Because fine-grained timing can incur runtime costs, semantic memory timers are off by default. Timers of different levels of detail can be turned on by issuing `smem --set timers <level>`, where the levels can be `off`, `one`, `two`, or `three`, `three` being most detailed and resulting in all timers being turned on.  Note that none of the semantic memory statistics nor timing information is reported by the `stats` command.
 
@@ -197,9 +199,12 @@ Level three
 |:----------|:----------------|
 | three\_activation | Recency information maintenance |
 
-#### Manual Storage
+### smem --add
 
-Concepts can be manually added to the semantic store using the `smem --add <concept>` command. The format for specifying the concept is similar to that of adding WMEs to working memory on the RHS of productions. For example:
+Concepts can be manually added to the semantic store using the
+`smem --add <concept>`
+command.  The format for specifying the concept is similar to that of adding WMEs to working memory on the RHS of productions.
+For example:
 
 ```
 smem --add {
@@ -212,7 +217,7 @@ smem --add {
 
 Although not shown here, the common "dot-notation" format used in writing productions can also be used for this command. Unlike agent storage, manual storage is automatically recursive. Thus, the above example will add a new concept (represented by the temporary "arithmetic" variable) with three children.  Each child will be its own concept with two constant attribute/value pairs.
 
-#### Manual Removal
+### smem --remove
 
 Part or all of the information in the semantic store of some LTI can be manually removed from the semantic store using the
 
@@ -220,7 +225,8 @@ Part or all of the information in the semantic store of some LTI can be manually
 smem --remove <concept>
 ```
 
-command. The format for specifying what to remove is similar to that of adding WMEs to working memory on the RHS of productions. For example:
+command. The format for specifying what to remove is similar to that of adding WMEs to working memory on the RHS of productions. 
+For example:
 ```
 smem --remove {
    (@34 ^good-attribute |gibberish value|)
@@ -250,7 +256,7 @@ smem -r {(@34 ^bad-attribute ^bad-attribute-2)} force
 ```
 Suppose that LTI `@34` did not contain `bad-attribute`. The above example would remove `bad-attribute-2` even though it would indicate an error (having not found `bad-attribute`).
 
-#### Manual Query
+### smem --query
 
 Queries for LTIs in the semantic store that match some cue can be initialized external to an agent using the
 `smem --query <cue> [<num>]`
@@ -266,7 +272,7 @@ The additional option of `<num>` will trigger the display of the top `<num>` mos
 
 The result of a manual query is either to print that no LTIs could be found or to print the information associated with LTIs that were found in the `print <lti>` format.
 
-#### History
+### smem --history
 
 When the activation-mode of a semantic store is set to base-level, some history of activation events is stored for each LTI. This history of when some LTI was activated can be displayed:
 ```
@@ -276,4 +282,6 @@ In the event that semantic memory is not using base-level activation, `history` 
 
 ### See Also
 
-[print](cmd_print) [trace](cmd_trace) [visualize](cmd_visualize)
+[print](cmd_print) 
+[trace](cmd_trace) 
+[visualize](cmd_visualize)

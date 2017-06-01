@@ -17,6 +17,7 @@ stats [options]
 | **Option** | **Description** |
 |:-----------|:----------------|
 | `-m, --memory` | report usage for Soar's memory pools |
+| `-l, --learning` | report statistics about rules learned via explanation-based chunking |
 | `-r, --rete`   | report statistics about the rete structure |
 | `-s, --system` | report the system (agent) statistics (default) |
 | `-M, --max`    | report the per-cycle maximum statistics (decision cycle time, WM changes, production fires) |

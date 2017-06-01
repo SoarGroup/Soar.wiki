@@ -2,7 +2,7 @@
 
 Define a new alias of existing commands and arguments.
 
-### Synopsis
+#### Synopsis
 
 ```
 alias
@@ -19,7 +19,7 @@ To undefine a previously created alias, use the `-r` argument along with the nam
 
 ```alias -r existing-alias```
 
-Note:  If you are trying to create an alias for a command that also has a -r option, make sure to enclose it in quotes.  For example:
+Note:  If you are trying to create an alias for a command that also has a `-r` option, make sure to enclose it in quotes.  For example:
 
 ```alias unalias "alias -r"```
 
@@ -52,10 +52,10 @@ To check what a specific alias is defined as, you would type
 ```
 alias wmes
 ```
-#### Default Aliases
+### Default Alias Aliases
 
 ```
-alias        a
-alias -r     unalias, ua
+a               alias
+unalias, un     alias -r     
 ```
 

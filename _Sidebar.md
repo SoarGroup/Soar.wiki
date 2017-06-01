@@ -1,6 +1,11 @@
 [Soar Wiki Home](Home)
 
-[Conferences](ConferenceSchedule)
+
+Summary Documents
+* [Conferences](ConferenceSchedule)
+* [Feature Requests] (Feature-Requests)
+* [Documentation Requests] (Suggested-Documentation)
+* [Technical Suggestions] (Suggested-Low-Level-Improvements)
 
 [Command Index](CommandIndex)
 
@@ -27,6 +32,6 @@
 * [sp](cmd_sp)
 * [stats](cmd_stats)
 * [svs](cmd_svs)
-* [visualize](cmd_visualize)
 * [trace](cmd_trace)
+* [visualize](cmd_visualize)
 * [wm](cmd_wm)

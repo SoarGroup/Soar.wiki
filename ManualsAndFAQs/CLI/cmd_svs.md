@@ -20,31 +20,32 @@ svs <state>.scene.draw on|off
 svs <state>.scene.clear
 ```
 
-#### Paths
+### Paths
 
 SVS can be navigated by specifying a path after the svs command. This path mimicks a directory structure and is specified by dot notation.
 
 | **Path** | **Argument** | **Description** |
 |:---------|:-------------|:----------------|
-| `connect_viewer` | `<port>`     | Connects to a svs\_viewer listening on the given port |
-| `disconnect_viewer` |              | Disconnects from an active svs\_viewer |
-| `filters` |              | Prints out a list of all the filters |
-| `filters.<filter_name>` |              | Prints information about a specific filter |
-| `commands` |              | Prints out a list of all the soar commands |
-| `commands.<command_name>` |              | Prints information about a specific command |
-| `<state>.scene.world` |              | Prints information about the world |
-| `<state>.scene.<node-path>` |              | Prints information about a specific node |
-| `<state>.scene.properties` |              | Prints pos/rot/scale/tag info about all nodes |
-| `<state>.scene.sgel` | `<sgel>`     | Sends an sgel command to the scene |
-| `<state>.scene.draw` | `on`         | Causes this scene to be the one drawn on the viewer |
-| `<state>.scene.draw` | `off`        | Stops this scene from being drawn in the viewer |
-| `<state>.scene.clear` |              | Removes all objects from the given scene |
+| connect_viewer | &lt;port&gt;     | Connects to a svs\_viewer listening on the given port |
+| disconnect_viewer |              | Disconnects from an active svs\_viewer |
+| filters |              | Prints out a list of all the filters |
+| filters.&lt;filter_name&gt; |              | Prints information about a specific filter |
+| commands |              | Prints out a list of all the soar commands |
+| commands.&lt;command_name&gt; |              | Prints information about a specific command |
+| &lt;state&gt;.scene.world |              | Prints information about the world |
+| &lt;state&gt;.scene.&lt;node-path&gt; |              | Prints information about a specific node |
+| &lt;state&gt;.scene.properties |              | Prints pos/rot/scale/tag info about all nodes |
+| &lt;state&gt;.scene.sgel | &lt;sgel&gt;     | Sends an sgel command to the scene |
+| &lt;state&gt;.scene.draw | on         | Causes this scene to be the one drawn on the viewer |
+| &lt;state&gt;.scene.draw | off        | Stops this scene from being drawn in the viewer |
+| &lt;state&gt;.scene.clear|              | Removes all objects from the given scene |
 
 #### Description
 
-Each path can be followed by `help` to print some help info, or followed by `dir` to see the children of that path. The `<state>` variable is the identifier for the substate you want to examine. For example, to do things to the topstate scene you would use `svs S1.scene`.
+Each path can be followed by `help` to print some help info, or followed by `dir` to see the children of that path.
+The `<state>` variable is the identifier for the substate you want to examine. For example, to do things to the topstate scene you would use `svs S1.scene`.
 
-#### Examples
+### Examples
 
 Print the full SVS directory structure
 ```

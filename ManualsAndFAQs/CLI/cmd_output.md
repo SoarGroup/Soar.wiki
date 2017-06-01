@@ -2,7 +2,7 @@
 
 Controls settings related to Soar's output
 
-### Synopsis
+#### Synopsis
 
 ```
 =======================================================
@@ -32,8 +32,7 @@ For a detailed explanation of these settings:             help output
 ```
 ### Summary Screen
 
-Using the `output` command without any arguments will display some key output 
-settings:
+Using the `output` command without any arguments will display some key output settings:
 ```
 =======================================================
 -                   Output Status                     -
@@ -46,9 +45,8 @@ To enable specific types of trace messages, use the 'trace' command.
 
 Use 'output ?' for a command overview or 'help output' for the manual page.
 ```
-### Sub-Commands
 
-### command-to-file
+### output command-to-file
 
 This command logs a single command. It is almost equivalent to opening a log using [clog](cmd_clog), running the command, then closing the log, the only difference is that input isn't recorded.
 
@@ -56,7 +54,7 @@ Running this command while a log is open is an error. There is currently not sup
 
 This command echoes output both to the screen and to a file, just like clog.
 
-#### Command-to-file Options
+#### Options:
 | **Option** | **Description** |
 |:-----------|:----------------|
 | `-a, --append` | Append if file exists. |
@@ -64,13 +62,13 @@ This command echoes output both to the screen and to a file, just like clog.
 | `command`      | The command to log     |
 | `args`         | Arguments for command  |
 
-### log
+### output log
 
 The `output log` command allows users to save all user-interface input and output to a file. When Soar is logging to a file, everything typed by the user and everything printed by Soar is written to the file (in addition to the screen).
 
 Invoke `output log` with no arguments to query the current logging status. Pass a filename to start logging to that file (relative to the command line interface's home directory). Use the `close` option to stop logging.
 
-#### Log Usage
+#### Usage
 
 ```
 output log [-A] filename
@@ -78,7 +76,7 @@ output log --add string
 output log --close
 ```
 
-#### Log Options
+#### Options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -87,7 +85,7 @@ output log --close
 | `-a, --add string` | Add the given string to the open log file. |
 | `-A, --append` | Opens existing log file named `filename` and logging is added at the end of the file. |
 
-#### Log Examples
+#### Examples
 
 To initiate logging and place the record in foo.log:
 
@@ -111,10 +109,9 @@ output log -c
 
 Does not log everything when structured output is selected.
 
-### Output General Settings
+### General Output Settings
 
-Invoke a sub-command with no arguments to query the current setting.
-Partial commands are accepted.
+Invoke a sub-command with no arguments to query the current setting. Partial commands are accepted.
 
 | **Option** | **Valid Values** | **Default** |
 |:-----------|:-----------------|:------------|
@@ -124,35 +121,35 @@ Partial commands are accepted.
 | `warnings` | yes or no | yes |
 
 
-#### echo-commands
+#### output echo-commands
 
-'echo-commands' will echo typed commands to other connected debuggers. Otherwise, the output is displayed without the initiating command, and this can be confusing.
+`output echo-commands` will echo typed commands to other connected debuggers. Otherwise, the output is displayed without the initiating command, and this can be confusing.
 
-#### print-depth
+#### output print-depth
 
-The 'print-depth' command reflects the default depth used when working memory elements are printed (using the [print](cmd_print)). The default value is 1. This default depth can be overridden on any particular call to the [print](cmd_print) command by explicitly using the `--depth` flag, e.g. `print --depth 10 args`.
+The `print-depth` command reflects the default depth used when working memory elements are printed (using the [print](cmd_print)). The default value is 1. This default depth can be overridden on any particular call to the [print](cmd_print) command by explicitly using the `--depth` flag, e.g. `print --depth 10 args`.
 
 By default, the [print](cmd_print) command prints _objects_ in working memory, not just the individual working memory element. To limit the output to individual working memory elements, the `--internal` flag must also be specified in the [print](cmd_print) command. Thus when the print depth is `0`, by default Soar prints the entire object, which is the same behavior as when the print depth is `1`. But if `--internal` is also specified, then a depth of `0` prints just the individual WME, while a depth of `1` prints all WMEs which share that same identifier. This is true when printing timetags, identifiers or WME patterns.
 
 When the depth is greater than `1`, the identifier links from the specified WME's will be followed, so that additional substructure is printed. For example, a depth of `2` means that the object specified by the identifier, wme-pattern, or timetag will be printed, along with all other objects whose identifiers appear as values of the first object. This may result in multiple copies of the same object being printed out. If `--internal` is also specified, then individuals WMEs and their timetags will be printed instead of the full objects.
 
-#### verbose
+#### output verbose
 
-The 'verbose' command enables tracing of a number of low-level Soar execution details during a run. The details printed by verbose are usually only valuable to developers debugging Soar implementation details.
+The `verbose` command enables tracing of a number of low-level Soar execution details during a run. The details printed by `verbose` are usually only valuable to developers debugging Soar implementation details.
 
-#### warnings
+#### output warnings
 
-The 'warnings' command enables and disables the printing of warning messages. At startup, warnings are initially enabled. If warnings are disabled using this command, then some warnings may still be printed, since some are considered too important to ignore.
+The `warnings` command enables and disables the printing of warning messages. At startup, warnings are initially enabled. If warnings are disabled using this command, then some warnings may still be printed, since some are considered too important to ignore.
 
-The warnings that are printed apply to the syntax of the productions, to notify the user when they are not in the correct syntax. When a lefthand side error is discovered (such as conditions that are not linked to a common state or impasse object), the production is generally loaded into production memory anyway, although this production may never match or may seriously slow down the matching process. In this case, a warning would be printed only if warnings were `on`. Righthand side errors, such as preferences that are not linked to the state, usually result in the production not being loaded, and a warning regardless of the warnings setting.
+The warnings that are printed apply to the syntax of the productions, to notify the user when they are not in the correct syntax. When a lefthand side error is discovered (such as conditions that are not linked to a common state or impasse object), the production is generally loaded into production memory anyway, although this production may never match or may seriously slow down the matching process. In this case, a warning would be printed only if warnings were `on`.  Righthand side errors, such as preferences that are not linked to the state, usually result in the production not being loaded, and a warning regardless of the warnings setting.
 
 ### Default Aliases
 ```
-output command-to-file     ctf
-output log                 clog
-output print-depth         default-wme-depth 
-output echo-commands       echo-commands 
-output verbose             verbose 
-output warnings            warnings
+ctf                        output command-to-file
+clog                       output log
+default-wme-depth          output print-depth
+echo-commands              output echo-commands
+verbose                    output verbose
+warnings                   output warnings
 ```
 

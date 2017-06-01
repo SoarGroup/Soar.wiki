@@ -2,13 +2,13 @@
 
 Provide formatted usage information about Soar commands.
 
-### Synopsis
+#### Synopsis
 
 ```
 help [command_name]
 ```
 
-#### Default Aliases
+### Default Aliases
 
 - `?`
 - `man`

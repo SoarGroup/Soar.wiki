@@ -2,7 +2,7 @@
 
 Examine details about the preferences that support the specified _identifier_ and _attribute_.
 
-### Synopsis
+#### Synopsis
 
 ```
 preferences [options] [identifier [attribute]]
@@ -22,11 +22,12 @@ preferences [options] [identifier [attribute]]
 
 ### Description
 
-The preferences command prints all the preferences for the given object identifier and attribute. If identifier and attribute are not specified, they default to the current state and the current operator. The Soar syntax attribute carat (`^`) is optional when specifying the attribute. The optional arguments indicates the level of detail to print about each preference.
+The `preferences` command prints all the preferences for the given object identifier and attribute. If identifier and attribute are not specified, they default to the current state and the current operator. The Soar syntax attribute carat (`^`) is optional when specifying the attribute. The optional arguments indicates the level of detail to print about each preference.
 
 This command is useful for examining which candidate operators have been proposed and what relationships, if any, exist among them.  If a preference has o-support, the string, `:O` will also be printed.
 
-When only the identifier is specified on the commandline, if the identifier is a state, Soar uses the default attribute `^operator`. If the identifier is not a state, Soar prints the support information for all WMEs whose value is the identifier.
+When only the identifier is specified on the command line, if the identifier is a state, Soar uses the default attribute `^operator`. If the identifier is not a state, Soar prints the support information for all WMEs whose value is the
+identifier.
 
 When an identifier and the `--object` flag are specified, Soar prints the preferences / WME support for all WMEs comprising the specified identifier.
 
@@ -72,8 +73,7 @@ acceptables:
   (S1 ^jug J1)  :O
 ```
 
-This example shows the support for the WMEs with value `J1`, and the
-productions that generated them:
+This example shows the support for the WMEs with value `J1`, and the productions that generated them:
 
 ```
 soar> pref J1 -1

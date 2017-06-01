@@ -2,7 +2,7 @@
 
 Allows you to explore how rules were learned.
 
-### Synopsis
+#### Synopsis
 
 ```
 ======= Explainer Commands and Settings =======
@@ -31,13 +31,13 @@ For a detailed explanation of these settings:      help explain
 ```
 ### Summary Screen
 
-Using the ```explain``` command without any arguments will display a summary of which rule firings the explainer is watching for learning.  It also shows which chunk or justification the user has specified is the current focus of its output, i.e. the chunk being discussed.
+Using the `explain` command without any arguments will display a summary of which rule firings the explainer is watching for learning.  It also shows which chunk or justification the user has specified is the current focus of its output, i.e. the chunk being discussed.
 
 Tip:  This is a good way to get a chunk id so that you don't have to type or paste in a chunk name.
 
 ```
 =======================================================
-                       Explainer Summary
+                   Explainer Summary
 =======================================================
 Watch all chunk formations                            Yes
 Explain justifications                                No
@@ -110,23 +110,24 @@ The formation of chunk 'chunk*apply*move-gripper-above*pass*top-state*OpNoChange
 
 Initial base instantiation (i 31) that fired when apply*move-gripper-above*pass*top-state matched at level 3 at time 6:
 
-Explanation trace of instantiation # 31                 (match of rule apply*move-gripper-above*pass*top-state at level 3)
+Explanation trace of instantiation # 31            (match of rule apply*move-gripper-above*pass*top-state at level 3)
  (produced chunk result)
-                                                        Identities instead of variables            Operational    Creator
+                                                   Identities instead of variables       Operational    Creator
 
-1:    (<s> ^operator <op>)                              ([159] ^operator [160])                        No         i 30 (pick-up*propose*move-gripper-above)
-2:    (<op> ^name move-gripper-above)                   ([160] ^name move-gripper-above)               No         i 30 (pick-up*propose*move-gripper-above)
-3:    (<op> ^destination <des>)                         ([160] ^destination [161])                     No         i 30 (pick-up*propose*move-gripper-above)
-4:    (<s> ^top-state <t*1>)                            ([159] ^top-state [162])                       No         i 27 (elaborate*state*top-state)
-5:    (<t*1> ^io <i*1>)                                 ([162] ^io [163])                              Yes        Higher-level Problem Space
-6:    (<i*1> ^output-link <o*1>)                        ([163] ^output-link [164])                     Yes        Higher-level Problem Space
-7:    (<o*1> ^gripper <gripper>)                        ([164] ^gripper [165])                         Yes        Higher-level Problem Space
+1:    (<s> ^operator <op>)                         ([159] ^operator [160])                   No         i 30 (pick-up*propose*move-gripper-above)
+2:    (<op> ^name move-gripper-above)              ([160] ^name move-gripper-above)          No         i 30 (pick-up*propose*move-gripper-above)
+3:    (<op> ^destination <des>)                    ([160] ^destination [161])                No         i 30 (pick-up*propose*move-gripper-above)
+4:    (<s> ^top-state <t*1>)                       ([159] ^top-state [162])                  No         i 27 (elaborate*state*top-state)
+5:    (<t*1> ^io <i*1>)                            ([162] ^io [163])                         Yes        Higher-level Problem Space
+6:    (<i*1> ^output-link <o*1>)                   ([163] ^output-link [164])                Yes        Higher-level Problem Space
+7:    (<o*1> ^gripper <gripper>)                   ([164] ^gripper [165])                         Yes        Higher-level Problem Space
    -->
-1:    (<gripper> ^command move-gripper-above +)         ([165] ^command move-gripper-above +)
-2:    (<gripper> ^destination <des> +)                  ([165] ^destination [161] +)
+1:    (<gripper> ^command move-gripper-above +)    ([165] ^command move-gripper-above +)
+2:    (<gripper> ^destination <des> +)             ([165] ^destination [161] +)
 ------
+```
 This chunk summarizes the problem-solving involved in the following 5 rule firings:
-
+```
    i 27 (elaborate*state*top-state)
    i 28 (elaborate*state*operator*name)
    i 29 (pick-up*elaborate*desired)
@@ -135,31 +136,29 @@ This chunk summarizes the problem-solving involved in the following 5 rule firin
 ```
 ### Explaining an Instantiation
 
-This is probably one of the most common things you will do while using
-the explainer.  You are essentially browsing the instantiation graph
-one rule at a time.
+This is probably one of the most common things you will do while using the explainer.  You are essentially browsing the instantiation graph one rule at a time.
 
 Tip:  Use `i`, which is an alias to `explain instantiation`, to quickly view an instantiation, for example:
 
 ```
 soar % i 30
-Explanation trace of instantiation # 30                 (match of rule pick-up*propose*move-gripper-above at level 3)
+Explanation trace of instantiation # 30            (match of rule pick-up*propose*move-gripper-above at level 3)
 - Shortest path to a result: i 30 -> i 31
-                                                        Identities instead of variables            Operational    Creator
+                                                   Identities instead of variables       Operational    Creator
 
-1:    (<s> ^name pick-up)                               ([152] ^name pick-up)                          No         i 28 (elaborate*state*operator*name)
-2:    (<s> ^desired <d*1>)                              ([152] ^desired [153])                         No         i 29 (pick-up*elaborate*desired)
-3:    (<d*1> ^moving-block <mblock>)                    ([153] ^moving-block [154])                    No         i 29 (pick-up*elaborate*desired)
-4:    (<s> ^top-state <ts>)                             ([152] ^top-state [155])                       No         i 27 (elaborate*state*top-state)
-5:    (<ts> ^clear <mblock>)                            ([155] ^clear [154])                           Yes        Higher-level Problem Space
-6:    (<ts> ^gripper <g>)                               ([155] ^gripper [156])                         Yes        Higher-level Problem Space
-7:    (<g> ^position up)                                ([156] ^position up)                           Yes        Higher-level Problem Space
-8:    (<g> ^holding nothing)                            ([156] ^holding nothing)                       Yes        Higher-level Problem Space
-9:    (<g> ^above { <> <mblock> <a*1> })                ([156] ^above { <>[154]  [157] })              Yes        Higher-level Problem Space
+1:    (<s> ^name pick-up)                          ([152] ^name pick-up)                     No         i 28 (elaborate*state*operator*name)
+2:    (<s> ^desired <d*1>)                         ([152] ^desired [153])                    No         i 29 (pick-up*elaborate*desired)
+3:    (<d*1> ^moving-block <mblock>)               ([153] ^moving-block [154])               No         i 29 (pick-up*elaborate*desired)
+4:    (<s> ^top-state <ts>)                        ([152] ^top-state [155])                  No         i 27 (elaborate*state*top-state)
+5:    (<ts> ^clear <mblock>)                       ([155] ^clear [154])                      Yes        Higher-level Problem Space
+6:    (<ts> ^gripper <g>)                          ([155] ^gripper [156])                    Yes        Higher-level Problem Space
+7:    (<g> ^position up)                           ([156] ^position up)                      Yes        Higher-level Problem Space
+8:    (<g> ^holding nothing)                       ([156] ^holding nothing)                  Yes        Higher-level Problem Space
+9:    (<g> ^above { <> <mblock> <a*1> })           ([156] ^above { <>[154]  [157] })         Yes        Higher-level Problem Space
    -->
-1:    (<s> ^operator <op1> +)                           ([152] ^operator [158] +)
-2:    (<op1> ^name move-gripper-above +)                ([158] ^name move-gripper-above +)
-3:    (<op1> ^destination <mblock> +)                   ([158] ^destination [154] +)
+1:    (<s> ^operator <op1> +)                      ([152] ^operator [158] +)
+2:    (<op1> ^name move-gripper-above +)           ([158] ^name move-gripper-above +)
+3:    (<op1> ^destination <mblock> +)              ([158] ^destination [154] +)
 ```
 ### Switching to the Working Memory Trace
 
@@ -171,16 +170,16 @@ Tip:  Use `et` and 'wt', which are aliases to the above two commands, to quickly
 
 ```
 soar % explain w
-Working memory trace of instantiation # 30              (match of rule pick-up*propose*move-gripper-above at level 3)
-1:    (S9 ^name pick-up)                                    No         i 28 (elaborate*state*operator*name)
-2:    (S9 ^desired D6)                                      No         i 29 (pick-up*elaborate*desired)
-3:    (D6 ^moving-block B3)                                 No         i 29 (pick-up*elaborate*desired)
-4:    (S9 ^top-state S1)                                    No         i 27 (elaborate*state*top-state)
-5:    (S1 ^clear B3)                                        Yes        Higher-level Problem Space
-6:    (S1 ^gripper G2)                                      Yes        Higher-level Problem Space
-7:    (G2 ^position up)                                     Yes        Higher-level Problem Space
-8:    (G2 ^holding nothing)                                 Yes        Higher-level Problem Space
-9:    (G2 ^above { <> B3 T1 })                              Yes        Higher-level Problem Space
+Working memory trace of instantiation # 30     (match of rule pick-up*propose*move-gripper-above at level 3)
+1:    (S9 ^name pick-up)                               No         i 28 (elaborate*state*operator*name)
+2:    (S9 ^desired D6)                                 No         i 29 (pick-up*elaborate*desired)
+3:    (D6 ^moving-block B3)                            No         i 29 (pick-up*elaborate*desired)
+4:    (S9 ^top-state S1)                               No         i 27 (elaborate*state*top-state)
+5:    (S1 ^clear B3)                                   Yes        Higher-level Problem Space
+6:    (S1 ^gripper G2)                                 Yes        Higher-level Problem Space
+7:    (G2 ^position up)                                Yes        Higher-level Problem Space
+8:    (G2 ^holding nothing)                            Yes        Higher-level Problem Space
+9:    (G2 ^above { <> B3 T1 })                         Yes        Higher-level Problem Space
    -->
 1:    (S9 ^operator O9) +
 2:    (O9 ^name move-gripper-above) +
@@ -200,7 +199,7 @@ This feature is not yet implemented. You can use `explain stats` to see if any t
 
 Variable identities are the ID values that are displayed when explaining an individual chunk or instantiation. An identity set is a set of variable identities that were unified to a particular variable mapping. The null identity set indicates identities that should not be generalized, i.e. they retain their matched literal value even if the explanation trace indicates that the original rule had a variable in that element.
 
-By default, only identity sets that appear in the chunk will be displayed in the identity analysis. To see the identity set mappings for other sets, change the ```only-chunk-identities``` setting to ```off```.
+By default, only identity sets that appear in the chunk will be displayed in the identity analysis. To see the identity set mappings for other sets, change the `only-chunk-identities` setting to `off`.
 
 ```
 soar % explain identity
@@ -289,4 +288,5 @@ wt   explain wm-trace
 
 ### See Also
 
-[chunk](cmd_chunk) [visualize](cmd_visualize)
+[chunk](cmd_chunk) 
+[visualize](cmd_visualize)

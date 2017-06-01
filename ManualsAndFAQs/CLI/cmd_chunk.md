@@ -2,33 +2,51 @@
 
 Sets the parameters for explanation-based chunking.
 
-### Synopsis
+#### Synopsis
 
 ```
-========== Chunk Commands and Settings ============
+===================================================
+           Chunk Commands and Settings
+===================================================
 ? | help                                              Print this help listing
-stats                                                 Print statistics on learning that has occurred
+stats                                                 Print statistics on learning
 ------------------- Settings ----------------------
-always | NEVER | flagged | unflagged                  When Soar will learn new rules
+always | NEVER | only | except                        When Soar will learn new rules
 bottom-only                            [ on | OFF ]   Learn only from bottom sub-state
-naming-style                     [ numbered | RULE]   Simple numeric chunk names or informational rule-based name
-max-chunks                                 50         Maximum chunks that can be learned (per phase)
-max-dupes                                   3         Maximum duplicate chunks (per rule, per phase)
+naming-style                     [ numbered | RULE]   Numeric names or rule-based names
+max-chunks                                 50         Maximum chunks that can be learned 
+max-dupes                                   3         Maximum duplicate chunks (per rule)
 ------------------- Debugging ---------------------
-interrupt                              [ on | OFF ]   Stop Soar after learning from any rule
-explain-interrupt                      [ on | OFF ]   Stop Soar after learning rule watched by explainer
-warning-interrupt                      [ ON | off ]   Stop Soar after detecting learning issue
+interrupt                              [ on | OFF ]   Stop after learning from any rule
+explain-interrupt                      [ on | OFF ]   Stop after learning rule watched 
+warning-interrupt                      [ on | OFF ]   Stop after detecting learning issue
+------------------- Fine Tune ---------------------
+singleton                                             Print all WME singletons
+singleton                <type> <attribute> <type>    Add a WME singleton pattern
+singleton -r             <type> <attribute> <type>    Remove a WME singleton pattern
 ----------------- EBC Mechanisms ------------------
-add-osk                                [ on | OFF ]   Learn from operator selection knowledge
-lhs-repair                             [ ON | off ]   Add grounding conditions for unconnected LHS identifiers
-rhs-repair                             [ ON | off ]   Add grounding conditions for unconnected RHS identifiers
---------- Correctness Guarantee Filters ------------
-allow-local-negations                  [ ON | off ]   Used local negative reasoning
+add-ltm-links                          [ ON | off ]   Recreate LTM links in results
+add-osk                                [ on | OFF ]   Incorporate operator selection rules
+merge                                  [ ON | off ]   Merge redundant conditions
+lhs-repair                             [ ON | off ]   Add conds for unconnected LHS IDs
+rhs-repair                             [ ON | off ]   Add conds for unconnected RHS IDs
+user-singletons                        [ ON | off ]   Unify with domain singletons
+---------- Correctness Guarantee Filters ----------
+allow-local-negations                  [ ON | off ]   Allow local negative reasoning
+allow-opaque*                          [ ON | off ]   Allow knowledge from a LTM recall
+allow-missing-osk*                     [ ON | off ]   Allow problem-solving that used OSK
+allow-uncertain-operators*             [ ON | off ]   Allow operators decided probabilist
+allow-conflated-reasoning*             [ ON | off ]   Allow problem-solving with multiple 
+* disabled
+---------------------------------------------------
+
+To change a setting:                                  chunk <setting> [<value>]
+For a detailed explanation of these settings:         help chunk
 ```
 
 ### Description
 
-The chunk command controls the parameters for explanation-based chunking. With no arguments, this command prints out a basic summary of the current learning parameters, how many rules have been learned and which states have learning active. With an `?` argument, it will list all sub-commands, options and their current values.
+The `chunk` command controls the parameters for explanation-based chunking. With no arguments, this command prints out a basic summary of the current learning parameters, how many rules have been learned and which states have learning active. With an `?` argument, it will list all sub-commands, options and their current values.
 
 #### Turning on Explanation-Based Chunking
 
@@ -58,19 +76,20 @@ The `explain-interrupt` setting forces Soar to stop when it attempts to form a r
 
 The `warning interrupts` setting forces Soar to stop when it attempts to form a rule but detects an issue that may be problematic.
 
-The `record-utility` command is a tool to determine how much processing may be saved by a particular learned rule.  When enabled, Soar will detect that a chunk matched, but will not fire it.  Assuming that the rule is correct, this should lead to an impasse that causes a duplicate chunk to form.  The amount of time and decision cycles spent in that impasse are recorded and stored for the rule. Rules are also flagged if a duplicate is not detected or if an impasse is not generated. 
+The `record-utility` command is a tool to determine how much processing may be saved by a particular learned rule. When enabled, Soar will detect that a chunk matched, but will not fire it. Assuming that the rule is correct, this should lead to an impasse that causes a duplicate chunk to form. The amount of time and decision cycles spent in that impasse are recorded and stored for the rule. Rules are also flagged if a duplicate is not detected or if an impasse is not generated. 
+
 This feature is not yet implemented.
 
-### Options that Prevent Rules with Possible Correctness Issues from forming
+### Preventing Possible Correctness Issues
 
-####allow-local-negations
+#### allow-local-negations
 
 The option `allow-local-negations` control whether or not chunks can be created that are derived from rules that check local WMEs in the substate don't exist. Chunking through local negations can result in overgeneral chunks, but disabling this ability will reduce the number of chunks formed. The default is to enable chunking through local negations.
 
 If chunking through local negations is disabled, to see when chunks are discarded (and why), set `watch --learning print` (see [watch](cmd_watch) command).
 
 The following commands are not yet enabled.  Soar will currently allow all of these situations.
-```
+
 #### allow-missing-osk
 Used operator selection rules to choose operator
 #### allow-opaque
@@ -79,7 +98,7 @@ Used knowledge from opaque knowledge retrieval
 Used operators selected probabilistically
 #### allow-conflated-reasoning
 Tests a WME that has multiple reasons it exists
-```
+
 ### Other Settings that Control WHEN Rules are Learned
 
 #### max-chunks
@@ -89,10 +108,11 @@ The `max-chunks` command is used to limit the maximum number of chunks that may 
 The chunking process will end after max-chunks chunks have been created, even if there are more results that have not been backtraced through to create chunks, and Soar will proceed to the next phase. A warning message is printed to notify the user that the limit has been reached.
 
 This limit is included in Soar to prevent getting stuck in an infinite loop during the chunking process. This could conceivably happen because newly-built chunks may match immediately and are fired immediately when this happens; this can in turn lead to additional chunks being formed, etc. 
+
 Important note:
 
 If you see this warning, something is seriously wrong; Soar will be unable to guarantee consistency of its internal structures. You should not continue execution of the Soar program in this situation; stop and determine whether your program needs to build more chunks or whether you've discovered a bug (in your program or in Soar itself).
-i
+
 #### max-dupes
 
 The `max-dupes` command is used to limit the maximum number of duplicate chunks that can form from a particular rule in a single decision cycle. The initial value of this variable is 3; allowable settings are any integer greater than 0.  Note that this limit is per-rule, per-state.  With the default value, each rule can match three times in a sub-state and create two duplicate, reject rules before Soar will stop attempting to create new rules based on that rule.  The limit is reset the next decision cycle.
@@ -106,7 +126,7 @@ This limit is included in Soar to prevent slowing down when multiple matches of 
 The option `add-osk` control whether or not operator selection knowledge is backtraced through when creating justifications and chunks.  When this option is disabled, only requirement preferences (requires and prohibits) will be added backtraced through.  When this option is enabled, relevant desirability prefs (better, best, worse, worst, indifferent) will also be added, producing more specific and possibly correct chunks. This feature is still experimental, so the default is to not include operator selection knowledge.
 
 The following commands are not yet enabled.  Soar will always use the EBC mechanisms listed below.
-```
+
 #### variablize-identity
 Variablize symbols based on identity analysis
 #### variablize-rhs-funcs
@@ -120,7 +140,7 @@ Merge redundant conditions
 #### user-singletons
 Unify identities using domain-specific singletons
 
-```
+
 ### Other Options
 
 #### Naming Style
@@ -146,7 +166,12 @@ Note that when using the rule-based naming format, a chunk based on another chun
 `chunk-x3*apply-rule*42-2`.
 
 ### Default Aliases
-`cs`   -->  `chunk --stats`
+```
+learn    chunk
+cs       chunk --stats
+```
 
 ### See Also
-[explain](cmd_explain) [trace](cmd_trace) [visualize](cmd_visualize)
+[explain](cmd_explain) 
+[trace](cmd_trace) 
+[visualize](cmd_visualize)

@@ -38,6 +38,7 @@ production optimize-attribute [symbol [n]]
 ------------------------------------------------------------------
 production watch              [--disable --enable] <prod-name>
 ------------------------------------------------------------------
+
 For a detailed explanation of sub-commands:    help production
 ```
 ### Summary Screen
@@ -316,7 +317,7 @@ The memory-usage command is used to find the productions that are using the most
 
 As a rule of thumb, numbers less than 100 mean that the production is using a small amount of memory, numbers above 1000 mean that the production is using a large amount of memory, and numbers above 10,000 mean that the production is using a **very** large amount of memory.
 
-## optimize-multi-attribute
+## optimize-attribute
 
 Declare a symbol to be multi-attributed so that conditions in productions that test that attribute are re-ordered so that the rule can be matched more efficiently.
 
@@ -390,7 +391,7 @@ production-find            production find
 firing-counts              production firing-counts           
 matches                    production matches
 memories                   production memory-usage
-multi-attributes           production optimize-multi-attribute
+multi-attributes           production optimize-attribute
 pw                         production watch                   
 pwatch                     production watch                   
 ```

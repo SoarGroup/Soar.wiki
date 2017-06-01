@@ -2,7 +2,7 @@
 
 Contains commands that provide access to Soar's internals.  Most users will not need to access these commands.
 
-### Synopsis
+#### Synopsis
 ```
 ======================================================================
                      Debug Commands and Settings
@@ -13,9 +13,7 @@ port                                             Prints listening port
 time <command> [args]           Executes command and prints time spent
 ```
 
-### Sub-Commands
-
-#### allocate
+#### debug allocate
 
 ```
 debug allocate [pool blocks]
@@ -31,15 +29,15 @@ Issuing the command with part of a pool's name and a positive integer will alloc
 
 Memory pool block size in this context is approximately 32 kilobytes, the exact size determined during agent initialization.
 
-### internal-symbols
+### debug internal-symbols
 
 The `internal-symbols` command prints information about the Soar symbol table. Such information is typically only useful for users attempting to debug Soar by locating memory leaks or examining I/O structure.
 
-### port 
+### debug port 
 
 The `port` command prints the port the kernel instance is listening on.
 
-### time
+### debug time
 
 ```
 debug time command [arguments]
