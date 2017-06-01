@@ -1,8 +1,8 @@
 ## wm
 
-Commands and settings related to working memory and working memory activation. There are four sub-commands: add, remove, activation and watch.
+Commands and settings related to working memory and working memory activation.  There are four sub-commands:  `add`, `remove`, `activation`, and `watch`.
 
-## Synopsis
+#### Synopsis
 
 ```
 =========================================================
@@ -32,14 +32,14 @@ wm watch        [--list-filter ] [--type <t>]
                             <t> = [adds | removes | both]
 ---------------------------------------------------------
 ```
-### WM Sub-Commands
 
-### activation
+### wm activation
 
 The `wm activation` command changes the behavior of and displays information about working memory activation.
 
-To get the activation of individual WMEs, use `print -i`.
-To get the reference history of an individual WME, use `wm activation -h|--history `<`timetag`>. For example:
+To get the activation of individual WMEs, use `print -i`. 
+To get the reference history of an individual WME, use 
+`wm activation -h|--history `<`timetag`>. For example:
 
 ```
 print --internal s1
@@ -78,7 +78,7 @@ considering WME for decay @ d1019615
 
 This shows the last 60 references (of 5999999 in total, where the first occurred at decision cycle 1). For each reference, it says how many references occurred in the cycle (such as 6 at decision 1000000, which was one cycle ago at the time of executing this command). Note that references during the current cycle will not be reflected in this command (or computed activation value) until the end of output phase. If `forgetting` is `on`, this command will also display the cycle during which the WME will be considered for decay. Even if the WME is not referenced until then, this is not necessarily the cycle at which the WME will be forgotten. However, it is guaranteed that the WME will not be forgotten before this cycle.
 
-#### Activation Options
+#### Options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -88,7 +88,7 @@ This shows the last 60 references (of 5999999 in total, where the first occurred
 | `-t, --timers` | Print timer summary or specific timer |
 | `-h, --history` | Print reference history of a WME |
 
-#### Activation Parameters
+#### Parameters:
 
 The `activation` command uses the `--get|--set <parameter> <value>` convention rather than individual switches for each parameter. Running `wm activation` without any switches displays a summary of the parameter settings.
 
@@ -115,9 +115,10 @@ With the current default parameter values, this will incur about 1.04MB of memor
 
 If `forget-wme` is `lti` and `forgetting` is `on`, only those WMEs whose id is a long-term identifier **at the decision of forgetting** will be removed from working memory. If, for instance, the id is stored to semantic memory after the decision of forgetting, the WME will not be removed till some time after the next WME reference (such as testing/creation by a rule).
 
-#### Activation Statistics
+#### Statistics
 
-Working memory activation tracks statistics over the lifetime of the agent. These can be accessed using `wm activation --stats <statistic>`. Running `wm activation --stats` without a statistic will list the values of all statistics. Unlike timers, statistics will always be updated.
+Working memory activation tracks statistics over the lifetime of the agent. These can be accessed using 
+`wm activation --stats <statistic>`.  Running `wm activation --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated.
 
 Available statistics are:
 
@@ -125,7 +126,7 @@ Available statistics are:
 |:---------|:----------|:----------------|
 | `forgotten-wmes` | Forgotten WMEs | Number of WMEs removed from working memory due to forgetting |
 
-#### Activation Timers
+#### Timers
 
 Working memory activation also has a set of internal timers that record the durations of certain operations. Because fine-grained timing can incur runtime costs, working memory activation timers are off by default. Timers of different levels of detail can be turned on by issuing `wm activation --set timers <level>`, where the levels can be `off` or `one`, `one` being most detailed and resulting in all timers being turned on. Note that none of the working memory activation statistics nor timing information is reported by the `stats` command.
 
@@ -140,7 +141,7 @@ Timer Levels:
 
 ***
 
-### add
+### wm add
 
 Manually add an element to working memory.
 
@@ -148,7 +149,7 @@ Manually add an element to working memory.
 wm add id [^]attribute value [+]
 ```
 
-#### Add Options
+#### Options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -158,15 +159,15 @@ wm add id [^]attribute value [+]
 | `value` | Value can be any soar symbol. Use `*` to have Soar create a new identifier. |
 | `+`  | If the optional preference is specified, its value must be `+` (acceptable). |
 
-#### Add Description
+#### Description
 
-Manually add an element to working memory. wm add is often used by an input function to update Soar's information about the state of the external world.
+Manually add an element to working memory. `wm add` is often used by an input function to update Soar's information about the state of the external world.
 
-wm add adds a new wme with the given id, attribute, value and optional preference. The given id must be an existing identifier. The attribute and value fields can be any Soar symbol. If `*` is given in the attribute or value field, Soar creates a new identifier (symbol) for that field. If the preference is given, it can only have the value `+` to indicate that an acceptable preference should be created for this wme.
+`wm add` adds a new wme with the given id, attribute, value and optional preference. The given id must be an existing identifier. The attribute and value fields can be any Soar symbol. If `*` is given in the attribute or value field, Soar creates a new identifier (symbol) for that field. If the preference is given, it can only have the value `+` to indicate that an acceptable preference should be created for this WME.
 
 Note that because the id must already exist in working memory, the WME that you are adding will be attached (directly or indirectly) to the top-level state. As with other WME's, any WME added via a call to add-wme will automatically be removed from working memory once it is no longer attached to the top-level state.
 
-#### Add Examples
+#### Examples
 
 This example adds the attribute/value pair `^message-status received` to the identifier (symbol) S1:
 
@@ -182,18 +183,18 @@ wm add Z2 message * +
 
 #### Warnings
 
-Be careful how you use this command. It may have weird side effects (possibly even including system crashes). For example, the chunker can't backtrace through wmes created via wm add nor will such wmes ever be removed thru Soar's garbage collection. Manually removing context/impasse wmes may have unexpected side effects.
+Be careful how you use this command. It may have weird side effects (possibly even including system crashes). For example, the chunking mechanism can't backtrace through WMEs created via `wm add` nor will such WMEs ever be removed through Soar's garbage collection. Manually removing context/impasse WMEs may have unexpected side effects.
 
 ***
 
-### remove
+### wm remove
 
 Manually remove an element from working memory.
 
 ```
 wm remove timetag
 ```
-#### Remove Options
+#### Options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -207,22 +208,22 @@ Beware of weird side effects, including system crashes.
 
 #### Warnings
 
-`wm remove` should never be called from the RHS: if you try to match a wme on the LHS of a production, and then remove the matched wme on the RHS, Soar will crash.
+`wm remove` should never be called from the RHS of a production: if you try to match a WME on the LHS of a production, and then remove the matched WME on the RHS, Soar will crash.
 
-If used other than by input and output functions interfaced with Soar, this command may have weird side effects (possibly even including system crashes). Removing input wmes or context/impasse wmes may have unexpected side effects. You've been warned.
+If used other than by input and output functions interfaced with Soar, this command may have weird side effects (possibly even including system crashes). Removing input WMEs or context/impasse WMEs may have unexpected side effects. You've been warned.
 
 ***
 
-### watch
+### wm watch
 
-Print information about wmes matching a certain pattern as they are added and removed.
+Print information about WMEs matching a certain pattern as they are added and removed.
 
 ```
 wm watch -[a|r]  -t <type>  >pattern>
 wm watch -[l|R] [-t <type>]
 ```
 
-#### Watch Options
+#### Options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -232,7 +233,7 @@ wm watch -[l|R] [-t <type>]
 | `-R, --reset-filter` | Delete all filters of this type. Does not use pattern arg.          |
 | `-t, --type`       | Follow with a type of wme filter, see below.                        |
 
-#### Watch Patterns
+#### Watch Patterns:
 
 The pattern is an id-attribute-value triplet:
 
@@ -240,7 +241,7 @@ The pattern is an id-attribute-value triplet:
 id attribute value
 ```
 
-Note that `*` can be used in place of the id, attribute or value as a wildcard that maches any string. Note that braces are not used anymore.
+Note that `*` can be used in place of the id, attribute or value as a wildcard that matches any string. Note that braces are not used anymore.
 
 #### Watch Types
 
@@ -254,11 +255,12 @@ When using the -t flag, it must be followed by one of the following:
 
 When issuing a `-R` or `-l`, the `-t` flag is optional. Its absence is equivalent to `-t both`.
 
-#### Watch Description
+#### Description
 
-This commands allows users to improve state tracing by issuing filter-options that are applied when watching wmes. Users can selectively define which `object-attribute-value` triplets are monitored and whether they are monitored for addition, removal or both, as they go in and out of working memory.
+This commands allows users to improve state tracing by issuing filter-options that are applied when watching WMEs. Users can selectively define which 
+`object-attribute-value` triplets are monitored and whether they are monitored for addition, removal or both, as they go in and out of working memory. 
 
-#### Watch Examples
+#### Examples
 
 Users can watch an `attribute` of a particular object (as long as that object already exists):
 
@@ -266,8 +268,7 @@ Users can watch an `attribute` of a particular object (as long as that object al
 soar> wm watch --add-filter -t both D1 speed *
 ```
 
-or print WMEs that retract in a specific state (provided the `state` already
-exists):
+or print WMEs that retract in a specific state (provided the `state` already exists):
 
 ```
 soar> wm watch --add-filter -t removes S3 * *
@@ -283,13 +284,14 @@ soar> wm watch --add-filter -t both * ontop *
 
 ### Default Aliases
 ```
-aw            wm add
 add-wme       wm add
-rw            wm remove
+aw            wm add
 remove-wme    wm remove
-wma           wm activation
+rw            wm remove
 watch-wmes    wm watch
+wma           wm activation
 ```
 ### See Also
 
-[print](cmd_print) [trace](cmd_trace)
+[print](cmd_print) 
+[trace](cmd_trace)

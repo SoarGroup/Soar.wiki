@@ -34,6 +34,13 @@ base-decay                                          0.5
 base-update-policy                               stable
 base-incremental-threshes                            10
 thresh                                              100
+---------- Experimental Spreading Activation ----------
+spreading                                           off
+spreading-limit                                     300
+spreading-depth-limit                                10
+spreading-baseline                               0.0001
+spreading-continue-probability                      0.9
+spreading-loop-avoidance                            off
 ------------- Database Optimization Settings ----------
 lazy-commit                                          on
 optimization                                performance
@@ -109,8 +116,6 @@ The command `trace --smem` displays additional trace information for semantic me
 Due to the large number of parameters, the `smem` command uses the 
 `--get|--set <parameter> <value>` convention rather than individual switches for each parameter.  Running `smem` without any switches displays a summary of the parameter settings.
 
-#### Main Parameters:
-
 | **Parameter** | **Description** | **Possible values** | **Default** |
 |:--------------|:----------------|:--------------------|:------------|
 | `append`      | Controls whether database is overwritten or appended when opening or re-initializing | `on`, `off`         | `off`       |
@@ -118,15 +123,14 @@ Due to the large number of parameters, the `smem` command uses the
 | `learning`    | Semantic memory enabled | `on`, `off`         | `off`       |
 | `path`        |  Location of database file | _empty_, _some path_ | _empty_     |
 
-The `learning` parameter turns the episodic memory module on or off. When `learning` is set to `off`, no new episodes are encoded and no commands put on the epmem link are processed. This is the same as using the enable and disable commands.
+The `learning` parameter turns the semantic memory module on or off. This is the same as using the enable and disable commands.
 
 The `path` parameter specifies the file system path the database is stored in. When `path` is set to a valid file system path and database mode is set to file, then the SQLite database is written to that path.
 
-The append parameter will determine whether all existing facts stored in a database on disk will be erased when semantic memory loads. Note that this affects semantic memory re-initialization also, i.e. if the append setting is off, all semantic facts stored to disk will be lost when an init-soar is performed. For semantic memory, append mode is by default on.
+The `append` parameter will determine whether all existing facts stored in a database on disk will be erased when semantic memory loads. Note that this affects semantic memory re-initialization also, i.e. if the append setting is off, all semantic facts stored to disk will be lost when a `soar init` is performed. For semantic memory,
+`append` mode is by default on.
 
-Note that changes to database, path and append will not have an effect until the database is used after an initialization. This happens either shortly after launch (on first use) or after a database initialization command is issued.  To switch databases or database storage types while running, set your new parameters and then perform an `smem --init` command.
-
-The `smem --backup` command can be used to make a copy of the current state of the database, whether in memory or on disk. This command will commit all outstanding changes before initiating the copy.
+Note that changes to database, `path` and `append` will not have an effect until the database is used after an initialization.  This happens either shortly after launch (on first use) or after a database initialization command is issued.  To switch databases or database storage types while running, set your new parameters and then perform an `smem --init` command.
 
 
 #### Activation Parameters:
@@ -138,8 +142,9 @@ The `smem --backup` command can be used to make a copy of the current state of t
 | base-update-policy | Sets the policy for re-computing base-level activation | `stable`, `naive`, `incremental` | `stable`    |
 | base-incremental-threshes | Sets time deltas after which base-level activation is re-computed for old memories | 1, 2, 3, ...        | 10          |
 | thresh      | Threshold for activation locality | 0, 1, ...           | 100         |
+| base-inhibition | Sets whether or not base-level activation has a short-term inhibition factor. | `on`, `off`         | `off`        |
 
-If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set.
+If `activation-mode` is `base-level`, three parameters control bias values. The `base-decay` parameter sets the free decay parameter in the base-level model. Note that we do implement the (Petrov, 2006) approximation, with a history size set as a compile-time parameter (default=10). The `base-update-policy` sets the frequency with which activation is recomputed. The default, `stable`, only recomputes activation when a memory is referenced (through storage or retrieval). The `naive` setting will update the entire candidate set of memories (defined as those that match the most constraining cue WME) during a retrieval, which has severe performance detriment and should be used for experimentation or those agents that require high-fidelity retrievals. The `incremental` policy updates a constant number of memories, those with last-access ages defined by the `base-incremental-threshes` set. The `base-inhibition` parameter switches an additional prohibition factor `on` or `off`.
 
 #### Performance Parameters:
 | **Parameter** | **Description** | **Possible values** | **Default** |
@@ -279,6 +284,22 @@ When the activation-mode of a semantic store is set to base-level, some history 
         smem --history @34
 ```
 In the event that semantic memory is not using base-level activation, `history` will mimic `print`.
+
+### Experimental Spreading Activation
+| **Parameter** | **Description** | **Possible values** | **Default** |
+|:--------------|:----------------|:--------------------|:------------|
+| spreading      | Controls whether spreading activation is on or off. | `on`, `off`         | `off`       |
+| spreading-limit    | Limits amount of spread from any LTI | 0, 1, ...    | 300    |
+| spreading-depth-limit    | Limits depth of spread from any LTI | 0, 1, ..., 10         | 10       |
+| spreading-baseline        |  Gives minimum to spread values. | 0, ..., 1 | 0.0001     |
+| spreading-continue-probability        |  Gives 1 - (decay factor of spread with distance) | 0, ..., 1 | 0.9     |
+| spreading-loop-avoidance        |  Controls whether spread traversal avoids self-loops | `on`, `off` | `off`     |
+
+Spreading activation has been added as an additional mechanism for ranking LTIs in response to a query. Spreading activation is only compatible with base-level activation. `activation-mode` must be set to `base-level` in order to also use spreading. They are additive. Spreading activation serves to rank LTIs that are connected to those currently instanced in Working Memory more highly than those which are unconnected. Note that spreading should be turned on before running an agent. Also, be warned that an agent which loads a database with spreading activation active at the time of back-up currently has undefined behavior and will likely crash as spreading activation currently maintains state in the database.
+
+Spreading activation introduces additional parameters. `spreading-limit` is an absolute cap on the number of LTIs that can receive spread from a given instanced LTI. `spreading-depth-limit` is an absolute cap on the depth to which a Working Memory instance of some LTI can spread into the SMem network. `spreading-baseline` provides a minimum amount of spread that an element can receive. `spreading-continue-probability` sets the amount of spread that is passed on with greater depth. (It can also be thought of as 1-decay where decay is the loss of spread magnitude with depth.) `spreading-loop-avoidance` is a boolean parameter which controls whether or not any given spread traversal can loop back onto itself.
+
+Note that the default settings here are not necessarily appropriate for your application. For many applications, simply changing the structure of the network can yield wildly different query results even with the same spreading parameters.
 
 ### See Also
 

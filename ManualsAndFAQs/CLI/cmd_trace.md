@@ -2,7 +2,7 @@
 
 Control the run-time tracing of Soar.
 
-### Synopsis
+#### Synopsis
 
 ```
 ============================================================
@@ -37,7 +37,6 @@ Working memory activation and forgetting                 off     -a
 WME Detail Level                                        none     -n, -t, -f
 ```
 
-
 ### Trace Levels
 ```
 trace 0-5
@@ -55,7 +54,7 @@ Use of the `--level` (`-l`) flag is optional but recommended.
 
 It is important to note that trace level `0` turns off ALL trace options, including backtracing, indifferent selection and learning. However, the other trace levels do not change these settings. That is, if any of these settings is changed from its default, it will retain its new setting until it is either explicitly changed again or the trace level is set to `0`.
 
-### Specific Trace Settings
+### Options
 ```
 trace [options]
 ```
@@ -76,8 +75,7 @@ trace [options]
 | `-s, --smem`    | `remove` (optional)    | Print log of semantic memory storage events |
 | `-w, --wmes`    | `remove` (optional)    | Controls the printing of working memory elements that are added and deleted as productions are fired and retracted. |
 | `-a, --wma`     | `remove` (optional)    | Print log of working memory activation events  |
-
-#### Options
+| `-A, --assertions` | `remove` (optional)    | Print assertions of rule instantiations and the preferences they generate. |
 
 When appropriate, a specific option may be turned off using the `remove` argument. This argument has a numeric alias; you can use `0` for `remove`. A mix of formats is acceptable, even in the same command line.
 
@@ -119,7 +117,7 @@ As Soar is running, it may create justifications and chunks which are added to p
 
 ### Description
 
-The trace command controls the amount of information that is printed out as Soar runs. The basic functionality of this command is to trace various _levels_ of information about Soar's internal workings.  The higher the _level_, the more information is printed as Soar runs. At the lowest setting, `0` (`--none`), nothing is printed. The levels are cumulative, so that each successive level prints the information from the previous level as well as some additional information. The default setting for the _level_ is `1`, (`--decisions`).
+The `trace` command controls the amount of information that is printed out as Soar runs. The basic functionality of this command is to trace various _levels_ of information about Soar's internal workings. The higher the _level_, the  more information is printed as Soar runs. At the lowest setting, `0` (`--none`), nothing is printed. The levels are cumulative, so that each successive level prints the information from the previous level as well as some additional information. The default setting for the _level_ is `1`, (`--decisions`).
 
 The numerical arguments _inclusively_ turn on all levels up to the number specified. To use numerical arguments to turn off a level, specify a number which is less than the level to be turned off. For instance, to turn off tracing of productions, specify `--level 2` (or 1 or 0). Numerical arguments are provided for shorthand convenience. For more detailed control over the trace settings, the named arguments should be used.
 
@@ -167,7 +165,7 @@ trace --decisions --phases --productions
 trace -d -p -P
 ```
 
-Individual options can be changed as well. To turn on printing of decisions and wmes, but not phases and productions, do any one of the following (not all possibilities listed):
+Individual options can be changed as well. To turn on printing of decisions and WMEs, but not phases and productions, do any one of the following (not all possibilities listed):
 
 ```
 trace --level 1 --wmes
@@ -178,7 +176,7 @@ trace -w --decisions
 trace -w -d
 ```
 
-To turn on printing of decisions, productions and wmes, and turns phases off, do any one of the following (not all possibilities listed):
+To turn on printing of decisions, productions and WMEs, and turns phases off, do any one of the following (not all possibilities listed):
 
 ```
 trace --level 4 --phases remove
@@ -194,7 +192,7 @@ trace -l 1 -u
 trace -d -u
 ```
 
-To trace decisions, phases and all productions _except_ user productions and justifications, and to see full wmes, do any one of the following (not all possibilities listed):
+To trace decisions, phases and all productions _except_ user productions and justifications, and to see full WMEs, do any one of the following (not all possibilities listed):
 
 ```
 trace --decisions --phases --productions --user remove --justifications remove --fullwmes
@@ -204,10 +202,16 @@ trace -f -l 3 -u 0 -j 0
 
 ### Default Aliases
 ```
+v           trace -A
 w           trace
 watch       trace
 ```
 
 ### See Also
 
-[epmem](cmd_epmem) [production](cmd_production) [output] (cmd_output) [print](cmd_print) [run](cmd_run) [wm](cmd_wm)
+[epmem](cmd_epmem) 
+[production](cmd_production) 
+[output] (cmd_output) 
+[print](cmd_print) 
+[run](cmd_run) 
+[wm](cmd_wm)

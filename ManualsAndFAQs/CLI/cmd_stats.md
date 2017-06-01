@@ -2,15 +2,11 @@
 
 Print information on Soar's runtime statistics.
 
-### Synopsis
+#### Synopsis
 
 ```
 stats [options]
 ```
-
-#### Default Aliases
-
-- `st`
 
 ### Options
 
@@ -28,9 +24,7 @@ stats [options]
 | `-C, --cycle-csv` | print out collected per-cycle maximum statistics saved by `--track` in comma-separated form |
 | `-S, --sort N` | sort the tracked cycle stats by column number `N`, see table below |
 
-#### Tracked Cycle Stats Columns
-
-For use with `--sort` option. **Negative values sorts descending.**
+#### --sort parameters:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -105,7 +99,12 @@ Save per-cycle stats to file `stats.csv`
 ctf stats.csv stats --cycle-csv
 ```
 
+#### Default Aliases
+
+st       stats
+
 ### See Also
 
-[timers](cmd_timers) [init-soar](cmd_init_soar)
+[timers](cmd_timers) 
+[init-soar](cmd_init_soar)
 [command-to-file](cmd_command_to_file)

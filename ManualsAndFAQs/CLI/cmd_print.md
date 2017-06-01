@@ -2,7 +2,7 @@
 
 Print items in working memory or production memory.
 
-### Synopsis
+#### Synopsis
 
 ```
 print [options] [production_name]
@@ -11,9 +11,7 @@ print [--gds --stack]
 ```
 ### Options
 
-#### Printing items in production memory
-
-##### What productions to print:
+#### Production printing options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -26,7 +24,7 @@ print [--gds --stack]
 | `-u, --user` | print the names of all user productions currently loaded |
 | `production_name` | print the production named `production-name`        |
 
-##### How to print the productions:
+#### Production print formatting:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -35,7 +33,7 @@ print [--gds --stack]
 | `-i, --internal` | items should be printed in their internal form. For productions, this means leaving conditions in their reordered (rete net) form. |
 | `-n, --name` | When printing productions, print only the name and not the whole production. This is the default when printing any category of productions, as opposed to a named production. |
 
-#### Printing items in working memory
+#### Working memory printing options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -48,7 +46,7 @@ print [--gds --stack]
 | `pattern`       | print the object whose working memory elements matching the given `pattern`. See Description for more information on printing objects matching a specific `pattern`. |
 | `timetag`       | print the object in working memory with the given `timetag`                                                                       |
 
-#### Printing the current subgoal stack
+#### Subgoal stack printing options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
@@ -56,9 +54,9 @@ print [--gds --stack]
 | `-o, --operators` | When printing the stack, print only _operators_.                                                          |
 | `-S, --states` | When printing the stack, print only _states_.                                                             |
 
-#### Printing the Goal Dependency Set
+#### Printing the Goal Dependency Set:
 
-```print --gds```
+`print --gds`
 
 The Goal Dependency Set (GDS) is described in an appendix of the Soar manual. This command is a debugging command for examining the GDS for each goal in the stack. First it steps through all the working memory elements in the rete, looking for any that are included in _any_ goal dependency set, and prints each one. Then it also lists each goal in the stack and prints the wmes in the goal dependency set for that particular goal. This command is useful when trying to determine why subgoals are disappearing unexpectedly: often something has changed in the goal dependency set, causing a subgoal to be regenerated prior to producing a result.
 
@@ -117,13 +115,18 @@ print s1 --depth 2 --tree
 (S1 ^superstate nil)
 (S1 ^type state)
 ```
-#### Default Aliases
-- `p`
-- `pc`       -> `print --chunks`
-- `ps`       -> `print --stack`
-- `wmes`     -> `print --internal`
-- `varprint` -> `print --varprint --depth 100`
-- `gds`      -> `print --gds`
+
+### Default Aliases
+
+p              print
+pc             print --chunks
+ps             print --stack
+wmes           print --depth 0 --internal
+varprint       print --varprint --depth 100
+gds_print      print --gds
+
 ### See Also
 
-[output](cmd_output) [trace](cmd_trace) [wm](cmd_wm)
+[output](cmd_output) 
+[trace](cmd_trace) 
+[wm](cmd_wm)

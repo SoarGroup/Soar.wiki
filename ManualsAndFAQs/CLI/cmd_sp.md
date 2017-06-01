@@ -2,7 +2,7 @@
 
 Define a Soar production.
 
-### Synopsis
+#### Synopsis
 
 ```
 sp {production_body}
@@ -16,7 +16,8 @@ sp {production_body}
 
 ### Description
 
-The sp command creates a new production and loads it into production memory. `production_body` is a single argument parsed by the Soar kernel, so it should be enclosed in curly braces to avoid being parsed by other scripting languages that might be in the same process. The overall syntax of a rule is as follows:
+The `sp` command creates a new production and loads it into production memory. 
+`production_body` is a single argument parsed by the Soar kernel, so it should be enclosed in curly braces to avoid being parsed by other scripting languages that might be in the same process. The overall syntax of a rule is as follows:
 
 ```
   name
@@ -27,15 +28,15 @@ The sp command creates a new production and loads it into production memory. `pr
       RHS
 ```
 
-The first element of a rule is its name. Conventions for names are given in the Soar Users Manual. If given, the documentation-string must be enclosed in double quotes. Optional flags define the type of rule and the form of support its right-hand side assertions will receive. The specific flags are listed in a separate section below. The LHS defines the left-hand side of the production and specifies the conditions under which the rule can be fired. Its syntax is given in detail in a subsequent section. The --> symbol serves to separate the LHS and RHS portions. The RHS defines the right-hand side of the production and specifies the assertions to be made and the actions to be performed when the rule fires. The syntax of the allowable right-hand side actions are given in a later section. The Soar Users Manual gives an elaborate discussion of the design and coding of productions. Please see that reference for tutorial information about productions.
+The first element of a rule is its name. If given, the documentation-string must be enclosed in double quotes. Optional flags define the type of rule and the form of support its right-hand side assertions will receive. The specific flags are listed in a separate section below. The LHS defines the left-hand side of the production and specifies the conditions under which the rule can be fired. Its syntax is given in detail in a subsequent section. The --> symbol serves to separate the LHS and RHS portions. The RHS defines the right-hand side of the production and specifies the assertions to be made and the actions to be performed when the rule fires. The syntax of the allowable right-hand side actions are given in a later section. (See the _Syntax of Soar Programs_ chapter of the manual for naming conventions and discussion of the design and coding of productions.)
 
 If the name of the new production is the same as an existing one, the old production will be overwritten (excised).
 
-Rules matching the following requirement are flagged upon being created/sourced: a rule is a Soar-RL rule if and only if its right hand side (RHS) consists of a single numeric preference and it is not a template rule (see FLAGs below). This format exists to ease technical requirements of identifying/updating Soar-RL rules, as well as to make it easy for the agent programmer to add/maintain RL capabilities within an agent. See the Soar-RL Manual for further details.
+Rules matching the following requirement are flagged upon being created/sourced: a rule is a Soar-RL rule if and only if its right hand side (RHS) consists of a single numeric preference and it is not a template rule (see FLAGs below). This format exists to ease technical requirements of identifying/updating Soar-RL rules, as well as to make it easy for the agent programmer to add/maintain RL capabilities within an agent. (See the _Reinforcement Learning_ chapter of the manual for further details.)
 
-#### RULE FLAGS
+### Rule Flags
 
-The optional FLAGs are given below. Note that these switches are preceeded by a colon instead of a dash -- this is a Soar parser convention.
+The optional flags are given below. Note that these switches are preceded by a colon instead of a dash -- this is a Soar parser convention.
 
 ```
 :o-support      specifies that all the RHS actions are to be given
@@ -77,4 +78,6 @@ sp {blocks*create-problem-space
 
 ### See Also
 
-[production excise](cmd_production) [learn](cmd_learn) [trace](cmd_trace)
+[production excise](cmd_production) 
+[learn](cmd_learn) 
+[trace](cmd_trace)

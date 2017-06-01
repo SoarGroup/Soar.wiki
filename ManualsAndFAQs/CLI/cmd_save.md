@@ -2,7 +2,7 @@
 
 Saves chunks, rete networks and percept streams.
 
-### Synopsis
+#### Synopsis
 
 ```
 ======================================================
@@ -21,8 +21,6 @@ save rete-network                    --save <filename>
 For a detailed explanation of sub-commands:  help save
 ```
 
-### Sub-Commands
-
 ### save chunks
 
 The `save chunks` command will write all chunks in memory to disk. This command creates a standard `.soar` text file.  
@@ -35,7 +33,7 @@ Note that justifications cannot be present when saving the Rete net. Issuing a [
 
 If the filename contains a suffix of `.Z`, then the file is compressed automatically when it is saved and uncompressed when it is loaded. Compressed files may not be portable to another platform if that platform does not support the same uncompress utility.
 
-#### Usage
+#### Usage:
 ```
 save rete-network -s <filename>
 ```
@@ -64,11 +62,11 @@ save percepts -c
 
 ### Default Aliases
 ```
-save rete-network   rete-net
-save rete-network   rn
-save percepts       capture-input
+capture-input        save percepts
 ```
 
 ### See Also
 
-[production](cmd_production) [soar](cmd_soar) [load](cmd_load)
+[production](cmd_production) 
+[soar](cmd_soar) 
+[load](cmd_load)

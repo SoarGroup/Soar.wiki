@@ -62,7 +62,7 @@ Use 'explain chunk [ <chunk-name> | id ]' to discuss the formation of that chunk
 Use 'explain ?' to learn more about explain's sub-command and settings.
 ```
 
-### Explaining a chunk
+### explain chunk
 
 This starts the process.
 
@@ -98,9 +98,9 @@ sp {chunk*apply*move-gripper-above*pass*top-state*OpNoChange*t6-1
 2:    (<g2> ^destination <c1> +)                           ([165] ^destination [161] +)
 }
 ```
-### Explaining the Initial Formation of the Chunk
+### explain formation
 
-`explain formation` provides an explanation of the initial rule that fired which created a result. This is what is called the 'base instantiation' and is what led to the chunk being learned.  Other rules may also be base instantiations if they previously created children of the base instantiation's results.  They also will be listed in the intial formation output.
+`explain formation` provides an explanation of the initial rule that fired which created a result. This is what is called the 'base instantiation' and is what led to the chunk being learned. Other rules may also be base instantiations if they previously created children of the base instantiation's results. They also will be listed in the initial formation output.
 
 ```
 soar % explain formation
@@ -134,7 +134,7 @@ This chunk summarizes the problem-solving involved in the following 5 rule firin
    i 30 (pick-up*propose*move-gripper-above)
    i 31 (apply*move-gripper-above*pass*top-state)
 ```
-### Explaining an Instantiation
+### explain instantiation
 
 This is probably one of the most common things you will do while using the explainer.  You are essentially browsing the instantiation graph one rule at a time.
 
@@ -160,7 +160,7 @@ Explanation trace of instantiation # 30            (match of rule pick-up*propos
 2:    (<op1> ^name move-gripper-above +)           ([158] ^name move-gripper-above +)
 3:    (<op1> ^destination <mblock> +)              ([158] ^destination [154] +)
 ```
-### Switching to the Working Memory Trace
+### explain explanation-trace and explain wm-trace
 
 In most cases, users spend most of their time browsing the explanation trace. This is where chunking learns most of the subtle relationships that you are likely to be debugging. But users will also need to examine the working memory trace to see the specific values matched.  
 
@@ -185,7 +185,7 @@ Working memory trace of instantiation # 30     (match of rule pick-up*propose*mo
 2:    (O9 ^name move-gripper-above) +
 3:    (O9 ^destination B3) +
 ```
-### Explaining Transitive Constraints
+### explain constraints
 
 This feature explains any constraints on the value of variables in the chunk that were required by the problem-solving that occurred in the substate. If these constraints were not met, the problem-solving would not have occurred.
 
@@ -193,7 +193,7 @@ Explanation-based chunking tracks constraints as they apply to identity sets rat
 
 This feature is not yet implemented. You can use `explain stats` to see if any transitive constraints were added to a particular chunk.
 
-### Explaining Identity Set Mappings
+### explain identity
 
 `explain identity` will show the mappings from variable identities to identity sets. If available, the variable in a chunk that an identity set maps to will also be displayed. (Requires a debug build because of efficiency cost.)
 
@@ -239,7 +239,7 @@ Instantiation 65:
   319 -> 492          | IdSet 20  | <t>       | New identity set
 ```
 
-### Printing statistics
+### explain stats
 
 `explain stats` prints statistics about the chunk being discussed.
 ```
