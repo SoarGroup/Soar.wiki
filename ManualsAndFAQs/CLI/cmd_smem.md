@@ -292,8 +292,8 @@ In the event that semantic memory is not using base-level activation, `history` 
 | spreading      | Controls whether spreading activation is on or off. | `on`, `off`         | `off`       |
 | spreading-limit    | Limits amount of spread from any LTI | 0, 1, ...    | 300    |
 | spreading-depth-limit    | Limits depth of spread from any LTI | 0, 1, ..., 10         | 10       |
-| spreading-baseline        |  Gives minimum to spread values. | 1 `>` _value_ `>` 0 | 0.0001     |
-| spreading-continue-probability        |  Gives 1 - (decay factor of spread with distance) | 1 `>` _value_ `>` 0 | 0.9     |
+| spreading-baseline        |  Gives minimum to spread values. | 0, ..., 1 | 0.0001     |
+| spreading-continue-probability        |  Gives 1 - (decay factor of spread with distance) | 0, ..., 1 | 0.9     |
 | spreading-loop-avoidance        |  Controls whether spread traversal avoids self-loops | `on`, `off` | `off`     |
 
 Spreading activation has been added as an additional mechanism for ranking LTIs in response to a query. Spreading activation is only compatible with base-level activation. `activation-mode` must be set to `base-level` in order to also use spreading. They are additive. Spreading activation serves to rank LTIs that are connected to those currently instanced in Working Memory more highly than those which are unconnected. Note that spreading should be turned on before running an agent. Also, be warned that an agent which loads a database with spreading activation active at the time of back-up currently has undefined behavior and will likely crash as spreading activation currently maintains state in the database.
