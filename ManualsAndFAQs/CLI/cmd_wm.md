@@ -38,7 +38,8 @@ wm watch        [--list-filter ] [--type <t>]
 The `wm activation` command changes the behavior of and displays information about working memory activation.
 
 To get the activation of individual WMEs, use `print -i`. 
-To get the reference history of an individual WME, use `wm activation -h|--history `<`timetag`>. For example:
+To get the reference history of an individual WME, use 
+`wm activation -h|--history `<`timetag`>. For example:
 
 ```
 print --internal s1
@@ -116,7 +117,8 @@ If `forget-wme` is `lti` and `forgetting` is `on`, only those WMEs whose id is a
 
 #### Statistics
 
-Working memory activation tracks statistics over the lifetime of the agent. These can be accessed using `wm activation --stats <statistic>`.  Running `wm activation --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated.
+Working memory activation tracks statistics over the lifetime of the agent. These can be accessed using 
+`wm activation --stats <statistic>`.  Running `wm activation --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated.
 
 Available statistics are:
 
@@ -255,7 +257,8 @@ When issuing a `-R` or `-l`, the `-t` flag is optional. Its absence is equivalen
 
 #### Description
 
-This commands allows users to improve state tracing by issuing filter-options that are applied when watching WMEs. Users can selectively define which `object-attribute-value` triplets are monitored and whether they are monitored for addition, removal or both, as they go in and out of working memory. 
+This commands allows users to improve state tracing by issuing filter-options that are applied when watching WMEs. Users can selectively define which 
+`object-attribute-value` triplets are monitored and whether they are monitored for addition, removal or both, as they go in and out of working memory. 
 
 #### Examples
 
