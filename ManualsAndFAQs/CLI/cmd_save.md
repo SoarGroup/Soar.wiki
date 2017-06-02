@@ -44,7 +44,7 @@ Store all incoming input wmes in a file for reloading later. Commands are record
 
 Note that this command seeds the random number generator and writes the seed to the capture file.
 
-#### Options
+#### Options:
 
 | **Option** | **Description** |
 |:-----------|:----------------|
