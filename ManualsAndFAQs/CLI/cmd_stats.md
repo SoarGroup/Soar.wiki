@@ -100,9 +100,9 @@ ctf stats.csv stats --cycle-csv
 ```
 
 #### Default Aliases
-
+```
 st       stats
-
+```
 ### See Also
 
 [timers](cmd_timers) 
