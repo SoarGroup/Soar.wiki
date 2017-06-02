@@ -67,7 +67,8 @@ The `interleave` parameter must always be equal to or smaller than the specified
 If Soar has been stopped due to a `halt` action, an [init-soar](cmd_init_soar) command must be issued before Soar can be restarted with the run command.
 
 ### Default Aliases
-
+```
 d             run -d 1
 e             run -e 1
 step          run -d 1
+```
