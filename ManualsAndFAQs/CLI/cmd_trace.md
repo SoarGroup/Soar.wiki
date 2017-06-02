@@ -211,7 +211,7 @@ watch       trace
 
 [epmem](cmd_epmem) 
 [production](cmd_production) 
-[output] (cmd_output) 
+[output](cmd_output) 
 [print](cmd_print) 
 [run](cmd_run) 
 [wm](cmd_wm)
