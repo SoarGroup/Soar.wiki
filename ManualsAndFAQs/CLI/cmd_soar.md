@@ -8,7 +8,6 @@ Commands and settings related to running Soar
 ====== Soar General Commands and Settings ======
 soar ?                                             Print this help listing
 soar init                                          Re-initializes Soar
-soar reset                                         Resets Soar completely
 soar stop [--self]                                 Stop Soar execution
 soar version                                       Print version number
 ----------------- Settings --------------------

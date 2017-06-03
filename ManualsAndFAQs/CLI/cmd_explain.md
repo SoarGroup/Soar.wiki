@@ -74,28 +74,28 @@ Now explaining chunk*apply*move-gripper-above*pass*top-state*OpNoChange*t6-1.
 - Note that future explain commands are now relative
   to the problem-solving that led to that chunk.
 
-Explanation Trace                                          Using variable identity IDs                       Shortest Path to Result Instantiation
+Explanation Trace                                     Using variable identity IDs                  Shortest Path to Result Instantiation
 
 sp {chunk*apply*move-gripper-above*pass*top-state*OpNoChange*t6-1
-1:    (<s1> ^top-state <s2>)                               ([140] ^top-state [162])
+1:    (<s1> ^top-state <s2>)                          ([140] ^top-state [162])
      -{
-2:    (<s1> ^operator <o*1>)                               ([140] ^operator [141])
-3:    (<o*1> ^name evaluate-operator)                      ([141] ^name evaluate-operator)
+2:    (<s1> ^operator <o*1>)                          ([140] ^operator [141])
+3:    (<o*1> ^name evaluate-operator)                 ([141] ^name evaluate-operator)
      }
-4:    (<s2> ^gripper <g1>)                                 ([162] ^gripper [156])                            i 30 -> i 31
-5:    (<g1> ^position up)                                  ([156] ^position up)                              i 30 -> i 31
-6:    (<g1> ^holding nothing)                              ([156] ^holding nothing)                          i 30 -> i 31
-7:    (<g1> ^above <t1>)                                   ([156] ^above [157])                              i 30 -> i 31
-8:    (<s2> ^io <i2>)                                      ([162] ^io [163])                                 i 31
-9:    (<i2> ^output-link <i1>)                             ([163] ^output-link [164])                        i 31
-10:   (<i1> ^gripper <g2>)                                 ([164] ^gripper [165])                            i 31
-11:   (<s2> ^clear { <> <t1> <b1> })                       ([162] ^clear { <>[161]  [161] })                 i 30 -> i 31
-12:   (<s1> ^operator <o1>)                                ([140] ^operator [149])
-13:   (<o1> ^moving-block <b1>)                            ([149] ^moving-block [161])
-14:   (<o1> ^name pick-up)                                 ([149] ^name pick-up)
+4:    (<s2> ^gripper <g1>)                            ([162] ^gripper [156])                       i 30 -> i 31
+5:    (<g1> ^position up)                             ([156] ^position up)                         i 30 -> i 31
+6:    (<g1> ^holding nothing)                         ([156] ^holding nothing)                     i 30 -> i 31
+7:    (<g1> ^above <t1>)                              ([156] ^above [157])                         i 30 -> i 31
+8:    (<s2> ^io <i2>)                                 ([162] ^io [163])                            i 31
+9:    (<i2> ^output-link <i1>)                        ([163] ^output-link [164])                   i 31
+10:   (<i1> ^gripper <g2>)                            ([164] ^gripper [165])                       i 31
+11:   (<s2> ^clear { <> <t1> <b1> })                  ([162] ^clear { <>[161]  [161] })            i 30 -> i 31
+12:   (<s1> ^operator <o1>)                           ([140] ^operator [149])
+13:   (<o1> ^moving-block <b1>)                       ([149] ^moving-block [161])
+14:   (<o1> ^name pick-up)                            ([149] ^name pick-up)
       -->
-1:    (<g2> ^command move-gripper-above +)                 ([165] ^command move-gripper-above +)
-2:    (<g2> ^destination <c1> +)                           ([165] ^destination [161] +)
+1:    (<g2> ^command move-gripper-above +)            ([165] ^command move-gripper-above +)
+2:    (<g2> ^destination <c1> +)                      ([165] ^destination [161] +)
 }
 ```
 ### explain formation
@@ -120,7 +120,7 @@ Explanation trace of instantiation # 31            (match of rule apply*move-gri
 4:    (<s> ^top-state <t*1>)                       ([159] ^top-state [162])                  No         i 27 (elaborate*state*top-state)
 5:    (<t*1> ^io <i*1>)                            ([162] ^io [163])                         Yes        Higher-level Problem Space
 6:    (<i*1> ^output-link <o*1>)                   ([163] ^output-link [164])                Yes        Higher-level Problem Space
-7:    (<o*1> ^gripper <gripper>)                   ([164] ^gripper [165])                         Yes        Higher-level Problem Space
+7:    (<o*1> ^gripper <gripper>)                   ([164] ^gripper [165])                    Yes        Higher-level Problem Space
    -->
 1:    (<gripper> ^command move-gripper-above +)    ([165] ^command move-gripper-above +)
 2:    (<gripper> ^destination <des> +)             ([165] ^destination [161] +)
