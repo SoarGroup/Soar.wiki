@@ -38,7 +38,8 @@ Due to the large number of parameters, the `rl` command uses the `--get|--set <p
 | hrl-discount | Discounting of RL updates over time in impassed states | `on`, `off`         | `off`       |
 | learning    | Reinforcement learning enabled | `on`, `off`         | `off`       |
 | learning-rate | Learning rate (alpha) | `[`0, 1`]`          | 0.3         |
-| learning-policy | Value update policy | `sarsa`, `q-learning` | `sarsa`     |
+| step-size-parameter | Secondary learning rate  | `[`0,1`]`         | `none`      |
+| learning-policy | Value update policy | `sarsa`, `q-learning`, `off-policy-gq-lambda`, `on-policy-gq-lambda` | `sarsa`     |
 | meta        | Store rule metadata in header string | `on`, `off`         | `off`       |
 | temporal-discount | Discount RL updates over gaps  | `on`, `off`         | `on`        |
 | temporal-extension | Propagation of RL updates over gaps  | `on`, `off`         | `on`        |
@@ -74,6 +75,18 @@ Delta Bar Delta (DBD) is implemented in Soar RL as a decay mode. It changes the 
 To enable DBD, use "rl --set decay-mode delta-bar-delta". To change the meta learning rate, use e.g. "rl --set meta-learning-rate 0.1". When you execute "rl", under the Experimental section you'll see the current settings for decay-mode and meta-learning-rate. Also, if a rule gets printed concisely (e.g. by executing "p"), and the rule is an RL rule, and the decay mode is set to delta-bar-delta, then instead of printing the rule name followed by the update count and the RL value, it will print the rule name, beta, h, update count, and RL value.
 
 Note that DBD is a different feature than "meta". Meta determines whether metadata about a production is stored in its header string. If meta is on and DBD is on, then each rule's beta and h values will be stored in the header string in addition to the update count, so you can print out the rule, source it later and that metadata about the rule will still be in place.
+
+#### GQ(λ)
+
+Linear GQ(\lambda) is a gradient-based off-policy temporal-difference learning algorithm, as developed by Hamid Maei and described by Adam White and Rich Sutton (https://arxiv.org/pdf/1705.03967.pdf). This reinforcement learning option provides off-policy learning quite effectively. This is a good approach in cases when agent training performance is less important than agent execution performance. GQ(λ) converges despite irreversible actions and other difficulties approaching the training goal. Convergence should be guaranteed for stable environments.
+
+"rl --set learning-policy off-policy-gq-lambda" will set Soar to use linear GQ(\lambda). It is preferable to use GQ(λ) over sarsa or q-learning when multiple weights are active in parallel and sequences of actions required for agents to be successful are sufficiently complex that divergence is possible. To take full advantage of GQ(\lambda), it is important to set step-size-parameter to a reasonable value for a secondary learning rate, such as 0.01.
+
+"rl --set learning-policy on-policy-gq-lambda" will set Soar to use a simplification of GQ(\lambda) to make it on-policy while otherwise functioning identically. It is still important to set step-size-parameter to a reasonable value for a secondary learning rate, such as 0.01.
+
+To change the secondary learning rate that only applies when learning with GQ(λ), use "rl --set step-size-parameter [0,1]". It controls how fast the secondary set of weights changes to allow GQ(\lambda) to improve the rate of convergence to a stable policy. Small learning rates such as 0.01 or even lower seems to be good practice.
+
+For more information, please see the relevant slides on http://www-personal.umich.edu/~bazald/b/publications/009-sw35-gql.pdf
 
 #### RL Update Logging
 
