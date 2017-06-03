@@ -78,13 +78,13 @@ Note that DBD is a different feature than "meta". Meta determines whether metada
 
 #### GQ(λ)
 
-Linear GQ(\lambda) is a gradient-based off-policy temporal-difference learning algorithm, as developed by Hamid Maei and described by Adam White and Rich Sutton (https://arxiv.org/pdf/1705.03967.pdf). This reinforcement learning option provides off-policy learning quite effectively. This is a good approach in cases when agent training performance is less important than agent execution performance. GQ(λ) converges despite irreversible actions and other difficulties approaching the training goal. Convergence should be guaranteed for stable environments.
+Linear GQ(λ) is a gradient-based off-policy temporal-difference learning algorithm, as developed by Hamid Maei and described by Adam White and Rich Sutton (https://arxiv.org/pdf/1705.03967.pdf). This reinforcement learning option provides off-policy learning quite effectively. This is a good approach in cases when agent training performance is less important than agent execution performance. GQ(λ) converges despite irreversible actions and other difficulties approaching the training goal. Convergence should be guaranteed for stable environments.
 
-"rl --set learning-policy off-policy-gq-lambda" will set Soar to use linear GQ(\lambda). It is preferable to use GQ(λ) over sarsa or q-learning when multiple weights are active in parallel and sequences of actions required for agents to be successful are sufficiently complex that divergence is possible. To take full advantage of GQ(\lambda), it is important to set step-size-parameter to a reasonable value for a secondary learning rate, such as 0.01.
+"rl --set learning-policy off-policy-gq-lambda" will set Soar to use linear GQ(λ). It is preferable to use GQ(λ) over sarsa or q-learning when multiple weights are active in parallel and sequences of actions required for agents to be successful are sufficiently complex that divergence is possible. To take full advantage of GQ(λ), it is important to set step-size-parameter to a reasonable value for a secondary learning rate, such as 0.01.
 
-"rl --set learning-policy on-policy-gq-lambda" will set Soar to use a simplification of GQ(\lambda) to make it on-policy while otherwise functioning identically. It is still important to set step-size-parameter to a reasonable value for a secondary learning rate, such as 0.01.
+"rl --set learning-policy on-policy-gq-lambda" will set Soar to use a simplification of GQ(λ) to make it on-policy while otherwise functioning identically. It is still important to set step-size-parameter to a reasonable value for a secondary learning rate, such as 0.01.
 
-To change the secondary learning rate that only applies when learning with GQ(λ), use "rl --set step-size-parameter [0,1]". It controls how fast the secondary set of weights changes to allow GQ(\lambda) to improve the rate of convergence to a stable policy. Small learning rates such as 0.01 or even lower seems to be good practice.
+To change the secondary learning rate that only applies when learning with GQ(λ), use "rl --set step-size-parameter [0,1]". It controls how fast the secondary set of weights changes to allow GQ(λ) to improve the rate of convergence to a stable policy. Small learning rates such as 0.01 or even lower seems to be good practice.
 
 For more information, please see the relevant slides on http://www-personal.umich.edu/~bazald/b/publications/009-sw35-gql.pdf
 
