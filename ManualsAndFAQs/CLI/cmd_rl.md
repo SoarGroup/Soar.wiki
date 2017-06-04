@@ -38,7 +38,7 @@ Due to the large number of parameters, the `rl` command uses the `--get|--set <p
 | hrl-discount | Discounting of RL updates over time in impassed states | `on`, `off`         | `off`       |
 | learning    | Reinforcement learning enabled | `on`, `off`         | `off`       |
 | learning-rate | Learning rate (alpha) | `[`0, 1`]`          | 0.3         |
-| step-size-parameter | Secondary learning rate  | `[`0,1`]`         | `none`      |
+| step-size-parameter | Secondary learning rate  | `[`0,1`]`         | 1           |
 | learning-policy | Value update policy | `sarsa`, `q-learning`, `off-policy-gq-lambda`, `on-policy-gq-lambda` | `sarsa`     |
 | meta        | Store rule metadata in header string | `on`, `off`         | `off`       |
 | temporal-discount | Discount RL updates over gaps  | `on`, `off`         | `on`        |
