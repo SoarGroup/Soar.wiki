@@ -42,17 +42,29 @@ This example prints the preferences on `(S1 ^operator)` and the production names
 ```
 soar> preferences S1 operator --names
 Preferences for S1 ^operator:
+
 acceptables:
- O2 (fill) +
-   From waterjug*propose*fill
- O3 (fill) +
-   From waterjug*propose*fill
+  O2 (fill) + :I 
+    From water-jug*propose*fill
+
+  O3 (fill) + :I 
+    From water-jug*propose*fill
+
 
 unary indifferents:
- O2 (fill) =
-   From waterjug*propose*fill
- O3 (fill) =
-   From waterjug*propose*fill
+  O2 (fill) = :I 
+    From water-jug*propose*fill
+
+  O3 (fill) = :I 
+    From water-jug*propose*fill
+
+
+selection probabilities:
+  O3 (fill) + =0. :I (50.0%)
+    From water-jug*propose*fill
+
+  O2 (fill) + =0. :I (50.0%)
+    From water-jug*propose*fill
 ```
 
 If the current state is `S1`, then the above syntax is equivalent to:
@@ -69,8 +81,8 @@ soar> preferences s1 jug
 Preferences for S1 ^jug:
 
 acceptables:
-  (S1 ^jug I4)  :O
-  (S1 ^jug J1)  :O
+  (S1 ^jug I4)  :O 
+  (S1 ^jug J1)  :O 
 ```
 
 This example shows the support for the WMEs with value `J1`, and the productions that generated them:
@@ -78,13 +90,13 @@ This example shows the support for the WMEs with value `J1`, and the productions
 ```
 soar> pref J1 -1
 
- Support for (31: O3 ^jug J1)
-   (O3 ^jug J1)
-     From water-jug*propose*fill
+Support for (33: O3 ^fill-jug J1)
+  (O3 ^fill-jug J1)  =0. :I (100.0%)
+    From water-jug*propose*fill
 
- Support for (11: S1 ^jug J1)
-   (S1 ^jug J1)  :O
-     From water-jug*apply*initialize-water-jug-look-ahead
+Support for (22: S1 ^jug J1)
+  (S1 ^jug J1)  =0. :O (100.0%)
+    From water-jug*apply*initialize-water-jug
 ```
 
 This example shows the support for all WMEs that make up the object `S1`:
@@ -92,26 +104,28 @@ This example shows the support for all WMEs that make up the object `S1`:
 ```
 soar> pref -o s1
 
-Support for S1 ^problem-space:
-  (S1 ^problem-space P1)
 Support for S1 ^name:
-  (S1 ^name water-jug)  :O
+  (S1 ^name water-jug)  :O 
 Support for S1 ^jug:
-  (S1 ^jug I4)  :O
-  (S1 ^jug J1)  :O
-Support for S1 ^desired:
-  (S1 ^desired D1)  :O
-Support for S1 ^superstate-set:
-  (S1 ^superstate-set nil)
+  (S1 ^jug I4)  :O 
+  (S1 ^jug J1)  :O 
+Support for S1 ^svs:
 Preferences for S1 ^operator:
 acceptables:
-  O2 (fill) +
-  O3 (fill) +
+  O2 (fill) + :I 
+  O3 (fill) + :I 
+
+unary indifferents:
+  O2 (fill) = :I 
+  O3 (fill) = :I 
+Support for S1 ^smem:
+Support for S1 ^epmem:
+Support for S1 ^reward-link:
 Arch-created wmes for S1 :
 (2: S1 ^superstate nil)
 (1: S1 ^type state)
 Input (IO) wmes for S1 :
-(3: S1 ^io I1)
+(15: S1 ^io I1)
 ```
 
 #### Default Aliases
