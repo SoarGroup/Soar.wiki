@@ -26,8 +26,8 @@ smem --remove                 { (id [^attr [value]])* }
 ------------------------ Printing ---------------------
 print                                                 @
 print                                             <LTI>
----------------------- Activation --------------------
 smem --history                                    <LTI>
+---------------------- Activation --------------------
 activation-mode                                 recency
 activate-on-query                                    on
 base-decay                                          0.5

@@ -51,6 +51,8 @@ With the `--system` flag, the stats command lists a summary of run statistics, i
 
 The stats argument `--memory` provides information about memory usage and Soar's memory pools, which are used to allocate space for the various data structures used in Soar.
 
+The stats argument `--learning` provides information about rules learned through Soar's explanation-based chunking mechanism.  This is the same output that `chunk stats` provides.  For statistics about a specific rule learned, see the `explain` command.
+
 The stats argument `--rete` provides information about node usage in the Rete net, the large data structure used for efficient matching in Soar.
 
 The `--max` argument reports per-cycle maximum statistics for decision cycle time, working memory changes, and production fires. For example, if Soar runs for three cycles and there were 23 working memory changes in the first cycle, 42 in the second, and 15 in the third, the `--max` argument would report the highest of these values (42) and what decision cycle that it occurred in (2nd). Statistics about the time spent executing the decision cycle and number of productions fired are also collected and reported by `--max` in this manner. `--reset` zeros out these statistics so that new maximums can be recorded for future runs. The numbers are also zeroed out with a call to [init-soar](cmd_init_soar).

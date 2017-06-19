@@ -20,11 +20,21 @@ formation                                             Describe formation
 instantiation <inst id>                               Explain instantiation
 explanation-trace                                     Switch explanation trace
 wm-trace                                              Switch to WM trace
--------------- Supporting Analysis ----------------
-constraints                                           Explain constraints 
-identity                                              Explain identity sets
-only-chunk-identities                  [ ON | off ]   Prints ID sets in chunk
-stats                                                 Display statistics
+------------ Supporting Analysis --------------
+constraints                                           Display extra transitive 
+                                                       constraints required by 
+                                                       problem-solving
+identity                                              Display identity to 
+                                                       identity set mappings
+stats                                                 Display statistics about 
+                                                       currently discussed chunk
+------------------ Settings -------------------
+after-action-report                    [ on | OFF ]   Print statistics to file 
+                                                       on init and exit
+only-chunk-identities                  [ ON | off ]   Identity analysis only 
+                                                       prints identities sets 
+                                                       found in chunk
+-----------------------------------------------
 
 To change a setting:                               explain <setting> [<value>]
 For a detailed explanation of these settings:      help explain
@@ -269,9 +279,17 @@ Constraints attached                                       0
 Duplicates chunks later created                            0
 Conditions merged                                          2
 ```
+### After-Action Reports
+
+The explainer has an option to create text files that contain statistics about the rules learned by an agent during a particular run. When enabled, the explainer will write out a file with the statistics when either Soar exits or a `soar init` is executed.  This option is still considered experimental and in beta.
+
 ### Visualizing an Explanation
 
-Soar's `visualize` command allows you to create an image that shows the entire instantiation graph at once, with arrows showing the dependencies between actions in one rule and conditions in others.  This image is one of the most effective ways to understand how a chunk was formed, especially for particularly complex chunks.  To use this feature, first choose a chunk for discussion.  You can then issue the `visualize` command with the appropriate settings.
+Soar's `visualize` command allows you to create images that represent processing that the explainer recorded.  There are two types of explainer-related visualizations.
+
+(1) The visualizer can create an image that shows the entire instantiation graph at once and how it contributed to the learned rule.  The graph includes arrows that show the dependencies between actions in one rule and conditions in others.  This image is one of the most effective ways to understand how a chunk was formed, especially for particularly complex chunks.  To use this feature, first choose a chunk for discussion.  You can then issue the `visualize` command with the appropriate settings.
+
+(2) The visualizer can also create an image that shows how identities were joined during identity analysis.  This can be useful in determining why two elements were assigned the same variable.
 
 ### Default Aliases
 ```
