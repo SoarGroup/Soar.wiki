@@ -19,7 +19,7 @@ time <command> [args]           Executes command and prints time spent
 debug allocate [pool blocks]
 ```
 
-This `debug` command allocates additional blocks of memory for a specified memory pool.  Each block is 32 kilobyte.
+This `allocate` command allocates additional blocks of memory for a specified memory pool.  Each block is 32 kilobyte.
 
 Soar allocates blocks of memory for its memory pools as it is needed during a run (or during other actions like loading productions). Unfortunately, this behavior translates to an increased run time for the first run of a memory-intensive agent. To mitigate this, blocks can be allocated before a run by using this command.
 
@@ -43,7 +43,7 @@ The `port` command prints the port the kernel instance is listening on.
 debug time command [arguments]
 ```
 
-The `time` command uses a system clock timer to record the time spent while executing a command.
+The `time` command uses a system clock timer to record the time spent while executing a command.  The most common use for this is to time how long an agent takes to run.
 
 ### See Also
 

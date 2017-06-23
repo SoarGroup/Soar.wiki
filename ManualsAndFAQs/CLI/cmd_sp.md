@@ -42,7 +42,7 @@ The optional flags are given below. Note that these switches are preceded by a c
 :o-support      specifies that all the RHS actions are to be given
                 o-support when the production fires
 
-:no-support     specifies that all the RHS actions are only to be given
+:i-support     specifies that all the RHS actions are only to be given
                 i-support when the production fires
 
 :default        specifies that this production is a default production
@@ -62,7 +62,7 @@ The optional flags are given below. Note that these switches are preceded by a c
 
 Multiple flags may be used, but not both of `o-support` and `no-support`.
 
-Although you could force your productions to provide o-support or i-support by using these commands --- regardless of the structure of the conditions and actions of the production --- this is not proper coding style. The `o-support` and `no-support` flags are included to help with debugging, but should not be used in a standard Soar program.
+Although you could force your productions to provide o-support or i-support by using these commands --- regardless of the structure of the conditions and actions of the production --- this is not proper coding style. The `o-support` and `i-support` flags are included to help with debugging, but should not be used in a standard Soar program.
 
 ### Examples
 
@@ -78,6 +78,6 @@ sp {blocks*create-problem-space
 
 ### See Also
 
-[production excise](cmd_production) 
-[learn](cmd_learn) 
+[production](cmd_production) 
+[chunk](cmd_chunk) 
 [trace](cmd_trace)

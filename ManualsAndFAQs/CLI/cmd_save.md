@@ -21,6 +21,10 @@ save rete-network                    --save <filename>
 For a detailed explanation of sub-commands:  help save
 ```
 
+### save agent
+
+The `save agent` command will write all procedural and semantic memory to disk, as well as many commonly used settings. This command creates a standard `.soar` text file, with semantic memory stored as a series of `smem --add` commands.
+
 ### save chunks
 
 The `save chunks` command will write all chunks in memory to disk. This command creates a standard `.soar` text file.  

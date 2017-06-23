@@ -8,7 +8,7 @@ Creates visualizations of Soar's memory systems or processing.
 ======= Visualization Commands and Settings =======
 visualize ?                                           Print this help listing
 visualize [wm | smem | epmem] [id] [depth]            Visualize from memory system
-visualize [ last | instantiations | contributors]     Visualize explainer analysis
+visualize [ identity_graph | ebc_analysis]            Visualize EBC explainer analysis
 ------------------ Presentation -------------------
 rule-format                          [ name | FULL]   Print all conditions and 
                                                       actions or just the rule name
@@ -20,6 +20,8 @@ separate-states                        [ ON | off ]   Whether to create links
                                                       between goal states
 architectural-wmes                     [ on | OFF ]   Whether to include WMEs 
                                                       created by the Soar architecture
+color-identities                       [ on | OFF ]   Color identities in visualization
+use-joined-identities                  [ ON | off ]   Color using final joined identities
 ------------------ File Handling ------------------
 file-name                                  soar_viz
 use-same-file                          [ on | OFF ]   Whether to create new files each time
@@ -49,13 +51,11 @@ The depth argument specifies how many levels of augmentation that will be printe
 
 ### Visualizing How a Rule was Learned
 
-`visualize [ last | instantiations | contributors]`
+`visualize [ identity_graph | ebc_analysis]`
 
-`visualize last` will create a visualization of the last chunk or instantiation printed by the explainer.
+`visualize identity_graph` will create a visualization of how the final identities used in a learned rule were determined. This shows all identities involved and how the identity analysis joined them based on the problem-solving that occurred.
 
-`visualize instantiation` will create a visualization of the instantiation graph. This shows all rules that fired in a substate that contributed to a rule being learned. Conditions are connected to the actions that created the working memory elements that they matched.
-
-`visualize contributors` will create a visualization of the instantiation graph that also includes the chunk that was learned. In addition to all of the dependencies between rules, this visualization also shows which conditions in the instantiations tested knowledge in the superstate and hence contributed to a conditions in the final learned rule. For complex visualizations, sometimes the additional connections can make things too cluttered, which is why this is a separate option.
+`visualize ebc_analysis` will create a visualization of the chunk that was learned and all rules that fired in a substate that contributed to a rule being learned. In addition to all of the dependencies between rules that fired, this visualization also shows which conditions in the instantiations tested knowledge in the superstate and hence contributed to a conditions in the final learned rule.
 
 ### Presentation Settings
 
@@ -71,7 +71,7 @@ The depth argument specifies how many levels of augmentation that will be printe
 
 ### File Handling Settings
 
-`file-name` specifies the base file name that Soar will use when creating both graphviz data files and images. You can specify a path as well, for example "visualization/soar_viz", but make sure the directory exists first.
+`file-name` specifies the base file name that Soar will use when creating both graphviz data files and images. You can specify a path as well, for example "visualization/soar_viz", but make sure the directory exists first!
 
 `use-same-file` tells the visualizer to always overwrite the same files for each visualization. When off, Soar will create a new visualization each time by using the base file name and adding a new number to it each time. Note that this command does not yet handle file creation as robustly as it could. If the file already exists, it will simply overwrite it rather than looking for a new file name. 
 
