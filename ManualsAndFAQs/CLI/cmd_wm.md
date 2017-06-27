@@ -117,8 +117,8 @@ If `forget-wme` is `lti` and `forgetting` is `on`, only those WMEs whose id is a
 
 #### Statistics
 
-Working memory activation tracks statistics over the lifetime of the agent. These can be accessed using 
-`wm activation --stats <statistic>`.  Running `wm activation --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated.
+Working memory activation tracks statistics over the lifetime of the agent. These can be accessed using `wm activation --stats <statistic>`. 
+Running `wm activation --stats` without a statistic will list the values of all statistics.  Unlike timers, statistics will always be updated.
 
 Available statistics are:
 
