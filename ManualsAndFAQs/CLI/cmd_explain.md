@@ -170,7 +170,7 @@ Explanation trace of instantiation # 30            (match of rule pick-up*propos
 2:    (<op1> ^name move-gripper-above +)           ([158] ^name move-gripper-above +)
 3:    (<op1> ^destination <mblock> +)              ([158] ^destination [154] +)
 ```
-### explain explanation-trace and explain wm-trace
+### explain explanation-trace and wm-trace
 
 In most cases, users spend most of their time browsing the explanation trace. This is where chunking learns most of the subtle relationships that you are likely to be debugging. But users will also need to examine the working memory trace to see the specific values matched.  
 
