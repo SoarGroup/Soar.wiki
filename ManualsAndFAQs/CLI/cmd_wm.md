@@ -13,24 +13,30 @@ wm              [? | help]
 wm add          <id> [^]<attribute> <value> [+]
 wm remove       <timetag>
 ---------------------------------------------------------
-wm activation   --get <parameter>                        
-wm activation   --set <parameter> <value>                   
-                <parameter> = activation  | decay-rate
-                            decay-thresh  | forgetting
-                            forget-wme    | max-pow-cache
-                            petrov-approx | timers
-wm activation   --stats [<statistic>]                    
-                   <statistic> = forgotten-wmes
-wm activation   --timers [<timer>]                       
-                   <timer> = wma_forgetting | wma_history
-wm activation   --history <timetag>
+wm activation   --get <parameter>
+                --set <parameter>                 <value>
+                      activation             [ on | OFF ]
+                      petrov-approx          [ on | OFF ]
+                      forgetting             [ on | OFF ]
+                      fake-forgetting        [ on | OFF ]
+                      forget-wme                      all  [all, lti]
+                      decay-rate                     -0.5  [0 to 1]
+                      decay-thresh                     -2  [0 to infinity]
+                      max-pow-cache                    10  MB
+                      timers                          off  [off, one]
+                --history <timetag>
+                --stats                                    Print forget stats
+                --timers [<timer>]                         Print timing results
+                  <timer> = wma_forgetting or wma_history
 ---------------------------------------------------------
-wm watch        [--add-filter   ] --type <t>  pattern    
-                [--remove-filter]
-wm watch        [--list-filter ] [--type <t>]
-                [--reset-filter]
-                            <t> = [adds | removes | both]
+wm watch        --add-filter    --type <t>  pattern
+                --remove-filter --type <t>  pattern
+                --list-filter  [--type <t>]
+                --reset-filter [--type <t>]
+                              <t> = adds, removes or both
 ---------------------------------------------------------
+
+For a detailed explanation of sub-commands:       help wm
 ```
 
 ### wm activation
