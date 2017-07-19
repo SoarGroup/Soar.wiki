@@ -55,7 +55,7 @@ For a full list of sub-commands and settings:  soar ?
 The `init` command re-initializes Soar. It removes all elements from working memory, wiping out the goal stack, and resets all runtime statistics. The firing counts for all productions are reset to zero. The `soar init` command
 allows a Soar program that has been halted to be reset and start its execution from the beginning.
 
-`soar init` does not remove any productions from production memory; to do this, use the [excise](cmd_excise) command. Note however, that all justifications will be removed because they will no longer be supported.
+`soar init` does not remove any productions from production memory; to do this, use the [production excise](cmd_production) command. Note however, that all justifications will be removed because they will no longer be supported.
 
 ### soar stop
 
@@ -142,11 +142,27 @@ output. Stopping after one phase is exactly equivalent to stopping before the ne
 
 #### soar tcl
 
-The `tcl` setting enables the TCL command line interface. It provides the ability to run Tcl code from any Soar command line.  When the `on` parameter is given, all future Soar commands will be passed to a Tcl interpreter for processing.
+The `tcl` setting enables augments Soar prompt with Tcl scripting capabilities. In other words, it provides the ability to run Tcl code from any Soar command line by passing all Soar commands first through a Tcl interpreter for processing. (Each agent has its own Tcl interpreter.)
 
-Note that you cannot turn Tcl on and use Tcl code within the same file. If you'd like to have Tcl turned on automatically when Soar launches, add the `tcl on` command to your settings.soar file in the main Soar directory. This activates the mode on initial launch, allowing you to immediately source files that use Tcl code.
+This command provides Tcl capabilities to both local and remote clients, including the java-based debugger.  It processes Tcl commands in both the Soar command line and any files sourced. Productions can make Tcl calls by writing `(exec tcl  | <Tcl code> |)` clauses on the RHS of rules.  Soar symbols and variables can be include in RHS item.
 
-Note that `tcl off` is currently not supported due to memory issues.
+Important Notes:
+
+- If you source a file that turns tcl on, you cannot use any Tcl code until the source command returns. 
+
+  If you'd like to have Tcl turned on automatically when Soar launches, add the `tcl on` command to your settings.soar file in the main Soar directory. This activates Tcl mode on initial launch, allowing you to immediately source files that use Tcl code.
+
+- `tcl off` is currently not supported due to memory issues.
+
+- Only one RHS Tcl call will produce output.
+
+  Soar rhs commands `write` (and  even something like `cmd echo`) will always work.  But only the last Tcl function called can produce output, for example a 'puts' command or a custom Tcl proc that produces output as a side effect. That said, all rhs Tcl calls do get executed, so they will do what they are supposed to do, including perhaps writing output to a file.  The problem is that the print output just doesn’t get redirected to the right place, despite being produced. As a workaround, a user can make sure  both that there is only one Tcl call which needs to produce output and that it comes after any other Tcl RHS actions.
+
+- Does not support Tk code.  Tk is a widget toolkit that many Tcl programs use to provide a GUI, for example the old Soar TSI debugger.
+
+- Tcl code that tries to do low-level Soar SML calls may or may not work.Creating and deleting a kernel will certainly not work.  But other things like creating an agent, other sml calls, other swig calls may work fine.  This caveat is inherent to the design of Tcl as a plug-in without a main event loop.
+
+- Third-party Tcl code that requires a Tcl event loop may or may not work, for example the Tcl `after` command. 
 
 #### soar timers
 
@@ -192,5 +208,6 @@ waitsnc                          soar wait-snc
 
 ### See Also
 
+[production excise](cmd_production)
 [run](cmd_run)
 [stats](cmd_stats)
