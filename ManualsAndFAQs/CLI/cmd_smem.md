@@ -6,13 +6,8 @@ Controls the behavior of and displays information about semantic memory.
 
 ```
 =======================================================
--      Semantic Memory Sub-Commands and Options       -
+-             Semantic Memory Sub-Commands            -
 =======================================================
-enabled                                             off
-database                                         memory
-append                                               on
-path                                                   
--------------------------------------------------------
 smem [? | help]                                        
 smem [--enable | --disable ]                           
 smem [--get | --set]                 <option> [<value>]
@@ -27,7 +22,14 @@ smem --remove                 { (id [^attr [value]])* }
 print                                                 @
 print                                             <LTI>
 smem --history                                    <LTI>
----------------------- Activation --------------------
+=======================================================
+-             Semantic Memory Parameters              -
+=======================================================
+enabled                                             off
+database                                         memory
+append                                               on
+path                                                   
+---------------------- Activation ---------------------
 activation-mode                                 recency
 activate-on-query                                    on
 base-decay                                          0.5
@@ -81,7 +83,7 @@ For a full list of smem's sub-commands and settings:  smem ?
 
 #### Options:
 
-| **Option** | **Description** |
+| **Commands** | **Description** |
 |:-----------|:----------------|
 | `-e, --enable, --on` | Enable semantic memory. |
 | `-d, --disable, --off` | Disable semantic memory. |
