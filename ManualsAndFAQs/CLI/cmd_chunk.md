@@ -25,7 +25,7 @@ singleton                                             Print all WME singletons
 singleton                <type> <attribute> <type>    Add a WME singleton pattern
 singleton -r             <type> <attribute> <type>    Remove a WME singleton pattern
 ----------------- EBC Mechanisms ------------------
-add-ltm-links                          [ ON | off ]   Recreate LTM links in results
+add-ltm-links                          [ on | OFF ]   Recreate LTM links in results
 add-osk                                [ on | OFF ]   Incorporate operator selection rules
 merge                                  [ ON | off ]   Merge redundant conditions
 lhs-repair                             [ ON | off ]   Add conds for unconnected LHS IDs
@@ -35,8 +35,7 @@ user-singletons                        [ ON | off ]   Unify with domain singleto
 allow-local-negations                  [ ON | off ]   Allow local negative reasoning
 allow-opaque*                          [ ON | off ]   Allow knowledge from a LTM recall
 allow-missing-osk*                     [ ON | off ]   Allow problem-solving that used OSK
-allow-uncertain-operators*             [ ON | off ]   Allow operators decided probabilist
-allow-conflated-reasoning*             [ ON | off ]   Allow problem-solving with multiple 
+allow-uncertain-operators*             [ ON | off ]   Allow operators decided probabilistically
 * disabled
 ---------------------------------------------------
 
