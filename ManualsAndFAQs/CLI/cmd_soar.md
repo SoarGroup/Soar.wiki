@@ -5,27 +5,26 @@ Commands and settings related to running Soar
 #### Synopsis
 
 ```
-====== Soar General Commands and Settings ======
-soar ?                                             Print this help listing
-soar init                                          Re-initializes Soar
-soar stop [--self]                                 Stop Soar execution
-soar version                                       Print version number
------------------ Settings --------------------
-keep-all-top-oprefs                         off    Top state o-supported WMEs
-max-elaborations                            100    Maximum elabs in a cycle
-max-goal-depth                               23    Halt at this depth
-max-nil-output-cycles                        15    Impasse after nil outputs
-max-dc-time                                   0    Interrupt after time
-max-memory-usage                      100000000    Threshold for memory warning
-max-gp                                    20000    Max rules gp can generate
-stop-phase                                apply    Phase before which Soar stop
-tcl                                         off    Allow Tcl code in commands
-timers                                       on    Profile Soar
-wait-snc                                    off    Wait instead of impasse
+======= Soar General Commands and Settings =======
+soar ?                                                 Print this help listing
+soar init                                              Re-initializes Soar
+soar stop [--self]                                     Stop Soar execution
+soar version                                           Print version number
+------------------- Settings ----------------------
+keep-all-top-oprefs                    [ on | OFF ]    Keep prefs for o-supported WMEs in top-state
+max-elaborations                                100    Max elaborations per decision cycle
+max-goal-depth                                   23    Halt at this goal stack depth
+max-nil-output-cycles                            15    Impasse after this many nil outputs
+max-dc-time                                       0    Interrupt after this much time
+max-memory-usage                          100000000    Threshold for memory warning
+max-gp                                        20000    Max rules gp can generate
+stop-phase   [input|proposal|decision|APPLY|output]    Phase before which Soar will stop
+tcl                                    [ on | OFF ]    Allow Tcl code in commands
+timers                                 [ ON | off ]    Profile Soar
+wait-snc                               [ on | OFF ]    Wait instead of impasse
 -----------------------------------------------
-
-To change a setting:                               soar <setting> [<value>]
-For a detailed explanation of these settings:      help soar
+To change a setting:                                   soar <setting> [<value>]
+For a detailed explanation of these settings:          help soar
 ```
 ### Summary View
 
@@ -45,7 +44,6 @@ State stack                        S1, S21 ... S29, S33
 Current number of states                              5
 Next phase                                        apply
 -------------------------------------------------------
-For a full list of sub-commands and settings:  soar ?
 ```
 
 ****
