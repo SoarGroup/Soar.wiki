@@ -9,24 +9,25 @@ Controls settings related to Soar's output
 -           Output Sub-Commands and Options           -
 =======================================================
 output                                       [? | help]
-agent-trace                 <channel-number> [on | off]   Controls agent-trace
 -------------------------------------------------------
-enabled                                              on   Global toggle
-console                                             off   For debugging
-callbacks                                            on   Standard printing
+enabled                                              on   Globally toggle all output
+console                                             off   Send output to std::out for debugging
+callbacks                                            on   Send output to standard print callback
 -------------------------------------------------------
-output log                   [--append | -A] <filename>   Log output to file
+agent-logs                  <channel-number> [on | off]   Whether agent trace channel prints
+agent-writes                                         on   Allow RHS-funtion output
+-------------------------------------------------------
+output log                   [--append | -A] <filename>   Log all output to file
 output log                               --add <string>
 output log                                    [--close]
 -------------------------------------------------------
-output command-to-file         [-a] <file> <cmd> [args]   Log single command
+output command-to-file         [-a] <file> <cmd> [args]   Log output from single command
 -------------------------------------------------------
+echo-commands                                       off   Echo commands to debugger
 print-depth                                           1   Default print depth
-agent-writes                                         on   Print RHS output
 warnings                                             on   Print all warnings
-echo-commands                                       off   Echo to debugger
 -------------------------------------------------------
-To view/change a setting:    output <setting> [<value>]
+To view/change a setting:                                 output <setting> [<value>]
 
 For a detailed explanation of these settings:             help output
 ```
@@ -37,13 +38,17 @@ Using the `output` command without any arguments will display some key output se
 =======================================================
 -                   Output Status                     -
 =======================================================
-Printing enabled                                    Yes
-Print warnings                                      Yes
-Print verbose output                                 No
-
-To enable specific types of trace messages, use the 'trace' command.
-
-Use 'output ?' for a command overview or 'help output' for the manual page.
+Printing enabled                                    Yes   
+Printing to std::out                                Yes   
+-------------------------------------------------------
+Agent RHS write output                               on   
+All agent log channels enabled.
+-------------------------------------------------------
+Warnings                                             on   
+-------------------------------------------------------
+Soar release compilation                            OFF   
+Debug printing                                       ON   
+-------------------------------------------------------
 ```
 
 ### output command-to-file
