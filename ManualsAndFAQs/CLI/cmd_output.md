@@ -14,7 +14,7 @@ enabled                                              on   Globally toggle all ou
 console                                             off   Send output to std::out for debugging
 callbacks                                            on   Send output to standard print callback
 -------------------------------------------------------
-agent-logs                  <channel-number> [on | off]   Whether agent trace channel prints
+agent-logs                  <channel-number> [ON | off]   Whether agent log channel prints
 agent-writes                                         on   Allow RHS-funtion output
 -------------------------------------------------------
 output log                   [--append | -A] <filename>   Log all output to file
@@ -125,6 +125,9 @@ Invoke a sub-command with no arguments to query the current setting. Partial com
 | `verbose` | yes or no | no |
 | `warnings` | yes or no | yes |
 
+#### output agent-logs
+
+A Soar agent has 100 log channels available. By default, all are turned on. The `log` RHS-function allows printing as with the `write` function, but limits output to only the specified log channel. 
 
 #### output echo-commands
 
