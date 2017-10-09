@@ -9,13 +9,14 @@ Sets the parameters for explanation-based chunking.
            Chunk Commands and Settings
 ===================================================
 ? | help                                              Print this help listing
+timers                                 [ on | OFF ]   Timing statistics (no args to print stats)
 stats                                                 Print statistics on learning
 ------------------- Settings ----------------------
 always | NEVER | only | except                        When Soar will learn new rules
 bottom-only                            [ on | OFF ]   Learn only from bottom sub-state
 naming-style                     [ numbered | RULE]   Numeric names or rule-based names
-max-chunks                                 50         Maximum chunks that can be learned 
-max-dupes                                   3         Maximum duplicate chunks (per rule)
+max-chunks                                 50         Max chunks learned per phase
+max-dupes                                   3         Max duplicate chunks (per rule, per phase)
 ------------------- Debugging ---------------------
 interrupt                              [ on | OFF ]   Stop after learning from any rule
 explain-interrupt                      [ on | OFF ]   Stop after learning rule watched 
@@ -31,11 +32,11 @@ merge                                  [ ON | off ]   Merge redundant conditions
 lhs-repair                             [ ON | off ]   Add conds for unconnected LHS IDs
 rhs-repair                             [ ON | off ]   Add conds for unconnected RHS IDs
 user-singletons                        [ ON | off ]   Unify with domain singletons
----------- Correctness Guarantee Filters ----------
-allow-local-negations                  [ ON | off ]   Allow local negative reasoning
-allow-opaque*                          [ ON | off ]   Allow knowledge from a LTM recall
-allow-missing-osk*                     [ ON | off ]   Allow problem-solving that used OSK
-allow-uncertain-operators*             [ ON | off ]   Allow operators decided probabilistically
+---------- Correctness Guarantee Filters ----------     Allow rules to form that...
+allow-local-negations                  [ ON | off ]   ...used local negative reasoning
+allow-opaque*                          [ ON | off ]   ...used knowledge from a LTM recall
+allow-missing-osk*                     [ ON | off ]   ...tested operators selected through OSK
+allow-uncertain-operators*             [ ON | off ]   ...tested operators selected probabilistically
 * disabled
 ---------------------------------------------------
 
