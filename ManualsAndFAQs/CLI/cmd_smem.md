@@ -8,59 +8,61 @@ Controls the behavior of and displays information about semantic memory.
 =======================================================
 -             Semantic Memory Sub-Commands            -
 =======================================================
-smem [? | help]                                        
-smem [--enable | --disable ]                           
-smem [--get | --set]                 <option> [<value>]
-smem --add                        { (id ^attr value)* }
-smem --backup                                <filename>
-smem --clear
-smem --export                        <filename> [<LTI>]
-smem --init                                            
-smem --query                           {(cue)* [<num>]}
-smem --remove                 { (id [^attr [value]])* }
+smem [? | help]                                           Print help screen
+smem [--enable | --disable ]                              Turn smem on/off
+smem [--get | --set]                 <option> [<value>]   Print or set a parameter
+smem --add                        { (id ^attr value)* }   Add memory to smem
+smem --backup                                <filename>   Save copy of database
+smem --clear                                              Delete contents of smem
+smem --export                        <filename> [<LTI>]   Save database to file
+smem --init                                               Reinit smem store
+smem --query                           {(cue)* [<num>]}   Query smem via given cue
+smem --remove                 { (id [^attr [value]])* }   Remove smem structures
 ------------------------ Printing ---------------------
-print                                                 @
-print                                             <LTI>
-smem --history                                    <LTI>
+print                                                 @   Print all smem contents
+print                                             <LTI>   Print specific smem memory
+smem --history                                    <LTI>   Print memory activation history
 =======================================================
--             Semantic Memory Parameters              -
+-        Semantic Memory Parameters  (use --set)      -
 =======================================================
 enabled                                             off
-database                                         memory
-append                                               on
-path                                                   
+database                              [ MEMORY | file ]   Store database in memory or file
+append                                               on   Append or overwrite after init
+path                                                      Path to database on disk
 ---------------------- Activation ---------------------
-activation-mode                                 recency
-activate-on-query                                    on
-base-decay                                          0.5
-base-update-policy                               stable
-base-incremental-threshes                            10
-thresh                                              100
+activation-mode    [ RECENCY | frequency | base-level ]   
+activate-on-query                          [ ON | off ]
+base-decay                                          0.5   Decay amount for base-level activation
+base-update-policy     [ STABLE | naive | incremental ]   
+base-incremental-threshes                            10   Integer > 0
+thresh                                              100   Integer >= 0
+base-inhibition                            [ on | OFF ]   
 ---------- Experimental Spreading Activation ----------
-spreading                                           off
-spreading-limit                                     300
-spreading-depth-limit                                10
-spreading-baseline                               0.0001
-spreading-continue-probability                      0.9
-spreading-loop-avoidance                            off
+spreading                                  [ on | OFF ]   
+spreading-limit                                     300   integer > 0
+spreading-depth-limit                                10   integer > 0
+spreading-baseline                               0.0001   1 > decimal > 0
+spreading-continue-probability                      0.9   1 > decimal > 0
+spreading-loop-avoidance                   [ on | OFF ]
+spreading-edge-updating                    [ on | OFF ]
+spreading-wma-source                       [ on | OFF ]
+spreading-edge-update-factor                       0.99   1 > decimal > 0
 ------------- Database Optimization Settings ----------
-lazy-commit                                          on
-optimization                                performance
-cache-size                                        10000
-page-size                                            8k
+lazy-commit                                          on   Delay writing store until exit
+optimization                   [ safety | PERFORMANCE ]   
+cache-size                                        10000   Number of memory pages for SQLite cache
+page-size                                            8k   Size of each memory page
 ----------------- Timers and Statistics ---------------
-timers <detail>                                     off
-smem --timers                                 [<timer>]
-smem --stats                                   [<stat>]
+timers                      [ OFF | one | two | three ]   How detailed timers should be
+smem --timers                                 [<timer>]   Print summary or specifics
+smem --stats                                   [<stat>]   Print summary or specifics
                   ---------------------
-Detail: off, one, two, three
 Timers: smem_api, smem_hash, smem_init, smem_query,
         smem_ncb_retrieval, three_activation
         smem_storage, _total
 Stats:  act_updates, db-lib-version, edges, mem-usage,
         mem-high, nodes, queries, retrieves, stores
 -------------------------------------------------------
-
 For a detailed explanation of these settings:             help smem
 ```
 
