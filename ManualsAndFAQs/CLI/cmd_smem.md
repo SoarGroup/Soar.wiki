@@ -92,6 +92,7 @@ For a full list of smem's sub-commands and settings:  smem ?
 | `-g, --get` | Print current parameter setting |
 | `-s, --set` | Set parameter value |
 | `-c, --clear` | Deletes all memories |
+| `-x, --export` | Creates an agent-sourceable copy of semantic memory on disk |
 | `-i, --init` | Deletes all memories if append is off |
 | `-S, --stats` | Print statistic summary or specific statistic |
 | `-t, --timers` | Print timer summary or specific statistic |
