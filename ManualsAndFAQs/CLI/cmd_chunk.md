@@ -140,6 +140,10 @@ Merge redundant conditions
 #### user-singletons
 Unify identities using domain-specific singletons
 
+If backtracing traces through the same WME multiple times via different backtrace paths, a resulting chunk may have duplicate conditions for that WME. This could be undesirable. Enabling user-singletons allows the user to specify duplicate conditions that should be merged.
+
+Singletons are defined using the `chunk singleton <type> <attr> <type>` command, where `<type>` is either "state", "identifier", or "constant", and `<attr>` is the domain-specific attribute to unify within chunks.
+
 ### Chunk Naming Style
 
 The numbered style for naming newly-created chunks is:
