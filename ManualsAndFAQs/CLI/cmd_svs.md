@@ -2,6 +2,12 @@
 
 Control the behavior of the Spatial Visual System
 
+Syntax:
+```
+svs <elements to inspect>
+svs [--enable | -e | --on | --disable | -d | --off]
+```
+
 #### Synopsis
 ```
 svs <path> dir
