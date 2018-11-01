@@ -33,8 +33,8 @@ Using the `soar` command without any arguments will display a summary of Soar's 
 =======================================================
                      Soar 9.6.0 Summary
 =======================================================
-Enabled:                         Core, EBC, SMem, EpMem
-Disabled:                             SVS, RL, WMA, SSA
+Enabled:                                           Core
+Disabled:                EBC, SMem, EpMem, SVS, RL, WMA
 -------------------------------------------------------
 Number of rules:                                     52
 Decisions                                            20
@@ -47,6 +47,7 @@ Next phase                                        apply
 ```
 
 ****
+To enable a particular capability of Soar, see the corresponding documentation for that component.
 
 ### soar init
 
